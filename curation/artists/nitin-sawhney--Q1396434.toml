@@ -1,0 +1,14 @@
+# Nitin Sawhney
+artist = "wd:Q1396434"
+
+[[reject]]
+role = "lived"
+place = "wd:Q23298"   # Kent
+reason = "Claude's stage check: database check: The sentence says Rochester, Kent, so Kent alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q323889"   # Kristian Leontiou
+reason = "Claude's stage check: database check: The sentence names the band One Eskimo, but the item is the singer Kristian Leontiou."
+review = true

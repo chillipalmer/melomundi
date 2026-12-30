@@ -1,0 +1,20 @@
+# Congo Natty
+artist = "wd:Q1337319"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1251487"   # Double Trouble
+reason = "Claude's stage check: database check: The sentence names the person Michael Menson, but the match is the group Double Trouble."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6648818"   # Little-T and One Track Mike
+reason = "Claude's stage check: database check: Little T is a vocalist on a British jungle album, but the item is the American duo Little-T and One Track Mike."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6648818"   # Little-T and One Track Mike
+reason = "Claude's stage check: database check: The item is an American hip-hop duo, not the vocalist Little T on this British album."
+review = true

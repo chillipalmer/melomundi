@@ -1,0 +1,38 @@
+# Paul Simon
+artist = "wd:Q4028"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q24053527"   # Clap! Clap!
+reason = "Claude's stage check: database check: The sentence says only that Simon was introduced to him, not that they worked together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4039"   # Art Garfunkel
+reason = "Claude's stage check: database check: The sentence only says they performed together in a school play, not that they sang or played music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2805314"   # Marty Cooper
+reason = "Claude's stage check: database check: The item appears to be a namesake songwriter, not the Tico who sang with Simon's early group."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q909975"   # Brentwood
+reason = "Claude's stage check: database check: The item is Brentwood in Los Angeles, not Brentwood in Essex."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7772139"   # The Vels
+reason = "Claude's stage check: database check: The item is an American new wave group, not the vocal group recording for Amy Records in 1962."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1173430"   # Davey Graham
+reason = "Claude's stage check: database check: The sentence says only that Simon learned the instrumental, not that he performed or recorded it."
+review = true

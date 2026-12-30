@@ -1,0 +1,20 @@
+# Viljo Vesterinen
+artist = "wd:Q2719292"
+
+[[reject]]
+role = "lived"
+place = "wd:Q14657"   # Vyborg
+reason = "Claude's stage check: database check: The sentence only says he travelled to Viipuri, where his brother was in the army, not that he lived there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q984930"   # Ylitornio
+reason = "Claude's stage check: database check: The sentence only says he had a stroke in Ylitornio on a gig trip, not that he performed there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2387342"   # Polyany
+reason = "Claude's stage check: database check: He only stayed with his godfather there and left after a few weeks, so it was not a home."
+review = true

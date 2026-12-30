@@ -1,0 +1,14 @@
+# Dallapé
+artist = "wd:Q11855726"
+
+[[reject]]
+role = "performed"
+place = "wd:Q13570134"   # Lepakko
+reason = "Claude's stage check: database check: The sentence means a 1938 restaurant on Kaisaniemenkatu, but the item is the later social centre Lepakko elsewhere in Helsinki."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q61780717"   # Hallituskatu
+reason = "Claude's stage check: database check: The item is the street in Tampere, but the Heimola building was on Hallituskatu in Helsinki."
+review = true

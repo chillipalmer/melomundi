@@ -1,0 +1,14 @@
+# Carlene Davis
+artist = "wd:Q5041158"
+
+[[reject]]
+role = "born"
+place = "wd:Q1095557"   # Clarendon Parish
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Colonels Ridge, but the fact says only Clarendon Parish."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1816034"   # Third World
+reason = "Claude's stage check: database check: The sentence names Steven \"Cat\" Coore, not his band Third World."
+review = true

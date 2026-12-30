@@ -1,0 +1,14 @@
+# Stitchie
+artist = "wd:Q6544452"
+
+[[reject]]
+role = "performed"
+place = "wd:Q637555"   # Montego Bay
+reason = "Claude's stage check: database check: Stitchie was hurt in a crash on the way to Montego Bay, and the sentence does not say a performance took place."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q846939"   # Spanish Town
+reason = "Claude's stage check: database check: He taught at Spanish Town School, so the town alone is less specific than the sentence."
+review = true

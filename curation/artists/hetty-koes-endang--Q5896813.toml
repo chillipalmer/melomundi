@@ -1,0 +1,14 @@
+# Hetty Koes Endang
+artist = "wd:Q5896813"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q380634"   # Pras
+reason = "Claude's stage check: database check: The sentences mean an Indonesian songwriter, not the American rapper Pras Michel."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5857457"   # Anindyo Baskoro
+reason = "Claude's stage check: database check: The 1978 songwriter Baskoro cannot be Anindyo Baskoro, a singer of a much later generation."
+review = true

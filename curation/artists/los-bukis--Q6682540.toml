@@ -1,0 +1,26 @@
+# Los Bukis
+artist = "wd:Q6682540"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6070218"   # Pedro Sánchez
+reason = "Claude's stage check: database check: The item is the Prime Minister of Spain, not the band's drummer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q198939"   # Javier Solís
+reason = "Claude's stage check: database check: The item is the Mexican bolero singer who died in 1966, not the Los Bukis percussionist."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3067901"   # Federico Curiel
+reason = "Claude's stage check: database check: The sentence says the band appeared in a film with a theme by Curiel, not that they performed his work."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q4790739"   # Ario Municipality
+reason = "Claude's stage check: database check: The sentence means the town of Ario de Rosales, which has its own item (Q27787637), not the municipality."
+review = true

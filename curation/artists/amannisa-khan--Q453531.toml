@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q857618"   # Yarkant County
 reason = "Claude's stage check: database check: The sentence names a specific village in the county as the birthplace, so the county alone is too broad."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q10923382"   # Karasu Township
+reason = "Claude's stage check: database check: The sentence names the village of Xiaputuluke within the township, so the township is less specific than stated."
+review = true

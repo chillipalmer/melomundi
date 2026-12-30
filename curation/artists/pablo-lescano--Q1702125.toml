@@ -1,0 +1,14 @@
+# Pablo Lescano
+artist = "wd:Q1702125"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5958187"   # Karina Jésica Tejeda
+reason = "Claude's stage check: database check: The sentence credits Karina and Pablo Granados and does not mention Lescano."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2561304"   # La Esperanza
+reason = "Claude's stage check: database check: The sentence means a neighbourhood of San Fernando, Argentina, but the item is a city in Honduras."
+review = true

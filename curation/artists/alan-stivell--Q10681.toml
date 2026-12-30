@@ -1,0 +1,38 @@
+# Alan Stivell
+artist = "wd:Q10681"
+
+[[reject]]
+role = "performed"
+place = "wd:Q115805566"   # Le Pichet
+reason = "Claude's stage check: database check: The matched item is a restaurant in Seattle, not the cabaret where he played in France in 1956."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7088984"   # Olympia Theater
+reason = "Claude's stage check: database check: The concert was at the Olympia in Paris, but the item is the Olympia Theater in Miami."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q463677"   # American Center
+reason = "Claude's stage check: database check: The matched item is a building in Southfield, Michigan, not the American Center in Paris."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1398397"   # Seán Ó Riada
+reason = "Claude's stage check: database check: The sentence states enthusiasm for a parallel approach, not an influence on his music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42295243"   # Cinéma Omnia République
+reason = "Claude's stage check: database check: The item is a cinema in Rouen, while the sentence means the Omnia in Brest."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q107393"   # Isle of Skye
+reason = "Claude's stage check: database check: The sentence names Dunvegan on Skye; the fact gives only the island."
+review = true

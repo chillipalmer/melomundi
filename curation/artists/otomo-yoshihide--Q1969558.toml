@@ -1,0 +1,50 @@
+# Otomo Yoshihide
+artist = "wd:Q1969558"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56259927"   # Cho Mi-yeon
+reason = "Claude's stage check: database check: Mi Yeon on the 2003 album is a different musician, not the singer of the K-pop group i-dle."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11221631"   # Giulietta Machine
+reason = "Claude's stage check: database check: The sentences name the person Naoko Eto, but the item is the band Giulietta Machine."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q155700"   # Chris Brown
+reason = "Claude's stage check: database check: The sentence means the electronics player Chris Brown, not the American R&B singer matched."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6243136"   # John King
+reason = "Claude's stage check: database check: The item appears to be a namesake musician, and nothing ties it to the John King on this 1994 album."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q56259927"   # Cho Mi-yeon
+reason = "Claude's stage check: database check: The sentence means the pianist Mi Yeon who works with Park Je Chun, not the K-pop singer Cho Mi-yeon of i-dle."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11246143"   # SiM
+reason = "Claude's stage check: database check: The item is the Japanese hardcore band SiM, not the group Sim that recorded with Otomo."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11246143"   # SiM
+reason = "Claude's stage check: database check: The item is the hardcore band SiM, not the Sim of this improvised-music album."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11221631"   # Giulietta Machine
+reason = "Claude's stage check: database check: The sentence names the person Naoko Eto, but the item is the band Giulietta Machine."
+review = true

@@ -1,0 +1,20 @@
+# Petrona Martínez
+artist = "wd:Q6073645"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q965888"   # Carlos Vives
+reason = "Claude's stage check: database check: The sentence only lists names and states no influence."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q887911"   # Bomba Estéreo
+reason = "Claude's stage check: database check: The sentence only lists names and does not state that she influenced them."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q754549"   # Aterciopelados
+reason = "Claude's stage check: database check: The sentence only lists names and does not state any influence."
+review = true

@@ -1,0 +1,26 @@
+# Cantores de Híspalis
+artist = "wd:Q5408744"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3235400"   # Paco Herrera
+reason = "Claude's stage check: database check: The item is a Spanish football manager, not the artist on the album."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3235400"   # Paco Herrera
+reason = "Claude's stage check: database check: The item is a Spanish football player and manager, not the musician on the album."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5947755"   # Juan Bautista Juanini
+reason = "Claude's stage check: database check: The item is a 17th-century scientist, not the sevillanas artist Juanini."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5947755"   # Juan Bautista Juanini
+reason = "Claude's stage check: database check: The item is a 17th-century scientist, not the sevillanas artist Juanini."
+review = true

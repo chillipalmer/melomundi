@@ -1,0 +1,26 @@
+# Bodyslam
+artist = "wd:Q890110"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1856401"   # Siam Square
+reason = "Claude's stage check: database check: The sentence names the amphitheatre at Siam Square One; the item is the whole Siam Square area."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6896296"   # Slot Machine
+reason = "Claude's stage check: database check: The sentence means the singer Foet of Slot Machine, not the whole band."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q109130566"   # Hua Mak station
+reason = "Claude's stage check: database check: The concert was at the Indoor Stadium in Hua Mak, but the item is a monorail station."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6896296"   # Slot Machine
+reason = "Claude's stage check: database check: The song is with Fird, the singer of Slot Machine, not with the band."
+review = true

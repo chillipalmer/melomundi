@@ -1,0 +1,14 @@
+# Luis de Misón
+artist = "wd:Q4894358"
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q29473"   # Pietro Metastasio
+reason = "Claude's stage check: database check: The sentence only says Metastasio's libretto was translated in 1757, not that Misón set it to music."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1131807"   # Parque del Buen Retiro
+reason = "Claude's stage check: database check: He played in the orchestra at the Buen Retiro royal theatre and palace, not in the present-day park."
+review = true

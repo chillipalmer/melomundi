@@ -1,0 +1,26 @@
+# Sundar Popo
+artist = "wd:Q7639216"
+
+[[reject]]
+role = "born"
+place = "wd:Q6900807"   # Monkey River Town
+reason = "Claude's stage check: database check: Monkey Town in Barrackpore, Trinidad, is matched to Monkey River Town in Belize."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6900807"   # Monkey River Town
+reason = "Claude's stage check: database check: The item is a village in Belize, while Popo's Monkey Town is in Trinidad."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q7696957"   # Television House
+reason = "Claude's stage check: database check: The item is a building in London, not the Television House in Trinidad."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q6900807"   # Monkey River Town
+reason = "Claude's stage check: database check: The item is a village in Belize, not the Monkey Town in Trinidad where he died."
+review = true

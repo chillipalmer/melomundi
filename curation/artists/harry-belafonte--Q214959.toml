@@ -1,0 +1,50 @@
+# Harry Belafonte
+artist = "wd:Q214959"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3921"   # Harare
+reason = "Claude's stage check: database check: Belafonte attended a symposium in Harare; no performance is stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2831"   # Michael Jackson
+reason = "Claude's stage check: database check: The sentence only says Belafonte enlisted Jackson for a fundraising project, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q146256"   # Miriam Makeba
+reason = "Claude's stage check: database check: The sentence only says he introduced Makeba to U.S. audiences, not that they made a work together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q193645"   # Quincy Jones
+reason = "Claude's stage check: database check: The sentence only says Belafonte enlisted Quincy Jones for a fundraising project, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q146256"   # Miriam Makeba
+reason = "Claude's stage check: database check: The sentence says only that he introduced her to U.S. audiences, not that they performed together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q26695"   # Lionel Richie
+reason = "Claude's stage check: database check: The sentence says only that he enlisted Richie, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q714"   # Stevie Wonder
+reason = "Claude's stage check: database check: The sentence only says Belafonte enlisted Stevie Wonder, not that they shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q217160"   # Kenny Rogers
+reason = "Claude's stage check: database check: The sentence only says he enlisted Kenny Rogers for a fundraising project, not that they shared credit on a work."
+review = true

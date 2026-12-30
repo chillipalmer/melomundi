@@ -1,0 +1,20 @@
+# Cem Karaca
+artist = "wd:Q1053260"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7116769"   # Oğuz Abadan
+reason = "Claude's stage check: database check: The sentence names the Oğuz Abadan Orchestra, but the item is the person."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6066801"   # Haramiler
+reason = "Claude's stage check: database check: The sentence names the singer Ayhan Yener, but the item is the group Haramiler."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q365"   # Cologne
+reason = "Claude's stage check: database check: The sentence only says he left for Cologne on business, not that he made a home there."
+review = true

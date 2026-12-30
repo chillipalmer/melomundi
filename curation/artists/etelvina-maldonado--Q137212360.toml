@@ -1,0 +1,14 @@
+# Etelvina Maldonado
+artist = "wd:Q137212360"
+
+[[reject]]
+role = "born"
+place = "wd:Q49244"   # Santa Ana
+reason = "Claude's stage check: database check: The sentence means Santa Ana in Bolívar, Colombia, but the item is Santa Ana, California."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1441140"   # Olaya Herrera
+reason = "Claude's stage check: database check: The item is a municipality in Nariño, while the sentence means the Olaya Herrera area of Cartagena."
+review = true

@@ -1,0 +1,14 @@
+# Colin McPhee
+artist = "wd:Q188369"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q62607000"   # Harold Randolph
+reason = "Claude's stage check: database check: The matched item is an American football linebacker born in 1956, not the piano teacher."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q193727"   # Johns Hopkins University
+reason = "Claude's stage check: database check: The sentence names the Peabody Institute, but the fact gives only the wider Johns Hopkins University."
+review = true

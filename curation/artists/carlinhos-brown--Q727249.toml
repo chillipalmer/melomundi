@@ -1,0 +1,14 @@
+# Carlinhos Brown
+artist = "wd:Q727249"
+
+[[reject]]
+role = "active"
+place = "wd:Q1795769"   # Candeal
+reason = "Claude's stage check: database check: The item is a municipality in inland Bahia, not the Candeal neighbourhood of Salvador."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q36947"   # Salvador
+reason = "Claude's stage check: database check: The sentence places his childhood in the Candeal Pequeno neighbourhood; the fact gives only Salvador."
+review = true

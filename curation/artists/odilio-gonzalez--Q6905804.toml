@@ -1,0 +1,8 @@
+# Odilio González
+artist = "wd:Q6905804"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3823038"   # Ismael Santiago López
+reason = "Claude's stage check: database check: The matched item is a Spanish footballer, not the composer of Celos Sin Motivo."
+review = true

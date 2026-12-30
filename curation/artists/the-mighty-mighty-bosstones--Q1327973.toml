@@ -1,0 +1,26 @@
+# The Mighty Mighty Bosstones
+artist = "wd:Q1327973"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q927112"   # Less Than Jake
+reason = "Claude's stage check: database check: The player is Peter \"JR\" Wasilewski, but the fact is matched to the person's own band, Less Than Jake."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q36687"   # Victoria
+reason = "Claude's stage check: database check: The sentence means Victoria, British Columbia, not the Australian state."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q350"   # Cambridge
+reason = "Claude's stage check: database check: The sentences mean Cambridge, Massachusetts, not Cambridge in England."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q350"   # Cambridge
+reason = "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England."
+review = true

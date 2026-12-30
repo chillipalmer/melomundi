@@ -1,0 +1,20 @@
+# Daihachi Oguchi
+artist = "wd:Q5209124"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q11575959"   # Seiichi Tanaka
+reason = "Claude's stage check: database check: The matched item is a Japanese politician (1926-2003), not the San Francisco Taiko Dojo founder."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11439906"   # Ōsaka
+reason = "Claude's stage check: database check: The sentence names the Osaka Expo, but the item is an ambiguous one for the central area of Osaka City, not the Expo's location."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q127877"   # Nagano Prefecture
+reason = "Claude's stage check: database check: The Nagano Olympics are named for the city of Nagano (Q128849), but the item is the prefecture."
+review = true

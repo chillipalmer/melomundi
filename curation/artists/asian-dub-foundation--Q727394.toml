@@ -1,0 +1,26 @@
+# Asian Dub Foundation
+artist = "wd:Q727394"
+
+[[reject]]
+role = "formed"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence gives the more specific Farringdon, London, but the fact says only London."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11980687"   # King Prawn
+reason = "Claude's stage check: database check: The member meant is the vocalist Al Rumjen, but the match is his other band King Prawn."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q800754"   # Farringdon station
+reason = "Claude's stage check: database check: The sentence means the Farringdon area of London, not the railway station."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q214039"   # Beastie Boys
+reason = "Claude's stage check: database check: The sentence only describes a tour with the Beastie Boys, a shared bill rather than playing together."
+review = true

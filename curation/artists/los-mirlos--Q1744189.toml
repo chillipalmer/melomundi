@@ -1,0 +1,14 @@
+# Los Mirlos
+artist = "wd:Q1744189"
+
+[[reject]]
+role = "formed"
+place = "wd:Q781245"   # General San Martín
+reason = "Claude's stage check: database check: The sentence means the department of San Martín in Peru, not General San Martín in Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1798541"   # La Plata Museum
+reason = "Claude's stage check: database check: The Bosques de la Plata are the park in La Plata where the festival was held, not the La Plata Museum."
+review = true

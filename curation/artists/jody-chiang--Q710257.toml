@@ -1,0 +1,14 @@
+# Jody Chiang
+artist = "wd:Q710257"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q8970492"   # Chris Hung
+reason = "Claude's stage check: database check: He was only a former boyfriend from her youth, not a spouse, partner or relative."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q976040"   # Guandu District
+reason = "Claude's stage check: database check: The sentence means Guandu in Beitou, Taipei, but the item is Guandu District in Kunming, China."
+review = true

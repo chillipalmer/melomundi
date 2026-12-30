@@ -1,0 +1,14 @@
+# Jesús Guridi
+artist = "wd:Q978147"
+
+[[reject]]
+role = "studied"
+place = "wd:Q514165"   # Kolonia
+reason = "Claude's stage check: database check: The item is a town in Micronesia, but \"Kolonian\" is Basque for Cologne, Germany."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q510890"   # Bun E. Carlos
+reason = "Claude's stage check: database check: E. Carlos is a librettist of the 1936 operetta Mari-Eli, not the Cheap Trick drummer Bun E. Carlos."
+review = true

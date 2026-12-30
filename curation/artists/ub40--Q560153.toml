@@ -1,0 +1,8 @@
+# UB40
+artist = "wd:Q560153"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6788581"   # Matt Doyle
+reason = "Claude's stage check: database check: The sentences mean the reggae singer from Kioko, not the American actor Matt Doyle."
+review = true

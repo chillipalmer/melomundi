@@ -1,0 +1,8 @@
+# Mombasa Roots
+artist = "wd:Q3860333"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q29621524"   # Saeed Juma
+reason = "Claude's stage check: database check: The item is an association football player, not the band's co-founder and manager."
+review = true

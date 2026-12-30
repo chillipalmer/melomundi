@@ -1,0 +1,14 @@
+# Esa Pakarinen
+artist = "wd:Q4342319"
+
+[[reject]]
+role = "performed"
+place = "wd:Q829866"   # Tana
+reason = "Claude's stage check: database check: The sentence means the locality of Tana in northern Norway, but the item is the river."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2719292"   # Viljo Vesterinen
+reason = "Claude's stage check: database check: The sentence only lists artists on union tours and does not say Pakarinen played with Vesterinen."
+review = true

@@ -1,0 +1,14 @@
+# Jo Privat
+artist = "wd:Q3179415"
+
+[[reject]]
+role = "born"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says he was born at Ménilmontant, Paris, so Paris alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q171689"   # 12th arrondissement of Paris
+reason = "Claude's stage check: database check: The sentence gives the exact address, 85 bis rue de Charenton, and the fact only the arrondissement."
+review = true

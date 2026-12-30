@@ -1,0 +1,14 @@
+# Cheikh Hamada
+artist = "wd:Q2157510"
+
+[[reject]]
+role = "lived"
+place = "wd:Q849524"   # Mostaganem
+reason = "Claude's stage check: database check: The sentence names the Tijdit quarter of Mostaganem; the fact gives only the city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the Brussels metropolitan area."
+review = true

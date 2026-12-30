@@ -1,0 +1,38 @@
+# Ramón Montoya
+artist = "wd:Q1386904"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6429116"   # El Naranjero Dam
+reason = "Claude's stage check: database check: El Naranjero was a flamenco café in the city, not a dam in Valencia province."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5962817"   # La Cebada
+reason = "Claude's stage check: database check: La Cebada is a flamenco café in the Spanish city, but the item is a rural community in Chile."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6053481"   # Orquesta de Pulso y Púa Francisco Tárrega
+reason = "Claude's stage check: database check: The item is a plucked-string orchestra named after Tárrega, not the guitarist himself."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2354365"   # Luis Pastor
+reason = "Claude's stage check: database check: The item is a singer-songwriter, not the flamenco guitarist Luis Pastor the sentence lists."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q62006012"   # Pepe Martínez
+reason = "Claude's stage check: database check: The sentence means the Spanish flamenco guitarist Pepe Martínez, but the item is a Mexican violinist and composer."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q961966"   # La Marina Elche -Alicante-
+reason = "Claude's stage check: database check: La Marina was a flamenco café, not the settlement near Elche."
+review = true

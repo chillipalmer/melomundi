@@ -1,0 +1,20 @@
+# Palmy
+artist = "wd:Q530413"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1225141"   # T Bone Burnett
+reason = "Claude's stage check: database check: T-Bone here is a Thai reggae band, not the American producer T Bone Burnett."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1225141"   # T Bone Burnett
+reason = "Claude's stage check: database check: T-Bone is a Thai reggae band, not the American producer T Bone Burnett."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2382996"   # T-Bone
+reason = "Claude's stage check: database check: The item is the American rapper T-Bone, whereas the Thai singer performed with the Thai band T-Bone."
+review = true

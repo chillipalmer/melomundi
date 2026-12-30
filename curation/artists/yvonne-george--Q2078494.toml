@@ -1,0 +1,20 @@
+# Yvonne George
+artist = "wd:Q2078494"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The Olympia is the Paris music hall, but the item is the city of Olympia in Washington State."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says she was discovered in a Brussels cabaret and states no performance in Paris."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q31"   # Belgium
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Uccle, but the fact says only Belgium."
+review = true

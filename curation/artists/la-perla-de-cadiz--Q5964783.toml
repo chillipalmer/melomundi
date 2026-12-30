@@ -1,0 +1,26 @@
+# La Perla de Cádiz
+artist = "wd:Q5964783"
+
+[[reject]]
+role = "born"
+place = "osm:way:47422439"   # Calle de la Botica
+reason = "Claude's stage check: database check: The coordinates are in Madrid, but the street is in Cádiz."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16398"   # sherry
+reason = "Claude's stage check: database check: The item is sherry, the wine, not the city of Jerez de la Frontera."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2251527"   # Moraíto Chico II
+reason = "Claude's stage check: database check: The guitarist meant is most likely the elder Moraíto Chico, not his son born in 1956."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6170844"   # Zambra
+reason = "Claude's stage check: database check: The sentence means the Zambra tablao in Madrid, not the village in Córdoba province."
+review = true

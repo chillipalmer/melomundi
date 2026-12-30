@@ -1,0 +1,14 @@
+# Thongchai McIntyre
+artist = "wd:Q1365889"
+
+[[reject]]
+role = "performed"
+place = "wd:Q972334"   # Siam Paragon
+reason = "Claude's stage check: database check: The sentence names Royal Paragon Hall; the item is the whole shopping mall, which is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q456685"   # Ambassador Hotel
+reason = "Claude's stage check: database check: The item is a defunct hotel in Los Angeles, not the Ambassador Hotel in Bangkok."
+review = true

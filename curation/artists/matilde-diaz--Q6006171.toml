@@ -1,0 +1,20 @@
+# Matilde Díaz
+artist = "wd:Q6006171"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q17274531"   # Eduardo Armani
+reason = "Claude's stage check: database check: Armani only played in the backing orchestra, which is played_with and not shared credit."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6139759"   # Teatro Jorge Eliécer Gaitán
+reason = "Claude's stage check: database check: The Teatro Municipal of that era was a separate Bogotá theatre, later demolished, not the Jorge Eliécer Gaitán."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q31119370"   # Eugenio Nobile
+reason = "Claude's stage check: database check: Nobile only played in the orchestra on the recordings, which is played_with rather than a shared credit."
+review = true

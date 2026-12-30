@@ -1,0 +1,14 @@
+# Black Coffee
+artist = "wd:Q16215736"
+
+[[reject]]
+role = "performed"
+place = "wd:Q175289"   # Moses Mabhida Stadium
+reason = "Claude's stage check: database check: The sentence says only that Africa Rising was launched there, not that he performed."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q197471"   # Zhao Wei
+reason = "Claude's stage check: database check: Zhao is a featured artist on a South African EP, not the Chinese actress Zhao Wei."
+review = true

@@ -1,0 +1,14 @@
+# Bak Sheut-sin
+artist = "wd:Q4848972"
+
+[[reject]]
+role = "born"
+place = "wd:Q5926048"   # Huangsha station
+reason = "Claude's stage check: database check: The sentence means the Huangsha district of Guangzhou, but the item is a metro station."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q13426199"   # Republic of China
+reason = "Claude's stage check: database check: The item is the 1912-1949 Republic of China, but the sentence means present-day China, where she is based."
+review = true

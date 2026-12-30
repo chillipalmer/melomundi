@@ -1,0 +1,14 @@
+# Antonio Machín
+artist = "wd:Q2857345"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q312753"   # Joan Manuel Serrat
+reason = "Claude's stage check: database check: Serrat only comments on Machín's place in radio culture, with no influence on his music stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8686"   # Shanghai
+reason = "Claude's stage check: database check: \"Shanghái\" is a nightclub in Barcelona, not the Chinese city."
+review = true

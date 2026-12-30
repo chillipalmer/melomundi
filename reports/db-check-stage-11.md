@@ -1,0 +1,509 @@
+# Database-wide check (25 Dec 2026)
+
+7503 of 7503 facts checked; 493 wrong; 493 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+
+**Random sample (the database's error rate):** 1000 facts, 48 wrong — 4.8% (±1.3%).
+- searched matches: 261 facts, 25 wrong — 9.6% (±3.6%)
+- linked matches: 739 facts, 23 wrong — 3.1% (±1.3%)
+
+- flagged **far**: 191 checked, 34 wrong (18%)
+- flagged **namesake**: 58 checked, 26 wrong (45%)
+- flagged **musician**: 67 checked, 19 wrong (28%)
+- flagged **date**: 1 checked, 0 wrong (0%)
+- the rest, checked as time allowed: 6192, 370 wrong (6.0%)
+
+## Wrong
+
+- **Abdel Karim Karouma** — studied — Atbarah: He went to Atbarah to learn carpentry at a railway workshop, not to study music or attend a school.
+- **Alan Stivell** — influenced_by — Seán Ó Riada: The sentence states enthusiasm for a parallel approach, not an influence on his music.
+- **Alan Stivell** — performed — Le Pichet: The matched item is a restaurant in Seattle, not the cabaret where he played in France in 1956.
+- **Alan Stivell** — performed — Olympia Theater: The concert was at the Olympia in Paris, but the item is the Olympia Theater in Miami.
+- **Alan Stivell** — performed — American Center: The matched item is a building in Southfield, Michigan, not the American Center in Paris.
+- **Alan Stivell** — performed — Cinéma Omnia République: The item is a cinema in Rouen, while the sentence means the Omnia in Brest.
+- **Alan Stivell** — studied — Isle of Skye: The sentence names Dunvegan on Skye; the fact gives only the island.
+- **Alem** — studied — Academy of Arts (flag: far: 2891 km from the musician's other places): The academy is in Chelyabinsk, Russia, but the match is the Academy of Arts in Cairo, Egypt.
+- **Alexandra Bounxouei** — collaborated — Sukollawat Kanaros (flag: musician: the other person is not a musician in Wikidata): Sukollawat is the drama's male lead, an actor singing duets for it, not a musician.
+- **Alexandra Bounxouei** — played_with — Sukollawat Kanaros (flag: musician: the other person is not a musician in Wikidata): Sukollawat is the drama's male lead, an actor singing duets for it, not a musician.
+- **Alisha Chinai** — performed_work_by — Anu Malik: The sentences state collaboration with Anu Malik and do not say she performed a work of his.
+- **Amannisa Khan** — born — Karasu Township: The sentence names the village of Xiaputuluke within the township, so the township is less specific than stated.
+- **Amon Amarth** — has_member — Johan Söderberg: The item is a Swedish film director, not the Amon Amarth guitarist.
+- **Amon Amarth** — has_member — Anders Hansson: The item is described as a singer and was matched by name only; the sentences mean Amon Amarth's rhythm guitarist.
+- **Andrea** — collaborated — Dzeko & Torres: The sentence names Buppy, not the Canadian duo Dzeko & Torres.
+- **Andrea** — collaborated — Serdar Ortaç: The sentence says Serdar Ortaç released a version with Sahara and does not mention Andrea.
+- **Andrea** — performed — Holland (flag: far: 1750 km from the musician's other places; namesake: this name is matched to Q55 in 6 other facts): "Холандия" in a list of countries means the Netherlands (Q55), not the region of Holland.
+- **Andrea** — performed — Toronto: The sentence only says the singer visited Toronto; no performance is stated.
+- **Andrea** — performed — New York City: The sentence only lists cities the singer visited and does not say she performed there.
+- **Antonia Apodaca** — performed — Wyoming: The sentence says Max played with a band in Wyoming, not that Antonia performed there.
+- **Antonio Machín** — influenced — Joan Manuel Serrat: Serrat only comments on Machín's place in radio culture, with no influence on his music stated.
+- **Antonio Machín** — performed — Shanghai (flag: far: 9196 km from the musician's other places): "Shanghái" is a nightclub in Barcelona, not the Chinese city.
+- **Anuel AA** — collaborated — Jowell & Randy: The sentence means the rapper Randy alone, but the item is the duo Jowell & Randy.
+- **Anuel AA** — collaborated — Wisin & Yandel: The sentence means Wisin alone, but the item is the duo Wisin & Yandel.
+- **Anuel AA** — collaborated — Zion & Lennox: The sentence names the singer Zion alone, but the item is the duo Zion & Lennox.
+- **Asian Dub Foundation** — formed — London: The sentence gives the more specific Farringdon, London, but the fact says only London.
+- **Asian Dub Foundation** — formed — Farringdon station: The sentence means the Farringdon area of London, not the railway station.
+- **Asian Dub Foundation** — has_member — King Prawn: The member meant is the vocalist Al Rumjen, but the match is his other band King Prawn.
+- **Asian Dub Foundation** — played_with — Beastie Boys: The sentence only describes a tour with the Beastie Boys, a shared bill rather than playing together.
+- **Augustus Pablo** — collaborated — The Immortals: The item is a Belgian techno group, not the Jamaican reggae act Pablo worked with.
+- **Augustus Pablo** — collaborated — Paul Blackman (flag: musician: the other person is not a musician in Wikidata): The sentence means a reggae singer, but the item is a British theatre director.
+- **Aurelio Sellés** — born — Cádiz: The sentence gives the street, Calle Santa María in Cádiz, and the fact says only Cádiz.
+- **Awad Al-Doukhi** — studied — Al-Najah Secondary School: The item is a school in Al-Bireh, Palestine, not the school in Kuwait where he studied.
+- **Ayinla Omowura** — lived — Abeokuta: The sentence places the residence in Itoko, Abeokuta, and the fact gives only Abeokuta.
+- **Azis** — collaborated — Judith Malina: The item is the actress Judith Malina, not the Bulgarian singer Malina.
+- **Azis** — played_with — Judith Malina: The item is the actress Judith Malina, not the Bulgarian singer Malina.
+- **Bak Sheut-sin** — born — Huangsha station: The sentence means the Huangsha district of Guangzhou, but the item is a metro station.
+- **Bak Sheut-sin** — lived — Republic of China (flag: far: 1900 km from the musician's other places): The item is the 1912-1949 Republic of China, but the sentence means present-day China, where she is based.
+- **Banda Uó** — collaborated — Vanessa Jackson (flag: musician: the other person is not a musician in Wikidata): The sentence means the Brazilian singer Vanessa Jackson (Q21733372), but the item is a British artist.
+- **Banda Uó** — performed_work_by — Willow Smith: The band wrote its own new version of a song tied to Willow Smith as singer, and she is not named as its writer.
+- **Bartolomé Cárceres** — work_arranged_by — Juan de Cepa: The sentences only compare salaries and say nothing about arranging.
+- **Basil Coetzee** — born — Cape Town: The sentence names the District Six neighbourhood, but the fact gives only Cape Town.
+- **Basil Coetzee** — played_with — Paul Abrahams: The item is an Australian bassist, not the South African who co-founded Sabenza with Coetzee.
+- **Betulio Medina** — studied — Maracaibo: The sentence names the Santa Rosa de Agua neighbourhood, which is more specific than Maracaibo.
+- **Bhikhari Thakur** — born — Saran District: The sentences name Kutubpur village, but the fact gives only the district.
+- **Bhikhari Thakur** — born — Chhapra: The sentence gives the village of Kutubpur, but the fact says only Chhapra.
+- **Billy Mayerl** — studied — Trinity College: Mayerl's Trinity College is the London music college, but the item is Trinity College, Cambridge.
+- **Bishnu Majhi** — born — Syangja District: The sentence names Ratnapur VDC in Syangja District, but the fact gives only the district.
+- **Black Coffee** — collaborated — Zhao Wei: Zhao is a featured artist on a South African EP, not the Chinese actress Zhao Wei.
+- **Black Coffee** — performed — Moses Mabhida Stadium: The sentence says only that Africa Rising was launched there, not that he performed.
+- **Bodyslam** — collaborated — Slot Machine: The song is with Fird, the singer of Slot Machine, not with the band.
+- **Bodyslam** — performed — Siam Square: The sentence names the amphitheatre at Siam Square One; the item is the whole Siam Square area.
+- **Bodyslam** — performed — Hua Mak station: The concert was at the Indoor Stadium in Hua Mak, but the item is a monorail station.
+- **Bodyslam** — played_with — Slot Machine: The sentence means the singer Foet of Slot Machine, not the whole band.
+- **Boys** — has_member — Ralph Kaminski: The dancer Rafał Kamiński is matched to a different person, singer Ralph Kaminski.
+- **Bright Chimezie** — born — Umuahia: The sentence gives the more specific Ekeoba village, Umuahia.
+- **Bryant Myers** — born — Puerto Rico: The sentence says Loma Alta, Puerto Rico; the fact gives only Puerto Rico.
+- **Bryant Myers** — lived — Alta Loma: The sentence means Loma Alta in Carolina, Puerto Rico, but the item is Alta Loma in California.
+- **Buraka Som Sistema** — collaborated — Tom Petty: The Petty on Yah! is a vocalist of the kuduro group, not the American rocker Tom Petty.
+- **Buraka Som Sistema** — played_with — Tom Petty: Petty here is a female vocalist who sang with the band, not Tom Petty.
+- **Calle 13** — influenced_by — Tego Calderón: The sentence says they admired him when choosing a label, not that his music influenced theirs.
+- **Cantores de Híspalis** — collaborated — Paco Herrera (flag: musician: the other person is not a musician in Wikidata): The item is a Spanish football player and manager, not the musician on the album.
+- **Cantores de Híspalis** — collaborated — Juan Bautista Juanini (flag: musician: the other person is not a musician in Wikidata): The item is a 17th-century scientist, not the sevillanas artist Juanini.
+- **Cantores de Híspalis** — played_with — Paco Herrera (flag: musician: the other person is not a musician in Wikidata): The item is a Spanish football manager, not the artist on the album.
+- **Cantores de Híspalis** — played_with — Juan Bautista Juanini (flag: musician: the other person is not a musician in Wikidata): The item is a 17th-century scientist, not the sevillanas artist Juanini.
+- **Carlene Davis** — born — Clarendon Parish: The sentence gives the more specific birthplace Colonels Ridge, but the fact says only Clarendon Parish.
+- **Carlene Davis** — collaborated — Third World: The sentence names Steven "Cat" Coore, not his band Third World.
+- **Carlinhos Brown** — active — Candeal: The item is a municipality in inland Bahia, not the Candeal neighbourhood of Salvador.
+- **Carlinhos Brown** — lived — Salvador: The sentence places his childhood in the Candeal Pequeno neighbourhood; the fact gives only Salvador.
+- **Carmen Linares** — performed — Auditorio Nacional (flag: far: 2072 km from the musician's other places): The sentence means the Auditorio Nacional in Madrid, but the match is the one in Mexico City.
+- **Carmen Linares** — played_with — Arcángel: The item is the American rapper Arcángel, not the Spanish flamenco singer.
+- **Carmen Linares** — studied — Torres Bermejas Castle: Torres Bermejas here is a flamenco tablao in Madrid, not the castle in Granada.
+- **Cem Karaca** — collaborated — Oğuz Abadan: The sentence names the Oğuz Abadan Orchestra, but the item is the person.
+- **Cem Karaca** — lived — Cologne: The sentence only says he left for Cologne on business, not that he made a home there.
+- **Cem Karaca** — work_performed_by — Haramiler: The sentence names the singer Ayhan Yener, but the item is the group Haramiler.
+- **Chacalón** — lived — San Cosme (flag: far: 2571 km from the musician's other places): The sentence means the San Cosme hill in La Victoria, Lima, not San Cosme in Argentina.
+- **Chano Lobato** — born — Cádiz: The sentence gives the more specific Santa María neighborhood of Cádiz.
+- **Chano Lobato** — performed — La Palma: The item is a settlement in Granada province, not the Venta La Palma in Cádiz.
+- **Cheikh Hamada** — lived — Mostaganem: The sentence names the Tijdit quarter of Mostaganem; the fact gives only the city.
+- **Cheikh Hamada** — performed — Brussels metropolitan area: The sentence means the city of Brussels, but the item is the Brussels metropolitan area.
+- **Chico Science** — lived — Recife: The sentence says he lived on Rua da Aurora, and the fact gives only Recife.
+- **Chico Science** — performed — São Paulo (flag: namesake: this name is matched to Q174 in 158 other facts): A tour of "São Paulo e Belo Horizonte" pairs two cities, but the item is the state of São Paulo.
+- **Chief Stephen Osita Osadebe** — performed — Lagos: The sentence says Lagos State, but the item is the city of Lagos.
+- **Colin McPhee** — student_of — Harold Randolph: The matched item is an American football linebacker born in 1956, not the piano teacher.
+- **Colin McPhee** — studied — Johns Hopkins University: The sentence names the Peabody Institute, but the fact gives only the wider Johns Hopkins University.
+- **Congo Natty** — collaborated — Little-T and One Track Mike: Little T is a vocalist on a British jungle album, but the item is the American duo Little-T and One Track Mike.
+- **Congo Natty** — played_with — Double Trouble: The sentence names the person Michael Menson, but the match is the group Double Trouble.
+- **Congo Natty** — played_with — Little-T and One Track Mike: The item is an American hip-hop duo, not the vocalist Little T on this British album.
+- **Count Lasher** — performed — Jamaica: The sentence names the Ward Theatre, which is more specific than Jamaica.
+- **DJ Lag** — performed — Cake Shop NYC: The item is a New York club, while the sentence means the Cake Shop in Seoul.
+- **Daihachi Oguchi** — performed — Ōsaka: The sentence names the Osaka Expo, but the item is an ambiguous one for the central area of Osaka City, not the Expo's location.
+- **Daihachi Oguchi** — performed — Nagano Prefecture (flag: namesake: this name is matched to Q128849 in 3 other facts): The Nagano Olympics are named for the city of Nagano (Q128849), but the item is the prefecture.
+- **Daihachi Oguchi** — teacher_of — Seiichi Tanaka: The matched item is a Japanese politician (1926-2003), not the San Francisco Taiko Dojo founder.
+- **Daisy Voisin** — born — Trinidad: The sentence gives Carapal Erin, Trinidad, but the fact gives only Trinidad.
+- **Dallapé** — performed — Lepakko: The sentence means a 1938 restaurant on Kaisaniemenkatu, but the item is the later social centre Lepakko elsewhere in Helsinki.
+- **Dallapé** — performed — Hallituskatu: The item is the street in Tampere, but the Heimola building was on Hallituskatu in Helsinki.
+- **Damas Gratis** — formed — Greater Buenos Aires: The sentence says it was founded in San Fernando, so Greater Buenos Aires is less specific than stated.
+- **Danish String Quartet** — performed_work_by — Brigitte Nielsen: Nielsen of the string quartets is the composer Carl Nielsen, not Brigitte Nielsen.
+- **Danish String Quartet** — studied — Royal Academy of Music: The sentence means the academy in Copenhagen, not the Royal Academy of Music in London.
+- **Danny Rivera** — born — Puerto Rico: The sentence says Santurce, Puerto Rico, and the fact gives only Puerto Rico.
+- **Darío Gómez** — member_of — Los Legendarios: The item is a Puerto Rican reggaeton production duo, not the Colombian group of 1977 to 1982.
+- **Desi Arnaz** — performed — City Hospital, Birmingham (flag: far: 5419 km from the musician's other places): The sentence means the Birmingham army hospital in California, not City Hospital in Birmingham, England.
+- **Detty Kurnia** — collaborated — Sandii & The Sunsetz (flag: namesake: this name is matched to Q11369143 in 3 other facts): The item is the band Sandii & The Sunsetz, not the producer Makoto Kubota himself.
+- **Deva** — student_of — Kreshna: The music teacher Krishna is matched to an Indian actor.
+- **Dillon Francis** — played_with — Steve Aoki: They only appeared at the same event, which is sharing a bill, not playing together.
+- **Dillon Francis** — played_with — Deadmau5: They only shared the bill at the Fortnite event, with no statement that they played together.
+- **Distruction Boyz** — collaborated — Zhao Wei: The featured singer Zhao on a South African single is matched to the Chinese actress Zhao Wei.
+- **Dog Murras** — played_with — Eduardo Paím: He only lent expertise to a re-release of Paím's song, which does not state playing together.
+- **Dog Murras** — played_with — Flay: The sentence means a musician of Eduardo Paím's circle in Angola, but the item is a Brazilian singer called Flay.
+- **Ecos del Rocío** — performed_work_by — José Manuel Moya: The item is a Spanish football player, not the songwriter who wrote for the album.
+- **Eduardo Brito** — born — Puerto Plata: The Spanish sentence names El Higo in Luperón, Puerto Plata, but the fact gives only the city of Puerto Plata.
+- **Eduardo Brito** — died — San Cristóbal Province (flag: namesake: this name is matched to Q2064416 in 2 other facts): The sentence gives the asylum at Nigua as the place of death, but the fact gives only the province.
+- **Eduardo Brito** — performed — jardins du Trocadéro: The sentence means a venue in the Dominican capital, not the gardens in Paris.
+- **Eduardo Brito** — performed — Coney Island: This Coney Island is a venue in the Dominican capital, not the Brooklyn neighbourhood.
+- **El Chicano** — has_member — Tierra: The member is Steve Salas, a person, but the item is the band Tierra.
+- **El Chicano** — has_member — Eddie Ávila: The drummer Eddie Avila of El Chicano is matched to a Puerto Rican rapper.
+- **El Fillo** — performed — Seville: The sentence speaks of the province of Seville, not the city.
+- **Elly Wamala** — active — Institute of Public Administration (Ireland): The sentence means the institute in Uganda, not the one in Ireland.
+- **Elly Wamala** — studied — Kenya: The sentence names the Nairobi Conservatoire; the fact gives only Kenya.
+- **Elly Wamala** — studied — Thomson Foundation: The sentence places the studies in Glasgow, but the item is the foundation's seat in London.
+- **Enric Morera** — lived — Mas Puig: The item is a farmhouse in Roses, not the one by Sant Sebastià beach in Sitges.
+- **Eric Bogle** — played_with — Johnny Collins: The sentence only puts them on the bill of the same night, not playing together.
+- **Eric Bogle** — played_with — Martyn Wyndham-Read: The sentence only puts them on the bill of the same night, not playing together.
+- **Erkin Koray** — performed — Turkish Military Academy: The concert was in Harbiye, the Istanbul district, not at the Military Academy in Ankara.
+- **Esa Pakarinen** — performed — Tana: The sentence means the locality of Tana in northern Norway, but the item is the river.
+- **Esa Pakarinen** — played_with — Viljo Vesterinen: The sentence only lists artists on union tours and does not say Pakarinen played with Vesterinen.
+- **Etelvina Maldonado** — born — Santa Ana (flag: far: 5024 km from the musician's other places; namesake: this name is matched to Q739664 in 2 other facts): The sentence means Santa Ana in Bolívar, Colombia, but the item is Santa Ana, California.
+- **Etelvina Maldonado** — lived — Olaya Herrera: The item is a municipality in Nariño, while the sentence means the Olaya Herrera area of Cartagena.
+- **Fariz RM** — collaborated — Marissa Haque (flag: musician: the other person is not a musician in Wikidata): Marissa Haque is an actress who sang one duet with him, not a musician.
+- **Fariz RM** — performed — East Cilandak: The sentence is only an address and a date and does not say he performed there.
+- **Fariz RM** — played_with — Marissa Haque (flag: musician: the other person is not a musician in Wikidata): Marissa Haque is an actress who sang one duet, plainly not a musician.
+- **Felpeyu** — performed — Corvera: Felpeyu is an Asturian band and Corvera most likely means Corvera de Asturias, not the village in Murcia.
+- **Fernanda de Utrera** — performed — Zambra: Zambra here is a flamenco tablao in Madrid, not the village in Córdoba province.
+- **Fernanda de Utrera** — performed — Torres Bermejas Castle: The sentence means the Torres Bermejas tablao in Madrid, not the castle in Granada.
+- **Flor Pucarina** — lived — La Parada (flag: far: 9435 km from the musician's other places): La Parada here is a district of Lima, but the item is a settlement in Cantabria, Spain.
+- **Flor Pucarina** — lived — Lima: The sentence says she settled in La Parada in La Victoria, so Lima alone is less specific than stated.
+- **Flor Pucarina** — performed — El Porvenir District: The item is a district of Trujillo, while the sentence means the El Porvenir neighbourhood of La Victoria, Lima.
+- **Fonseca** — collaborated — Álvaro López (flag: namesake: this name is matched to Q137556475 in 5 other facts): The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means.
+- **Fonseca** — played_with — Álvaro López (flag: namesake: this name is matched to Q137556475 in 5 other facts): The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means.
+- **Francisco Ulloa** — lived — Santiago: The sentence means Santiago in the Dominican Republic, not Santiago in Chile.
+- **Francisco Ulloa** — lived — Dominican Republic: The sentence says he resides in Santiago, but the fact gives only the country.
+- **Frankie Ruiz** — lived — Paterson: The sentence places his house at Grove Street in Paterson; the fact gives only the city.
+- **Frankie Ruiz** — lived — Barrio Balboa (flag: far: 1709 km from the musician's other places): The match is a place in Panama, while Ruiz's family settled in the Barrio Balboa of Mayagüez, Puerto Rico.
+- **Frankie Ruiz** — performed — Roberto Clemente State Park: The sentence means a park in Trenton, not the state park in the Bronx.
+- **Galena** — collaborated — Sabi: The duet partner of a Bulgarian pop-folk singer is matched to a Russian-Azerbaijani namesake.
+- **Galena** — collaborated — Lorena Herrera: The sentence means the Bulgarian pop-folk singer Lorena, but the item is the Mexican actress Lorena Herrera.
+- **Galena** — collaborated — Krum: The sentence is about a new song by Krum alone and states no work with Galena.
+- **Galena** — collaborated — Fiki: The sentence only reports a new video by Fiki and does not mention Galena or joint work.
+- **Galena** — played_with — Krum: The sentence only reports a new song by Krum and does not say Galena took part.
+- **Galena** — played_with — Fiki: The sentence is only about Fiki's own new video and mentions no performance with Galena.
+- **Galena** — played_with — Lorena Herrera: The item is a Mexican actress and singer, not the Bulgarian pop-folk singer Lorena.
+- **Galena** — played_with — Sabi: The searched item is a Russian-Azerbaijani singer, a namesake that nothing ties to the Bulgarian duet partner Саби.
+- **Gana Bala** — studied — Presidency University: The sentence means Presidency College in Chennai, but the item is Presidency University in Kolkata.
+- **Guillermo Portabales** — performed — Las Palmas (flag: far: 5240 km from the musician's other places): The sentence means the Las Palmas restaurant where he played a gig, not the city in the Canary Islands.
+- **Guillermo Portabales** — played_with — Miguel Matamoros: The sentence names the Trío Matamoros, but the item is Miguel Matamoros the person.
+- **Harald Haugaard** — active — Royal College of Music: The item is the Royal College of Music in London, but the sentence means the one in Stockholm.
+- **Harry Belafonte** — collaborated — Michael Jackson: The sentence only says Belafonte enlisted Jackson for a fundraising project, not that they shared credit on a work.
+- **Harry Belafonte** — collaborated — Miriam Makeba: The sentence only says he introduced Makeba to U.S. audiences, not that they made a work together.
+- **Harry Belafonte** — collaborated — Quincy Jones: The sentence only says Belafonte enlisted Quincy Jones for a fundraising project, not that they shared credit on a work.
+- **Harry Belafonte** — collaborated — Lionel Richie: The sentence says only that he enlisted Richie, not that they shared credit on a work.
+- **Harry Belafonte** — collaborated — Stevie Wonder: The sentence only says Belafonte enlisted Stevie Wonder, not that they shared credit on a work.
+- **Harry Belafonte** — collaborated — Kenny Rogers: The sentence only says he enlisted Kenny Rogers for a fundraising project, not that they shared credit on a work.
+- **Harry Belafonte** — performed — Harare (flag: far: 7708 km from the musician's other places): Belafonte attended a symposium in Harare; no performance is stated.
+- **Harry Belafonte** — played_with — Miriam Makeba: The sentence says only that he introduced her to U.S. audiences, not that they performed together.
+- **Hetty Koes Endang** — performed_work_by — Pras: The sentences mean an Indonesian songwriter, not the American rapper Pras Michel.
+- **Hetty Koes Endang** — performed_work_by — Anindyo Baskoro: The 1978 songwriter Baskoro cannot be Anindyo Baskoro, a singer of a much later generation.
+- **Houria Aïchi** — studied — Paris: The sentence says she performed in Paris, not that she studied there.
+- **Ibrahim al-Kashif** — lived — Omdurman: The sentence says he lived in the Al-Mawrada neighbourhood, but the fact gives only Omdurman.
+- **Ichirou Mizuki** — performed — Seine (flag: far: 9340 km from the musician's other places): The sentence means a jazz café called La Seine in Kabukicho, Tokyo, not the French river.
+- **Ichirou Mizuki** — performed — China (flag: namesake: this name is matched to Q148 in 36 other facts): He sang at the Shanghai Expo, so China is less specific than stated, and the item is the cultural region rather than the country.
+- **Ichirou Mizuki** — performed — AEON MALL Ishinomaki: The sentence breaks off after naming an event held at the mall and never says Mizuki performed there.
+- **Ichirou Mizuki** — played_with — Masayuki Yamamoto: Yamamoto wrote the songs and asked Mizuki to sing them; they did not perform together.
+- **Issa El Saieh** — performed_work_by — Perez Prado: Prado is named as an arranger who supplied scores, not as the author of a work the orchestra performed.
+- **Issa El Saieh** — performed_work_by — Bobby Hicks: The sentence means an arranger supplying scores, not the author of a work, and the item is the American bluegrass fiddler of the same name.
+- **Issa El Saieh** — played_with — Bobby Hicks: The arranger who worked with El-Saieh's Haitian orchestra does not fit the matched American bluegrass fiddler.
+- **JAM Project** — collaborated — Flow: The sentence says only members of FLOW worked with them, not the group FLOW.
+- **JAM Project** — performed — Lishui: 麗水 here is Yeosu in South Korea, not Lishui in China.
+- **JAM Project** — performed — Zepp: The sentences mean Zepp Osaka Bayside and Zepp Tokyo, but the match is the whole chain, placed in Sapporo.
+- **James P. Johnson** — performed — The Town Hall: He heard his works at Town Hall; the sentence does not say he performed there.
+- **James P. Johnson** — performed — Adelaide Central Plaza (flag: far: 17060 km from the musician's other places): The item is a shopping centre in Adelaide, not the Central Plaza venue in New York.
+- **Janet Kay** — born — North London: The sentence says Willesden, North West London, so North London is less specific than the stated birthplace.
+- **Jenny Lind** — born — Sweden: The sentence says Klara in central Stockholm, and the fact gives only Sweden.
+- **Jesús Gracia** — performed — Holland (flag: namesake: this name is matched to Q55 in 12 other facts): "Holanda" in a list of countries means the Netherlands (Q55), not the region of Holland.
+- **Jesús Guridi** — collaborated — Bun E. Carlos: E. Carlos is a librettist of the 1936 operetta Mari-Eli, not the Cheap Trick drummer Bun E. Carlos.
+- **Jesús Guridi** — studied — Kolonia (flag: far: 13011 km from the musician's other places): The item is a town in Micronesia, but "Kolonian" is Basque for Cologne, Germany.
+- **Jo Privat** — born — Paris: The sentence says he was born at Ménilmontant, Paris, so Paris alone is less specific than stated.
+- **Jo Privat** — born — 12th arrondissement of Paris: The sentence gives the exact address, 85 bis rue de Charenton, and the fact only the arrondissement.
+- **Jody Chiang** — family — Chris Hung: He was only a former boyfriend from her youth, not a spouse, partner or relative.
+- **Jody Chiang** — lived — Guandu District (flag: far: 1794 km from the musician's other places): The sentence means Guandu in Beitou, Taipei, but the item is Guandu District in Kunming, China.
+- **Joelma** — performed — Almeirim (flag: far: 1763 km from the musician's other places): The fair is in Almeirim, Pará, Brazil, but the match is the municipality in Portugal.
+- **Joseph Lamb** — influenced_by — Michael James Scott: James Scott the ragtime composer is matched to a modern Broadway actor.
+- **Joseph Shabalala** — family — Ladysmith Black Mambazo: The names read are individual relatives, but the item is the whole group Ladysmith Black Mambazo.
+- **Joseph Shabalala** — lived — Tugela River: Tugela is the name of a farm in the sentence, not the river matched.
+- **Joseph Shabalala** — played_with — Ladysmith Black Mambazo: The names read are individual members (Jockey, Abednego Mazibuko and others), but the match is the whole group.
+- **José Luis García Cossío** — played_with — Enrique Villegas: The item is an Argentine pianist, not the Cádiz carnival author Enrique Villegas.
+- **José María Iparraguirre** — performed — Madrid: The sentence only says he went to Madrid, not that he performed there.
+- **José María Iparraguirre** — studied — France: The sentence only says he wandered through France, with nothing about studying there.
+- **Jua Cali** — lived — Nairobi: The sentences say he grew up in California Estate, so Nairobi is less specific than stated.
+- **Jua Cali** — lived — California (flag: far: 15385 km from the musician's other places): The sentence means the California neighbourhood of Nairobi, not the US state.
+- **Juan Lockward** — work_performed_by — Rafael Martínez: The searched item is a Colombian singer, while the sentence lists performers of a Dominican composer and nothing ties it to that namesake.
+- **Juan Serrano** — lived — Longwood (flag: far: 5987 km from the musician's other places): The sentence means Longwood, Florida, but the item is Longwood on Saint Helena.
+- **Juan Serrano** — lived — Florida (flag: far: 3677 km from the musician's other places): The sentence says Longwood, Florida, and the fact gives only Florida.
+- **Juaneco y Su Combo** — has_member — José Antonio Zorrilla: The sentence means the band's Peruvian bassist, not the Mexican film director José Antonio Zorrilla.
+- **Juaneco y Su Combo** — performed — General San Martín (flag: far: 3115 km from the musician's other places): The tour was in the San Martín area of Peru, but the match is a city in Buenos Aires Province, Argentina.
+- **Juanito Valderrama** — collaborated — Vicente Amigo: The list pairs Vicente Amigo with El Pele on a separate track, not with Valderrama.
+- **Juanito Valderrama** — collaborated — Nyno Vargas: Potito is a different flamenco singer from Nyno Vargas, and the list gives separate performances on a tribute album.
+- **Juanito Valderrama** — collaborated — Francisco José Arcángel Ramos: The sentence lists separate performances on a tribute album, and Arcángel's is not with Valderrama.
+- **Juanito Valderrama** — collaborated — Juan Habichuela: A tribute album listing separate artists' performances; the sentence does not show a shared work between Valderrama and Juan Carmona.
+- **Juanito Valderrama** — collaborated — Diego El Cigala: The list is of separate performances on a tribute album, and El Cigala's is not with Valderrama.
+- **Juanito Valderrama** — collaborated — Niño Josele: Niño Josele is paired with José el Francés on a separate track of a tribute album, not with Valderrama.
+- **Juanito Valderrama** — collaborated — Montse Cortés: The list is of separate performances on a tribute album, and Montse Cortés's is not with Valderrama.
+- **Juanito Valderrama** — collaborated — Miguel Poveda: The list of paired tribute performers is misread: Poveda is paired with Juan Carmona, not Valderrama.
+- **Juanito Valderrama** — collaborated — José el Francés: José el Francés performs with Niño Josele on a separate track of a tribute album, not with Valderrama.
+- **Juanito Valderrama** — collaborated — Pepe de Lucía: List misread: on this tribute album Pepe de Lucía is paired with El Paquete, not with Valderrama.
+- **Juanito Valderrama** — collaborated — Carmen Linares: Carmen Linares is listed as a separate performer on a tribute album, not working with Valderrama.
+- **Juanito Valderrama** — collaborated — Manuel Moreno "El Pele": El Pele is paired with Vicente Amigo on a separate track of a tribute album, not with Valderrama.
+- **Juanito Valderrama** — played_with — Pepe de Lucía: The sentence lists separate performances on a tribute album, and Pepe de Lucía's is with El Paquete.
+- **Juanito Valderrama** — played_with — Francisco José Arcángel Ramos: The list gives separate performances on a tribute album; Valderrama is paired with Paco de Lucía, not Arcángel.
+- **Juanito Valderrama** — played_with — Manuel Moreno "El Pele": The list is misread: El Pele is paired with Vicente Amigo on a tribute album, not with Valderrama.
+- **Juanito Valderrama** — played_with — Miguel Poveda: The list pairs Poveda with the guitarist Juan Carmona on a tribute album, not with Valderrama.
+- **Juanito Valderrama** — played_with — Carmen Linares: A tribute album listing separate artists' performances; the sentence does not show Linares performing with Valderrama.
+- **Juanito Valderrama** — played_with — Niño Josele: The list pairs Niño Josele with José el Francés, not with Valderrama.
+- **Juanito Valderrama** — played_with — Ramón de Algeciras: The sentence only says he worked in the company Valderrama ran as an impresario, not that they played together.
+- **Juanito Valderrama** — played_with — Montse Cortés: The list is of separate performances on a tribute album, and Montse Cortés's is not with Valderrama.
+- **Juanito Valderrama** — played_with — Juan Habichuela: The list pairs Juan Carmona with Miguel Poveda on a separate track, not with Valderrama.
+- **Juanito Valderrama** — played_with — Nyno Vargas: The sentence means the flamenco singer Potito, but the item is Nyno Vargas, a different singer.
+- **Juanito Valderrama** — played_with — Vicente Amigo: The list pairs Vicente Amigo with El Pele on a separate track of the tribute album, not with Valderrama.
+- **Juanito Valderrama** — played_with — José el Francés: The list of paired tribute performers is misread: José el Francés is paired with Niño Josele, not Valderrama.
+- **Julio Alberto Hernández** — member_of — Sociedad de Conciertos de Madrid: The sentence means a society in Santo Domingo, but the item is the Sociedad de Conciertos de Madrid.
+- **Julio Alberto Hernández** — member_of — Madrid Symphony Orchestra: The Orquesta Sinfonica in Santo Domingo is matched to the Madrid Symphony Orchestra.
+- **Julio Alberto Hernández** — student_of — El Cachafaz: The matched item is a dancer known as El Cachafaz, not the music teacher José Ovidio.
+- **Katchou** — lived — Batna: The sentence places his house in the cité Kéchida of Batna; the fact gives only the city.
+- **Kemuri** — performed — Zepp: The sentence means the Zepp hall in Tokyo, but the item is the whole chain and is placed in Sapporo.
+- **Khalil Farah** — born — Saï: The sentence gives the more specific village of Dabrousa on Sai island.
+- **King Tubby** — active — Kingston: The sentences name Drumalie Avenue and Waterhouse, so Kingston alone is too broad.
+- **King Tubby** — died — Kingston: The sentence says Duhaney Park, Kingston, so Kingston alone is less specific.
+- **King Tubby** — lived — Kingston: The sentence places his home in Duhaney Park, Kingston, so Kingston alone is less specific than stated.
+- **Koo Nimo** — born — Ashanti Region: The birthplace stated is the town of Foase, more specific than Ashanti Region.
+- **La Perla de Cádiz** — born — Calle de la Botica: The coordinates are in Madrid, but the street is in Cádiz.
+- **La Perla de Cádiz** — performed — sherry (flag: namesake: this name is matched to Q12303 in 4 other facts): The item is sherry, the wine, not the city of Jerez de la Frontera.
+- **La Perla de Cádiz** — performed — Zambra: The sentence means the Zambra tablao in Madrid, not the village in Córdoba province.
+- **La Perla de Cádiz** — played_with — Moraíto Chico II: The guitarist meant is most likely the elder Moraíto Chico, not his son born in 1956.
+- **La Sonora Matancera** — formed — Matanzas: Sentence names the neighbourhood Barrio Ojo de Agua in Matanzas; the fact gives only the city.
+- **La Sonora Matancera** — has_member — Manuel Valera: An original member from the 1920s cannot be the item, a present-day Cuban jazz pianist.
+- **La Sonora Matancera** — has_member — Camilo Rodríguez (flag: musician: the other person is not a musician in Wikidata): The sentence means the group's singer, but the item is a Chilean footballer.
+- **La Sonora Matancera** — has_member — Jorge Maldonado (flag: musician: the other person is not a musician in Wikidata): The item is an Argentine footballer, not the singer who joined the Sonora.
+- **La Sonora Matancera** — has_member — Mario Muñoz (flag: musician: the other person is not a musician in Wikidata): The item is a Colombian footballer, not the percussionist "Papaíto".
+- **La Sonora Matancera** — has_member — Alberto Pérez: The item is a Spanish musician, not the bolero singer of La Sonora Matancera.
+- **La Sonora Matancera** — has_member — Javier Vázquez (flag: musician: the other person is not a musician in Wikidata): The sentence means the Cuban pianist and arranger, but the item is a Spanish journalist.
+- **La Sonora Matancera** — has_member — Cultura Profética (flag: namesake: this name is matched to Q66685223 in 2 other facts): Willy Rodríguez here is a member of La Sonora Matancera, but the item is the band Cultura Profética.
+- **La Sonora Matancera** — has_member — Gloria Díaz: The item is an Argentine singer, not the vocalist who recorded with the band in Cuba.
+- **La Sonora Matancera** — performed — Centro Asturiano de Tampa: The sentence lists Havana venues, so this is Havana's Centro Asturiano and not the one in Tampa.
+- **La Sonora Matancera** — performed_work_by — Javier Vázquez: The sentence means the composer of a bolero; the item is a Spanish journalist.
+- **La Sonora Matancera** — played_with — Tito Cortés: The sentence only lists names and does not say Cortés performed with the ensemble.
+- **Lakou Mizik** — collaborated — Tank and the Bangas: The sentence names the singer Tarriona "Tank" Ball, not the group Tank and the Bangas.
+- **Lakou Mizik** — collaborated — The Lost Bayou Ramblers: The sentence names the producer Eric Heigle, not the band Lost Bayou Ramblers.
+- **Less Than Jake** — performed — Saint Petersburg (flag: far: 1843 km from the musician's other places): The sentence means St. Petersburg, Florida, but the item is the Russian city.
+- **LiSA** — lived — Gifu: The item is Gifu city, but 岐阜 beside 沖縄 here means her home prefecture, not the city.
+- **LiSA** — performed — Zepp: The sentences name Zepp Tokyo, but the match is the whole Zepp chain, placed in Sapporo.
+- **LiSA** — played_with — Nona: The item is a voice actress and disc jockey, not the backing singer *Nona.
+- **LiSA** — studied — Okinawa Actors School: The sentence says only that she passed the audition, not that she studied there.
+- **Lord Flea** — influenced_by — Charlie Parker: Charlie Parker is only mentioned in the lyrics of a song, and no influence is stated.
+- **Lord Flea** — influenced_by — Lionel Hampton: A song only mentions and recommends Hampton; no influence on the music is stated.
+- **Lord Flea** — influenced_by — Miles Davis: A song by him only mentions Miles Davis, and no influence on his music is stated.
+- **Lords of Acid** — collaborated — Alana Evans (flag: musician: the other person is not a musician in Wikidata): Alana Evans is a pornographic actress guesting on one track, plainly not a musician.
+- **Lords of Acid** — collaborated — Zak Bagans (flag: musician: the other person is not a musician in Wikidata): Zak Bagans is a television host guesting on one track, plainly not a musician.
+- **Lords of Acid** — has_member — Wednesday 13: The sentence names Jack Tankersley, but the item is the singer Wednesday 13.
+- **Los Bukis** — formed — Ario Municipality: The sentence means the town of Ario de Rosales, which has its own item (Q27787637), not the municipality.
+- **Los Bukis** — has_member — Pedro Sánchez (flag: musician: the other person is not a musician in Wikidata): The item is the Prime Minister of Spain, not the band's drummer.
+- **Los Bukis** — has_member — Javier Solís: The item is the Mexican bolero singer who died in 1966, not the Los Bukis percussionist.
+- **Los Bukis** — performed_work_by — Federico Curiel: The sentence says the band appeared in a film with a theme by Curiel, not that they performed his work.
+- **Los Lobos** — influenced_by — George Jones: The sentence only says the members shared a love of his records, not that he influenced their music.
+- **Los Mirlos** — formed — General San Martín: The sentence means the department of San Martín in Peru, not General San Martín in Argentina.
+- **Los Mirlos** — performed — La Plata Museum: The Bosques de la Plata are the park in La Plata where the festival was held, not the La Plata Museum.
+- **Los Romeros de la Puebla** — has_member — José Manuel Moya: The item is a Spanish football player, not the group's singer and songwriter.
+- **Los Shapis** — performed — National Stadium of Peru: The sentence is only a truncated title naming the stadium and does not state a performance.
+- **Los del Río** — recorded — Teatro Lope de Vega: The item is a theatre in Ocaña, while the sentence means the one in Seville.
+- **Luis Alberti** — born — La Vega Province: The sentences mean the town of La Vega, but the item is La Vega Province.
+- **Luis de Misón** — active — Parque del Buen Retiro: He played in the orchestra at the Buen Retiro royal theatre and palace, not in the present-day park.
+- **Luis de Misón** — set_text_by — Pietro Metastasio: The sentence only says Metastasio's libretto was translated in 1757, not that Misón set it to music.
+- **Madness** — formed — London: The sentence says the band is from Camden Town in north-west London, so London alone is less specific than stated.
+- **Madness** — has_member — Kevin Burdette: The item is an American opera singer, not the band's live guitarist.
+- **Madness** — influenced_by — Elvis Costello: The sentence states a collaboration with Elvis Costello, not an influence on the band's music.
+- **Madness** — performed — Ireland: The sentence says Dublin, Ireland, and the fact gives only Ireland.
+- **Madness** — performed — Earl's Court: The show was at the Earl's Court venue, but the item is the London district of that name.
+- **Madness** — performed — London Borough of Camden (flag: namesake: this name is matched to Q138367 in 7 other facts): The band members attended a stone unveiling in Camden; no performance there is stated.
+- **Madness** — played_with — Steve Turner: The matched item is an American guitarist, not the saxophonist who played with Madness.
+- **Madness** — played_with — Paul McCartney Band: The sentence means the trombonist Paul Burton, not the Paul McCartney Band.
+- **Madness** — played_with — The Selecter: The sentence names the keyboardist James Mackie, not the band The Selecter.
+- **Madness** — played_with — Phill Jupitus: Phill Jupitus is a comedian and broadcaster who sang one guest vocal, not a musician.
+- **Madness** — played_with — The Ruts: The sentence names John "Segs" Jennings, a person, not his band The Ruts.
+- **Madness** — played_with — The Horne Section: The sentence names the trumpeter Joe Auckland, not the group The Horne Section.
+- **Malicorne** — has_member — Gryphon: The member is Brian Gulland, a person, but the item is his band Gryphon.
+- **Malicorne** — has_member — Komintern: The member is Olivier Zdrzalik-Kowalski, while the item is his former band Komintern.
+- **Malicorne** — performed — Kingdom of the Netherlands: Pays-Bas is the country Netherlands, and the item is the wider Kingdom of the Netherlands.
+- **Manolo Sanlúcar** — collaborated — José González Granero: The sentence means the choreographer José Granero, not the clarinetist José González Granero.
+- **Manolo Sanlúcar** — student_of — Isidro Ortiz Muñoz: The father Isidro Muñoz is matched to a different person, Isidro Ortiz Muñoz.
+- **Matilde Díaz** — collaborated — Eduardo Armani: Armani only played in the backing orchestra, which is played_with and not shared credit.
+- **Matilde Díaz** — collaborated — Eugenio Nobile: Nobile only played in the orchestra on the recordings, which is played_with rather than a shared credit.
+- **Matilde Díaz** — performed — Teatro Jorge Eliécer Gaitán: The Teatro Municipal of that era was a separate Bogotá theatre, later demolished, not the Jorge Eliécer Gaitán.
+- **Mauricio & Palo de Agua** — performed — Holland (flag: namesake: this name is matched to Q55 in 6 other facts): The sentence lists countries and means the Netherlands, but the item is only the Holland region.
+- **Mestre Marçal** — performed_work_by — Bidê ou Balde: Bide is the samba composer, not the rock band Bidê ou Balde.
+- **Mestre Marçal** — performed_work_by — Armando Marçal: The sentence only says he was the composer's son, not that he performed his works.
+- **Mitsuko Horie** — performed — Kanagawa Prefecture: The sentence names Hadano City Cultural Hall, so the prefecture alone is too broad.
+- **Mohammed bin Faris** — born — Muharraq Governorate: The sentence says the city of Muharraq (Q270500), but the item is the wider governorate.
+- **Mombasa Roots** — has_member — Saeed Juma (flag: musician: the other person is not a musician in Wikidata): The item is an association football player, not the band's co-founder and manager.
+- **Moraíto Chico** — performed — Francia (flag: namesake: this name is matched to Q142 in 27 other facts): The item is the medieval Frankish kingdom, not modern France.
+- **Moraíto Chico** — played_with — Vicente Soto “Sordera”: The sentence is only a bare name in a list and does not state that they played together.
+- **Moğollar** — performed_work_by — The Box Tops: The Box Tops only recorded the original of "The Letter"; the sentence does not say they wrote it.
+- **Nicolae Guță** — lived — Bucureștii Noi: The sentence only says he owns a house there among several properties, not that he lived in it.
+- **Nicolae Guță** — lived — Bulevardul Unirii: The sentence says only that he owns an apartment there among several properties, not that he lived in it.
+- **Nicolae Guță** — lived — Bucharest: The sentence names the Piața Alba Iulia for his apartment, so Bucharest is less specific than stated.
+- **Nitin Sawhney** — collaborated — Kristian Leontiou: The sentence names the band One Eskimo, but the item is the singer Kristian Leontiou.
+- **Nitin Sawhney** — lived — Kent: The sentence says Rochester, Kent, so Kent alone is less specific.
+- **Noknoi** — born — Si Sa Ket: The Thai sentence names the village Ban Chom in Yang Chum Noi, but the fact gives only the province.
+- **Occide Jeanty** — studied — École Centrale de Marseille: His father's music school in Haiti is matched to an engineering school in Marseille.
+- **Odilio González** — performed_work_by — Ismael Santiago López: The matched item is a Spanish footballer, not the composer of Celos Sin Motivo.
+- **Oliver De Coque** — born — Nnewi South: The infobox names Ezinifite as the birth place, so Nnewi South is less specific than stated.
+- **Oliver De Coque** — played_with — Eugene Levy: The sentence means De Coque's brother Eugene, not the Canadian actor Eugene Levy.
+- **Operation Ivy** — influenced — Rancid: The sentence calls the band Rancid's direct antecedent and states a stylistic influence only on other bands.
+- **Oreskaband** — has_member — Tomi Ungerer: The item is an illustrator, not the band's bassist Tomi.
+- **Orquesta Aragón** — collaborated — Carlos Puebla: The sentence only lists names and states no joint work or shared credit.
+- **Orquesta Aragón** — has_member — Roberto Espinosa: The matched item is a Cuban footballer, not the band's double bass player.
+- **Orquesta Aragón** — played_with — Carlos Puebla: The sentence only lists acts side by side and does not say they played together.
+- **Otomo Yoshihide** — collaborated — Giulietta Machine: The sentences name the person Naoko Eto, but the item is the band Giulietta Machine.
+- **Otomo Yoshihide** — collaborated — John King: The item appears to be a namesake musician, and nothing ties it to the John King on this 1994 album.
+- **Otomo Yoshihide** — collaborated — Cho Mi-yeon: The sentence means the pianist Mi Yeon who works with Park Je Chun, not the K-pop singer Cho Mi-yeon of i-dle.
+- **Otomo Yoshihide** — collaborated — SiM: The item is the hardcore band SiM, not the Sim of this improvised-music album.
+- **Otomo Yoshihide** — played_with — Cho Mi-yeon: Mi Yeon on the 2003 album is a different musician, not the singer of the K-pop group i-dle.
+- **Otomo Yoshihide** — played_with — Chris Brown: The sentence means the electronics player Chris Brown, not the American R&B singer matched.
+- **Otomo Yoshihide** — played_with — SiM: The item is the Japanese hardcore band SiM, not the group Sim that recorded with Otomo.
+- **Otomo Yoshihide** — played_with — Giulietta Machine: The sentence names the person Naoko Eto, but the item is the band Giulietta Machine.
+- **Pablo Lescano** — collaborated — Karina Jésica Tejeda: The sentence credits Karina and Pablo Granados and does not mention Lescano.
+- **Pablo Lescano** — lived — La Esperanza: The sentence means a neighbourhood of San Fernando, Argentina, but the item is a city in Honduras.
+- **Palmy** — collaborated — T Bone Burnett: T-Bone here is a Thai reggae band, not the American producer T Bone Burnett.
+- **Palmy** — played_with — T Bone Burnett: T-Bone is a Thai reggae band, not the American producer T Bone Burnett.
+- **Palmy** — played_with — T-Bone (flag: namesake: this name is matched to Q1225141 in 2 other facts): The item is the American rapper T-Bone, whereas the Thai singer performed with the Thai band T-Bone.
+- **Papa San** — collaborated — Lady G: The sentence is a title fragment that does not state any work with Papa San.
+- **Papa San** — lived — Florida: The sentence says Weston, Florida, so Florida alone is too broad.
+- **Park Yeon** — born — Yeongdong County: The sentence gives Godang-ri, Simcheon, in Yeongdong, but the fact says only Yeongdong County.
+- **Park Yeon** — lived — Gosań, Świętokrzyskie Voivodeship: The sentence means Gosan in Korea, but the item is a village in Poland.
+- **Pashupati Sharma** — born — Syangja District: The sentence gives Putalibazar Municipality, Ward 3, so the district alone is less specific.
+- **Paul Simon** — collaborated — Clap! Clap!: The sentence says only that Simon was introduced to him, not that they worked together.
+- **Paul Simon** — collaborated — The Vels: The item is an American new wave group, not the vocal group recording for Amy Records in 1962.
+- **Paul Simon** — performed — Brentwood: The item is Brentwood in Los Angeles, not Brentwood in Essex.
+- **Paul Simon** — performed_work_by — Davey Graham: The sentence says only that Simon learned the instrumental, not that he performed or recorded it.
+- **Paul Simon** — played_with — Art Garfunkel: The sentence only says they performed together in a school play, not that they sang or played music.
+- **Paul Simon** — played_with — Marty Cooper: The item appears to be a namesake songwriter, not the Tico who sang with Simon's early group.
+- **Pauline Oliveros** — lived — Kingston (flag: namesake: this name is matched to Q34692 in 46 other facts): The sentence means Kingston, New York, not Kingston, Ontario.
+- **Pauline Oliveros** — played_with — Deep Listening Band: The name read is David Gamper, a person, but the match is the band.
+- **Pep Ventura** — arranged_work_by — Vincenzo Bellini: The compositions only recall La sonnambula; the sentence does not say Ventura arranged Bellini's work.
+- **Pep Ventura** — arranged_work_by — Gioachino Rossini: He wrote his own sardana based on Rossini's opera, which is borrowing its themes, not arranging the work.
+- **Pep Ventura** — arranged_work_by — Daniel François Esprit Auber: The sentence only says his compositions recall Auber's opera, not that he arranged it.
+- **Pep Ventura** — arranged_work_by — Giuseppe Verdi: A sardana on motifs from La traviata is Ventura's own work on borrowed tunes, not an arrangement of Verdi's work.
+- **Pep Ventura** — arranged_work_by — Josep Anselm Clavé: Ventura composed his own sardanes on Clavé's themes, which is not arranging Clavé's work.
+- **Pep Ventura** — arranged_work_by — Charles Gounod: Ventura wrote his own sardana on motifs from Faust, which is borrowing a tune and not arranging Gounod's work.
+- **Pep Ventura** — performed — Plaça de Catalunya: The sentence says his work was premiered there by a cobla, not that he performed.
+- **Pepe Marchena** — died — Province of Seville: He died in Sevilla, meaning the city, but the match is the province.
+- **Pepe Marchena** — influenced — Arcángel: The sentence means the flamenco singer Arcángel, but the item is an American rapper.
+- **Pepe Marchena** — performed — Parque de la Bombilla (flag: far: 7387 km from the musician's other places): La Bombilla here is in Madrid, but the item is a park in Mexico City.
+- **Pepe Marchena** — performed — University of Seville: The sentence only points to a website and says nothing about a performance.
+- **Pepe Marchena** — performed — Teatro da Avenida: The Teatro Avenida meant is in Buenos Aires (Q545741), not the Lisbon theatre matched.
+- **Peter Gabriel** — collaborated — Jabu Khanyile: The sentence names the band Bayete, and the item is one person, its singer Jabu Khanyile.
+- **Peter Gabriel** — family — Sinéad O'Connor: An on-and-off relationship is a love affair, not a spouse or settled partner.
+- **Peter Gabriel** — lived — Chobham: The sentence says he was raised at Deep Pool Farm near Chobham, not in Chobham itself.
+- **Peter Gabriel** — lived — Bath: The sentence places his home in the Woolley Valley near Bath, not in Bath.
+- **Peter Gabriel** — studied — Cable House: The item is a building in Chicago, not the primary school in Woking.
+- **Petrona Martínez** — influenced — Carlos Vives: The sentence only lists names and states no influence.
+- **Petrona Martínez** — influenced — Bomba Estéreo: The sentence only lists names and does not state that she influenced them.
+- **Petrona Martínez** — influenced — Aterciopelados: The sentence only lists names and does not state any influence.
+- **Potshot** — has_member — Shingo Kobayashi: The drummer KOBAYASHI is not shown to be composer Shingo Kobayashi, born 1958.
+- **Potshot** — has_member — Kohei Japan: KOHEI is the ska band's trumpeter, not the rapper Kohei Japan.
+- **Potshot** — has_member — Satoshi Tomiie: The item is a house producer and DJ, not the band's guitarist SATOSHI.
+- **Potshot** — has_member — Ryoji: Potshot's singer RYOJI is matched to a namesake, the singer and producer born in 1974.
+- **Potshot** — has_member — Taka: The item is an actor and singer-songwriter, not the guitarist TAKA of the ska band Potshot.
+- **Potshot** — has_member — Yoshito Tanaka: The sentence gives only the stage name YOSHITO, and nothing ties this item to the band's bassist.
+- **Potshot** — has_member — Yoshiyasu Ichikawa: The sentence gives only the stage name ICHIKAWA, and nothing ties this item to the band's bassist.
+- **Potshot** — has_member — Ippei: The item is a composer matched only by the stage name, with nothing tying him to the band's drummer.
+- **Potshot** — has_member — Yukio Sasaki: The support saxophonist YUKIO is not shown to be singer-songwriter Yukio Sasaki.
+- **Praga Khan** — performed — Vlaamse Opera: The sentence means the opera house in Ghent, but the item is the opera company placed in Antwerp.
+- **Rafael Cortijo** — member_of — El Gran Combo de Puerto Rico: El Combo in 1954 was Cortijo's own group, not El Gran Combo de Puerto Rico, a later band.
+- **Rafael Cortijo** — played_with — Eddie Perez: The item is a country guitarist born in 1968, not the chorus singer of Cortijo's 1954 combo.
+- **Raju Pariyar** — born — Chisapani, Bheri: The sentence means Chisapani in Lamjung district, but the item is a different Chisapani in Bheri.
+- **Ramón Montoya** — active — La Marina Elche -Alicante-: La Marina was a flamenco café, not the settlement near Elche.
+- **Ramón Montoya** — influenced — Luis Pastor: The item is a singer-songwriter, not the flamenco guitarist Luis Pastor the sentence lists.
+- **Ramón Montoya** — influenced — Pepe Martínez: The sentence means the Spanish flamenco guitarist Pepe Martínez, but the item is a Mexican violinist and composer.
+- **Ramón Montoya** — influenced_by — Orquesta de Pulso y Púa Francisco Tárrega: The item is a plucked-string orchestra named after Tárrega, not the guitarist himself.
+- **Ramón Montoya** — performed — El Naranjero Dam: El Naranjero was a flamenco café in the city, not a dam in Valencia province.
+- **Ramón Montoya** — performed — La Cebada (flag: far: 10570 km from the musician's other places): La Cebada is a flamenco café in the Spanish city, but the item is a rural community in Chile.
+- **Raquel Meller** — performed — Sede de la Gran Peña: The sentence means a music lounge in 1908, not the Madrid clubhouse building of the Gran Peña society.
+- **Reel Big Fish** — has_member — Suburban Legends: The member is Brian Robertson, but the fact is matched to the person's other band, Suburban Legends.
+- **Reel Big Fish** — played_with — Zolof the Rock & Roll Destroyer: The sentence states only a split EP, which does not show them playing together.
+- **Reginaldo Rossi** — performed_work_by — Thomas F. Wilson: F. Thomas is a Brazilian songwriting credit, not the American actor Thomas F. Wilson.
+- **Rikki Ililonga** — born — Zambezi River (flag: far: 1778 km from the musician's other places): The sentence means the town of Zambezi in north-western Zambia, not the river.
+- **Rikki Jai** — born — Penal-Debe Regional Corporation: The infobox names Friendship Village as the birth place, so Penal-Debe is less specific than stated.
+- **Ritchie Valens** — performed — San Fernando Valley (flag: namesake: this name is matched to Q741765 in 3 other facts): The sentence means the city of San Fernando, but the item is the whole San Fernando Valley.
+- **Ritchie Valens** — played_with — The Belmonts: The sentence only bills them as separate acts on the same tour, which is not playing together.
+- **Ritchie Valens** — played_with — Sam Cooke: They only appeared on the same bill at a fundraiser, and playing together is not stated.
+- **Roberto Parra** — performed — San Antonio (flag: far: 7555 km from the musician's other places): The sentence means the Chilean port of San Antonio, but the match is San Antonio, Texas.
+- **Rosalía** — lived — La Morera: La Morera is a house near Manresa in the sentence, not the municipality in Extremadura matched.
+- **Rosalía** — performed — sherry (flag: namesake: this name is matched to Q12303 in 4 other facts): The item is sherry, the wine, not the city of Jerez de la Frontera.
+- **Rosalía** — played_with — Orfeó Català: She was accompanied by the Cor Jove, the youth choir, which is a different ensemble from the Orfeó Català itself.
+- **Rudeboyz** — collaborated — Nova & Jory: The sentence names the singer Jory alone, but the item is the duo Nova & Jory.
+- **Sam Hui** — performed — Hotel Presidente: The item is a hotel in Macau, not the President Hotel in Hong Kong where he sang.
+- **Santana** — has_member — Boyinaband (flag: namesake: this name is matched to Q449466 in 2 other facts): The item is the British YouTuber Boyinaband, not Santana's bassist David Brown.
+- **Santana** — performed — The Pinnacle@Duxton (flag: far: 9511 km from the musician's other places): The Pinnacle meant is a venue in Nashville, Tennessee, not the Pinnacle@Duxton in Singapore.
+- **Santana** — performed — New Providence (flag: far: 1526 km from the musician's other places): The sentence means New Providence, New Jersey, but the item is the island in the Bahamas.
+- **Sawalee Pakaphan** — born — Phra Nakhon District: The sentence says Phra Nakhon province, the former Bangkok province, not today's smaller district.
+- **Shaggy** — performed — Medford: The item is Medford, Massachusetts, while the sentence says Medford, New York.
+- **Sharda Sinha** — born — Supaul district: The birthplace stated is Hulas, a village, not the whole Supaul district.
+- **Shy FX** — collaborated — Truce: The sentence means the vocalist Di (Dianne Joseph), but the item is the trio Truce.
+- **Shy FX** — played_with — MC Rage: The item is the hardcore techno MC, not the British MC of Rebel Sound.
+- **Stitchie** — active — Spanish Town: He taught at Spanish Town School, so the town alone is less specific than the sentence.
+- **Stitchie** — performed — Montego Bay: Stitchie was hurt in a crash on the way to Montego Bay, and the sentence does not say a performance took place.
+- **Sulochana Chavan** — performed_work_by — Vasant Pawar: The matched item is an Indian politician, not the film composer Vasant Pawar.
+- **Sunanda Patnaik** — died — Kolkata: The sentence says she performed in Kolkata in 1957, not that she died there.
+- **Sundar Popo** — born — Monkey River Town: Monkey Town in Barrackpore, Trinidad, is matched to Monkey River Town in Belize.
+- **Sundar Popo** — died — Monkey River Town: The item is a village in Belize, not the Monkey Town in Trinidad where he died.
+- **Sundar Popo** — lived — Monkey River Town: The item is a village in Belize, while Popo's Monkey Town is in Trinidad.
+- **Sundar Popo** — recorded — Television House (flag: far: 5423 km from the musician's other places): The item is a building in London, not the Television House in Trinidad.
+- **Surdas** — born — Faridabad: The infobox names the village of Sihi, so Faridabad alone is less specific than stated.
+- **Talvin Singh** — played_with — Jason Singh: The item is an Australian singer, not the beatbox artist Jason Singh.
+- **Tata Young** — collaborated — Jakkaphong Jakrajutatip (flag: musician: the other person is not a musician in Wikidata): The duet partner is a businesswoman, plainly not a musician.
+- **Tata Young** — collaborated — B5: The sentence means the Thai group B5, but the item is an American R&B group.
+- **Tata Young** — collaborated — North: The sentence names the singer Thanh Bùi, but the match is the boy band North.
+- **Tata Young** — performed — Siam Paragon: The venue is Royal Paragon Hall, but the item is the Siam Paragon shopping mall that houses it.
+- **Tata Young** — performed — Fukuoka Prefecture: The sentence lists Fukuoka among six cities on the tour, but the item is Fukuoka Prefecture.
+- **Tata Young** — played_with — The Parkinson: The guest was Kan, the singer of The Parkinson, not the band.
+- **Tatico Henríquez** — played_with — María Félix (flag: namesake: this name is matched to Q61100678 in 3 other facts): The sentence means a saxophonist called Félix, not the Mexican actress María Félix.
+- **Tatul Avoyan** — collaborated — Diana Harutyunyan: The sentence means the partner on a 2025 song, but the item, matched by name alone, is an opera singer and probably a namesake.
+- **Tatul Avoyan** — played_with — Diana Harutyunyan: The item is an opera singer matched only by name, which does not fit this popular song duet.
+- **Teddy Robin and the Playboys** — has_member — Andy Lau: The keyboardist Ricky Chan is matched to the singer and actor Andy Lau, a different person.
+- **The Beat** — has_member — Mickey Billingham: A band that "also featured" the Beat's own drummer Everett Morton reads as the later offshoot band, not the Beat itself.
+- **The Beat** — played_with — The Pretenders: The sentences only describe touring on the same bill as the Pretenders, not making music together.
+- **The Beat** — played_with — David Bowie: The sentence only says they toured with Bowie, which is sharing a bill and not making music together.
+- **The Bushwackers** — has_member — The Impossibles: The sentence means the person Rory Phillips; the item is an American band.
+- **The Bushwackers** — has_member — Mark Miller: The item is a composer of Methodist hymns, not the band's bass player.
+- **The Bushwackers** — has_member — Tony O'Neill: The item is the British writer Tony O'Neill, not the mandolin player of this Australian band.
+- **The Bushwackers** — has_member — Peter Howell: The item is the British composer Peter Howell, not the bass guitarist of this Australian band.
+- **The Bushwackers** — has_member — Hugh McDonald: The item is the American bassist, not the Australian musician of that name.
+- **The Ink Spots** — has_member — Deek Watson & His Brown Dots: The sentences mean Deek Watson the person; the item is his later group, the Brown Dots.
+- **The Mighty Mighty Bosstones** — has_member — Less Than Jake: The player is Peter "JR" Wasilewski, but the fact is matched to the person's own band, Less Than Jake.
+- **The Mighty Mighty Bosstones** — performed — Victoria (flag: far: 12655 km from the musician's other places; namesake: this name is matched to Q2132 in 3 other facts): The sentence means Victoria, British Columbia, not the Australian state.
+- **The Mighty Mighty Bosstones** — performed — Cambridge: The sentences mean Cambridge, Massachusetts, not Cambridge in England.
+- **The Mighty Mighty Bosstones** — recorded — Cambridge: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England.
+- **The Selecter** — has_member — Bad Manners: The sentences mean the person Martin Stewart; the item is the band Bad Manners.
+- **The Specials** — played_with — The Selecter: The sentence means the drummer Charley Bembridge as a person, but the item is his band The Selecter.
+- **The Strangers** — performed — Paris: The sentence only says the band drove on to Paris, not that it performed there.
+- **Theodora** — collaborated — A-Mei: The producer MEI on a French EP is not the Taiwanese singer A-Mei.
+- **Thongchai McIntyre** — performed — Siam Paragon: The sentence names Royal Paragon Hall; the item is the whole shopping mall, which is less specific.
+- **Thongchai McIntyre** — performed — Ambassador Hotel (flag: far: 8811 km from the musician's other places): The item is a defunct hotel in Los Angeles, not the Ambassador Hotel in Bangkok.
+- **Timbalada** — formed — Candeal: The item is a municipality in inland Bahia, not the Candeal neighbourhood of Salvador.
+- **Timbalada** — performed — Avenida Sete de Setembro: The sentence only says where an event was held, at the Solar Cunha Guedes, and does not say the band performed.
+- **Titica** — performed — São Paulo (flag: namesake: this name is matched to Q174 in 158 other facts): The sentence lists cities and means the city of São Paulo, but the item is the state.
+- **Titica** — performed — Rio de Janeiro (flag: namesake: this name is matched to Q8678 in 289 other facts): The sentence means the city (Viradão Carioca), but the item is the state of Rio de Janeiro.
+- **Tokyo Ska Paradise Orchestra** — collaborated — Ego-Wrappin': The sentence names the singer Yoshie Nakano, not the group Ego-Wrappin'.
+- **Tokyo Ska Paradise Orchestra** — has_member — Asa-Chang & Junray: The member was the percussionist Asa-Chang himself, not his later band Asa-Chang & Junray.
+- **Tokyo Ska Paradise Orchestra** — has_member — Sembello: The matched item is a band called Sembello, not the keyboardist Yuichi Oki.
+- **Tokyo Ska Paradise Orchestra** — played_with — Asa-Chang & Junray: The sentence means the person ASA-CHANG, not his band Asa-Chang & Junray.
+- **Tokyo Ska Paradise Orchestra** — played_with — Asian Kung-Fu Generation: The sentence only lists them as guests appearing, not as playing with the band.
+- **UB40** — has_member — Matt Doyle: The sentences mean the reggae singer from Kioko, not the American actor Matt Doyle.
+- **Ureuk** — active — Geumgok Station: The sentence means Geumgok north of Goryeong, not a metro station in Busan.
+- **Viljo Vesterinen** — lived — Vyborg: The sentence only says he travelled to Viipuri, where his brother was in the army, not that he lived there.
+- **Viljo Vesterinen** — lived — Polyany: He only stayed with his godfather there and left after a few weeks, so it was not a home.
+- **Viljo Vesterinen** — performed — Ylitornio: The sentence only says he had a stroke in Ylitornio on a gig trip, not that he performed there.
+- **Xavier Cugat** — lived — Mandarin Oriental Ritz, Madrid: The sentence means the Ritz in Barcelona, not the Ritz in Madrid.
+- **Yam Kim-fai** — student_of — Tan Xinpei: The item is a Peking opera actor, but the sentence means her aunt, a Cantonese opera actress using the name.
+- **Yerba Brava** — based — San Fernando (flag: namesake: this name is matched to Q741765 in 3 other facts): Yerba Brava is an Argentine group from San Fernando in Buenos Aires Province, but the item is a city in Chile.
+- **Yerba Brava** — formed — Greater Buenos Aires: The sentence says San Fernando, and the fact gives only Greater Buenos Aires.
+- **Yerba Brava** — formed — San Fernando Partido: The sentence means the locality of San Fernando (Q2241864), but the item is the wider partido.
+- **Yodé & Siro** — formed — Treichville: The group formed in Treichville was Poussins Choc, a different group from Yodé & Siro.
+- **Yodé & Siro** — has_member — Petit Denis: Petit Denis belonged to another group, Poussins Choc, not to the duo Yodé & Siro.
+- **Yusuf Olatunji** — born — Ogun State: The sentence names the village of Gbegbinlawo, and the fact says only Ogun State.
+- **Yvonne George** — born — Belgium: The sentence gives the more specific birthplace Uccle, but the fact says only Belgium.
+- **Yvonne George** — performed — Olympia (flag: far: 8018 km from the musician's other places; namesake: this name is matched to Q915451 in 98 other facts): The Olympia is the Paris music hall, but the item is the city of Olympia in Washington State.
+- **Yvonne George** — performed — Paris: The sentence says she was discovered in a Brussels cabaret and states no performance in Paris.
+- **Zakes Bantwini** — collaborated — Skillz: The album's guests are from the South African scene, but the item is the American rapper Skillz.
+- **Zakes Bantwini** — lived — KwaZulu-Natal: The sentence says he was raised in KwaMashu F-section, so the province alone is less specific than stated.
+- **Zakes Bantwini** — studied — University of Pretoria: The sentence names the Gordon Institute of Business Science, so the university alone is less specific.
+- **Zakes Bantwini** — studied — Technikon Natal (flag: far: 6189 km from the musician's other places): The institution is right, but its coordinate has the latitude sign flipped (29.85 north, not south), so the place is not in Durban.
+- **Zeca Afonso** — active — Lagos (flag: far: 3587 km from the musician's other places): The school in Lagos where the Portuguese singer taught is in Lagos, Portugal, not Lagos in Nigeria.
+- **Zeca Afonso** — influenced_by — Marcos Portugal: The sentence means António Portugal, not the classical composer Marcos Portugal.
+- **Zeca Afonso** — work_performed_by — Brigada Víctor Jara: The sentence only lists performers at an event and does not say they performed his work.
+- **Zeca Afonso** — work_performed_by — Xutos & Pontapés: The sentence only lists performers at an event and does not say they performed his work.
+- **Zeca Afonso** — work_performed_by — Mão Morta: The sentence only lists performers at an event and does not say Mão Morta performed a work by Afonso.
+- **Zeca Afonso** — work_performed_by — UHF: The sentence only lists performers at an event and does not say UHF performed a work by Afonso.
+- **Zeca Afonso** — work_performed_by — Sérgio Godinho: The sentence only lists performers at an event and does not say Godinho performed a work by Afonso.
+- **Zeca Afonso** — work_performed_by — Sétima Legião: The sentence only lists performers at an event and does not say they performed a work of his.
+- **Zeca Afonso** — work_performed_by — Madredeus: The sentence only lists performers at an event and does not say Madredeus performed a work by Afonso.
+- **Zeca Afonso** — work_performed_by — GNR: The sentence only lists performers at an unnamed event and does not say GNR performed a work by Afonso.
+- **Émile Vacher** — performed — Puy-de-Dôme: Au Puy-de-Dôme is the name of a café, not the French department.
+- **Şakiro** — born — Ağrı Province: The sentences name the village of Navik in the Zêtka district, so Ağrı Province alone is less specific than stated.
+- **Şakiro** — born — Ağrı: The sentence says Eleşkirt, Ağrı, and the fact gives only Ağrı.

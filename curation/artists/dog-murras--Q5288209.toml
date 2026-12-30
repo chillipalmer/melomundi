@@ -1,0 +1,14 @@
+# Dog Murras
+artist = "wd:Q5288209"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16939983"   # Eduardo Paím
+reason = "Claude's stage check: database check: He only lent expertise to a re-release of Paím's song, which does not state playing together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q106203975"   # Flay
+reason = "Claude's stage check: database check: The sentence means a musician of Eduardo Paím's circle in Angola, but the item is a Brazilian singer called Flay."
+review = true

@@ -1,0 +1,44 @@
+# Pep Ventura
+artist = "wd:Q7161"
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q170209"   # Vincenzo Bellini
+reason = "Claude's stage check: database check: The compositions only recall La sonnambula; the sentence does not say Ventura arranged Bellini's work."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q9726"   # Gioachino Rossini
+reason = "Claude's stage check: database check: He wrote his own sardana based on Rossini's opera, which is borrowing its themes, not arranging the work."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q157672"   # Daniel François Esprit Auber
+reason = "Claude's stage check: database check: The sentence only says his compositions recall Auber's opera, not that he arranged it."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q7317"   # Giuseppe Verdi
+reason = "Claude's stage check: database check: A sardana on motifs from La traviata is Ventura's own work on borrowed tunes, not an arrangement of Verdi's work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q822881"   # Plaça de Catalunya
+reason = "Claude's stage check: database check: The sentence says his work was premiered there by a cobla, not that he performed."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q2335557"   # Josep Anselm Clavé
+reason = "Claude's stage check: database check: Ventura composed his own sardanes on Clavé's themes, which is not arranging Clavé's work."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q180278"   # Charles Gounod
+reason = "Claude's stage check: database check: Ventura wrote his own sardana on motifs from Faust, which is borrowing a tune and not arranging Gounod's work."
+review = true

@@ -1,0 +1,8 @@
+# The Selecter
+artist = "wd:Q1546385"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q798739"   # Bad Manners
+reason = "Claude's stage check: database check: The sentences mean the person Martin Stewart; the item is the band Bad Manners."
+review = true

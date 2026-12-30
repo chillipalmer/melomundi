@@ -1,0 +1,14 @@
+# Bryant Myers
+artist = "wd:Q53567275"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4735979"   # Alta Loma
+reason = "Claude's stage check: database check: The sentence means Loma Alta in Carolina, Puerto Rico, but the item is Alta Loma in California."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence says Loma Alta, Puerto Rico; the fact gives only Puerto Rico."
+review = true

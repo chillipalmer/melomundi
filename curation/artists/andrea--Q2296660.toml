@@ -1,0 +1,32 @@
+# Andrea
+artist = "wd:Q2296660"
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: \"Холандия\" in a list of countries means the Netherlands (Q55), not the region of Holland."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18216843"   # Dzeko & Torres
+reason = "Claude's stage check: database check: The sentence names Buppy, not the Canadian duo Dzeko & Torres."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q172"   # Toronto
+reason = "Claude's stage check: database check: The sentence only says the singer visited Toronto; no performance is stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q596388"   # Serdar Ortaç
+reason = "Claude's stage check: database check: The sentence says Serdar Ortaç released a version with Sahara and does not mention Andrea."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: The sentence only lists cities the singer visited and does not say she performed there."
+review = true

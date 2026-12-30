@@ -1,0 +1,56 @@
+# Potshot
+artist = "wd:Q7235184"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q27917817"   # Shingo Kobayashi
+reason = "Claude's stage check: database check: The drummer KOBAYASHI is not shown to be composer Shingo Kobayashi, born 1958."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6425946"   # Kohei Japan
+reason = "Claude's stage check: database check: KOHEI is the ska band's trumpeter, not the rapper Kohei Japan."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2528827"   # Satoshi Tomiie
+reason = "Claude's stage check: database check: The item is a house producer and DJ, not the band's guitarist SATOSHI."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11242181"   # Ryoji
+reason = "Claude's stage check: database check: Potshot's singer RYOJI is matched to a namesake, the singer and producer born in 1974."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11248066"   # Taka
+reason = "Claude's stage check: database check: The item is an actor and singer-songwriter, not the guitarist TAKA of the ska band Potshot."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11575857"   # Yoshito Tanaka
+reason = "Claude's stage check: database check: The sentence gives only the stage name YOSHITO, and nothing ties this item to the band's bassist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11480200"   # Yoshiyasu Ichikawa
+reason = "Claude's stage check: database check: The sentence gives only the stage name ICHIKAWA, and nothing ties this item to the band's bassist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11224225"   # Ippei
+reason = "Claude's stage check: database check: The item is a composer matched only by the stage name, with nothing tying him to the band's drummer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q11382205"   # Yukio Sasaki
+reason = "Claude's stage check: database check: The support saxophonist YUKIO is not shown to be singer-songwriter Yukio Sasaki."
+review = true

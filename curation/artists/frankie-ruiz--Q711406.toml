@@ -1,0 +1,20 @@
+# Frankie Ruiz
+artist = "wd:Q711406"
+
+[[reject]]
+role = "lived"
+place = "wd:Q138391"   # Paterson
+reason = "Claude's stage check: database check: The sentence places his house at Grove Street in Paterson; the fact gives only the city."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4863711"   # Barrio Balboa
+reason = "Claude's stage check: database check: The match is a place in Panama, while Ruiz's family settled in the Barrio Balboa of Mayagüez, Puerto Rico."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3436866"   # Roberto Clemente State Park
+reason = "Claude's stage check: database check: The sentence means a park in Trenton, not the state park in the Bronx."
+review = true

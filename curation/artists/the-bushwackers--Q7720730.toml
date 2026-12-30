@@ -1,0 +1,32 @@
+# The Bushwackers
+artist = "wd:Q7720730"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7741602"   # The Impossibles
+reason = "Claude's stage check: database check: The sentence means the person Rory Phillips; the item is an American band."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q135185424"   # Mark Miller
+reason = "Claude's stage check: database check: The item is a composer of Methodist hymns, not the band's bass player."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7823087"   # Tony O'Neill
+reason = "Claude's stage check: database check: The item is the British writer Tony O'Neill, not the mandolin player of this Australian band."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7174751"   # Peter Howell
+reason = "Claude's stage check: database check: The item is the British composer Peter Howell, not the bass guitarist of this Australian band."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q342924"   # Hugh McDonald
+reason = "Claude's stage check: database check: The item is the American bassist, not the Australian musician of that name."
+review = true

@@ -1,0 +1,8 @@
+# The Ink Spots
+artist = "wd:Q127140"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7720396"   # Deek Watson & His Brown Dots
+reason = "Claude's stage check: database check: The sentences mean Deek Watson the person; the item is his later group, the Brown Dots."
+review = true

@@ -1,0 +1,20 @@
+# Lords of Acid
+artist = "wd:Q1786810"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q432889"   # Alana Evans
+reason = "Claude's stage check: database check: Alana Evans is a pornographic actress guesting on one track, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q17362916"   # Zak Bagans
+reason = "Claude's stage check: database check: Zak Bagans is a television host guesting on one track, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q538634"   # Wednesday 13
+reason = "Claude's stage check: database check: The sentence names Jack Tankersley, but the item is the singer Wednesday 13."
+review = true

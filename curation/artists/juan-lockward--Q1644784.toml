@@ -1,0 +1,8 @@
+# Juan Lockward
+artist = "wd:Q1644784"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q20804532"   # Rafael Martínez
+reason = "Claude's stage check: database check: The searched item is a Colombian singer, while the sentence lists performers of a Dominican composer and nothing ties it to that namesake."
+review = true

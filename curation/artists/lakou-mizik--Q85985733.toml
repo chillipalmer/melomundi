@@ -1,0 +1,14 @@
+# Lakou Mizik
+artist = "wd:Q85985733"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q30593184"   # Tank and the Bangas
+reason = "Claude's stage check: database check: The sentence names the singer Tarriona \"Tank\" Ball, not the group Tank and the Bangas."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7748538"   # The Lost Bayou Ramblers
+reason = "Claude's stage check: database check: The sentence names the producer Eric Heigle, not the band Lost Bayou Ramblers."
+review = true

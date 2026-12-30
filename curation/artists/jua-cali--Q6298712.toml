@@ -1,0 +1,14 @@
+# Jua Cali
+artist = "wd:Q6298712"
+
+[[reject]]
+role = "lived"
+place = "wd:Q3870"   # Nairobi
+reason = "Claude's stage check: database check: The sentences say he grew up in California Estate, so Nairobi is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentence means the California neighbourhood of Nairobi, not the US state."
+review = true

@@ -1,0 +1,26 @@
+# LiSA
+artist = "wd:Q333333"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11236870"   # Nona
+reason = "Claude's stage check: database check: The item is a voice actress and disc jockey, not the backing singer *Nona."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The sentences name Zepp Tokyo, but the match is the whole Zepp chain, placed in Sapporo."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5358331"   # Okinawa Actors School
+reason = "Claude's stage check: database check: The sentence says only that she passed the audition, not that she studied there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q45798"   # Gifu
+reason = "Claude's stage check: database check: The item is Gifu city, but 岐阜 beside 沖縄 here means her home prefecture, not the city."
+review = true

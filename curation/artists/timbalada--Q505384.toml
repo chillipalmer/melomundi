@@ -1,0 +1,14 @@
+# Timbalada
+artist = "wd:Q505384"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7452231"   # Avenida Sete de Setembro
+reason = "Claude's stage check: database check: The sentence only says where an event was held, at the Solar Cunha Guedes, and does not say the band performed."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q1795769"   # Candeal
+reason = "Claude's stage check: database check: The item is a municipality in inland Bahia, not the Candeal neighbourhood of Salvador."
+review = true

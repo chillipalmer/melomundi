@@ -1,0 +1,14 @@
+# Papa San
+artist = "wd:Q2050497"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q434263"   # Lady G
+reason = "Claude's stage check: database check: The sentence is a title fragment that does not state any work with Papa San."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: The sentence says Weston, Florida, so Florida alone is too broad."
+review = true

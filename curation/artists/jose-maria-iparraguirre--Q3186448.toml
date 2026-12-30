@@ -1,0 +1,14 @@
+# José María Iparraguirre
+artist = "wd:Q3186448"
+
+[[reject]]
+role = "studied"
+place = "wd:Q142"   # France
+reason = "Claude's stage check: database check: The sentence only says he wandered through France, with nothing about studying there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2807"   # Madrid
+reason = "Claude's stage check: database check: The sentence only says he went to Madrid, not that he performed there."
+review = true

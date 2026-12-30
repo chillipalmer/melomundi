@@ -1,0 +1,8 @@
+# Reginaldo Rossi
+artist = "wd:Q2117780"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q360663"   # Thomas F. Wilson
+reason = "Claude's stage check: database check: F. Thomas is a Brazilian songwriting credit, not the American actor Thomas F. Wilson."
+review = true

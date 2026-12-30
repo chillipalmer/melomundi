@@ -1,0 +1,14 @@
+# Yodé & Siro
+artist = "wd:Q48778115"
+
+[[reject]]
+role = "formed"
+place = "wd:Q493643"   # Treichville
+reason = "Claude's stage check: database check: The group formed in Treichville was Poussins Choc, a different group from Yodé & Siro."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3377131"   # Petit Denis
+reason = "Claude's stage check: database check: Petit Denis belonged to another group, Poussins Choc, not to the duo Yodé & Siro."
+review = true

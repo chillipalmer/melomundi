@@ -1,0 +1,20 @@
+# Yerba Brava
+artist = "wd:Q935401"
+
+[[reject]]
+role = "based"
+place = "wd:Q187807"   # San Fernando
+reason = "Claude's stage check: database check: Yerba Brava is an Argentine group from San Fernando in Buenos Aires Province, but the item is a city in Chile."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q998798"   # Greater Buenos Aires
+reason = "Claude's stage check: database check: The sentence says San Fernando, and the fact gives only Greater Buenos Aires."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q1971695"   # San Fernando Partido
+reason = "Claude's stage check: database check: The sentence means the locality of San Fernando (Q2241864), but the item is the wider partido."
+review = true

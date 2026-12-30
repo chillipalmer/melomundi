@@ -1,0 +1,20 @@
+# King Tubby
+artist = "wd:Q451858"
+
+[[reject]]
+role = "lived"
+place = "wd:Q34692"   # Kingston
+reason = "Claude's stage check: database check: The sentence places his home in Duhaney Park, Kingston, so Kingston alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q34692"   # Kingston
+reason = "Claude's stage check: database check: The sentence says Duhaney Park, Kingston, so Kingston alone is less specific."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q34692"   # Kingston
+reason = "Claude's stage check: database check: The sentences name Drumalie Avenue and Waterhouse, so Kingston alone is too broad."
+review = true

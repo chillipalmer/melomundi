@@ -1,0 +1,8 @@
+# Sulochana Chavan
+artist = "wd:Q7636490"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q104154066"   # Vasant Pawar
+reason = "Claude's stage check: database check: The matched item is an Indian politician, not the film composer Vasant Pawar."
+review = true

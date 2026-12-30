@@ -1,0 +1,20 @@
+# The Beat
+artist = "wd:Q2165980"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6838582"   # Mickey Billingham
+reason = "Claude's stage check: database check: A band that \"also featured\" the Beat's own drummer Everett Morton reads as the later offshoot band, not the Beat itself."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q667389"   # The Pretenders
+reason = "Claude's stage check: database check: The sentences only describe touring on the same bill as the Pretenders, not making music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5383"   # David Bowie
+reason = "Claude's stage check: database check: The sentence only says they toured with Bowie, which is sharing a bill and not making music together."
+review = true

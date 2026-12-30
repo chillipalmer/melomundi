@@ -1,0 +1,14 @@
+# Rafael Cortijo
+artist = "wd:Q984122"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5336399"   # Eddie Perez
+reason = "Claude's stage check: database check: The item is a country guitarist born in 1968, not the chorus singer of Cortijo's 1954 combo."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q913059"   # El Gran Combo de Puerto Rico
+reason = "Claude's stage check: database check: El Combo in 1954 was Cortijo's own group, not El Gran Combo de Puerto Rico, a later band."
+review = true

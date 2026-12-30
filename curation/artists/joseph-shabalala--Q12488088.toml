@@ -1,0 +1,20 @@
+# Joseph Shabalala
+artist = "wd:Q12488088"
+
+[[reject]]
+role = "lived"
+place = "wd:Q476317"   # Tugela River
+reason = "Claude's stage check: database check: Tugela is the name of a farm in the sentence, not the river matched."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q258686"   # Ladysmith Black Mambazo
+reason = "Claude's stage check: database check: The names read are individual members (Jockey, Abednego Mazibuko and others), but the match is the whole group."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q258686"   # Ladysmith Black Mambazo
+reason = "Claude's stage check: database check: The names read are individual relatives, but the item is the whole group Ladysmith Black Mambazo."
+review = true

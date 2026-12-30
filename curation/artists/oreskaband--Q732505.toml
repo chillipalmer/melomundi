@@ -1,0 +1,8 @@
+# Oreskaband
+artist = "wd:Q732505"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q558085"   # Tomi Ungerer
+reason = "Claude's stage check: database check: The item is an illustrator, not the band's bassist Tomi."
+review = true

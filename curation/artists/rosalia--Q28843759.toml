@@ -1,0 +1,20 @@
+# Rosalía
+artist = "wd:Q28843759"
+
+[[reject]]
+role = "lived"
+place = "wd:Q662761"   # La Morera
+reason = "Claude's stage check: database check: La Morera is a house near Manresa in the sentence, not the municipality in Extremadura matched."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1779639"   # Orfeó Català
+reason = "Claude's stage check: database check: She was accompanied by the Cor Jove, the youth choir, which is a different ensemble from the Orfeó Català itself."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16398"   # sherry
+reason = "Claude's stage check: database check: The item is sherry, the wine, not the city of Jerez de la Frontera."
+review = true

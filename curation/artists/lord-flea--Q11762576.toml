@@ -1,0 +1,20 @@
+# Lord Flea
+artist = "wd:Q11762576"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q103767"   # Charlie Parker
+reason = "Claude's stage check: database check: Charlie Parker is only mentioned in the lyrics of a song, and no influence is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q313525"   # Lionel Hampton
+reason = "Claude's stage check: database check: A song only mentions and recommends Hampton; no influence on the music is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q93341"   # Miles Davis
+reason = "Claude's stage check: database check: A song by him only mentions Miles Davis, and no influence on his music is stated."
+review = true

@@ -1,0 +1,14 @@
+# Fernanda de Utrera
+artist = "wd:Q1406567"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6170844"   # Zambra
+reason = "Claude's stage check: database check: Zambra here is a flamenco tablao in Madrid, not the village in Córdoba province."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q98501260"   # Torres Bermejas Castle
+reason = "Claude's stage check: database check: The sentence means the Torres Bermejas tablao in Madrid, not the castle in Granada."
+review = true

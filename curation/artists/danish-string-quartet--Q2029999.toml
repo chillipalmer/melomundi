@@ -1,0 +1,14 @@
+# Danish String Quartet
+artist = "wd:Q2029999"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1144673"   # Royal Academy of Music
+reason = "Claude's stage check: database check: The sentence means the academy in Copenhagen, not the Royal Academy of Music in London."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q154519"   # Brigitte Nielsen
+reason = "Claude's stage check: database check: Nielsen of the string quartets is the composer Carl Nielsen, not Brigitte Nielsen."
+review = true

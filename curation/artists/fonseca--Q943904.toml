@@ -1,0 +1,14 @@
+# Fonseca
+artist = "wd:Q943904"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3576985"   # Álvaro López
+reason = "Claude's stage check: database check: The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3576985"   # Álvaro López
+reason = "Claude's stage check: database check: The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means."
+review = true

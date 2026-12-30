@@ -1,0 +1,14 @@
+# Shy FX
+artist = "wd:Q720649"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18164345"   # Truce
+reason = "Claude's stage check: database check: The sentence means the vocalist Di (Dianne Joseph), but the item is the trio Truce."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1881282"   # MC Rage
+reason = "Claude's stage check: database check: The item is the hardcore techno MC, not the British MC of Rebel Sound."
+review = true

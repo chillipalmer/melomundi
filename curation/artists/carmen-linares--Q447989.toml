@@ -1,0 +1,20 @@
+# Carmen Linares
+artist = "wd:Q447989"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q638331"   # Arcángel
+reason = "Claude's stage check: database check: The item is the American rapper Arcángel, not the Spanish flamenco singer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q286179"   # Auditorio Nacional
+reason = "Claude's stage check: database check: The sentence means the Auditorio Nacional in Madrid, but the match is the one in Mexico City."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q98501260"   # Torres Bermejas Castle
+reason = "Claude's stage check: database check: Torres Bermejas here is a flamenco tablao in Madrid, not the castle in Granada."
+review = true

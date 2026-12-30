@@ -1,0 +1,14 @@
+# Tatul Avoyan
+artist = "wd:Q3516085"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q47068058"   # Diana Harutyunyan
+reason = "Claude's stage check: database check: The sentence means the partner on a 2025 song, but the item, matched by name alone, is an opera singer and probably a namesake."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q47068058"   # Diana Harutyunyan
+reason = "Claude's stage check: database check: The item is an opera singer matched only by name, which does not fit this popular song duet."
+review = true

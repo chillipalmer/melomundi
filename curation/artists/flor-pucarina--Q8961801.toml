@@ -1,0 +1,20 @@
+# Flor Pucarina
+artist = "wd:Q8961801"
+
+[[reject]]
+role = "lived"
+place = "wd:Q5964653"   # La Parada
+reason = "Claude's stage check: database check: La Parada here is a district of Lima, but the item is a settlement in Cantabria, Spain."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6320079"   # El Porvenir District
+reason = "Claude's stage check: database check: The item is a district of Trujillo, while the sentence means the El Porvenir neighbourhood of La Victoria, Lima."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2868"   # Lima
+reason = "Claude's stage check: database check: The sentence says she settled in La Parada in La Victoria, so Lima alone is less specific than stated."
+review = true

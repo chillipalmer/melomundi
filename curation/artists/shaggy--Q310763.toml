@@ -1,0 +1,8 @@
+# Shaggy
+artist = "wd:Q310763"
+
+[[reject]]
+role = "performed"
+place = "wd:Q54145"   # Medford
+reason = "Claude's stage check: database check: The item is Medford, Massachusetts, while the sentence says Medford, New York."
+review = true

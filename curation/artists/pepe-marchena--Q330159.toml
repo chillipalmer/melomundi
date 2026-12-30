@@ -1,0 +1,32 @@
+# Pepe Marchena
+artist = "wd:Q330159"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6062723"   # Parque de la Bombilla
+reason = "Claude's stage check: database check: La Bombilla here is in Madrid, but the item is a park in Mexico City."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q638331"   # Arcángel
+reason = "Claude's stage check: database check: The sentence means the flamenco singer Arcángel, but the item is an American rapper."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q95088"   # Province of Seville
+reason = "Claude's stage check: database check: He died in Sevilla, meaning the city, but the match is the province."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1229996"   # University of Seville
+reason = "Claude's stage check: database check: The sentence only points to a website and says nothing about a performance."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10378947"   # Teatro da Avenida
+reason = "Claude's stage check: database check: The Teatro Avenida meant is in Buenos Aires (Q545741), not the Lisbon theatre matched."
+review = true

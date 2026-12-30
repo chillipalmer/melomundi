@@ -1,0 +1,20 @@
+# Santana
+artist = "wd:Q873384"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q56253122"   # Boyinaband
+reason = "Claude's stage check: database check: The item is the British YouTuber Boyinaband, not Santana's bassist David Brown."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7757213"   # The Pinnacle@Duxton
+reason = "Claude's stage check: database check: The Pinnacle meant is a venue in Nashville, Tennessee, not the Pinnacle@Duxton in Singapore."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q858513"   # New Providence
+reason = "Claude's stage check: database check: The sentence means New Providence, New Jersey, but the item is the island in the Bahamas."
+review = true

@@ -1,0 +1,50 @@
+# Galena
+artist = "wd:Q3078740"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q137427819"   # Sabi
+reason = "Claude's stage check: database check: The duet partner of a Bulgarian pop-folk singer is matched to a Russian-Azerbaijani namesake."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1614300"   # Lorena Herrera
+reason = "Claude's stage check: database check: The sentence means the Bulgarian pop-folk singer Lorena, but the item is the Mexican actress Lorena Herrera."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12284123"   # Krum
+reason = "Claude's stage check: database check: The sentence is about a new song by Krum alone and states no work with Galena."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q19826072"   # Fiki
+reason = "Claude's stage check: database check: The sentence only reports a new video by Fiki and does not mention Galena or joint work."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12284123"   # Krum
+reason = "Claude's stage check: database check: The sentence only reports a new song by Krum and does not say Galena took part."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q19826072"   # Fiki
+reason = "Claude's stage check: database check: The sentence is only about Fiki's own new video and mentions no performance with Galena."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1614300"   # Lorena Herrera
+reason = "Claude's stage check: database check: The item is a Mexican actress and singer, not the Bulgarian pop-folk singer Lorena."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q137427819"   # Sabi
+reason = "Claude's stage check: database check: The searched item is a Russian-Azerbaijani singer, a namesake that nothing ties to the Bulgarian duet partner Саби."
+review = true

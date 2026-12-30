@@ -1,0 +1,14 @@
+# Juan Serrano
+artist = "wd:Q6301000"
+
+[[reject]]
+role = "lived"
+place = "wd:Q222213"   # Longwood
+reason = "Claude's stage check: database check: The sentence means Longwood, Florida, but the item is Longwood on Saint Helena."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: The sentence says Longwood, Florida, and the fact gives only Florida."
+review = true

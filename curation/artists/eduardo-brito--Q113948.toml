@@ -1,0 +1,26 @@
+# Eduardo Brito
+artist = "wd:Q113948"
+
+[[reject]]
+role = "born"
+place = "wd:Q988413"   # Puerto Plata
+reason = "Claude's stage check: database check: The Spanish sentence names El Higo in Luperón, Puerto Plata, but the fact gives only the city of Puerto Plata."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1683459"   # jardins du Trocadéro
+reason = "Claude's stage check: database check: The sentence means a venue in the Dominican capital, not the gardens in Paris."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q628201"   # Coney Island
+reason = "Claude's stage check: database check: This Coney Island is a venue in the Dominican capital, not the Brooklyn neighbourhood."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1366107"   # San Cristóbal Province
+reason = "Claude's stage check: database check: The sentence gives the asylum at Nigua as the place of death, but the fact gives only the province."
+review = true

@@ -1,0 +1,14 @@
+# Reel Big Fish
+artist = "wd:Q665979"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7632353"   # Suburban Legends
+reason = "Claude's stage check: database check: The member is Brian Robertson, but the fact is matched to the person's other band, Suburban Legends."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q218814"   # Zolof the Rock & Roll Destroyer
+reason = "Claude's stage check: database check: The sentence states only a split EP, which does not show them playing together."
+review = true

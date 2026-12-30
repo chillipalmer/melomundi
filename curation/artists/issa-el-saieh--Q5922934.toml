@@ -1,0 +1,20 @@
+# Issa El Saieh
+artist = "wd:Q5922934"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q154809"   # Perez Prado
+reason = "Claude's stage check: database check: Prado is named as an arranger who supplied scores, not as the author of a work the orchestra performed."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4935112"   # Bobby Hicks
+reason = "Claude's stage check: database check: The sentence means an arranger supplying scores, not the author of a work, and the item is the American bluegrass fiddler of the same name."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4935112"   # Bobby Hicks
+reason = "Claude's stage check: database check: The arranger who worked with El-Saieh's Haitian orchestra does not fit the matched American bluegrass fiddler."
+review = true

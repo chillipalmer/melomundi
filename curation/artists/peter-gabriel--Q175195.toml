@@ -1,0 +1,32 @@
+# Peter Gabriel
+artist = "wd:Q175195"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1986679"   # Chobham
+reason = "Claude's stage check: database check: The sentence says he was raised at Deep Pool Farm near Chobham, not in Chobham itself."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1676898"   # Jabu Khanyile
+reason = "Claude's stage check: database check: The sentence names the band Bayete, and the item is one person, its singer Jabu Khanyile."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5015642"   # Cable House
+reason = "Claude's stage check: database check: The item is a building in Chicago, not the primary school in Woking."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q22889"   # Bath
+reason = "Claude's stage check: database check: The sentence places his home in the Woolley Valley near Bath, not in Bath."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q193982"   # Sinéad O'Connor
+reason = "Claude's stage check: database check: An on-and-off relationship is a love affair, not a spouse or settled partner."
+review = true

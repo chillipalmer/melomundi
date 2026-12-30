@@ -1,0 +1,38 @@
+# Tata Young
+artist = "wd:Q253607"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q65280590"   # The Parkinson
+reason = "Claude's stage check: database check: The guest was Kan, the singer of The Parkinson, not the band."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q87450753"   # Jakkaphong Jakrajutatip
+reason = "Claude's stage check: database check: The duet partner is a businesswoman, plainly not a musician."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q972334"   # Siam Paragon
+reason = "Claude's stage check: database check: The venue is Royal Paragon Hall, but the item is the Siam Paragon shopping mall that houses it."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3629487"   # B5
+reason = "Claude's stage check: database check: The sentence means the Thai group B5, but the item is an American R&B group."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q123258"   # Fukuoka Prefecture
+reason = "Claude's stage check: database check: The sentence lists Fukuoka among six cities on the tour, but the item is Fukuoka Prefecture."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7053634"   # North
+reason = "Claude's stage check: database check: The sentence names the singer Thanh Bùi, but the match is the boy band North."
+review = true

@@ -1,0 +1,14 @@
+# El Chicano
+artist = "wd:Q5351010"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7801099"   # Tierra
+reason = "Claude's stage check: database check: The member is Steve Salas, a person, but the item is the band Tierra."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1282759"   # Eddie Ávila
+reason = "Claude's stage check: database check: The drummer Eddie Avila of El Chicano is matched to a Puerto Rican rapper."
+review = true

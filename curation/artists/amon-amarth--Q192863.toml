@@ -1,0 +1,14 @@
+# Amon Amarth
+artist = "wd:Q192863"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1692089"   # Johan Söderberg
+reason = "Claude's stage check: database check: The item is a Swedish film director, not the Amon Amarth guitarist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5788939"   # Anders Hansson
+reason = "Claude's stage check: database check: The item is described as a singer and was matched by name only; the sentences mean Amon Amarth's rhythm guitarist."
+review = true

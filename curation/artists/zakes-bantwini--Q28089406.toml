@@ -1,0 +1,26 @@
+# Zakes Bantwini
+artist = "wd:Q28089406"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4459887"   # Skillz
+reason = "Claude's stage check: database check: The album's guests are from the South African scene, but the item is the American rapper Skillz."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q604444"   # University of Pretoria
+reason = "Claude's stage check: database check: The sentence names the Gordon Institute of Business Science, so the university alone is less specific."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2799475"   # Technikon Natal
+reason = "Claude's stage check: database check: The institution is right, but its coordinate has the latitude sign flipped (29.85 north, not south), so the place is not in Durban."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q81725"   # KwaZulu-Natal
+reason = "Claude's stage check: database check: The sentence says he was raised in KwaMashu F-section, so the province alone is less specific than stated."
+review = true

@@ -1,0 +1,62 @@
+# Zeca Afonso
+artist = "wd:Q559269"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4967141"   # Brigada Víctor Jara
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say they performed his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1809529"   # Xutos & Pontapés
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say they performed his work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1957132"   # Mão Morta
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say Mão Morta performed a work by Afonso."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1356252"   # UHF
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say UHF performed a work by Afonso."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q939347"   # Sérgio Godinho
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say Godinho performed a work by Afonso."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q978933"   # Sétima Legião
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say they performed a work of his."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q957869"   # Marcos Portugal
+reason = "Claude's stage check: database check: The sentence means António Portugal, not the classical composer Marcos Portugal."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q917308"   # Madredeus
+reason = "Claude's stage check: database check: The sentence only lists performers at an event and does not say Madredeus performed a work by Afonso."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q376623"   # GNR
+reason = "Claude's stage check: database check: The sentence only lists performers at an unnamed event and does not say GNR performed a work by Afonso."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q8673"   # Lagos
+reason = "Claude's stage check: database check: The school in Lagos where the Portuguese singer taught is in Lagos, Portugal, not Lagos in Nigeria."
+review = true

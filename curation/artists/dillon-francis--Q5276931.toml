@@ -1,0 +1,14 @@
+# Dillon Francis
+artist = "wd:Q5276931"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q459955"   # Steve Aoki
+reason = "Claude's stage check: database check: They only appeared at the same event, which is sharing a bill, not playing together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q49009"   # Deadmau5
+reason = "Claude's stage check: database check: They only shared the bill at the Fortnite event, with no statement that they played together."
+review = true

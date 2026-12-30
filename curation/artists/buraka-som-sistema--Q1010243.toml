@@ -1,0 +1,14 @@
+# Buraka Som Sistema
+artist = "wd:Q1010243"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q311655"   # Tom Petty
+reason = "Claude's stage check: database check: The Petty on Yah! is a vocalist of the kuduro group, not the American rocker Tom Petty."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q311655"   # Tom Petty
+reason = "Claude's stage check: database check: Petty here is a female vocalist who sang with the band, not Tom Petty."
+review = true

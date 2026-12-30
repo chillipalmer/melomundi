@@ -1,0 +1,20 @@
+# Malicorne
+artist = "wd:Q1444676"
+
+[[reject]]
+role = "performed"
+place = "wd:Q29999"   # Kingdom of the Netherlands
+reason = "Claude's stage check: database check: Pays-Bas is the country Netherlands, and the item is the wider Kingdom of the Netherlands."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1398215"   # Gryphon
+reason = "Claude's stage check: database check: The member is Brian Gulland, a person, but the item is his band Gryphon."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3198539"   # Komintern
+reason = "Claude's stage check: database check: The member is Olivier Zdrzalik-Kowalski, while the item is his former band Komintern."
+review = true

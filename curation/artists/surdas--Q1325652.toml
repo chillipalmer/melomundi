@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q19678070"   # Sihi
 reason = "Claude's stage check: database check: The item lies in the Gurgaon area, about 30 km west of the Sihi in Faridabad district that the sentence means."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q200663"   # Faridabad
+reason = "Claude's stage check: database check: The infobox names the village of Sihi, so Faridabad alone is less specific than stated."
+review = true

@@ -1,0 +1,20 @@
+# Orquesta Aragón
+artist = "wd:Q2031558"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q12399120"   # Roberto Espinosa
+reason = "Claude's stage check: database check: The matched item is a Cuban footballer, not the band's double bass player."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q544283"   # Carlos Puebla
+reason = "Claude's stage check: database check: The sentence only lists acts side by side and does not say they played together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q544283"   # Carlos Puebla
+reason = "Claude's stage check: database check: The sentence only lists names and states no joint work or shared credit."
+review = true

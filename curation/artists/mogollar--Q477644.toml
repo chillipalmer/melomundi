@@ -1,0 +1,8 @@
+# Moğollar
+artist = "wd:Q477644"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q72839"   # The Box Tops
+reason = "Claude's stage check: database check: The Box Tops only recorded the original of \"The Letter\"; the sentence does not say they wrote it."
+review = true

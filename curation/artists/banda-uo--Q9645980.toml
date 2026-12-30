@@ -1,0 +1,14 @@
+# Banda Uó
+artist = "wd:Q9645980"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21462339"   # Vanessa Jackson
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Vanessa Jackson (Q21733372), but the item is a British artist."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q298209"   # Willow Smith
+reason = "Claude's stage check: database check: The band wrote its own new version of a song tied to Willow Smith as singer, and she is not named as its writer."
+review = true

@@ -1,0 +1,8 @@
+# Los Romeros de la Puebla
+artist = "wd:Q5980318"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5651212"   # José Manuel Moya
+reason = "Claude's stage check: database check: The item is a Spanish football player, not the group's singer and songwriter."
+review = true

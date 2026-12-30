@@ -1,0 +1,20 @@
+# Anuel AA
+artist = "wd:Q26690130"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1543804"   # Jowell & Randy
+reason = "Claude's stage check: database check: The sentence means the rapper Randy alone, but the item is the duo Jowell & Randy."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q910354"   # Wisin & Yandel
+reason = "Claude's stage check: database check: The sentence means Wisin alone, but the item is the duo Wisin & Yandel."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q205352"   # Zion & Lennox
+reason = "Claude's stage check: database check: The sentence names the singer Zion alone, but the item is the duo Zion & Lennox."
+review = true

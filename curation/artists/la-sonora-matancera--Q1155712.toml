@@ -1,0 +1,74 @@
+# La Sonora Matancera
+artist = "wd:Q1155712"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2917758"   # Javier Vázquez
+reason = "Claude's stage check: database check: The sentence means the composer of a bolero; the item is a Spanish journalist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16221230"   # Manuel Valera
+reason = "Claude's stage check: database check: An original member from the 1920s cannot be the item, a present-day Cuban jazz pianist."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16494683"   # Tito Cortés
+reason = "Claude's stage check: database check: The sentence only lists names and does not say Cortés performed with the ensemble."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16540744"   # Camilo Rodríguez
+reason = "Claude's stage check: database check: The sentence means the group's singer, but the item is a Chilean footballer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10308171"   # Jorge Maldonado
+reason = "Claude's stage check: database check: The item is an Argentine footballer, not the singer who joined the Sonora."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6764837"   # Mario Muñoz
+reason = "Claude's stage check: database check: The item is a Colombian footballer, not the percussionist \"Papaíto\"."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5663460"   # Alberto Pérez
+reason = "Claude's stage check: database check: The item is a Spanish musician, not the bolero singer of La Sonora Matancera."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5062781"   # Centro Asturiano de Tampa
+reason = "Claude's stage check: database check: The sentence lists Havana venues, so this is Havana's Centro Asturiano and not the one in Tampa."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q272471"   # Matanzas
+reason = "Claude's stage check: database check: Sentence names the neighbourhood Barrio Ojo de Agua in Matanzas; the fact gives only the city."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2917758"   # Javier Vázquez
+reason = "Claude's stage check: database check: The sentence means the Cuban pianist and arranger, but the item is a Spanish journalist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5193184"   # Cultura Profética
+reason = "Claude's stage check: database check: Willy Rodríguez here is a member of La Sonora Matancera, but the item is the band Cultura Profética."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q55460286"   # Gloria Díaz
+reason = "Claude's stage check: database check: The item is an Argentine singer, not the vocalist who recorded with the band in Cuba."
+review = true

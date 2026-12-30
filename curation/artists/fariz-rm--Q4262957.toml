@@ -1,0 +1,20 @@
+# Fariz RM
+artist = "wd:Q4262957"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12497093"   # Marissa Haque
+reason = "Claude's stage check: database check: Marissa Haque is an actress who sang one duet, plainly not a musician."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q13199001"   # East Cilandak
+reason = "Claude's stage check: database check: The sentence is only an address and a date and does not say he performed there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12497093"   # Marissa Haque
+reason = "Claude's stage check: database check: Marissa Haque is an actress who sang one duet with him, not a musician."
+review = true

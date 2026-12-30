@@ -1,0 +1,20 @@
+# Elly Wamala
+artist = "wd:Q18645729"
+
+[[reject]]
+role = "studied"
+place = "wd:Q114"   # Kenya
+reason = "Claude's stage check: database check: The sentence names the Nairobi Conservatoire; the fact gives only Kenya."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q15228724"   # Institute of Public Administration (Ireland)
+reason = "Claude's stage check: database check: The sentence means the institute in Uganda, not the one in Ireland."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16258406"   # Thomson Foundation
+reason = "Claude's stage check: database check: The sentence places the studies in Glasgow, but the item is the foundation's seat in London."
+review = true

@@ -1,0 +1,14 @@
+# Juaneco y Su Combo
+artist = "wd:Q581966"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1708979"   # José Antonio Zorrilla
+reason = "Claude's stage check: database check: The sentence means the band's Peruvian bassist, not the Mexican film director José Antonio Zorrilla."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q781245"   # General San Martín
+reason = "Claude's stage check: database check: The tour was in the San Martín area of Peru, but the match is a city in Buenos Aires Province, Argentina."
+review = true

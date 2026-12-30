@@ -1,0 +1,74 @@
+# Madness
+artist = "wd:Q745741"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q477080"   # Steve Turner
+reason = "Claude's stage check: database check: The matched item is an American guitarist, not the saxophonist who played with Madness."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q110442670"   # Paul McCartney Band
+reason = "Claude's stage check: database check: The sentence means the trombonist Paul Burton, not the Paul McCartney Band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1546385"   # The Selecter
+reason = "Claude's stage check: database check: The sentence names the keyboardist James Mackie, not the band The Selecter."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6395926"   # Kevin Burdette
+reason = "Claude's stage check: database check: The item is an American opera singer, not the band's live guitarist."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says the band is from Camden Town in north-west London, so London alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q350139"   # Phill Jupitus
+reason = "Claude's stage check: database check: Phill Jupitus is a comedian and broadcaster who sang one guest vocal, not a musician."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1477423"   # The Ruts
+reason = "Claude's stage check: database check: The sentence names John \"Segs\" Jennings, a person, not his band The Ruts."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q55635295"   # The Horne Section
+reason = "Claude's stage check: database check: The sentence names the trumpeter Joe Auckland, not the group The Horne Section."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q22890"   # Ireland
+reason = "Claude's stage check: database check: The sentence says Dublin, Ireland, and the fact gives only Ireland."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q206939"   # Elvis Costello
+reason = "Claude's stage check: database check: The sentence states a collaboration with Elvis Costello, not an influence on the band's music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q597906"   # Earl's Court
+reason = "Claude's stage check: database check: The show was at the Earl's Court venue, but the item is the London district of that name."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q202088"   # London Borough of Camden
+reason = "Claude's stage check: database check: The band members attended a stone unveiling in Camden; no performance there is stated."
+review = true

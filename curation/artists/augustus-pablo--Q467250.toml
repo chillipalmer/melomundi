@@ -1,0 +1,14 @@
+# Augustus Pablo
+artist = "wd:Q467250"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16846774"   # The Immortals
+reason = "Claude's stage check: database check: The item is a Belgian techno group, not the Jamaican reggae act Pablo worked with."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7149392"   # Paul Blackman
+reason = "Claude's stage check: database check: The sentence means a reggae singer, but the item is a British theatre director."
+review = true

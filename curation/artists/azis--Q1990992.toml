@@ -1,0 +1,14 @@
+# Azis
+artist = "wd:Q1990992"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q213844"   # Judith Malina
+reason = "Claude's stage check: database check: The item is the actress Judith Malina, not the Bulgarian singer Malina."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q213844"   # Judith Malina
+reason = "Claude's stage check: database check: The item is the actress Judith Malina, not the Bulgarian singer Malina."
+review = true

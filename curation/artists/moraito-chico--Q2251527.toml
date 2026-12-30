@@ -1,0 +1,14 @@
+# Moraíto Chico
+artist = "wd:Q2251527"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16294681"   # Vicente Soto “Sordera”
+reason = "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that they played together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q146246"   # Francia
+reason = "Claude's stage check: database check: The item is the medieval Frankish kingdom, not modern France."
+review = true

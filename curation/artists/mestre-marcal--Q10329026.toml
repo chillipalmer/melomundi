@@ -1,0 +1,14 @@
+# Mestre Marçal
+artist = "wd:Q10329026"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9657027"   # Bidê ou Balde
+reason = "Claude's stage check: database check: Bide is the samba composer, not the rock band Bidê ou Balde."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q27093742"   # Armando Marçal
+reason = "Claude's stage check: database check: The sentence only says he was the composer's son, not that he performed his works."
+review = true

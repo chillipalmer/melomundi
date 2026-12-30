@@ -1,0 +1,14 @@
+# Oliver De Coque
+artist = "wd:Q7087487"
+
+[[reject]]
+role = "born"
+place = "wd:Q7042725"   # Nnewi South
+reason = "Claude's stage check: database check: The infobox names Ezinifite as the birth place, so Nnewi South is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q312129"   # Eugene Levy
+reason = "Claude's stage check: database check: The sentence means De Coque's brother Eugene, not the Canadian actor Eugene Levy."
+review = true

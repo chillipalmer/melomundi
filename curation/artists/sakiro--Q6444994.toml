@@ -1,0 +1,14 @@
+# Şakiro
+artist = "wd:Q6444994"
+
+[[reject]]
+role = "born"
+place = "wd:Q80051"   # Ağrı Province
+reason = "Claude's stage check: database check: The sentences name the village of Navik in the Zêtka district, so Ağrı Province alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q199575"   # Ağrı
+reason = "Claude's stage check: database check: The sentence says Eleşkirt, Ağrı, and the fact gives only Ağrı."
+review = true

@@ -1,0 +1,14 @@
+# Pauline Oliveros
+artist = "wd:Q444857"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5250235"   # Deep Listening Band
+reason = "Claude's stage check: database check: The name read is David Gamper, a person, but the match is the band."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q202973"   # Kingston
+reason = "Claude's stage check: database check: The sentence means Kingston, New York, not Kingston, Ontario."
+review = true

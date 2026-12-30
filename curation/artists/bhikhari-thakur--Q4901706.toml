@@ -1,0 +1,14 @@
+# Bhikhari Thakur
+artist = "wd:Q4901706"
+
+[[reject]]
+role = "born"
+place = "wd:Q100146"   # Saran District
+reason = "Claude's stage check: database check: The sentences name Kutubpur village, but the fact gives only the district."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1755440"   # Chhapra
+reason = "Claude's stage check: database check: The sentence gives the village of Kutubpur, but the fact says only Chhapra."
+review = true

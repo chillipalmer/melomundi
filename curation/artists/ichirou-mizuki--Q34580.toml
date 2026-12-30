@@ -1,0 +1,26 @@
+# Ichirou Mizuki
+artist = "wd:Q34580"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1471"   # Seine
+reason = "Claude's stage check: database check: The sentence means a jazz café called La Seine in Kabukicho, Tokyo, not the French river."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3544710"   # Masayuki Yamamoto
+reason = "Claude's stage check: database check: Yamamoto wrote the songs and asked Mizuki to sing them; they did not perform together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q29520"   # China
+reason = "Claude's stage check: database check: He sang at the Shanghai Expo, so China is less specific than stated, and the item is the cultural region rather than the country."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q17192807"   # AEON MALL Ishinomaki
+reason = "Claude's stage check: database check: The sentence breaks off after naming an event held at the mall and never says Mizuki performed there."
+review = true

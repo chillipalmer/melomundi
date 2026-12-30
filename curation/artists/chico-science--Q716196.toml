@@ -1,0 +1,14 @@
+# Chico Science
+artist = "wd:Q716196"
+
+[[reject]]
+role = "performed"
+place = "wd:Q175"   # São Paulo
+reason = "Claude's stage check: database check: A tour of \"São Paulo e Belo Horizonte\" pairs two cities, but the item is the state of São Paulo."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q48344"   # Recife
+reason = "Claude's stage check: database check: The sentence says he lived on Rua da Aurora, and the fact gives only Recife."
+review = true

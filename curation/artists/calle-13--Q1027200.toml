@@ -1,0 +1,8 @@
+# Calle 13
+artist = "wd:Q1027200"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q611466"   # Tego Calderón
+reason = "Claude's stage check: database check: The sentence says they admired him when choosing a label, not that his music influenced theirs."
+review = true

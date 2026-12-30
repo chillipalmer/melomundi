@@ -1,0 +1,14 @@
+# Francisco Ulloa
+artist = "wd:Q5484003"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2887"   # Santiago
+reason = "Claude's stage check: database check: The sentence means Santiago in the Dominican Republic, not Santiago in Chile."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q786"   # Dominican Republic
+reason = "Claude's stage check: database check: The sentence says he resides in Santiago, but the fact gives only the country."
+review = true

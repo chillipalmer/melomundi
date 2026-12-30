@@ -1,0 +1,14 @@
+# Manolo Sanlúcar
+artist = "wd:Q1380105"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q23907115"   # Isidro Ortiz Muñoz
+reason = "Claude's stage check: database check: The father Isidro Muñoz is matched to a different person, Isidro Ortiz Muñoz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6279381"   # José González Granero
+reason = "Claude's stage check: database check: The sentence means the choreographer José Granero, not the clarinetist José González Granero."
+review = true

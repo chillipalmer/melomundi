@@ -1,0 +1,20 @@
+# Nicolae Guță
+artist = "wd:Q2606502"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4686931"   # Bucureștii Noi
+reason = "Claude's stage check: database check: The sentence only says he owns a house there among several properties, not that he lived in it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q631967"   # Bulevardul Unirii
+reason = "Claude's stage check: database check: The sentence says only that he owns an apartment there among several properties, not that he lived in it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q19660"   # Bucharest
+reason = "Claude's stage check: database check: The sentence names the Piața Alba Iulia for his apartment, so Bucharest is less specific than stated."
+review = true

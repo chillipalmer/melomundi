@@ -1,0 +1,32 @@
+# Tokyo Ska Paradise Orchestra
+artist = "wd:Q610696"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4803097"   # Asa-Chang & Junray
+reason = "Claude's stage check: database check: The member was the percussionist Asa-Chang himself, not his later band Asa-Chang & Junray."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q24899582"   # Sembello
+reason = "Claude's stage check: database check: The matched item is a band called Sembello, not the keyboardist Yuichi Oki."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q516603"   # Ego-Wrappin'
+reason = "Claude's stage check: database check: The sentence names the singer Yoshie Nakano, not the group Ego-Wrappin'."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4803097"   # Asa-Chang & Junray
+reason = "Claude's stage check: database check: The sentence means the person ASA-CHANG, not his band Asa-Chang & Junray."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q512076"   # Asian Kung-Fu Generation
+reason = "Claude's stage check: database check: The sentence only lists them as guests appearing, not as playing with the band."
+review = true

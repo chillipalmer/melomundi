@@ -1,0 +1,20 @@
+# Julio Alberto Hernández
+artist = "wd:Q1712332"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5600785"   # El Cachafaz
+reason = "Claude's stage check: database check: The matched item is a dancer known as El Cachafaz, not the music teacher José Ovidio."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3487427"   # Sociedad de Conciertos de Madrid
+reason = "Claude's stage check: database check: The sentence means a society in Santo Domingo, but the item is the Sociedad de Conciertos de Madrid."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2443296"   # Madrid Symphony Orchestra
+reason = "Claude's stage check: database check: The Orquesta Sinfonica in Santo Domingo is matched to the Madrid Symphony Orchestra."
+review = true

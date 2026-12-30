@@ -1,0 +1,8 @@
+# Bartolomé Cárceres
+artist = "wd:Q2886126"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q100272557"   # Juan de Cepa
+reason = "Claude's stage check: database check: The sentences only compare salaries and say nothing about arranging."
+review = true

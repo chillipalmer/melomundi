@@ -24,3 +24,9 @@ role = "lived"
 place = "wd:Q23129"   # Herefordshire
 reason = "Claude's stage check: database check: The sentence names Wynds Point, Herefordshire, but the fact gives only the county."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q34"   # Sweden
+reason = "Claude's stage check: database check: The sentence says Klara in central Stockholm, and the fact gives only Sweden."
+review = true

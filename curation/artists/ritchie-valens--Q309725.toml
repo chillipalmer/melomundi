@@ -1,0 +1,20 @@
+# Ritchie Valens
+artist = "wd:Q309725"
+
+[[reject]]
+role = "performed"
+place = "wd:Q816843"   # San Fernando Valley
+reason = "Claude's stage check: database check: The sentence means the city of San Fernando, but the item is the whole San Fernando Valley."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7716482"   # The Belmonts
+reason = "Claude's stage check: database check: The sentence only bills them as separate acts on the same tour, which is not playing together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q295919"   # Sam Cooke
+reason = "Claude's stage check: database check: They only appeared on the same bill at a fundraiser, and playing together is not stated."
+review = true
