@@ -14,12 +14,6 @@ reason = "Claude's stage check: database check: The sentences call Umm Kulthum t
 review = true
 
 [[reject_connection]]
-type = "collaborated"
-artist = "wd:Q246677"   # Astral Project
-reason = "Claude's stage check: database check: The sentence means the Israeli trance group Astral Projection, not the jazz group Astral Project."
-review = true
-
-[[reject_connection]]
 type = "performed_work_by"
 artist = "wd:Q258991"   # Zohar Argov
 reason = "Claude's stage check: database check: The sentence says she covered songs known from the singer Argov, not that he wrote them."

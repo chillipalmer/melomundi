@@ -2,12 +2,6 @@
 artist = "wd:Q3216566"
 
 [[reject]]
-role = "born"
-place = "wd:Q644131"   # Mamou
-reason = "Claude's stage check: database check: The sentence names the more specific Horé Fello neighbourhood of Mamou, but the fact gives only Mamou."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q90"   # Paris
 reason = "Claude's stage check: database check: The concert was in Aubervilliers, a separate town that the sentence names, not in Paris itself."
