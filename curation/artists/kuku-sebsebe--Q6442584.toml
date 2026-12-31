@@ -1,0 +1,20 @@
+# Kuku Sebsebe
+artist = "wd:Q6442584"
+
+[[reject]]
+role = "studied"
+place = "wd:Q28221035"   # American Mission Hospital
+reason = "Claude's stage check: database check: The sentence means a school she graduated from, not a hospital in Bahrain."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q430776"   # Nazareth
+reason = "Claude's stage check: database check: The sentence means Nazareth in Ethiopia, and the item is the city in Israel."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q805"   # Yemen
+reason = "Claude's stage check: database check: The sentence names the Sana Sheraton, so Yemen alone is less specific than stated."
+review = true

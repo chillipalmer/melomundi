@@ -1,0 +1,56 @@
+# Laura Daccache
+artist = "wd:Q10990291"
+
+[[reject]]
+role = "performed"
+place = "wd:Q10231"   # Rivoli
+reason = "Claude's stage check: database check: The sentence means the Rivoli cinema in Cairo, not the town in Italy."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6822196"   # Ahmed Fathi
+reason = "Claude's stage check: database check: The sentence means the Egyptian poet of al-Karnak, not the Yemeni singer."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q889126"   # Petro Trad
+reason = "Claude's stage check: database check: The item is a President of Lebanon (1876-1947), not the musician who taught her the oud."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q16121952"   # Maḥmūd Ṣubḥ
+reason = "Claude's stage check: database check: The sentence means Muhammad Mahmoud Sobh, but the item is the composer Mahmoud Sobh (1898-1941), his father."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2827481"   # Ahmed Achour
+reason = "Claude's stage check: database check: The sentence means an Egyptian lyricist, Sheikh Ahmed Ashour, not the Tunisian conductor."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7267045"   # Qasr el-Nil Street
+reason = "Claude's stage check: database check: The sentence means the Qasr el-Nil cinema, not the street."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3603400"   # Abdulaziz Mohamed
+reason = "Claude's stage check: database check: The teacher is an Egyptian musician, but the item is an Emirati footballer."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3820"   # Beirut
+reason = "Claude's stage check: database check: The sentence names the Haret Hreik quarter where she lived, so Beirut is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q170419"   # Carlos Slim
+reason = "Claude's stage check: database check: The teacher was the Lebanese musician Salim al-Helou, not the businessman Carlos Slim."
+review = true

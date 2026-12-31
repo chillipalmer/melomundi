@@ -24,3 +24,9 @@ type = "performed_work_by"
 artist = "wd:Q5646399"   # Hamsalekha
 reason = "Claude's stage check: database check: The sentence says she collaborated with Hamsalekha, not that she performed a work written by him without working together."
 review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q124249089"   # Soolamangalam Rajalakshmi
+reason = "Claude's stage check: database check: The voice heard with Rajalakshmi in this 1960s film song is another singer's, not that of Anuradha Sriram, who was not yet born."
+review = true

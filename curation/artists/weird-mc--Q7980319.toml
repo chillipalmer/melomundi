@@ -1,0 +1,8 @@
+# Weird MC
+artist = "wd:Q7980319"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3523343"   # The Weirdos
+reason = "Claude's stage check: database check: The item is a US band, not the hip-hop group Weirdos formed by schoolgirls in Lagos."
+review = true

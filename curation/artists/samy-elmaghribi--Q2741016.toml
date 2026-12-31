@@ -1,0 +1,20 @@
+# Samy Elmaghribi
+artist = "wd:Q2741016"
+
+[[reject]]
+role = "performed"
+place = "wd:Q6411006"   # King's Manor
+reason = "Claude's stage check: database check: The sentence means the palace of the king, not King's Manor in York, England."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1316546"   # Alliance Israélite Universelle
+reason = "Claude's stage check: database check: He studied at the Alliance school in Rabat, but the item is the organisation's seat in Paris."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1435187"   # Congregation Shearith Israel
+reason = "Claude's stage check: database check: The sentence means the synagogue in Montreal, not the one in New York."
+review = true

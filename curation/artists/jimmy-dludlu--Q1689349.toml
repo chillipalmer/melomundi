@@ -1,0 +1,14 @@
+# Jimmy Dludlu
+artist = "wd:Q1689349"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3538581"   # Trevor Hall
+reason = "Claude's stage check: database check: The singer meant is from Jamaica and active in the mid-1980s, but the item is an American singer."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7747941"   # The Loading Zone
+reason = "Claude's stage check: database check: The item is the American band The Loading Zone, not the African touring group the sentence means."
+review = true

@@ -1,0 +1,14 @@
+# Africando
+artist = "wd:Q176707"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4572636"   # Joe King
+reason = "Claude's stage check: database check: The sentence means a singer of Latin music, and the item is an American rock guitarist of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4572636"   # Joe King
+reason = "Claude's stage check: database check: The item is the American guitarist Joe King of The Fray, not the singer on Africando's Ketukuba."
+review = true

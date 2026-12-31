@@ -1,0 +1,20 @@
+# Lokua Kanza
+artist = "wd:Q1638859"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q202041"   # Jamiroquai
+reason = "Claude's stage check: database check: The sentence names the percussionist Sola Akingbola, not the band Jamiroquai."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16824924"   # Bulgarian National Radio Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence says Bulgarian Symphony Orchestra, and nothing identifies it as the National Radio orchestra."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q100741876"   # Tamy Moyo
+reason = "Claude's stage check: database check: The Tamy of the 2012 album Caeira is the Brazilian singer, not Tamy Moyo of Zimbabwe."
+review = true

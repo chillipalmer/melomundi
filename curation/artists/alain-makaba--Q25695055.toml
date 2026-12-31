@@ -1,0 +1,14 @@
+# Alain Makaba
+artist = "wd:Q25695055"
+
+[[reject]]
+role = "studied"
+place = "wd:Q1043494"   # Kongo Central
+reason = "Claude's stage check: database check: The sentence names the school at Mbanza-Boma, and the fact gives only the region."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q28497874"   # Héritier Watanabe
+reason = "Claude's stage check: database check: The sentence only says Watanabe later joined a group as a reserve musician, not that Makaba played with him."
+review = true

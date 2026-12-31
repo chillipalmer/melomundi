@@ -1,0 +1,26 @@
+# Maria Alice
+artist = "wd:Q6305532"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1481002"   # The Ritz London
+reason = "Claude's stage check: database check: The sentences mean the Ritz Club in Lisbon, not the London hotel."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2712984"   # Luís Morais
+reason = "Claude's stage check: database check: The item is a Brazilian footballer, not the clarinettist the sentence names."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q148"   # People's Republic of China
+reason = "Claude's stage check: database check: The sentence specifies the Shanghai Expo, so China alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2712984"   # Luís Morais
+reason = "Claude's stage check: database check: The item is a Brazilian footballer, not the clarinettist Luís Morais."
+review = true

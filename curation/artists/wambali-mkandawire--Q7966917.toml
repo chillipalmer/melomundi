@@ -1,0 +1,8 @@
+# Wambali Mkandawire
+artist = "wd:Q7966917"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q1982872"   # NewSong
+reason = "Claude's stage check: database check: The sentence means a Youth for Christ band he joined, but the item is the American Christian group NewSong."
+review = true

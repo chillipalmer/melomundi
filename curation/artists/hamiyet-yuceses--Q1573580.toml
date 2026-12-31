@@ -1,0 +1,20 @@
+# Hamiyet Yüceses
+artist = "wd:Q1573580"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6067116"   # Hâfız Burhan
+reason = "Claude's stage check: database check: The sentence only says she was an admirer of Hâfız Burhan, not that he influenced her music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1049525"   # Turkish Riviera
+reason = "Claude's stage check: database check: The sentence names the more specific Datça district of Muğla, not just the Turkish Riviera."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q199723"   # Balıkesir
+reason = "Claude's stage check: database check: The sentence says Burhaniye, Balıkesir, so the fact is less specific than the town named."
+review = true

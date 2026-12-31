@@ -1,0 +1,14 @@
+# Arian
+artist = "wd:Q4790205"
+
+[[reject]]
+role = "performed"
+place = "wd:Q612"   # Dubai
+reason = "Claude's stage check: database check: The line only puts Dubai beside a band member's name and does not say the band performed there."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1800870"   # Shahab Hosseini
+reason = "Claude's stage check: database check: The item is the Iranian actor Shahab Hosseini, not the band's keyboardist."
+review = true

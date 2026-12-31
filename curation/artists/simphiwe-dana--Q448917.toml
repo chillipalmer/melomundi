@@ -1,0 +1,14 @@
+# Simphiwe Dana
+artist = "wd:Q448917"
+
+[[reject]]
+role = "studied"
+place = "wd:Q534643"   # University of the Witwatersrand
+reason = "Claude's stage check: database check: Wits Technikon was a separate institution from the University of the Witwatersrand."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q258"   # South Africa
+reason = "Claude's stage check: database check: The sentence names Butterworth, Transkei, so South Africa alone is less specific than stated."
+review = true

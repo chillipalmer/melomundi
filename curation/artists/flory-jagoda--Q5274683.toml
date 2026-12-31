@@ -1,0 +1,14 @@
+# Flory Jagoda
+artist = "wd:Q5274683"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2615945"   # Thomas Jefferson Building
+reason = "Claude's stage check: database check: The sentence says a concert honouring her was held there, not that she performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q131454"   # Library of Congress
+reason = "Claude's stage check: database check: The concert was held in her honour; the sentence does not say she performed."
+review = true

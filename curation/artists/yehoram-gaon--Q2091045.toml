@@ -1,0 +1,14 @@
+# Yehoram Gaon
+artist = "wd:Q2091045"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2920263"   # Amir Benayoun
+reason = "Claude's stage check: database check: Benayoun wrote and composed the album's songs; the sentence does not say they performed together."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2918294"   # Beit HaKerem
+reason = "Claude's stage check: database check: The sentence names schools called Beit HaKerem, but the match is the neighbourhood."
+review = true

@@ -1,0 +1,14 @@
+# Mahotella Queens
+artist = "wd:Q1760208"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1886342"   # Makgona Tsohle Band
+reason = "Claude's stage check: database check: The sentence names the bassist Joseph Makwela, and the item is the Makgona Tsohle Band."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1280506"   # West Nkosi
+reason = "Claude's stage check: database check: The sentence only says Nkosi secured a festival appearance for other acts and does not mention the Mahotella Queens."
+review = true

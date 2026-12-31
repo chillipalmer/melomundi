@@ -1,0 +1,14 @@
+# Le Grand Kallé et l'African Jazz
+artist = "wd:Q2183365"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2968476"   # Beaulieu Castle
+reason = "Claude's stage check: database check: The sentence means the Château de Beaulieu in Mons, Belgium, but the item is a castle in Lausanne, Switzerland."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q445829"   # Manu Dibango
+reason = "Claude's stage check: database check: The sentence states a recording collaboration with Kabasele, not membership of the group."
+review = true

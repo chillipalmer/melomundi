@@ -1,0 +1,8 @@
+# Baka Beyond
+artist = "wd:Q3509611"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q315826"   # Tom Green
+reason = "Claude's stage check: database check: The member is a keyboardist formerly of the Orb, but the item is the Canadian comedian Tom Green."
+review = true

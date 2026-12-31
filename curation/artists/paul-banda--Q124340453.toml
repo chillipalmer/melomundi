@@ -1,0 +1,8 @@
+# Paul Banda
+artist = "wd:Q124340453"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q6697476"   # Lucius Banda
+reason = "Claude's stage check: database check: The sentence only lists artists and says nothing of teaching or mentoring."
+review = true

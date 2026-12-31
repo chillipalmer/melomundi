@@ -1,0 +1,14 @@
+# Thandiswa Mazwai
+artist = "wd:Q4348940"
+
+[[reject]]
+role = "lived"
+place = "wd:Q34647"   # Johannesburg
+reason = "Claude's stage check: database check: The sentence says she grew up in Soweto, Johannesburg, so Johannesburg alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2414027"   # Wendy & Lisa
+reason = "Claude's stage check: database check: The sentence names Chris Bruce, but the item is the duo Wendy & Lisa."
+review = true

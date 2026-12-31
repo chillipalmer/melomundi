@@ -1,0 +1,20 @@
+# Bisso Na Bisso
+artist = "wd:Q866698"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7444142"   # Secret Weapon
+reason = "Claude's stage check: database check: The guest was Jérome Prister, but the match is the group Secret Weapon."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q60603733"   # Miss Benny
+reason = "Claude's stage check: database check: Ben-J is the rapper Fabien Loubayi of Neg' Marrons, not the American actress Miss Benny."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3577106"   # Ärsenik
+reason = "Claude's stage check: database check: The sentence means the rapper Calbo (Calboni M'Bani), but the item is his duo Ärsenik."
+review = true

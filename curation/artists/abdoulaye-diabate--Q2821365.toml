@@ -1,0 +1,20 @@
+# Abdoulaye Diabaté
+artist = "wd:Q2821365"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q13633882"   # The Source
+reason = "Claude's stage check: database check: Source here is the African jazz band that recorded with Diabaté, not the Norwegian jazz band The Source."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q13633882"   # The Source
+reason = "Claude's stage check: database check: The item is a Norwegian jazz band, not the group Source that recorded this African jazz album with Diabaté."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3703"   # Bamako
+reason = "Claude's stage check: database check: The sentence only says he joined a band in Bamako, not that he lived there."
+review = true

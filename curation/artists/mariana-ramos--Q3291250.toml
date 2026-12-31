@@ -1,0 +1,20 @@
+# Mariana Ramos
+artist = "wd:Q3291250"
+
+[[reject]]
+role = "performed"
+place = "wd:Q29999"   # Kingdom of the Netherlands
+reason = "Claude's stage check: database check: The tour was in the Netherlands, the country in Europe, not the transcontinental Kingdom."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1011"   # Cape Verde
+reason = "Claude's stage check: database check: The sentence names the neighbourhood of Monte Sossego, and the fact gives only Cape Verde."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q49262"   # Alhambra Theatre
+reason = "Claude's stage check: database check: The sentence means the Alhambra in Paris, not the London theatre."
+review = true

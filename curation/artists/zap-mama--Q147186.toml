@@ -1,0 +1,56 @@
+# Zap Mama
+artist = "wd:Q147186"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q60458248"   # Bilal Hassani
+reason = "Claude's stage check: database check: The Bilal meant is the American neo-soul singer of Love for Sale, not the French singer Bilal Hassani."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentences mean the city of Brussels, but the item is the wider metropolitan area."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q2822455"   # Royal Academy of Fine Arts of Brussels
+reason = "Claude's stage check: database check: The sentence is about Marie's own degree, while the musician here is the group Zap Mama."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q315417"   # Lee "Scratch" Perry
+reason = "Claude's stage check: database check: The credit is to an artist called Scratch, and nothing in it points to Lee \"Scratch\" Perry."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q3578109"   # École nationale de cirque
+reason = "Claude's stage check: database check: The item is a circus school in Montreal, which nothing in the sentence points to for this Belgian singer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q899873"   # Isiro
+reason = "Claude's stage check: database check: The birth is that of Marie Daulne, while S is matched as the group Zap Mama."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q378858"   # Gil Scott-Heron
+reason = "Claude's stage check: database check: The \"Gil Scott\" touring with Erykah Badu and Macy Gray is the singer Jill Scott, not Gil Scott-Heron."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q847368"   # Ituri rainforest
+reason = "Claude's stage check: database check: The item is a group, which cannot be born; the quoted birth is that of its singer."
+review = true

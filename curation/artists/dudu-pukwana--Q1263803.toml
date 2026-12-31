@@ -1,0 +1,20 @@
+# Dudu Pukwana
+artist = "wd:Q1263803"
+
+[[reject]]
+role = "performed"
+place = "wd:Q8027919"   # Witches Cauldron
+reason = "Claude's stage check: database check: The item is an ice-filled basin in Antarctica, not the venue in Belsize Park, London."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6259097"   # John Stevens
+reason = "Claude's stage check: database check: The item is an American pop singer, not the British free-jazz drummer John Stevens."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6259097"   # John Stevens
+reason = "Claude's stage check: database check: The sentence means the free jazz drummer, not the American pop singer."
+review = true

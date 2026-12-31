@@ -1,0 +1,14 @@
+# El Tanbura
+artist = "wd:Q20684056"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6943322"   # Mustafa Said
+reason = "Claude's stage check: database check: They only appeared in the same show, with no statement that they played together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2130454"   # Ramy Essam
+reason = "Claude's stage check: database check: The sentence only puts them in the same curated show, which is sharing a bill, not playing together."
+review = true

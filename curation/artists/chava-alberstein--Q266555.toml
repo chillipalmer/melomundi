@@ -1,0 +1,8 @@
+# Chava Alberstein
+artist = "wd:Q266555"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7036271"   # Avi Lebovich
+reason = "Claude's stage check: database check: The sentence says Lebovich arranged most of the album, not that he wrote the works she performed."
+review = true

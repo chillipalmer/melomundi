@@ -1,0 +1,14 @@
+# Françoise Atlan
+artist = "wd:Q1157673"
+
+[[reject]]
+role = "performed"
+place = "wd:Q377066"   # Institut de France
+reason = "Claude's stage check: database check: The sentence means the French Institute in Marrakesh, not the Institut de France in Paris."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1407107"   # Schola Cantorum de Paris
+reason = "Claude's stage check: database check: The sentence means the Schola Cantorum in Basel, and the item is the one in Paris."
+review = true

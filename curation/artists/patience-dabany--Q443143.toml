@@ -1,0 +1,14 @@
+# Patience Dabany
+artist = "wd:Q443143"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q81154287"   # Wendy Smith
+reason = "Claude's stage check: database check: The singer meant is in a Los Angeles vocal trio, while the item is an English musician of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q81154287"   # Wendy Smith
+reason = "Claude's stage check: database check: The sentence means a Los Angeles vocalist of the trio Harmony, but the item is an English musician."
+review = true

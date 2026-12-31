@@ -1,0 +1,20 @@
+# Jaz Coleman
+artist = "wd:Q1361323"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q618958"   # York Street
+reason = "Claude's stage check: database check: The sentence means the York Street recording studio, and the item is a football stadium in Boston, England."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q151814"   # Sarah Brightman
+reason = "Claude's stage check: database check: He arranged an album sung by Sarah Brightman; the sentence does not say she wrote the music."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q467269"   # Cheltenham College
+reason = "Claude's stage check: database check: He took lessons from the College's head of music, but the sentence does not say he studied at the College."
+review = true

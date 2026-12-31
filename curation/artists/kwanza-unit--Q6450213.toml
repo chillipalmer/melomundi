@@ -1,0 +1,8 @@
+# Kwanza Unit
+artist = "wd:Q6450213"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20740678"   # Bugzy Malone
+reason = "Claude's stage check: database check: The item is a British rapper, not Edward Margat of the Tanzanian group Kwanza Unit."
+review = true

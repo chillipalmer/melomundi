@@ -1,0 +1,20 @@
+# Dastan Ensemble
+artist = "wd:Q3054837"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1028"   # Morocco
+reason = "Claude's stage check: database check: The sentence means the Fez festival in Morocco, and the fact keeps only the country."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1646724"   # The Kamkars
+reason = "Claude's stage check: database check: The sentence names Bijan Kamkar, the individual singer, but the match is the group The Kamkars."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1646724"   # The Kamkars
+reason = "Claude's stage check: database check: The sentence names Bijan Kamkar, one person, but the match is the group The Kamkars."
+review = true

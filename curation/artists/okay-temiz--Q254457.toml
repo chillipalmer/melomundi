@@ -1,0 +1,20 @@
+# Okay Temiz
+artist = "wd:Q254457"
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: \"Amerika turları\" beside Europe and India means tours of the United States, not the whole Americas."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q1936057"   # Mimar Sinan Fine Arts University
+reason = "Claude's stage check: database check: The Tophane Art Institute was a trade school, not the Mimar Sinan Fine Arts University."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q12369477"   # Magnetic Band
+reason = "Claude's stage check: database check: The sentence means Okay Temiz's own Magnetic Band, but the item is an Estonian group."
+review = true

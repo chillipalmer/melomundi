@@ -1,0 +1,32 @@
+# Zehava Ben
+artist = "wd:Q2920291"
+
+[[reject]]
+role = "born"
+place = "wd:Q41843"   # Beersheba
+reason = "Claude's stage check: database check: The sentence gives a more specific birthplace, the Shikun Dalet neighbourhood of Beersheba."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1110560"   # Umm Kulthum
+reason = "Claude's stage check: database check: The sentences call Umm Kulthum the original singer of Enta Omri, not its writer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q246677"   # Astral Project
+reason = "Claude's stage check: database check: The sentence means the Israeli trance group Astral Projection, not the jazz group Astral Project."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q258991"   # Zohar Argov
+reason = "Claude's stage check: database check: The sentence says she covered songs known from the singer Argov, not that he wrote them."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7338960"   # Rivka Zohar
+reason = "Claude's stage check: database check: She covered songs sung by Rivka Zohar, who is named as their singer, not their writer."
+review = true

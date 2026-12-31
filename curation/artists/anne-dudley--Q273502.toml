@@ -1,0 +1,38 @@
+# Anne Dudley
+artist = "wd:Q273502"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q983500"   # Siphiwo Ntshebe
+reason = "Claude's stage check: database check: The sentence only says Dudley worked with Siphiwo, not that they performed music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q218091"   # Seal
+reason = "Claude's stage check: database check: The sentence only says she worked with Seal, not that they performed music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q452166"   # Marc Almond
+reason = "Claude's stage check: database check: The sentence only says Dudley worked with Almond, not that they performed music together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5395293"   # Eroica Trio
+reason = "Claude's stage check: database check: The trio recorded Dudley's arrangement of Bach's Chaconne, a work written by Bach and not by Dudley."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q47875"   # Robbie Williams
+reason = "Claude's stage check: database check: The sentence only says Dudley worked with Robbie Williams, not that they performed music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q73597"   # Frankie Goes to Hollywood
+reason = "Claude's stage check: database check: The sentence only says she worked with them through Trevor Horn's circle, not that they played together."
+review = true

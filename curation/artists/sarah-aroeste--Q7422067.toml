@@ -1,0 +1,20 @@
+# Sarah Aroeste
+artist = "wd:Q7422067"
+
+[[reject]]
+role = "lived"
+place = "wd:Q21578"   # Princeton University
+reason = "Claude's stage check: database check: She grew up in the town of Princeton, New Jersey, but the item is Princeton University."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44210"   # Córdoba
+reason = "Claude's stage check: database check: The sentence says Cordoba, Spain, but the item is Córdoba in Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q727"   # Amsterdam
+reason = "Claude's stage check: database check: The sentence only says she won a prize at the festival in Amsterdam, and receiving an award is not performing."
+review = true

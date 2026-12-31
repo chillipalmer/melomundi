@@ -1,0 +1,14 @@
+# Blaoui Houari
+artist = "wd:Q608646"
+
+[[reject]]
+role = "performed"
+place = "wd:Q330375"   # Folies Bergère
+reason = "Claude's stage check: database check: The sentence means a hall in Algeria, later Cinéma Pigalle and Salle el-Feth, not the Paris music hall."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3860086"   # Mohamed Abderrahman Tazi
+reason = "Claude's stage check: database check: The sentence means his father, a kuitra player, but the item is a Moroccan film director."
+review = true

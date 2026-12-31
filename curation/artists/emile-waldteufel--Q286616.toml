@@ -12,3 +12,15 @@ type = "student_of"
 artist = "wd:Q941939"   # Lazare Lévy
 reason = "Claude's stage check: database check: The sentence means his father, an orchestra leader, not the pianist Lazare Lévy (1882-1964), and states no teaching."
 review = true
+
+[[reject]]
+role = "died"
+place = "osm:node:841916795"   # 37 rue Saint-Georges
+reason = "Claude's stage check: database check: The matched point lies well west of rue Saint-Georges in the 9th arrondissement, so it is a different spot."
+review = true
+
+[[reject]]
+role = "lived"
+place = "osm:node:841916795"   # 37 rue Saint-Georges
+reason = "Claude's stage check: database check: The coordinates are about 800 m west of rue Saint-Georges in Paris, so the address is placed on the wrong spot."
+review = true

@@ -1,0 +1,8 @@
+# Farafina
+artist = "wd:Q124791"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7565024"   # Soungalo Coulibaly
+reason = "Claude's stage check: database check: The member died in 2022, but the item is the Malian drummer who died in 2004."
+review = true

@@ -1,0 +1,14 @@
+# JB Mpiana
+artist = "wd:Q3156867"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q736274"   # Papa Wemba
+reason = "Claude's stage check: database check: Papa Wemba is called his idol, but no influence on his music is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q29999"   # Kingdom of the Netherlands
+reason = "Claude's stage check: database check: The tour stop is the country of the Netherlands, but the item is the Kingdom of the Netherlands, a different entity."
+review = true

@@ -1,0 +1,14 @@
+# Parviz Meshkatian
+artist = "wd:Q2193534"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6066430"   # Iraj Bastami
+reason = "Claude's stage check: database check: The sentence says only that Iraj sang the song, not that Meshkatian wrote it."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6530774"   # Bijan Kamkar
+reason = "Claude's stage check: database check: The sentence only quotes Bijan Kamkar speaking at a tribute to Meshkatian, not the two playing together."
+review = true

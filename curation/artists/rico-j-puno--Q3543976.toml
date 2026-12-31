@@ -6,3 +6,9 @@ role = "lived"
 place = "wd:Q1461"   # Manila
 reason = "Claude's stage check: database check: The sentence says he was raised in Balic-balic, Sampaloc, but the fact gives only Manila."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3545565"   # Sampaloc
+reason = "Claude's stage check: database check: The sentence names the more specific Balic-balic in Sampaloc, and the fact gives only Sampaloc."
+review = true

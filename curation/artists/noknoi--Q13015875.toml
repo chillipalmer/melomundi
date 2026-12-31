@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q61736696"   # Yang Chum Noi
 reason = "Claude's stage check: database check: The Thai sentence gives the village of Ban Chom, but the fact says only the subdistrict of Yang Chum Noi."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q869"   # Thailand
+reason = "Claude's stage check: database check: The sentence gives Sisaket Province, Thailand, and the fact keeps only the country."
+review = true

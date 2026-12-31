@@ -1,0 +1,14 @@
+# Madosini
+artist = "wd:Q1368257"
+
+[[reject]]
+role = "lived"
+place = "wd:Q5465"   # Cape Town
+reason = "Claude's stage check: database check: The sentences name the more specific Langa, Cape Town, and the fact gives only Cape Town."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q130840"   # Eastern Cape
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace KwaDlomo, but the fact says only Eastern Cape."
+review = true

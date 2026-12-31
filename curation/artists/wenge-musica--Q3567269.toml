@@ -1,0 +1,20 @@
+# Wenge Musica
+artist = "wd:Q3567269"
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The Olympia here is a bar where the Congolese band played early on, not the city of Olympia in Washington State."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The concert was in a hall in the city of Brussels, but the item is the Brussels metropolitan area."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q330564"   # La Madeleine
+reason = "Claude's stage check: database check: The concert was at La Madeleine hall in Brussels, but the item is the church in Paris."
+review = true

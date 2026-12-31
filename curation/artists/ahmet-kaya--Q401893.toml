@@ -1,0 +1,20 @@
+# Ahmet Kaya
+artist = "wd:Q401893"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1969289"   # Porte de Versailles
+reason = "Claude's stage check: database check: His home was in the Porte de Versailles quarter, but the item is the Paris Métro station."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q56273285"   # Seventh Army Symphony Orchestra
+reason = "Claude's stage check: database check: The sentence means a Turkish army orchestra in Gelibolu, not a United States Army orchestra."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1969289"   # Porte de Versailles
+reason = "Claude's stage check: database check: The sentence means the Porte de Versailles neighbourhood where his home was, but the item is the Paris Métro station."
+review = true

@@ -1,0 +1,14 @@
+# Sam Mangwana
+artist = "wd:Q736281"
+
+[[reject]]
+role = "performed"
+place = "wd:Q168787"   # Cabinda Province
+reason = "Claude's stage check: database check: He was deployed to the front in Cabinda; no performance is stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q212015"   # Johnny Hallyday
+reason = "Claude's stage check: database check: The band covered hits by Hallyday as a singer, and the sentence does not say he wrote them."
+review = true

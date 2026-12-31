@@ -1,0 +1,32 @@
+# Bill Laswell
+artist = "wd:Q552511"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1547934"   # Shango
+reason = "Claude's stage check: database check: The sentence means the band Shango, but the item is the Yoruba deity."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1204"   # Illinois
+reason = "Claude's stage check: database check: The sentence gives Salem, Illinois, and the fact keeps only the state."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3504788"   # Tabla Beat Science
+reason = "Claude's stage check: database check: The sentence only says albums by Tabla Beat Science were released under Palm's umbrella, not that Laswell was a member."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q130235359"   # Gigi Perez
+reason = "Claude's stage check: database check: The Gigi meant is the Ethiopian singer (Q465211), not Gigi Perez."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3298452"   # Material
+reason = "Claude's stage check: database check: The name read is New York Gong, a different group from the matched Material, which is Laswell's own band."
+review = true

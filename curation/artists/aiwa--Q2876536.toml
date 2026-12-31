@@ -1,0 +1,8 @@
+# Aïwa
+artist = "wd:Q2876536"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q175535"   # Matt Damon
+reason = "Claude's stage check: database check: Matt is the drummer of the Rennes group, not the actor Matt Damon."
+review = true

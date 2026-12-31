@@ -1,0 +1,14 @@
+# Dumisani Maraire
+artist = "wd:Q1264998"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q525842"   # Chiwoniso Maraire
+reason = "Claude's stage check: database check: The sentence only describes Chiwoniso Maraire and states no family tie to Dumisani."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q3481131"   # Shabazz Palaces
+reason = "Claude's stage check: database check: The relative is Tendai Maraire, but the item is his duo Shabazz Palaces."
+review = true

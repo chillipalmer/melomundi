@@ -1,0 +1,20 @@
+# Lambo Sandjo Pierre Roger
+artist = "wd:Q3217752"
+
+[[reject]]
+role = "composed"
+place = "wd:Q1009"   # Cameroon
+reason = "Claude's stage check: database check: The sentence says the song was about Cameroon's constitution, not that it was written there."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1033"   # Nigeria
+reason = "Claude's stage check: database check: The sentence ties the recording of the single to Benin or leaves the place unclear, so recording in Nigeria is not supported."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q1009"   # Cameroon
+reason = "Claude's stage check: database check: The sentence is about a song on Cameroon's constitution and says nothing of where it was recorded."
+review = true

@@ -1,0 +1,14 @@
+# Ballou Canta
+artist = "wd:Q83884466"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q469473"   # Luciana Serra
+reason = "Claude's stage check: database check: The sentence means a rumba singer called Luciana, and the item is an Italian operatic soprano."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q469473"   # Luciana Serra
+reason = "Claude's stage check: database check: Luciana is the Congolese singer Luciana Demingongo, not the Italian soprano."
+review = true

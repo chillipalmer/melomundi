@@ -1,0 +1,14 @@
+# Gino Sitson
+artist = "wd:Q3106820"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q235650"   # Maria João Pires
+reason = "Claude's stage check: database check: The guest vocalist is the singer Maria João, but the item is the classical pianist Maria João Pires."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q235650"   # Maria João Pires
+reason = "Claude's stage check: database check: The guest is a vocalist, the singer Maria João (Q447738), not the pianist Maria João Pires."
+review = true

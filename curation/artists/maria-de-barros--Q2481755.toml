@@ -1,0 +1,26 @@
+# Maria de Barros
+artist = "wd:Q2481755"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q483203"   # Sting
+reason = "Claude's stage check: database check: She is only called a fan of Sting; no influence on her music is stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q34389"   # Whitney Houston
+reason = "Claude's stage check: database check: The sentences only say she is a fan of Whitney Houston, not that her music was influenced by her."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q714"   # Stevie Wonder
+reason = "Claude's stage check: database check: She is only said to be a fan of Stevie Wonder, with no influence on her music stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q21578"   # Princeton University
+reason = "Claude's stage check: database check: The concert was at Petronello Gardens in the town of Princeton, New Jersey, not at Princeton University."
+review = true

@@ -1,0 +1,8 @@
+# Siavash Ghomayshi
+artist = "wd:Q7506880"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q5964546"   # Abdi Yamini
+reason = "Claude's stage check: database check: The sentence says Yamini arranged an album supervised by Siavash, not that the works were written by him."
+review = true

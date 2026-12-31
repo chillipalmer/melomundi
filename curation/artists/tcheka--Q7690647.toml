@@ -1,0 +1,14 @@
+# Tcheka
+artist = "wd:Q7690647"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q136632617"   # Derek Gripper
+reason = "Claude's stage check: database check: The sentence means the South African guitarist, but the item is described as a British pianist born in 1946."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q258"   # South Africa
+reason = "Claude's stage check: database check: The sentence places the performance at the Cape Town festival, so South Africa is less specific than stated."
+review = true

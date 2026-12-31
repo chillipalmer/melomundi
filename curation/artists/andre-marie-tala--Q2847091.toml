@@ -1,0 +1,14 @@
+# André-Marie Tala
+artist = "wd:Q2847091"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5950"   # James Brown
+reason = "Claude's stage check: database check: The sentence says James Brown plagiarised the song under another title, not that he performed Tala's work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1009"   # Cameroon
+reason = "Claude's stage check: database check: The sentence gives the more specific place Douala, but the fact says only Cameroon."
+review = true

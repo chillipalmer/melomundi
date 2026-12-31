@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q13014111"   # Phra Nakhon Province
 reason = "Claude's stage check: database check: The sentence states the more specific Wang Sing subdistrict in Bang Khun Thian, but the fact gives only the province."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q806447"   # Bang Khun Thian
+reason = "Claude's stage check: database check: The sentence names the subdistrict (tambon Wan Sing) within Bang Khun Thian, so the district is less specific than stated."
+review = true

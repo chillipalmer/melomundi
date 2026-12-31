@@ -1,0 +1,20 @@
+# Haj Qorban Soleimani
+artist = "wd:Q5639818"
+
+[[reject]]
+role = "born"
+place = "wd:Q765793"   # Quchan
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace, the village of Aliabad near Quchan."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q951081"   # Gholamhossein Karbaschi
+reason = "Claude's stage check: database check: The teacher is a bakhshi named Gholamhossein, but the item is the politician Gholamhossein Karbaschi."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q310247"   # Mohammed Daoud Khan
+reason = "Claude's stage check: database check: The item is a president of Afghanistan, not the bakhshi Khan-Mohammad of northern Khorasan."
+review = true

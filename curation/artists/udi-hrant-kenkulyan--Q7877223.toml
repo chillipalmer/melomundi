@@ -1,0 +1,14 @@
+# Udi Hrant Kenkülyan
+artist = "wd:Q7877223"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q724894"   # Charles Garabed Atamian
+reason = "Claude's stage check: database check: The oud teacher Garabed in Konya is not this French painter."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: \"Amerika\" beside Europe and Armenia means the United States, not the Americas as a whole."
+review = true

@@ -1,0 +1,20 @@
+# Teapacks
+artist = "wd:Q597761"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q41131810"   # Danni Recht
+reason = "Claude's stage check: database check: The sentence only makes Recht the band's manager and artistic adviser, not a credited co-worker on a work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7459710"   # Sfatayim
+reason = "Claude's stage check: database check: The sentence only says Sfatayim guested with the band's line-up, which is playing together, with no jointly credited work stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12408613"   # Central Command Band
+reason = "Claude's stage check: database check: The song is a cover of one the army band performed; nothing says the band wrote it."
+review = true

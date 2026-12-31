@@ -1,0 +1,14 @@
+# Cheikh Sidi Bémol
+artist = "wd:Q2109963"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2821889"   # Abranis
+reason = "Claude's stage check: database check: The duet was with the singer Karim Abranis, but the match is the band Abranis."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q22889"   # Bath
+reason = "Claude's stage check: database check: The album was recorded near Bath, at Real World Studios, not in Bath itself."
+review = true

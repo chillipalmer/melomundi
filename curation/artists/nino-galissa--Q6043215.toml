@@ -1,0 +1,14 @@
+# Nino Galissa
+artist = "wd:Q6043215"
+
+[[reject]]
+role = "born"
+place = "wd:Q1007"   # Guinea-Bissau
+reason = "Claude's stage check: database check: The sentence names Gabu, in the Gabu region, as his birthplace, so the country alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11967"   # Huesca
+reason = "Claude's stage check: database check: \"Huesca\" here locates the Pirineos Sur festival in the province, in the Pyrenees, but the item is the city of Huesca."
+review = true

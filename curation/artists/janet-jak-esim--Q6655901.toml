@@ -1,0 +1,8 @@
+# Janet & Jak Esim
+artist = "wd:Q6655901"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q131324"   # Janet Jackson
+reason = "Claude's stage check: database check: Janet is Janet Esim, the Sephardic singer from Istanbul, not Janet Jackson."
+review = true

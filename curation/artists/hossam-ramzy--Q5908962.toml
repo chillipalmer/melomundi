@@ -1,0 +1,20 @@
+# Hossam Ramzy
+artist = "wd:Q5908962"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q307786"   # Abdelhalim Hafez
+reason = "Claude's stage check: database check: Hafez is known as the singer of the song, and the sentences do not say he wrote it."
+review = true
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q128799"   # Ricky Martin
+reason = "Claude's stage check: database check: He arranged songs for Ricky Martin's album; the sentences do not say Martin wrote them."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1110560"   # Umm Kulthum
+reason = "Claude's stage check: database check: The album title only honours Oum Kalthoum, a singer, and does not say he performed works written by her."
+review = true

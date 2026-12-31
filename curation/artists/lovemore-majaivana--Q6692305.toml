@@ -1,0 +1,14 @@
+# Lovemore Majaivana
+artist = "wd:Q6692305"
+
+[[reject]]
+role = "performed"
+place = "wd:Q160642"   # Salisbury
+reason = "Claude's stage check: database check: The sentence means Salisbury, now Harare, but the item is Salisbury in England."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q160642"   # Salisbury
+reason = "Claude's stage check: database check: The sentence means Salisbury, now Harare, in Zimbabwe, but the item is the city in England."
+review = true

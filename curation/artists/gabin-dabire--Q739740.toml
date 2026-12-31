@@ -1,0 +1,26 @@
+# Gabin Dabiré
+artist = "wd:Q739740"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q7387465"   # S. E. Rogie
+reason = "Claude's stage check: database check: The sentence says his style reflects traditions associated with such musicians, not that Rogie influenced him."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5563652"   # Giovanni Amighetti
+reason = "Claude's stage check: database check: The sentence is a bare list of names that states no collaboration with Dabiré."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3807777"   # Jeff Coffin
+reason = "Claude's stage check: database check: The sentence is a bare list of names and does not state any shared work."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q334947"   # Ali Farka Touré
+reason = "Claude's stage check: database check: The sentence only says his style reflects traditions associated with such musicians, not that Touré influenced him."
+review = true

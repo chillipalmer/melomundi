@@ -1,0 +1,20 @@
+# X Plastaz
+artist = "wd:Q4021694"
+
+[[reject]]
+role = "performed"
+place = "wd:Q4301"   # Arusha
+reason = "Claude's stage check: database check: The sentence says they performed in the surroundings of Arusha and Moshi, not in Arusha."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q218992"   # Nelly
+reason = "Claude's stage check: database check: The item is the American rapper Nelly, not the X Plastaz member who died in 2006."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q271733"   # Moshi
+reason = "Claude's stage check: database check: The sentence says they performed in the surroundings of Arusha and Moshi, not in Moshi itself."
+review = true

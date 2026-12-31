@@ -1,0 +1,14 @@
+# Tohon Stan
+artist = "wd:Q62024030"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1033"   # Nigeria
+reason = "Claude's stage check: database check: The sentence only says he travelled through countries like Nigeria, not that he performed there."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q43595"   # Cotonou
+reason = "Claude's stage check: database check: The sentence gives the more specific Gbégamey in Cotonou, but the fact says only Cotonou."
+review = true

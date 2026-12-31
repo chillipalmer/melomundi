@@ -1,0 +1,20 @@
+# Mustapha Tettey Addy
+artist = "wd:Q188377"
+
+[[reject]]
+role = "born"
+place = "wd:Q3761"   # Accra
+reason = "Claude's stage check: database check: The sentence says Avenor, Accra, but the fact says only Accra."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4315001"   # Pavlo Virsky Ukrainian National Academic Dance Ensemble
+reason = "Claude's stage check: database check: The sentence means Ghana's National Dance Ensemble, not a Ukrainian dance company."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q17015305"   # Aja Volkman
+reason = "Claude's stage check: database check: The sentence means Addy's nephew Aja, not the American singer Aja Volkman."
+review = true

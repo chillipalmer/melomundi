@@ -36,3 +36,9 @@ role = "born"
 place = "wd:Q408"   # Australia
 reason = "Claude's stage check: database check: The sentence gives Narrambla, near Orange, New South Wales, but the fact says only Australia."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3224"   # New South Wales
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace \"Narrambla\", near Orange."
+review = true

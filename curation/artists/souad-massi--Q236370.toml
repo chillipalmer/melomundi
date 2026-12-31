@@ -1,0 +1,14 @@
+# Souad Massi
+artist = "wd:Q236370"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1276"   # Leonard Cohen
+reason = "Claude's stage check: database check: She is only said to be a fan of Leonard Cohen, while the stated influences are AC/DC and INXS."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3561"   # Algiers
+reason = "Claude's stage check: database check: The sentence names the Bab El Oued neighbourhood where she grew up, so Algiers is less specific than stated."
+review = true

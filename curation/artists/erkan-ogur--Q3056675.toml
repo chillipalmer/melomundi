@@ -1,0 +1,14 @@
+# Erkan Oğur
+artist = "wd:Q3056675"
+
+[[reject]]
+role = "studied"
+place = "wd:Q12808513"   # Ankara University Faculty of Political Science
+reason = "Claude's stage check: database check: The sentence says the Faculty of Science, where he studied physics, not the Faculty of Political Science."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q39"   # Switzerland
+reason = "Claude's stage check: database check: The sentence places the performance at the Montreux Jazz Festival, so Switzerland alone is less specific than stated."
+review = true

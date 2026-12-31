@@ -1,0 +1,14 @@
+# Master Musicians of Joujouka
+artist = "wd:Q517254"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4964238"   # Brian Jones
+reason = "Claude's stage check: database check: The item is a Californian politician born in 1968, not the Rolling Stones musician who recorded with them."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q275491"   # Rif
+reason = "Claude's stage check: database check: The sentence names the village of Jajouka as their home, so the Rif region is less specific than stated."
+review = true

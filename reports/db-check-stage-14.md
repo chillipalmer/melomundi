@@ -1,0 +1,271 @@
+# Database-wide check (25 Dec 2026)
+
+5536 of 5536 facts checked; 255 wrong; 255 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+
+**Random sample (the database's error rate):** 1000 facts, 47 wrong — 4.7% (±1.3%).
+- searched matches: 285 facts, 32 wrong — 11.2% (±3.7%)
+- linked matches: 715 facts, 15 wrong — 2.1% (±1.1%)
+
+- flagged **far**: 243 checked, 11 wrong (5%)
+- flagged **namesake**: 22 checked, 12 wrong (55%)
+- flagged **musician**: 24 checked, 3 wrong (12%)
+- flagged **date**: 0 checked, 0 wrong (0%)
+- the rest, checked as time allowed: 4251, 186 wrong (4.4%)
+
+## Wrong
+
+- **Abana Ba Nasery** — formed — Western Province (flag: far: 5886 km from the musician's other places): The sentence gives the more specific Bunyore, but the fact says only Western Province.
+- **Abd El Gadir Salim** — recorded — Kordofan: Video clips were filmed in Kordofan; the songs were recorded at Sudanese radio.
+- **Abdoulaye Diabaté** — collaborated — The Source: Source here is the African jazz band that recorded with Diabaté, not the Norwegian jazz band The Source.
+- **Abdoulaye Diabaté** — lived — Bamako: The sentence only says he joined a band in Bamako, not that he lived there.
+- **Abdoulaye Diabaté** — played_with — The Source: The item is a Norwegian jazz band, not the group Source that recorded this African jazz album with Diabaté.
+- **Adel Salameh** — studied — University of Baghdad College of Fine Arts (flag: namesake: this name is matched to Q12244320 in 3 other facts): The sentence means the Institute of Fine Arts in Baghdad (Q12244320), not the University of Baghdad's College of Fine Arts.
+- **Africando** — collaborated — Joe King: The item is the American guitarist Joe King of The Fray, not the singer on Africando's Ketukuba.
+- **Africando** — played_with — Joe King: The sentence means a singer of Latin music, and the item is an American rock guitarist of the same name.
+- **Ahmet Kaya** — died — Porte de Versailles: The sentence means the Porte de Versailles neighbourhood where his home was, but the item is the Paris Métro station.
+- **Ahmet Kaya** — lived — Porte de Versailles: His home was in the Porte de Versailles quarter, but the item is the Paris Métro station.
+- **Ahmet Kaya** — member_of — Seventh Army Symphony Orchestra: The sentence means a Turkish army orchestra in Gelibolu, not a United States Army orchestra.
+- **Akli D** — lived — Kabylia: The sentence names the more specific region of Tizi Ouzou, and the fact gives only Kabylia.
+- **Alain Makaba** — played_with — Héritier Watanabe: The sentence only says Watanabe later joined a group as a reserve musician, not that Makaba played with him.
+- **Alain Makaba** — studied — Kongo Central: The sentence names the school at Mbanza-Boma, and the fact gives only the region.
+- **Ali Akbar Moradi** — performed — Iran: The sentence only says they went to other cities of Iran, not that he performed.
+- **Ali Ekber Çiçek** — born — Erzincan: The sentences name Ulalar, Erzincan, so Erzincan alone is less specific.
+- **Alioune Mbaye Nder** — played_with — Aïcha Koné: The sentence means a backing vocalist on his record, but the item, matched by name alone, is the Ivorian star singer.
+- **Alleluya Band** — formed — Balaka Township: The sentence says the group or its founders are from Balaka, not that the group was founded there.
+- **Amampondo** — formed — Cape Town: The sentence says the group was started in Langa, Cape Town, so Cape Town alone is less specific than stated.
+- **Amayenge** — formed — Choma: The item is a Byzantine fort in Turkey, not Choma in Zambia.
+- **Amina Annabi** — performed — Odeon hill and park of the Roman villas of Carthage: She sang at the theatre of Carthage, which has its own item (Q18008299); this item is the Odeon hill archaeological park.
+- **André-Marie Tala** — performed — Cameroon: The sentence gives the more specific place Douala, but the fact says only Cameroon.
+- **André-Marie Tala** — work_performed_by — James Brown: The sentence says James Brown plagiarised the song under another title, not that he performed Tala's work.
+- **Anne Dudley** — played_with — Siphiwo Ntshebe: The sentence only says Dudley worked with Siphiwo, not that they performed music together.
+- **Anne Dudley** — played_with — Seal: The sentence only says she worked with Seal, not that they performed music together.
+- **Anne Dudley** — played_with — Marc Almond: The sentence only says Dudley worked with Almond, not that they performed music together.
+- **Anne Dudley** — played_with — Robbie Williams: The sentence only says Dudley worked with Robbie Williams, not that they performed music together.
+- **Anne Dudley** — played_with — Frankie Goes to Hollywood: The sentence only says she worked with them through Trevor Horn's circle, not that they played together.
+- **Anne Dudley** — work_performed_by — Eroica Trio: The trio recorded Dudley's arrangement of Bach's Chaconne, a work written by Bach and not by Dudley.
+- **António Marcos** — born — Gaza Province: The sentence gives the birthplace as Xiconela, Gaza, and the fact keeps only the province.
+- **Anuradha Sriram** — played_with — Soolamangalam Rajalakshmi: The voice heard with Rajalakshmi in this 1960s film song is another singer's, not that of Anuradha Sriram, who was not yet born.
+- **Ardavan Kamkar** — student_of — The Kamkars: The sentence means his brother Hooshang Kamkar, not the family group.
+- **Arian** — has_member — Shahab Hosseini: The item is the Iranian actor Shahab Hosseini, not the band's keyboardist.
+- **Arian** — performed — Dubai: The line only puts Dubai beside a band member's name and does not say the band performed there.
+- **Arif Sağ** — played_with — Şevval Sam: He only arranged a track on her album; arranging is not playing together.
+- **Aïwa** — has_member — Matt Damon: Matt is the drummer of the Rennes group, not the actor Matt Damon.
+- **Bachir Attar** — performed — Holland (flag: namesake: this name is matched to Q55 in 6 other facts): The sentence says Rotterdam, Holland, so Holland alone is less specific, and the item is the historical region, not the Netherlands.
+- **Baka Beyond** — has_member — Tom Green: The member is a keyboardist formerly of the Orb, but the item is the Canadian comedian Tom Green.
+- **Ballou Canta** — collaborated — Luciana Serra: Luciana is the Congolese singer Luciana Demingongo, not the Italian soprano.
+- **Ballou Canta** — played_with — Luciana Serra: The sentence means a rumba singer called Luciana, and the item is an Italian operatic soprano.
+- **Banjo Paterson** — born — New South Wales: The sentence gives the more specific birthplace "Narrambla", near Orange.
+- **Belkıs Akkale** — born — Istanbul: The sentence gives Edirnekapı, Istanbul, as her birthplace, so Istanbul alone is less specific.
+- **Bheki Mseleku** — collaborated — Elvin Jones: Elvin Jones is only named among the players on Mseleku's album, which is played_with, not a shared credit.
+- **Bill Laswell** — born — Illinois: The sentence gives Salem, Illinois, and the fact keeps only the state.
+- **Bill Laswell** — collaborated — Shango: The sentence means the band Shango, but the item is the Yoruba deity.
+- **Bill Laswell** — collaborated — Gigi Perez (flag: namesake: this name is matched to Q465211 in 2 other facts): The Gigi meant is the Ethiopian singer (Q465211), not Gigi Perez.
+- **Bill Laswell** — member_of — Tabla Beat Science: The sentence only says albums by Tabla Beat Science were released under Palm's umbrella, not that Laswell was a member.
+- **Bill Laswell** — played_with — Material: The name read is New York Gong, a different group from the matched Material, which is Laswell's own band.
+- **Birol Topaloğlu** — born — Rize: The sentence gives the more specific birthplace Pazar, in Rize.
+- **Bisso Na Bisso** — collaborated — Secret Weapon: The guest was Jérome Prister, but the match is the group Secret Weapon.
+- **Bisso Na Bisso** — has_member — Miss Benny: Ben-J is the rapper Fabien Loubayi of Neg' Marrons, not the American actress Miss Benny.
+- **Bisso Na Bisso** — has_member — Ärsenik: The sentence means the rapper Calbo (Calboni M'Bani), but the item is his duo Ärsenik.
+- **Blaoui Houari** — performed — Folies Bergère: The sentence means a hall in Algeria, later Cinéma Pigalle and Salle el-Feth, not the Paris music hall.
+- **Blaoui Houari** — student_of — Mohamed Abderrahman Tazi: The sentence means his father, a kuitra player, but the item is a Moroccan film director.
+- **Boonyong Ketkhong** — born — Bang Khun Thian: The sentence names the subdistrict (tambon Wan Sing) within Bang Khun Thian, so the district is less specific than stated.
+- **Bülent Ersoy** — performed — Olympia (flag: far: 3914 km from the musician's other places; namesake: this name is matched to Q915451 in 113 other facts): The Olympia meant is the Paris concert hall, not the city of Olympia in Washington State.
+- **Cella Stella** — performed — Cotonou (flag: far: 4748 km from the musician's other places): The sentence says S befriended Makeba during a show in Cotonou, not that S performed there.
+- **Chava Alberstein** — performed_work_by — Avi Lebovich: The sentence says Lebovich arranged most of the album, not that he wrote the works she performed.
+- **Cheb Sahraoui** — born — Algeria: The sentence says Oran, Algeria, so Algeria alone is less specific.
+- **Cheikh Sidi Bémol** — collaborated — Abranis: The duet was with the singer Karim Abranis, but the match is the band Abranis.
+- **Cheikh Sidi Bémol** — recorded — Bath: The album was recorded near Bath, at Real World Studios, not in Bath itself.
+- **Choc Stars** — played_with — Langa Langa Stars: A shared album with each band's own songs does not show the two bands playing together.
+- **Chris McGregor** — studied — HMS Thames: The sentence means the training academy at Gordon's Bay, but the item is a cruiser, HMS Thames.
+- **Dastan Ensemble** — collaborated — The Kamkars: The sentence names Bijan Kamkar, one person, but the match is the group The Kamkars.
+- **Dastan Ensemble** — performed — Morocco: The sentence means the Fez festival in Morocco, and the fact keeps only the country.
+- **Dastan Ensemble** — played_with — The Kamkars: The sentence names Bijan Kamkar, the individual singer, but the match is the group The Kamkars.
+- **Defao** — lived — Lemba: The sentence gives a more specific place, the quartier of Foire within Lemba.
+- **Dissidenten** — lived — India: They stayed on to produce an album after a tour; no home or stay of months is stated.
+- **Dissidenten** — performed — Quebec: The sentences mean the city of Quebec, but the item is the province.
+- **Djeli Moussa Diawara** — played_with — Mory Kanté: The sentences only say Mory Kanté was his half-brother, not that they played together.
+- **Djelimady Tounkara** — member_of — Orchestre National de France: The guitarist joined a Malian national dance orchestra, not the French symphony orchestra.
+- **Dudu Pukwana** — collaborated — John Stevens: The item is an American pop singer, not the British free-jazz drummer John Stevens.
+- **Dudu Pukwana** — performed — Witches Cauldron (flag: far: 6685 km from the musician's other places): The item is an ice-filled basin in Antarctica, not the venue in Belsize Park, London.
+- **Dudu Pukwana** — played_with — John Stevens: The sentence means the free jazz drummer, not the American pop singer.
+- **Dumisani Maraire** — family — Chiwoniso Maraire: The sentence only describes Chiwoniso Maraire and states no family tie to Dumisani.
+- **Dumisani Maraire** — family — Shabazz Palaces: The relative is Tendai Maraire, but the item is his duo Shabazz Palaces.
+- **El Lebrijano** — collaborated — Pedro Peña: The sentence means the flamenco guitarist Pedro Peña, and the item is a Spanish actor.
+- **El Lebrijano** — played_with — Pedro Peña: The item is a Spanish actor (1925-2014), not the flamenco guitarist who recorded with El Lebrijano.
+- **El Tanbura** — played_with — Mustafa Said: They only appeared in the same show, with no statement that they played together.
+- **El Tanbura** — played_with — Ramy Essam: The sentence only puts them in the same curated show, which is sharing a bill, not playing together.
+- **Emahoy Tsegué-Maryam Guèbrou** — performed — Young Men’s Hebrew Association movement: She performed at the Jewish Community Center in Washington, but the item is the YMHA movement located in New York.
+- **Eric Wainaina** — studied — St Mary's School: The item is a girls' school in Ascot, England, not St. Mary's School in Nairobi.
+- **Erkan Oğur** — performed — Switzerland: The sentence places the performance at the Montreux Jazz Festival, so Switzerland alone is less specific than stated.
+- **Erkan Oğur** — studied — Ankara University Faculty of Political Science: The sentence says the Faculty of Science, where he studied physics, not the Faculty of Political Science.
+- **Farafina** — has_member — Soungalo Coulibaly: The member died in 2022, but the item is the Malian drummer who died in 2004.
+- **Filfel Gourgy** — born — Baghdad: The sentence names the Souq Hannoun area in central Baghdad, but the fact gives only Baghdad.
+- **Flory Jagoda** — performed — Thomas Jefferson Building: The sentence says a concert honouring her was held there, not that she performed.
+- **Flory Jagoda** — performed — Library of Congress: The concert was held in her honour; the sentence does not say she performed.
+- **Francis Bebey** — performed — Stranahan Theater: The sentence means the Masonic Auditorium in San Francisco, but the item is a theatre in Toledo, Ohio.
+- **Françoise Atlan** — active — Schola Cantorum de Paris: The sentence means the Schola Cantorum in Basel, and the item is the one in Paris.
+- **Françoise Atlan** — performed — Institut de France: The sentence means the French Institute in Marrakesh, not the Institut de France in Paris.
+- **Fundi Konde** — born — Kilifi District: The sentence names Mwabayanyundo village, so Kilifi District alone is less specific.
+- **Gabin Dabiré** — collaborated — Giovanni Amighetti: The sentence is a bare list of names that states no collaboration with Dabiré.
+- **Gabin Dabiré** — collaborated — Jeff Coffin: The sentence is a bare list of names and does not state any shared work.
+- **Gabin Dabiré** — influenced_by — S. E. Rogie: The sentence says his style reflects traditions associated with such musicians, not that Rogie influenced him.
+- **Gabin Dabiré** — influenced_by — Ali Farka Touré: The sentence only says his style reflects traditions associated with such musicians, not that Touré influenced him.
+- **Gangwe Mobb** — based — Dar es Salaam: The sentence names the Temeke neighbourhood, but the fact says only Dar es Salaam.
+- **Gideon Nxumalo** — studied — Lesotho: The sentence names the University of Roma in Lesotho, and the fact keeps only the country.
+- **Gino Sitson** — collaborated — Maria João Pires (flag: namesake: this name is matched to Q447738 in 7 other facts): The guest vocalist is the singer Maria João, but the item is the classical pianist Maria João Pires.
+- **Gino Sitson** — played_with — Maria João Pires (flag: namesake: this name is matched to Q447738 in 7 other facts): The guest is a vocalist, the singer Maria João (Q447738), not the pianist Maria João Pires.
+- **Guy Warren** — performed — Kumasi: The touring production was performed in Kumasi, and nothing says Warren performed there.
+- **Hadja Kadé Diawara** — born — Kouroussa: The sentence gives the more specific birthplace Sangbarala, with Kouroussa only as its area.
+- **Haj Qorban Soleimani** — born — Quchan: The sentence gives the more specific birthplace, the village of Aliabad near Quchan.
+- **Haj Qorban Soleimani** — student_of — Gholamhossein Karbaschi: The teacher is a bakhshi named Gholamhossein, but the item is the politician Gholamhossein Karbaschi.
+- **Haj Qorban Soleimani** — student_of — Mohammed Daoud Khan: The item is a president of Afghanistan, not the bakhshi Khan-Mohammad of northern Khorasan.
+- **Hajj Ahmed Piro** — student_of — Ahmed Bennani: The item is a Moroccan politician, not the musician who taught him.
+- **Hamiyet Yüceses** — influenced_by — Hâfız Burhan: The sentence only says she was an admirer of Hâfız Burhan, not that he influenced her music.
+- **Hamiyet Yüceses** — lived — Turkish Riviera: The sentence names the more specific Datça district of Muğla, not just the Turkish Riviera.
+- **Hamiyet Yüceses** — performed — Balıkesir: The sentence says Burhaniye, Balıkesir, so the fact is less specific than the town named.
+- **Hossam Ramzy** — arranged_work_by — Ricky Martin: He arranged songs for Ricky Martin's album; the sentences do not say Martin wrote them.
+- **Hossam Ramzy** — performed_work_by — Abdelhalim Hafez: Hafez is known as the singer of the song, and the sentences do not say he wrote it.
+- **Hossam Ramzy** — performed_work_by — Umm Kulthum: The album title only honours Oum Kalthoum, a singer, and does not say he performed works written by her.
+- **Ismaël Isaac** — played_with — Sam Sauvage: "Sam" is an Abidjan musician from the 1990s, not the French singer Sam Sauvage.
+- **JB Mpiana** — influenced_by — Papa Wemba: Papa Wemba is called his idol, but no influence on his music is stated.
+- **JB Mpiana** — performed — Kingdom of the Netherlands: The tour stop is the country of the Netherlands, but the item is the Kingdom of the Netherlands, a different entity.
+- **Janet & Jak Esim** — has_member — Janet Jackson: Janet is Janet Esim, the Sephardic singer from Istanbul, not Janet Jackson.
+- **Jaz Coleman** — arranged_work_by — Sarah Brightman: He arranged an album sung by Sarah Brightman; the sentence does not say she wrote the music.
+- **Jaz Coleman** — recorded — York Street: The sentence means the York Street recording studio, and the item is a football stadium in Boston, England.
+- **Jaz Coleman** — studied — Cheltenham College: He took lessons from the College's head of music, but the sentence does not say he studied at the College.
+- **Jean Bosco Mwenda** — performed — Dresden Museum of Ethnology: The concert was at the museum in Berlin, not the one in Dresden.
+- **Jimmy Dludlu** — member_of — The Loading Zone: The item is the American band The Loading Zone, not the African touring group the sentence means.
+- **Jimmy Dludlu** — played_with — Trevor Hall: The singer meant is from Jamaica and active in the mid-1980s, but the item is an American singer.
+- **Kassé Mady** — born — Kangaba: The birth place given is Kela, Kangaba, so Kangaba alone is less specific than stated.
+- **Kuku Sebsebe** — performed — Nazareth: The sentence means Nazareth in Ethiopia, and the item is the city in Israel.
+- **Kuku Sebsebe** — performed — Yemen: The sentence names the Sana Sheraton, so Yemen alone is less specific than stated.
+- **Kuku Sebsebe** — studied — American Mission Hospital: The sentence means a school she graduated from, not a hospital in Bahrain.
+- **Kulna Sawa** — formed — Faculty of Fine Arts, Alexandria University: The sentence means the faculty at Damascus University, not the one in Alexandria.
+- **Kwanza Unit** — has_member — Bugzy Malone: The item is a British rapper, not Edward Margat of the Tanzanian group Kwanza Unit.
+- **Kélétigui Diabaté** — member_of — Republican Guard Orchestra: The sentence means a West African orchestra he helped form in the late 1950s, but the item is the French Republican Guard's orchestra.
+- **Lama Sidibé** — born — Mamou: The sentence names the more specific Horé Fello neighbourhood of Mamou, but the fact gives only Mamou.
+- **Lama Sidibé** — performed — Paris: The concert was in Aubervilliers, a separate town that the sentence names, not in Paris itself.
+- **Lambo Sandjo Pierre Roger** — composed — Cameroon: The sentence says the song was about Cameroon's constitution, not that it was written there.
+- **Lambo Sandjo Pierre Roger** — recorded — Nigeria: The sentence ties the recording of the single to Benin or leaves the place unclear, so recording in Nigeria is not supported.
+- **Lambo Sandjo Pierre Roger** — recorded — Cameroon: The sentence is about a song on Cameroon's constitution and says nothing of where it was recorded.
+- **Laura Daccache** — lived — Beirut: The sentence names the Haret Hreik quarter where she lived, so Beirut is less specific than stated.
+- **Laura Daccache** — performed — Rivoli: The sentence means the Rivoli cinema in Cairo, not the town in Italy.
+- **Laura Daccache** — performed — Qasr el-Nil Street: The sentence means the Qasr el-Nil cinema, not the street.
+- **Laura Daccache** — performed_work_by — Ahmed Fathi: The sentence means the Egyptian poet of al-Karnak, not the Yemeni singer.
+- **Laura Daccache** — performed_work_by — Ahmed Achour: The sentence means an Egyptian lyricist, Sheikh Ahmed Ashour, not the Tunisian conductor.
+- **Laura Daccache** — student_of — Petro Trad: The item is a President of Lebanon (1876-1947), not the musician who taught her the oud.
+- **Laura Daccache** — student_of — Maḥmūd Ṣubḥ: The sentence means Muhammad Mahmoud Sobh, but the item is the composer Mahmoud Sobh (1898-1941), his father.
+- **Laura Daccache** — student_of — Abdulaziz Mohamed: The teacher is an Egyptian musician, but the item is an Emirati footballer.
+- **Laura Daccache** — student_of — Carlos Slim: The teacher was the Lebanese musician Salim al-Helou, not the businessman Carlos Slim.
+- **Le Grand Kallé et l'African Jazz** — has_member — Manu Dibango: The sentence states a recording collaboration with Kabasele, not membership of the group.
+- **Le Grand Kallé et l'African Jazz** — performed — Beaulieu Castle: The sentence means the Château de Beaulieu in Mons, Belgium, but the item is a castle in Lausanne, Switzerland.
+- **Lobi Traoré** — born — Mali: The infobox gives the more specific Bakaridianna, and the fact says only Mali.
+- **Lokua Kanza** — collaborated — Tamy Moyo: The Tamy of the 2012 album Caeira is the Brazilian singer, not Tamy Moyo of Zimbabwe.
+- **Lokua Kanza** — played_with — Jamiroquai: The sentence names the percussionist Sola Akingbola, not the band Jamiroquai.
+- **Lokua Kanza** — played_with — Bulgarian National Radio Symphony Orchestra: The sentence says Bulgarian Symphony Orchestra, and nothing identifies it as the National Radio orchestra.
+- **Lovemore Majaivana** — lived — Salisbury: The sentence means Salisbury, now Harare, in Zimbabwe, but the item is the city in England.
+- **Lovemore Majaivana** — performed — Salisbury: The sentence means Salisbury, now Harare, but the item is Salisbury in England.
+- **Madosini** — born — Eastern Cape: The sentence gives the more specific birthplace KwaDlomo, but the fact says only Eastern Cape.
+- **Madosini** — lived — Cape Town: The sentences name the more specific Langa, Cape Town, and the fact gives only Cape Town.
+- **Mahotella Queens** — collaborated — West Nkosi: The sentence only says Nkosi secured a festival appearance for other acts and does not mention the Mahotella Queens.
+- **Mahotella Queens** — has_member — Makgona Tsohle Band: The sentence names the bassist Joseph Makwela, and the item is the Makgona Tsohle Band.
+- **Maria Alice** — collaborated — Luís Morais (flag: musician: the other person is not a musician in Wikidata): The item is a Brazilian footballer, not the clarinettist Luís Morais.
+- **Maria Alice** — performed — The Ritz London: The sentences mean the Ritz Club in Lisbon, not the London hotel.
+- **Maria Alice** — performed — People's Republic of China: The sentence specifies the Shanghai Expo, so China alone is less specific.
+- **Maria Alice** — played_with — Luís Morais (flag: musician: the other person is not a musician in Wikidata): The item is a Brazilian footballer, not the clarinettist the sentence names.
+- **Maria de Barros** — influenced_by — Sting: She is only called a fan of Sting; no influence on her music is stated.
+- **Maria de Barros** — influenced_by — Whitney Houston: The sentences only say she is a fan of Whitney Houston, not that her music was influenced by her.
+- **Maria de Barros** — influenced_by — Stevie Wonder: She is only said to be a fan of Stevie Wonder, with no influence on her music stated.
+- **Maria de Barros** — performed — Princeton University (flag: far: 6084 km from the musician's other places; namesake: this name is matched to Q138518 in 3 other facts): The concert was at Petronello Gardens in the town of Princeton, New Jersey, not at Princeton University.
+- **Mariana Ramos** — lived — Cape Verde: The sentence names the neighbourhood of Monte Sossego, and the fact gives only Cape Verde.
+- **Mariana Ramos** — performed — Kingdom of the Netherlands: The tour was in the Netherlands, the country in Europe, not the transcontinental Kingdom.
+- **Mariana Ramos** — performed — Alhambra Theatre: The sentence means the Alhambra in Paris, not the London theatre.
+- **Mariem Hassan** — born — Spanish Sahara: The sentence gives the more specific birthplace Uad Tazua, but the fact says only Spanish Sahara.
+- **Master Musicians of Joujouka** — based — Rif: The sentence names the village of Jajouka as their home, so the Rif region is less specific than stated.
+- **Master Musicians of Joujouka** — collaborated — Brian Jones (flag: namesake: this name is matched to Q204943 in 4 other facts; musician: the other person is not a musician in Wikidata): The item is a Californian politician born in 1968, not the Rolling Stones musician who recorded with them.
+- **Mustapha Tettey Addy** — born — Accra: The sentence says Avenor, Accra, but the fact says only Accra.
+- **Mustapha Tettey Addy** — played_with — Pavlo Virsky Ukrainian National Academic Dance Ensemble: The sentence means Ghana's National Dance Ensemble, not a Ukrainian dance company.
+- **Mustapha Tettey Addy** — played_with — Aja Volkman: The sentence means Addy's nephew Aja, not the American singer Aja Volkman.
+- **Nino Galissa** — born — Guinea-Bissau: The sentence names Gabu, in the Gabu region, as his birthplace, so the country alone is less specific.
+- **Nino Galissa** — performed — Huesca: "Huesca" here locates the Pirineos Sur festival in the province, in the Pyrenees, but the item is the city of Huesca.
+- **Noknoi** — born — Thailand: The sentence gives Sisaket Province, Thailand, and the fact keeps only the country.
+- **Okay Temiz** — member_of — Magnetic Band: The sentence means Okay Temiz's own Magnetic Band, but the item is an Estonian group.
+- **Okay Temiz** — performed — Americas (flag: far: 9487 km from the musician's other places): "Amerika turları" beside Europe and India means tours of the United States, not the whole Americas.
+- **Okay Temiz** — studied — Mimar Sinan Fine Arts University: The Tophane Art Institute was a trade school, not the Mimar Sinan Fine Arts University.
+- **Os Tubarões** — formed — Santiago: The sentence means the island of Santiago in Cape Verde, and the item is Santiago in Chile.
+- **Papa Susso** — studied — Georgetown: The item is Georgetown in Washington, D.C., not Georgetown in The Gambia.
+- **Park Yeon** — born — North Chungcheong: The sentence names the village of Godang-ri in Yeongdong, but the match is only a province.
+- **Parviz Meshkatian** — played_with — Bijan Kamkar: The sentence only quotes Bijan Kamkar speaking at a tribute to Meshkatian, not the two playing together.
+- **Parviz Meshkatian** — work_performed_by — Iraj Bastami: The sentence says only that Iraj sang the song, not that Meshkatian wrote it.
+- **Patience Dabany** — collaborated — Wendy Smith: The sentence means a Los Angeles vocalist of the trio Harmony, but the item is an English musician.
+- **Patience Dabany** — played_with — Wendy Smith: The singer meant is in a Los Angeles vocal trio, while the item is an English musician of the same name.
+- **Paul Banda** — teacher_of — Lucius Banda: The sentence only lists artists and says nothing of teaching or mentoring.
+- **Paul Hanmer** — played_with — Paul Petersen: The sentence means a guitarist in South Africa, but the item is the American actor Paul Petersen.
+- **Petit Yéro** — student_of — Mamadou Saidou: The sentence means his accordionist father, but the item is a Nigerien academic and politician.
+- **Rico J. Puno** — lived — Sampaloc: The sentence names the more specific Balic-balic in Sampaloc, and the fact gives only Sampaloc.
+- **Sabahat Akkiraz** — collaborated — Mercan Dede: Mercan Dede is only credited with arrangements, which do not count as collaboration.
+- **Saida Karoli** — born — Bukoba: The birth place is Rwongwe in Bukoba Rural district, not the city of Bukoba.
+- **Sam Mangwana** — performed — Cabinda Province: He was deployed to the front in Cabinda; no performance is stated.
+- **Sam Mangwana** — performed_work_by — Johnny Hallyday: The band covered hits by Hallyday as a singer, and the sentence does not say he wrote them.
+- **Samy Elmaghribi** — active — Congregation Shearith Israel: The sentence means the synagogue in Montreal, not the one in New York.
+- **Samy Elmaghribi** — performed — King's Manor: The sentence means the palace of the king, not King's Manor in York, England.
+- **Samy Elmaghribi** — studied — Alliance Israélite Universelle: He studied at the Alliance school in Rabat, but the item is the organisation's seat in Paris.
+- **Sarah Aroeste** — lived — Princeton University (flag: namesake: this name is matched to Q138518 in 3 other facts): She grew up in the town of Princeton, New Jersey, but the item is Princeton University.
+- **Sarah Aroeste** — performed — Córdoba (flag: far: 7930 km from the musician's other places): The sentence says Cordoba, Spain, but the item is Córdoba in Argentina.
+- **Sarah Aroeste** — performed — Amsterdam (flag: far: 5749 km from the musician's other places): The sentence only says she won a prize at the festival in Amsterdam, and receiving an award is not performing.
+- **Seydina Insa Wade** — lived — Dakar: The sentence says he grew up in the Médina quarter, and the fact gives only Dakar.
+- **Sharda Sinha** — born — India: The birth place given is Hulas, Bihar, so India alone is less specific than stated.
+- **Siavash Ghomayshi** — work_arranged_by — Abdi Yamini: The sentence says Yamini arranged an album supervised by Siavash, not that the works were written by him.
+- **Sibongile Khumalo** — born — Soweto: The infobox gives the more specific Orlando West, Soweto, but the fact says only Soweto.
+- **Sidiki Diabaté** — performed — Ardèche: The sentence names the theatre in Privas, so the department Ardèche is less specific than stated.
+- **Simon Shaheen** — active — Massachusetts: The sentence gives the more specific Mt. Holyoke College campus, not just the state.
+- **Simphiwe Dana** — born — South Africa: The sentence names Butterworth, Transkei, so South Africa alone is less specific than stated.
+- **Simphiwe Dana** — studied — University of the Witwatersrand: Wits Technikon was a separate institution from the University of the Witwatersrand.
+- **Souad Massi** — influenced_by — Leonard Cohen: She is only said to be a fan of Leonard Cohen, while the stated influences are AC/DC and INXS.
+- **Souad Massi** — lived — Algiers: The sentence names the Bab El Oued neighbourhood where she grew up, so Algiers is less specific than stated.
+- **Suhail Khoury** — studied — University of Northern Iowa (flag: far: 6591 km from the musician's other places): The sentence names the University of Iowa, which is a different university from Northern Iowa.
+- **Talip Özkan** — studied — University of Paris: The sentence specifies Université de Paris VIII, but the item is the old University of Paris dissolved in 1970.
+- **Tcheka** — performed — South Africa: The sentence places the performance at the Cape Town festival, so South Africa is less specific than stated.
+- **Tcheka** — played_with — Derek Gripper: The sentence means the South African guitarist, but the item is described as a British pianist born in 1946.
+- **Teapacks** — collaborated — Danni Recht: The sentence only makes Recht the band's manager and artistic adviser, not a credited co-worker on a work.
+- **Teapacks** — collaborated — Sfatayim: The sentence only says Sfatayim guested with the band's line-up, which is playing together, with no jointly credited work stated.
+- **Teapacks** — performed_work_by — Central Command Band: The song is a cover of one the army band performed; nothing says the band wrote it.
+- **Teta Lando** — died — France: The sentence says he died in Paris, but the fact gives only France.
+- **Thandiswa Mazwai** — collaborated — Wendy & Lisa: The sentence names Chris Bruce, but the item is the duo Wendy & Lisa.
+- **Thandiswa Mazwai** — lived — Johannesburg: The sentence says she grew up in Soweto, Johannesburg, so Johannesburg alone is less specific than stated.
+- **The Blue Notes** — performed — Old Place: The sentence means the club in Gerrard Street, London, not a house in Pulborough.
+- **Tohon Stan** — performed — Nigeria: The sentence only says he travelled through countries like Nigeria, not that he performed there.
+- **Tohon Stan** — studied — Cotonou: The sentence gives the more specific Gbégamey in Cotonou, but the fact says only Cotonou.
+- **Touré Kunda** — performed — jardins du Trocadéro: The sentence means the Parvis des droits de l'homme at the Trocadéro, a separate place from the gardens.
+- **Udi Hrant Kenkülyan** — performed — Americas (flag: far: 2763 km from the musician's other places): "Amerika" beside Europe and Armenia means the United States, not the Americas as a whole.
+- **Udi Hrant Kenkülyan** — student_of — Charles Garabed Atamian: The oud teacher Garabed in Konya is not this French painter.
+- **Vusi Mahlasela** — performed — Hyde Park (flag: namesake: this name is matched to Q123738 in 37 other facts): The item is the town of Hyde Park in New York State, not the park in London.
+- **Walid Toufic** — lived — Beirut: The sentence names western Beirut and Ibn Rashd Street, so Beirut is less specific than stated.
+- **Wambali Mkandawire** — member_of — NewSong: The sentence means a Youth for Christ band he joined, but the item is the American Christian group NewSong.
+- **Wasis Diop** — studied — Paris: He went to Paris for engineering or photography, not music, and no school is named.
+- **Weird MC** — member_of — The Weirdos: The item is a US band, not the hip-hop group Weirdos formed by schoolgirls in Lagos.
+- **Wenge Musica** — performed — Olympia (flag: far: 4054 km from the musician's other places; namesake: this name is matched to Q915451 in 113 other facts): The Olympia here is a bar where the Congolese band played early on, not the city of Olympia in Washington State.
+- **Wenge Musica** — performed — Brussels metropolitan area: The concert was in a hall in the city of Brussels, but the item is the Brussels metropolitan area.
+- **Wenge Musica** — performed — La Madeleine: The concert was at La Madeleine hall in Brussels, but the item is the church in Paris.
+- **X Plastaz** — has_member — Nelly: The item is the American rapper Nelly, not the X Plastaz member who died in 2006.
+- **X Plastaz** — performed — Arusha: The sentence says they performed in the surroundings of Arusha and Moshi, not in Arusha.
+- **X Plastaz** — performed — Moshi: The sentence says they performed in the surroundings of Arusha and Moshi, not in Moshi itself.
+- **Yehoram Gaon** — played_with — Amir Benayoun: Benayoun wrote and composed the album's songs; the sentence does not say they performed together.
+- **Yehoram Gaon** — studied — Beit HaKerem: The sentence names schools called Beit HaKerem, but the match is the neighbourhood.
+- **Zap Mama** — born — Isiro: The birth is that of Marie Daulne, while S is matched as the group Zap Mama.
+- **Zap Mama** — born — Ituri rainforest: The item is a group, which cannot be born; the quoted birth is that of its singer.
+- **Zap Mama** — collaborated — Bilal Hassani (flag: namesake: this name is matched to Q860283 in 9 other facts): The Bilal meant is the American neo-soul singer of Love for Sale, not the French singer Bilal Hassani.
+- **Zap Mama** — collaborated — Lee "Scratch" Perry: The credit is to an artist called Scratch, and nothing in it points to Lee "Scratch" Perry.
+- **Zap Mama** — lived — Brussels metropolitan area: The sentences mean the city of Brussels, but the item is the wider metropolitan area.
+- **Zap Mama** — performed — Brussels metropolitan area: The sentence means the city of Brussels, but the item is the wider metropolitan area.
+- **Zap Mama** — played_with — Gil Scott-Heron: The "Gil Scott" touring with Erykah Badu and Macy Gray is the singer Jill Scott, not Gil Scott-Heron.
+- **Zap Mama** — studied — Royal Academy of Fine Arts of Brussels: The sentence is about Marie's own degree, while the musician here is the group Zap Mama.
+- **Zap Mama** — studied — École nationale de cirque: The item is a circus school in Montreal, which nothing in the sentence points to for this Belgian singer.
+- **Zehava Ben** — born — Beersheba: The sentence gives a more specific birthplace, the Shikun Dalet neighbourhood of Beersheba.
+- **Zehava Ben** — collaborated — Astral Project: The sentence means the Israeli trance group Astral Projection, not the jazz group Astral Project.
+- **Zehava Ben** — performed_work_by — Umm Kulthum: The sentences call Umm Kulthum the original singer of Enta Omri, not its writer.
+- **Zehava Ben** — performed_work_by — Zohar Argov: The sentence says she covered songs known from the singer Argov, not that he wrote them.
+- **Zehava Ben** — performed_work_by — Rivka Zohar: She covered songs sung by Rivka Zohar, who is named as their singer, not their writer.
+- **Zêdess** — studied — Lycée classique d'Abidjan: The sentence says the lycée technique d'Abidjan, while the item is the lycée classique, a different school.
+- **Émile Waldteufel** — died — 37 rue Saint-Georges: The matched point lies well west of rue Saint-Georges in the 9th arrondissement, so it is a different spot.
+- **Émile Waldteufel** — lived — 37 rue Saint-Georges: The coordinates are about 800 m west of rue Saint-Georges in Paris, so the address is placed on the wrong spot.
