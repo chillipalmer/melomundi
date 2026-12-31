@@ -527,7 +527,7 @@ const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ??
 // Deezer album, "l": all videos of a YouTube channel, "y": one YouTube video, "v": some
 // videos of the channel, played one after another (then the Deezer player, if there is one, is the alternative). Nothing is loaded from either service before
 // Listen is pressed. Spotify is only linked: its terms don't allow its player beside another service's.
-D.L = {};
+D.L = {}; D.TOP = {};                                    // top_artists.json: the leading musicians of a genre, from published lists
 const LINKS = [["Spotify", "https://open.spotify.com/artist/"], ["Apple Music", "https://music.apple.com/artist/"], ["YouTube", "https://www.youtube.com/channel/"]];
 function hear(id) {
   const l = D.L[id]; if (!l) return "";
@@ -609,7 +609,8 @@ function viewNear(ids) {
 function viewGenre(gid) {
   const g = D.G.get(gid); if (!g) return `<p class="empty">Unknown genre.</p>`;
   const fs = (D.bySubj.get(gid) || []);
-  const people = [...D.A.values()].filter(a => a.genres.includes(gid));
+  const { top = [], lists = 0 } = D.TOP[gid.slice(3)] || {}, first = new Set(top.map(x => "wd:" + x.wikidata));
+  const people = [...D.A.values()].filter(a => a.genres.includes(gid) && !first.has(a.id));
   highlightFacts(fs);
   return `<h2 class="title">${esc(g.name)}</h2><div class="kicker">${esc(g.region || "")}${wd("")}</div>
     <div class="row" style="justify-content:flex-start"><button class="chip ${S.genre === gid ? "on" : ""}" data-genre="${esc(gid)}">${S.genre === gid ? "Showing only this genre · show all" : "Show only this genre"}</button>
@@ -617,7 +618,9 @@ function viewGenre(gid) {
     <div class="sect"><h3>Originated in <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(gid)}" data-g="1">Add place</button></span></h3>
       ${pendingAdds(gid).map(e => `<div class="item pending"><div class="l"><span class="role">${esc(e.add.role)}</span>${esc(e.add.pname || "")}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
       ${fs.length ? fs.map(f => factRow(f)).join("") : pendingAdds(gid).length ? "" : `<p class="empty">Not known yet.</p>`}</div>
-    <div class="sect"><h3>Musicians <span class="dim">${people.length}</span></h3>${people.sort((a, b) => a.name.localeCompare(b.name)).slice(0, 300)
+    ${top.length ? `<div class="sect"><h3>Leading musicians</h3>${top.map((x, i) => `<div class="item"><div class="l"><span class="nth">${i + 1}</span>${D.A.has("wd:" + x.wikidata) ? go("artist", "wd:" + x.wikidata).replace(">" + esc(nameOf("wd:" + x.wikidata)) + "<", ">" + esc(x.name) + "<") : `<span class="dim" title="Not in Melomundi yet">${esc(x.name)}</span>`}<span class="date" title="Named in ${x.lists} of the ${lists} lists compared">${x.lists}/${lists}</span></div></div>`).join("")}
+      <p class="empty">All time, from ${lists} published lists: how many name each musician.</p></div>` : ""}
+    <div class="sect"><h3>${top.length ? "More musicians" : "Musicians"} <span class="dim">${people.length}</span></h3>${people.sort((a, b) => a.name.localeCompare(b.name)).slice(0, 300)
       .map(a => `<div class="item"><div class="l">${go("artist", a.id)}<span class="date">${esc(lifespan(a.id))}</span></div></div>`).join("")}</div>`;
 }
 function viewOrg(oid) {
@@ -913,7 +916,8 @@ getJSON("data/core.json", (n, total) => {
   // the map works without these; data/listen_yt.json: a video for musicians without a player (listen/youtube.py),
   // data/listen_ch.json: videos from the musicians' own channels, looked over (listen/channels.py)
   const quiet = u => getJSON(u).catch(() => ({}));
-  Promise.all([quiet("listen.json"), quiet("data/listen_yt.json"), quiet("data/listen_ch.json")]).then(([l, y, c]) => {
+  Promise.all([quiet("listen.json"), quiet("data/listen_yt.json"), quiet("data/listen_ch.json"), quiet("top_artists.json")]).then(([l, y, c, t]) => {
+    D.TOP = t.genres || {};
     for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; if (x.v && !(l[id] || [])[0]) l[id] = ["y", x.v, ...(l[id] || []).slice(2)]; }
     for (const [q, v] of Object.entries(c)) { const id = "wd:" + q, o = l[id] || []; l[id] = ["v", v, ...o.slice(2)]; if (o[0] && o[0] !== "l") l[id].alt = o.slice(0, 2); }
     D.L = l; redraw();
