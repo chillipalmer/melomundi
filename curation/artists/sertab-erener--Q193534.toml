@@ -1,0 +1,44 @@
+# Sertab Erener
+artist = "wd:Q193534"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q483203"   # Sting
+reason = "Claude's stage check: database check: The sentences only say Sting was a favourite she listened to, not that he influenced her music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7939487"   # Voice Male
+reason = "Claude's stage check: database check: The item is the American group Voice Male, while the duet was with the Belgian band of that name (Q2443845)."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7939487"   # Voice Male
+reason = "Claude's stage check: database check: The item is the American group Voice Male, while the duet was with the Belgian band of that name (Q2443845)."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q131814"   # Tina Turner
+reason = "Claude's stage check: database check: The sentences only say Tina Turner was a favourite artist she enjoyed listening to, with no influence on her music stated."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q469778"   # Nil Karaibrahimgil
+reason = "Claude's stage check: database check: The sentences only say they shared a concert and state no family tie."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q406"   # Istanbul
+reason = "Claude's stage check: database check: The sentence gives Eyüp, Istanbul, and the fact says only Istanbul."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q130742"   # Alanis Morissette
+reason = "Claude's stage check: database check: The sentences only say Alanis Morissette was a favourite artist she enjoyed listening to, with no influence on her music stated."
+review = true

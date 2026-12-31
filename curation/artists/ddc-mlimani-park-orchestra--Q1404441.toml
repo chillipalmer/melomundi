@@ -1,0 +1,8 @@
+# DDC Mlimani Park Orchestra
+artist = "wd:Q1404441"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3880281"   # Msondo Ngoma
+reason = "Claude's stage check: database check: The sentence names Muhiddin Maalim himself, not the band Msondo Ngoma."
+review = true

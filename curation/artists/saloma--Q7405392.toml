@@ -1,0 +1,20 @@
+# Saloma
+artist = "wd:Q7405392"
+
+[[reject]]
+role = "born"
+place = "wd:Q334"   # Singapore
+reason = "Claude's stage check: database check: The birthplace is given as Pasir Panjang, Singapore, but the fact says only Singapore."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6920635"   # Mount Emily
+reason = "Claude's stage check: database check: The home was in Mount Emily in Singapore, but the item is a mountain in Oregon."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3048518"   # Georgia Gibbs
+reason = "Claude's stage check: database check: Gibbs is only the singer associated with the song, not stated to have written it."
+review = true

@@ -1,0 +1,14 @@
+# Windir
+artist = "wd:Q928093"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q12002994"   # Steingrim Haukjem
+reason = "Claude's stage check: database check: The item is a Norwegian musician who lived 1897–1968, not the Windir drummer."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5431130"   # Faith
+reason = "Claude's stage check: database check: Sorg is a guitarist, but the item is Faith, a Swedish doom metal band."
+review = true

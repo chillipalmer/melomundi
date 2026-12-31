@@ -1,0 +1,14 @@
+# Amado Batista
+artist = "wd:Q9609477"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10343492"   # José Fernandes de Oliveira
+reason = "Claude's stage check: database check: The item is the priest Padre Zezinho, not the songwriter José Fernandes."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q10343492"   # José Fernandes de Oliveira
+reason = "Claude's stage check: database check: The item is the priest Padre Zezinho, not the songwriter José Fernandes."
+review = true

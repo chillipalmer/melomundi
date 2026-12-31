@@ -1,0 +1,20 @@
+# Ajda Pekkan
+artist = "wd:Q237378"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q20476933"   # Ülkü Aker
+reason = "Claude's stage check: database check: Aker only wrote lyrics for songs Pekkan sang, which is performed_work_by, not collaborated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q938562"   # Maçka
+reason = "Claude's stage check: database check: The sentence means Maçka in Istanbul, where KüçükÇiftlik Park is, not the town in Trabzon Province."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q38888"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia music hall in Paris, but the item is Olympia in Greece."
+review = true

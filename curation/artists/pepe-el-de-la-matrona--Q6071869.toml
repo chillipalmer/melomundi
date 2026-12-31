@@ -1,0 +1,14 @@
+# Pepe el de la Matrona
+artist = "wd:Q6071869"
+
+[[reject]]
+role = "performed"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says only France (Francia), not Paris."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2807"   # Madrid
+reason = "Claude's stage check: database check: The sentence says Spain (España), but the match is the city of Madrid."
+review = true

@@ -1,0 +1,20 @@
+# John Adams
+artist = "wd:Q84114"
+
+[[reject]]
+role = "lived"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: The sentence means the town of Woodstock, Vermont, not the Woodstock Festival."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5039793"   # Carl Adams
+reason = "Claude's stage check: database check: The matched item is a sport wrestler, not the composer's father Carl Adams."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q5328165"   # East Concord
+reason = "Claude's stage check: database check: The sentence means East Concord, New Hampshire, but the item is in New York State."
+review = true

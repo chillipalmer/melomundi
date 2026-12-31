@@ -1,0 +1,8 @@
+# Dennis Bovell
+artist = "wd:Q3017545"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6153427"   # Janet Kay
+reason = "Claude's stage check: database check: The sentence says he experimented with the sound of \"Silly Games\", not that he wrote it."
+review = true

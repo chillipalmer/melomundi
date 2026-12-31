@@ -1,0 +1,20 @@
+# Clementina de Jesus
+artist = "wd:Q43834"
+
+[[reject]]
+role = "died"
+place = "wd:Q3798753"   # Inhaúma
+reason = "Claude's stage check: database check: The sentence says only Rio de Janeiro, but the item is the neighbourhood of Inhaúma."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q8678"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence names the district Osvaldo Cruz in Rio de Janeiro, and the fact gives only the city."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1761462"   # Osvaldo Cruz
+reason = "Claude's stage check: database check: The sentence means the Rio de Janeiro district, but the item is a municipality in São Paulo state."
+review = true

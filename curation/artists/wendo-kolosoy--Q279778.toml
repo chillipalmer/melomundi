@@ -1,0 +1,8 @@
+# Wendo Kolosoy
+artist = "wd:Q279778"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3606248"   # African Fiesta
+reason = "Claude's stage check: database check: Orchestre Afrisa International has its own item (Q108526233); this one is the separate band African Fiesta."
+review = true

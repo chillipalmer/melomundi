@@ -1,0 +1,26 @@
+# Babes Wodumo
+artist = "wd:Q28039875"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4459887"   # Skillz
+reason = "Claude's stage check: database check: The item is an American rapper, a namesake of the South African Skillz featured on her song \"eLamont\"."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28858706"   # Big Nuz
+reason = "Claude's stage check: database check: The sentences name Mampintsha himself, not his former group Big Nuz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4459887"   # Skillz
+reason = "Claude's stage check: database check: The match is an American rapper, while the sentence evidently means a South African act."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q28858706"   # Big Nuz
+reason = "Claude's stage check: database check: The sentences name Mampintsha himself, not his former group Big Nuz."
+review = true

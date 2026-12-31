@@ -1,0 +1,14 @@
+# Marian Anderson
+artist = "wd:Q231923"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1906374"   # Mary Mary
+reason = "Claude's stage check: database check: Mary is Marian Anderson's aunt, not the gospel duo Mary Mary."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q106363097"   # Metropolitan Opera National Company
+reason = "Claude's stage check: database check: She was a member of the Metropolitan Opera itself, but the item is its separate National Company."
+review = true

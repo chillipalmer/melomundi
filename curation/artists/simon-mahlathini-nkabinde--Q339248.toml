@@ -1,0 +1,20 @@
+# Simon "Mahlathini" Nkabinde
+artist = "wd:Q339248"
+
+[[reject]]
+role = "born"
+place = "wd:Q81725"   # KwaZulu-Natal
+reason = "Claude's stage check: database check: The sentence gives Newcastle, KwaZulu-Natal, but the fact says only the province."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q133083"   # Gauteng
+reason = "Claude's stage check: database check: The sentence says Alexandra, Gauteng, but the fact gives only the province."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6734188"   # Mahlathini and the Mahotella Queens
+reason = "Claude's stage check: database check: The Mahlathini Queens were a new, separate troupe, not Mahlathini and the Mahotella Queens."
+review = true

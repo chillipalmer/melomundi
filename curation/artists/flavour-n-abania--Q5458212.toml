@@ -1,0 +1,14 @@
+# Flavour N'abania
+artist = "wd:Q5458212"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3817714"   # Enugu State
+reason = "Claude's stage check: database check: The sentence means the city of Enugu (City Centre, Enugu), not the state."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q106473472"   # Chukwuemeka Ohanemere (Odumeje)
+reason = "Claude's stage check: database check: Odumeje is a clergyman, plainly not a musician, who made a guest appearance on the album."
+review = true

@@ -1,0 +1,32 @@
+# Louise Bennett-Coverley
+artist = "wd:Q965821"
+
+[[reject]]
+role = "studied"
+place = "wd:Q202973"   # Kingston
+reason = "Claude's stage check: database check: The schools are in Kingston, Jamaica, but the item is Kingston, Ontario."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q691283"   # St John's College
+reason = "Claude's stage check: database check: The sentence means St. Simon's College in Kingston, Jamaica, not St John's College, Cambridge."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q844091"   # Calabar
+reason = "Claude's stage check: database check: The sentence means Calabar elementary school in Jamaica, not the city in Nigeria."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4572396"   # Excelsior College
+reason = "Claude's stage check: database check: The item is an online university in the United States, while the sentence means the school in Kingston, Jamaica."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q34692"   # Kingston
+reason = "Claude's stage check: database check: The sentence gives North Street in Kingston, so Kingston alone is less specific than stated."
+review = true

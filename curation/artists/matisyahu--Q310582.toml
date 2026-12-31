@@ -1,0 +1,14 @@
+# Matisyahu
+artist = "wd:Q310582"
+
+[[reject]]
+role = "performed"
+place = "wd:Q810961"   # Battery Park City
+reason = "Claude's stage check: database check: The sentence means Park City, Utah, not Battery Park City in New York."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q829"   # Utah
+reason = "Claude's stage check: database check: The sentence gives Park City, Utah, so Utah alone is less specific than stated."
+review = true

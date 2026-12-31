@@ -1,0 +1,14 @@
+# Paul Robeson
+artist = "wd:Q273233"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1276360"   # Polo Grounds
+reason = "Claude's stage check: database check: The sentence only says he met two emissaries at a concert there, not that he performed."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q170027"   # University of London
+reason = "Claude's stage check: database check: The sentence names the School of Oriental and African Studies, so the university alone is less specific than stated."
+review = true

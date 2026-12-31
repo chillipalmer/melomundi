@@ -1,0 +1,26 @@
+# Jonah Sithole
+artist = "wd:Q6271933"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1328052"   # Jamaica Inn
+reason = "Claude's stage check: database check: The sentence means a venue in Zimbabwe, but the item is the Jamaica Inn in Cornwall, England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3921"   # Harare
+reason = "Claude's stage check: database check: The sentence gives Mbare, Harare, and the fact says only Harare."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1131736"   # The Pied Pipers
+reason = "Claude's stage check: database check: The match is the American vocal group formed in the 1930s, not the Pied Pipers he played with in Zimbabwe in 1989."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q601142"   # Masvingo
+reason = "Claude's stage check: database check: The sentence means the province of Masvingo, but the item is the city."
+review = true

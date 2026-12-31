@@ -1,0 +1,20 @@
+# Debabrata Biswas
+artist = "wd:Q5247804"
+
+[[reject]]
+role = "studied"
+place = "wd:Q5611381"   # Grove City College
+reason = "Claude's stage check: database check: The sentence means City College in Kolkata, but the item is Grove City College in Pennsylvania."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q130223556"   # Kanak Biswas
+reason = "Claude's stage check: database check: The sentences only state a duet recording with Kanak Das, not a family tie."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6733740"   # Mahendra Kumar Raya
+reason = "Claude's stage check: database check: The item is a member of parliament, not the teacher of patriotic songs in the sentence."
+review = true

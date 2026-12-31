@@ -1,0 +1,32 @@
+# Camilo Sesto
+artist = "wd:Q1029506"
+
+[[reject]]
+role = "performed"
+place = "wd:Q40846"   # Tenerife
+reason = "Claude's stage check: database check: The sentence says Puerto de la Cruz, Tenerife, and the fact gives only the island."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3544569"   # Can Zam
+reason = "Claude's stage check: database check: The festival was at the Can Zam park, but the item is the metro station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6507418"   # Le Pavillon Hotel
+reason = "Claude's stage check: database check: The sentence means a venue in Chicago, but the item is a hotel in New Orleans."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q168383"   # Universal Pictures
+reason = "Claude's stage check: database check: The item is the film company Universal Pictures, not the venue at Universal Studios where he performed."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1340365"   # Westgate Las Vegas Resort & Casino
+reason = "Claude's stage check: database check: The sentence says only Casino Las Vegas, and nothing identifies it as the Westgate resort."
+review = true

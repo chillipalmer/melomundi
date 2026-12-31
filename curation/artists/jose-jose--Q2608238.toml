@@ -1,0 +1,44 @@
+# José José
+artist = "wd:Q2608238"
+
+[[reject]]
+role = "lived"
+place = "wd:Q49314"   # Claveria
+reason = "Claude's stage check: database check: The sentence means the Clavería neighbourhood in Azcapotzalco, Mexico City, not a town in the Philippines."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1585008"   # Hard Rock Hotel and Casino
+reason = "Claude's stage check: database check: The sentence puts the venue in Miami, but the matched item is the Hard Rock Hotel near Las Vegas."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1178"   # Maurice Ravel
+reason = "Claude's stage check: database check: The sentence states only his listening preferences, not an influence of Ravel on his music."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q994867"   # Azcapotzalco
+reason = "Claude's stage check: database check: The sentence states the more specific Clavería, Azcapotzalco, but the fact says only Azcapotzalco."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1489"   # Mexico City
+reason = "Claude's stage check: database check: The sentence gives the more specific Clavería, a neighbourhood of Mexico City."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q4700"   # Claude Debussy
+reason = "Claude's stage check: database check: The sentence states a listening preference for Debussy, not an influence on his music."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q141162087"   # Mario Patrón
+reason = "Claude's stage check: database check: The item is a Uruguayan football manager, not the Mexican jazz musician who taught him."
+review = true

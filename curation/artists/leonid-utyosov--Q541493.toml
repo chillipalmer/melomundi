@@ -1,0 +1,44 @@
+# Leonid Utyosov
+artist = "wd:Q541493"
+
+[[reject]]
+role = "performed"
+place = "wd:Q4304032"   # Moscow Academic Theatre of Satire
+reason = "Claude's stage check: database check: The sentence means the Theatre of Satire in Petrograd (Leningrad), but the item is the one in Moscow."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4354708"   # Alexandrovsk
+reason = "Claude's stage check: database check: The sentence means the Alexandrovsk near Yekaterinoslav, now Zaporizhzhia, but the item is a town in Murmansk Oblast."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4733944"   # Almost Free Theatre
+reason = "Claude's stage check: database check: The sentence means the Free Theatre in Petrograd, not a theatre in London."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q12836435"   # Azerbaijan State Theatre of Musical Comedy
+reason = "Claude's stage check: database check: The sentence means the Theatre of Musical Comedy in Moscow, not the one in Baku."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4214976"   # Karetniy Riad Street
+reason = "Claude's stage check: database check: The sentence gives house No. 5/10 on Karetny Ryad, but the fact gives only the street."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4592132"   # Palace Theatre
+reason = "Claude's stage check: database check: The item is the Palace Theatre in London, while the sentences mean a Soviet operetta theatre called Palace."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q28651362"   # Mayakovsky Street
+reason = "Claude's stage check: database check: The sentence means Mayakovsky Street in Saint Petersburg, but the item is a street in Ryazan."
+review = true

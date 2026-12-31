@@ -1,0 +1,20 @@
+# Sakina Ismayilova
+artist = "wd:Q12846195"
+
+[[reject]]
+role = "lived"
+place = "wd:Q28509222"   # 8-y km
+reason = "Claude's stage check: database check: The sentence means a settlement in the Nizami district of her city, but the item is in the Russian Far East."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3912215"   # Nizami raion
+reason = "Claude's stage check: database check: The sentence says the family moved to the settlement \"8-й км\" in Nizami district, and the fact gives only the district."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q9248"   # Baku
+reason = "Claude's stage check: database check: The sentence places the birth on Sovetskaya in Baku, so Baku alone is less specific than stated."
+review = true

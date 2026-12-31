@@ -1,0 +1,14 @@
+# Mohamed Ramadan
+artist = "wd:Q12240515"
+
+[[reject]]
+role = "studied"
+place = "wd:Q12193500"   # Higher Institute of Dramatic Arts (Damascus)
+reason = "Claude's stage check: database check: The sentence concerns an Egyptian actor's schooling and means the institute in Cairo, not the one in Damascus."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q6862164"   # Higher Institute of Theatrical Arts
+reason = "Claude's stage check: database check: The sentence only says a critic persuaded his mother to let him pursue studies there, not that he studied there."
+review = true

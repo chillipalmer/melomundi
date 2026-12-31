@@ -1,0 +1,14 @@
+# Domenico Modugno
+artist = "wd:Q201392"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q239002"   # Ornella Vanoni
+reason = "Claude's stage check: database check: The sentence says they won a festival together with the song, not that Modugno wrote it."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentence places his house in piazza Consalvi, so Rome alone is less specific than stated."
+review = true

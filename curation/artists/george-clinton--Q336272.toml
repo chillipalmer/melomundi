@@ -1,0 +1,26 @@
+# George Clinton
+artist = "wd:Q336272"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1012017"   # Plainfield
+reason = "Claude's stage check: database check: The sentence means Plainfield, New Jersey, not Plainfield in Illinois."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1012017"   # Plainfield
+reason = "Claude's stage check: database check: The sentence means Plainfield, New Jersey, but the item is the village in Illinois."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1774166"   # Ralph Myerz and the Jack Herren Band
+reason = "Claude's stage check: database check: The sentence names Ralph Myerz himself, who has his own item, not the band with Jack Herren."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2908015"   # Bobby Taylor & the Vancouvers
+reason = "Claude's stage check: database check: The sentence means the singer Bobby Taylor, not his group the Vancouvers."
+review = true

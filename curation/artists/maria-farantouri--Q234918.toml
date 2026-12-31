@@ -1,0 +1,14 @@
+# Maria Farantouri
+artist = "wd:Q234918"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q131285"   # John Williams
+reason = "Claude's stage check: database check: The album is with the guitarist John Williams, not the film composer."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q131285"   # John Williams
+reason = "Claude's stage check: database check: The album is with the classical guitarist John Williams, not the American film composer matched."
+review = true

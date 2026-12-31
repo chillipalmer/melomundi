@@ -1,0 +1,20 @@
+# Los Huasos Quincheros
+artist = "wd:Q6270848"
+
+[[reject]]
+role = "performed"
+place = "wd:Q10583424"   # The Metropolitan Opera
+reason = "Claude's stage check: database check: The sentence means the Metropolitan Opera House building, but the item is the opera company."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20016542"   # Gerardo Ríos
+reason = "Claude's stage check: database check: The item is an Argentine footballer, not the Chilean singer and guitarist."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q60648656"   # Carlos Morgan
+reason = "Claude's stage check: database check: The item is a Canadian singer, not the Chilean founder of the group."
+review = true

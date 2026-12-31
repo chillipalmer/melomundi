@@ -1,0 +1,74 @@
+# Abolhasan Saba
+artist = "wd:Q621855"
+
+[[reject]]
+role = "performed"
+place = "wd:Q60686"   # China Conservatory of Music
+reason = "Claude's stage check: database check: The sentence means the music conservatory in Iran, not the China Conservatory of Music."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q86753439"   # National Music Conservatory
+reason = "Claude's stage check: database check: The match is a conservatory in Jordan, while the sentence means the one Khaleqi opened in Iran."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6066674"   # Iran's National Orchestra
+reason = "Claude's stage check: database check: The match is the modern National Orchestra, founded decades after Saba's death, not the earlier ensemble meant."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q255"   # Ludwig van Beethoven
+reason = "Claude's stage check: database check: The sentences say only that he liked Beethoven best and kept a bust of him, not that Beethoven influenced his music."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q5957804"   # Sasan Sepanta
+reason = "Claude's stage check: database check: The sentence is only a list of names under 'violin' and does not state that Saba taught them."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q109551676"   # Q109551676
+reason = "Claude's stage check: database check: The sentence only lists names under vocals and does not say Saba taught them."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q60686"   # China Conservatory of Music
+reason = "Claude's stage check: database check: The sentence means the higher music conservatory in Iran, not the China Conservatory of Music."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q5608827"   # Hossein Saba
+reason = "Claude's stage check: database check: The sentence only lists santur players and does not say he taught them."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q83326"   # Béla Bartók
+reason = "Claude's stage check: database check: Bartók is only called a favourite, admired composer; no influence on Saba's music is stated."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q1681063"   # Parviz Tanavoli
+reason = "Claude's stage check: database check: Tanavoli is a sculptor and painter, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q16047091"   # Q16047091
+reason = "Claude's stage check: database check: The sentence is only a list of singers and does not say Saba taught him."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5951153"   # Sepah Street
+reason = "Claude's stage check: database check: The sentence means Sepah Street in Tehran, but the item is a street in Qazvin."
+review = true

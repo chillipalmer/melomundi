@@ -1,0 +1,38 @@
+# A Guy Called Gerald
+artist = "wd:Q300430"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7535347"   # Skin Games
+reason = "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7535347"   # Skin Games
+reason = "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q366714"   # Juan Atkins
+reason = "Claude's stage check: database check: The sentence only says Atkins's music was played on Manchester radio, not that it influenced Gerald."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q18125"   # Manchester
+reason = "Claude's stage check: database check: The sentence names Moss Side as where he grew up, but the fact gives only Manchester."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q923090"   # Kevin Saunderson
+reason = "Claude's stage check: database check: The sentence only says his productions were played on radio and sold in Manchester, not that they influenced Gerald."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q923104"   # Derrick May
+reason = "Claude's stage check: database check: The sentence only says May's music was played on Manchester radio, not that it influenced Gerald."
+review = true

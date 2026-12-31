@@ -1,0 +1,14 @@
+# San Francisco Taiko Dojo
+artist = "wd:Q7414122"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q6391042"   # Kenny Endo
+reason = "Claude's stage check: database check: The sentence is a bare list entry and states no teaching link."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q28777216"   # Susan Horn
+reason = "Claude's stage check: database check: The item is an American biostatistician, not the taiko player."
+review = true

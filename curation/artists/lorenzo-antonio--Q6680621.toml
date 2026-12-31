@@ -1,0 +1,20 @@
+# Lorenzo Antonio
+artist = "wd:Q6680621"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q463826"   # Bianka
+reason = "Claude's stage check: database check: The item is a Russian singer born in Belarus, not the Latin singer Byanka of 1988."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q463826"   # Bianka
+reason = "Claude's stage check: database check: Byanka, on a Spanish-language song with Joan Sebastian, is not the Belarusian-born singer Bianka."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q5947149"   # Juan Amador Sánchez
+reason = "Claude's stage check: database check: The item is an Argentine footballer, not his father Amador Sánchez (Tiny Morrie)."
+review = true

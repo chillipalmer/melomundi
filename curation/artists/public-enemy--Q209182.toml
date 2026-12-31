@@ -1,0 +1,32 @@
+# Public Enemy
+artist = "wd:Q209182"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q736338"   # The Bomb Squad
+reason = "Claude's stage check: database check: The member is Eric Sadler, but the match is the production team The Bomb Squad."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1261"   # Colorado
+reason = "Claude's stage check: database check: The sentence says Byers, Colorado, but the fact gives only the state."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q65"   # Los Angeles
+reason = "Claude's stage check: database check: The sentence only reports an announcement that they would perform, not that they did."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q72092"   # Rage Against the Machine
+reason = "Claude's stage check: database check: The sentence only says the band sampled a track, which is not a stated influence."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q13036408"   # Wingate Park
+reason = "Claude's stage check: database check: The sentence means Wingate Park in Brooklyn, but the item is a settlement in South Africa."
+review = true

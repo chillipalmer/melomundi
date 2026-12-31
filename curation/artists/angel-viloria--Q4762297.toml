@@ -1,0 +1,8 @@
+# Ángel Viloria
+artist = "wd:Q4762297"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q120401617"   # Luis Quintero
+reason = "Claude's stage check: database check: The item is a footballer, not the tambora player of the band."
+review = true

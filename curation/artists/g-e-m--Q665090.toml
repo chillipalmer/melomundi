@@ -1,0 +1,32 @@
+# G.E.M.
+artist = "wd:Q665090"
+
+[[reject]]
+role = "lived"
+place = "wd:Q660952"   # Putuo District
+reason = "Claude's stage check: database check: The sentence names Caoyang New Village, and the match is the whole Putuo District, which is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1045119"   # Kwun Tong
+reason = "Claude's stage check: database check: The sentence describes a signing event at a shopping mall, not a performance."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2404590"   # Khalil Fong
+reason = "Claude's stage check: database check: They only shared the bill at iTunes Live in Hong Kong; the one song she is said to have sung with someone was with Jason Mraz."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3422736"   # Red House
+reason = "Claude's stage check: database check: The sentence means the Red House in Ximen, Taipei, not the Red House in England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7600733"   # Star Hall
+reason = "Claude's stage check: database check: Star Hall is a venue in Kowloon Bay, Hong Kong, but the item is a church in Manchester."
+review = true

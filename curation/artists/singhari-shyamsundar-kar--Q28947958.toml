@@ -1,0 +1,14 @@
+# Singhari Shyamsundar Kar
+artist = "wd:Q28947958"
+
+[[reject]]
+role = "born"
+place = "wd:Q207799"   # Puri
+reason = "Claude's stage check: database check: The sentence gives Manikarnika Sahi, a neighbourhood of Puri, so Puri alone is less specific."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q24937423"   # Jagannatha Perumal temple
+reason = "Claude's stage check: database check: The matched temple is in Tamil Nadu, while the sentence means the Jagannatha Temple he served in Odisha."
+review = true

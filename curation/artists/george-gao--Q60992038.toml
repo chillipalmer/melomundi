@@ -1,0 +1,8 @@
+# George Gao
+artist = "wd:Q60992038"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q16848192"   # International Space Orchestra
+reason = "Claude's stage check: database check: The item is the International Space Orchestra, not the International Orchestra of the sentence."
+review = true

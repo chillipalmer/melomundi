@@ -1,0 +1,20 @@
+# Antonio María Romeu
+artist = "wd:Q3619860"
+
+[[reject_connection]]
+type = "arranged_work_by"
+artist = "wd:Q5993525"   # Manuel Luna
+reason = "Claude's stage check: database check: The match is a Spanish actor (1898-1958), not the songwriter Manuel Luna who wrote La cleptomanía."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q134992985"   # Alfredo Valdés-Brito Ibáñez
+reason = "Claude's stage check: database check: The sentence names only Alfredo Valdés, flautist of Romeu's first line-up, and nothing ties him to this differently named musician found by search."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5937784"   # José Antonio Díaz Fernández
+reason = "Claude's stage check: database check: The item is a Spanish singer, not the flautist of Romeu's Cuban orchestra."
+review = true

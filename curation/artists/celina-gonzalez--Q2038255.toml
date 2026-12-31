@@ -1,0 +1,20 @@
+# Celina González
+artist = "wd:Q2038255"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q55974070"   # Celina & Reutilio
+reason = "Claude's stage check: database check: The sentence means her husband Reutilio Domínguez, but the match is the duo Celina & Reutilio."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q55974070"   # Celina & Reutilio
+reason = "Claude's stage check: database check: The sentence means Reutilio Domínguez himself, but the match is the duo Celina & Reutilio."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q55974070"   # Celina & Reutilio
+reason = "Claude's stage check: database check: The sentences mean Reutilio Domínguez himself, but the item is the duo Celina & Reutilio."
+review = true

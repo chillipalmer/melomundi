@@ -1,0 +1,14 @@
+# M. S. Fernando
+artist = "wd:Q6713084"
+
+[[reject]]
+role = "studied"
+place = "wd:Q745967"   # Christ Church
+reason = "Claude's stage check: database check: The sentence means Christ Church College in Dehiwela, Sri Lanka, but the item is Christ Church, Oxford."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7587057"   # St. Anthony's College, Kandy
+reason = "Claude's stage check: database check: The sentence means St. Anthony's College in Wattala, but the item is the school in Kandy."
+review = true

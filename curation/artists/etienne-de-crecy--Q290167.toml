@@ -1,0 +1,50 @@
+# Étienne de Crécy
+artist = "wd:Q290167"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21585381"   # Skinny Girl Diet
+reason = "Claude's stage check: database check: The sentence names the singer Delilah Holliday, but the item is her band Skinny Girl Diet."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q56129924"   # Dave Dave
+reason = "Claude's stage check: database check: The sentence means Dave of De La Soul, not the artist and burn survivor Dave Dave."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1048429"   # Cassius
+reason = "Claude's stage check: database check: The sentence means Philippe Zdar himself, but the item is his band Cassius."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2612153"   # Cults
+reason = "Claude's stage check: database check: The featured singer is Madeline Follin, but the match is her group Cults."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2612153"   # Cults
+reason = "Claude's stage check: database check: The sentence means the singer Madeline Follin, not her band Cults."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q56129924"   # Dave Dave
+reason = "Claude's stage check: database check: The sentence means Dave of De La Soul, not the artist and burn survivor Dave Dave."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q64736693"   # Philippe Zdar
+reason = "Claude's stage check: database check: The sentence only says he met Zdar, who was working in a nearby studio, not that they played together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q21585381"   # Skinny Girl Diet
+reason = "Claude's stage check: database check: The sentence names Delilah Holliday, but the item is her band Skinny Girl Diet."
+review = true

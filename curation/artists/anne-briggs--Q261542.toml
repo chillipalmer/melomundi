@@ -1,0 +1,14 @@
+# Anne Briggs
+artist = "wd:Q261542"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q6249792"   # James Yorkston
+reason = "Claude's stage check: database check: The sentence names the band James Yorkston and the Athletes, but the match is Yorkston the person."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5134643"   # Clive Palmer
+reason = "Claude's stage check: database check: The sentence names the group COB, not Clive Palmer himself, so a person stands in for his band."
+review = true

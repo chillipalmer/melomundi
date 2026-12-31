@@ -1,0 +1,20 @@
+# Riley Lee
+artist = "wd:Q7334215"
+
+[[reject]]
+role = "performed"
+place = "wd:Q19878186"   # Roundhouse Theatre
+reason = "Claude's stage check: database check: The sentence means London's Roundhouse, but the item is a theatre in Brisbane."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15103231"   # Woodford
+reason = "Claude's stage check: database check: The Woodford festival is in Australia, but the item is Woodford in east London."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3476984"   # Plainview
+reason = "Claude's stage check: database check: The sentence means Plainview, Texas, but the item is Plainview, New York."
+review = true

@@ -1,0 +1,14 @@
+# Verequete
+artist = "wd:Q10329038"
+
+[[reject]]
+role = "performed"
+place = "wd:Q12829733"   # Belém
+reason = "Claude's stage check: database check: The sentence names the Telégrafo neighbourhood of Belém, and the fact says only Belém."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q768261"   # Bragança
+reason = "Claude's stage check: database check: The sentence means Bragança in Pará, Brazil, not the city in Portugal."
+review = true

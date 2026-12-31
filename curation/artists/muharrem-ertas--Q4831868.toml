@@ -1,0 +1,20 @@
+# Muharrem Ertaş
+artist = "wd:Q4831868"
+
+[[reject]]
+role = "died"
+place = "wd:Q208005"   # Kırşehir
+reason = "Claude's stage check: database check: The sentence names the more specific Bağbaşı neighbourhood of Kırşehir as the place of death."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q208005"   # Kırşehir
+reason = "Claude's stage check: database check: The sentence names the village of Yağmurlu Büyükoba, so Kırşehir is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6855798"   # Bağbaşı
+reason = "Claude's stage check: database check: The sentence means the Bağbaşı neighbourhood of Kırşehir, but the item is a village in Tokat."
+review = true

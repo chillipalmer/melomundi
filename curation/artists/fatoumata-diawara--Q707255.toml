@@ -1,0 +1,14 @@
+# Fatoumata Diawara
+artist = "wd:Q707255"
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means the Glastonbury Festival, which is not held in the town of Glastonbury."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1324167"   # Kings Cross
+reason = "Claude's stage check: database check: The sentence means Kings Cross in London, but the item is the neighbourhood in Sydney."
+review = true

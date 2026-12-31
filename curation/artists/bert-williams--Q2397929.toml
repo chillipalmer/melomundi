@@ -1,0 +1,20 @@
+# Bert Williams
+artist = "wd:Q2397929"
+
+[[reject]]
+role = "lived"
+place = "osm:way:554402298"   # 2309 Seventh Avenue
+reason = "Claude's stage check: database check: The point is in lower Manhattan near 14th Street, but 2309 Seventh Avenue is in Harlem."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7927082"   # Victoria Theater
+reason = "Claude's stage check: database check: The item is the Victoria Theater in Harlem, not the vaudeville house near Times Square where Williams was billed."
+review = true
+
+[[reject]]
+role = "died"
+place = "osm:way:554402298"   # 2309 Seventh Avenue
+reason = "Claude's stage check: database check: The address is in Harlem, but the geocoded point is far downtown near Chelsea."
+review = true

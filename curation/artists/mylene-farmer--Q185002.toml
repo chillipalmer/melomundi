@@ -1,0 +1,8 @@
+# Mylène Farmer
+artist = "wd:Q185002"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q104549697"   # Julia Friquet
+reason = "Claude's stage check: database check: The sentence only says Farmer started working with Julia, not that Julia performed a work written by Farmer."
+review = true

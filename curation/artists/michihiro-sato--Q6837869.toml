@@ -1,0 +1,26 @@
+# Michihiro Sato
+artist = "wd:Q6837869"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2406812"   # Princess Tenko
+reason = "Claude's stage check: database check: The sentence means the improvising singer Tenko, but the match is the magician Princess Tenko."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2406812"   # Princess Tenko
+reason = "Claude's stage check: database check: Tenko here is a singer he recorded with, but the item is the magician Princess Tenko."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q135185424"   # Mark Miller
+reason = "Claude's stage check: database check: The item is a composer of Methodist hymns born in 1967, not the musician of this 1980s avant-garde circle."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q135185424"   # Mark Miller
+reason = "Claude's stage check: database check: The item is a composer of Methodist hymns, not the musician S recorded with in the 1980s."
+review = true

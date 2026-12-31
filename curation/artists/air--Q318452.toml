@@ -1,0 +1,38 @@
+# Air
+artist = "wd:Q318452"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1698"   # Serge Gainsbourg
+reason = "Claude's stage check: database check: The sentence says only that Dunckel grew up listening to Gainsbourg, not that he influenced the music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q189080"   # Lou Reed
+reason = "Claude's stage check: database check: The sentences only say that Dunckel is a fan of and admires Lou Reed, with no influence on Air's music stated."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q44892"   # Kraftwerk
+reason = "Claude's stage check: database check: The sentences say only that Dunckel grew up listening to Kraftwerk, which is not a stated influence."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q172763"   # Joy Division
+reason = "Claude's stage check: database check: The sentences only say one member took an interest in Joy Division, not that they influenced Air's music."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7358582"   # Roger Manning
+reason = "Claude's stage check: database check: The sentence means Air's touring keyboardist, not the anti-folk singer Roger Manning."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q347986"   # Steve Jones
+reason = "Claude's stage check: database check: The item is the Sex Pistols guitarist, not the touring musician who played with Air in 2007."
+review = true

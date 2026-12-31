@@ -1,0 +1,44 @@
+# Tale Ognenovski
+artist = "wd:Q7679102"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2003839"   # Simon Trpčeski
+reason = "Claude's stage check: database check: The sentence describes transcriptions of traditional music and does not say Ognenovski wrote the work."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2739197"   # Brusnik
+reason = "Claude's stage check: database check: The sentence means Brusnik near Bitola, but the item is a village in eastern Serbia."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15223406"   # Hazard's Pavilion
+reason = "Claude's stage check: database check: The 1956 concerts were in the Philharmonic Auditorium, not Hazard's Pavilion, the earlier hall on that site."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q157246"   # Bitola
+reason = "Claude's stage check: database check: The sentences name the village of Brusnik near Bitola as his birthplace, not the city itself."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4306609"   # Academy of Music
+reason = "Claude's stage check: database check: The concert was in Philadelphia's Academy of Music, but the item is the former New York theatre."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q938838"   # Kvarner Gulf
+reason = "Claude's stage check: database check: The sentence means the Hotel Kvarner in Opatija, not the Kvarner Gulf."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2926321"   # Brusnik
+reason = "Claude's stage check: database check: The sentence means Brusnik near Bitola, but the item is the Brusnik in Negotino."
+review = true

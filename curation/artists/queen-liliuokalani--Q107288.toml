@@ -1,0 +1,14 @@
+# Queen Liliʻuokalani
+artist = "wd:Q107288"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q56742863"   # Juliette Montague Cooke
+reason = "Claude's stage check: database check: Cooke was a missionary who taught her general schooling in English, plainly not a musician."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4747954"   # Amos Starr Cooke
+reason = "Claude's stage check: database check: He was a missionary who taught her general schooling in English, not a musician or music teacher."
+review = true

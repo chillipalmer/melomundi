@@ -1,0 +1,14 @@
+# Hoàng Thùy Linh
+artist = "wd:Q1934566"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q123999927"   # SlimV
+reason = "Claude's stage check: database check: SlimV made a new version of a song she sang, but nothing says she wrote it."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q16158535"   # Phương Mỹ Chi
+reason = "Claude's stage check: database check: The sentence says a movement influenced Phương Mỹ Chi, not Hoàng Thùy Linh's own music."
+review = true

@@ -1,0 +1,8 @@
+# Tri Yann
+artist = "wd:Q10703"
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: \"Bercy\" here means the concert arena, not the Quartier de Bercy neighbourhood it was matched to."
+review = true

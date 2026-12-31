@@ -1,0 +1,14 @@
+# Bronco
+artist = "wd:Q2926060"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1478566"   # Santa Cruz River
+reason = "Claude's stage check: database check: The sentence means the city of Santa Cruz in Bolivia, not a river in Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5963350"   # La Fama
+reason = "Claude's stage check: database check: The sentence means La Fama in Nuevo León, Mexico, not the settlement in Murcia, Spain."
+review = true

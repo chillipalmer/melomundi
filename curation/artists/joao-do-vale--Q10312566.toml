@@ -1,0 +1,8 @@
+# João do Vale
+artist = "wd:Q10312566"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4612"   # Marlene Dietrich
+reason = "Claude's stage check: database check: Marlene here is the Brazilian singer, not Marlene Dietrich."
+review = true

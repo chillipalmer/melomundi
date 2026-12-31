@@ -1,0 +1,8 @@
+# La Goya
+artist = "wd:Q20100866"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q16572268"   # Pepeta Ramos Ramos
+reason = "Claude's stage check: database check: The sentence says only that Pepita Ramos called herself La Goyita, not that La Goya influenced her music."
+review = true

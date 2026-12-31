@@ -1,0 +1,14 @@
+# Michel Teló
+artist = "wd:Q488387"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q2587829"   # Jader Moreci Teixeira
+reason = "Claude's stage check: database check: The sentence means the sertanejo singer Leonardo, but the item is Jader Moreci Teixeira, a different musician."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2636976"   # Prince Royce
+reason = "Claude's stage check: database check: The sentence says Teló worked with Royce on the version, which is a collaboration and not performing his work without him."
+review = true

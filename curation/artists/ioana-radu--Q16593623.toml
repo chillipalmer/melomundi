@@ -1,0 +1,14 @@
+# Ioana Radu
+artist = "wd:Q16593623"
+
+[[reject]]
+role = "performed"
+place = "wd:Q276083"   # Potcoava
+reason = "Claude's stage check: database check: Potcoava here is a restaurant in Bucharest, not the town in Olt County."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q86712153"   # Elena Simionescu
+reason = "Claude's stage check: database check: The item is an opera singer born in 1937, too young to have been the school music teacher of Ioana Radu."
+review = true

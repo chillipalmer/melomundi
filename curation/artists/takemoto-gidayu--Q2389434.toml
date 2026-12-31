@@ -1,0 +1,14 @@
+# Takemoto Gidayū
+artist = "wd:Q2389434"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q324986"   # Chikamatsu Monzaemon
+reason = "Claude's stage check: database check: The sentences only call him a close colleague and say S performed a play he had written for someone else, not a shared work."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q34600"   # Kyoto
+reason = "Claude's stage check: database check: The sentence gives Shijō-gawara in Kyoto, and the fact says only Kyoto."
+review = true

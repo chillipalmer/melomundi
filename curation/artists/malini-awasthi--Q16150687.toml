@@ -1,0 +1,14 @@
+# Malini Awasthi
+artist = "wd:Q16150687"
+
+[[reject]]
+role = "active"
+place = "wd:Q5062466"   # Centre for Independent Studies
+reason = "Claude's stage check: database check: The sentence means the Centre for Media Studies at Jawaharlal Nehru University, not an Australian think tank."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q691490"   # Rahat Fateh Ali Khan
+reason = "Claude's stage check: database check: The sentence names Rahat Ali Khan, a different teacher from the Pakistani singer Rahat Fateh Ali Khan."
+review = true

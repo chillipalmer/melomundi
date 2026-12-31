@@ -1,0 +1,20 @@
+# Francesco Guccini
+artist = "wd:Q559529"
+
+[[reject]]
+role = "lived"
+place = "wd:Q102725"   # Sambuca Pistoiese
+reason = "Claude's stage check: database check: The sentences name the village of Pàvana, but the item is the wider municipality of Sambuca Pistoiese."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1210045"   # Dickinson College
+reason = "Claude's stage check: database check: He taught at the college's off-campus school in Bologna, but the item is the campus in Pennsylvania."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q102725"   # Sambuca Pistoiese
+reason = "Claude's stage check: database check: He died in Pàvana, and the item is only the wider municipality of Sambuca Pistoiese."
+review = true

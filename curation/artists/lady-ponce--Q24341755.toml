@@ -1,0 +1,14 @@
+# Lady Ponce
+artist = "wd:Q24341755"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2564243"   # La Cascade
+reason = "Claude's stage check: database check: The match is a place in Ireland, while the sentence means a cabaret, evidently in Cameroon."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q109039360"   # Immeuble La Cascade
+reason = "Claude's stage check: database check: The sentence means a cabaret in Yaoundé, but the item is a building in Ixelles, Belgium."
+review = true

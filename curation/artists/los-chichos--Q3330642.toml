@@ -1,0 +1,8 @@
+# Los Chichos
+artist = "wd:Q3330642"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q5390766"   # José Luis Torregrosa
+reason = "Claude's stage check: database check: The sentence means the arranger José Torregrosa, not the singer José Luis Torregrosa."
+review = true

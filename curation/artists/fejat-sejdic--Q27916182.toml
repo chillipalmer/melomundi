@@ -1,0 +1,8 @@
+# Fejat Sejdić
+artist = "wd:Q27916182"
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q25464435"   # Q25464435
+reason = "Claude's stage check: database check: The sentence means the grandfather born in 1892, while the unlabelled item appears to be a later trumpeter of the same name."
+review = true

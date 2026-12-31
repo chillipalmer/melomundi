@@ -1,0 +1,50 @@
+# Dan Ar Braz
+artist = "wd:Q10695"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2866054"   # Arvest
+reason = "Claude's stage check: database check: The sentence means the guitarist David Er Porh, but the item is the band Arvest."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3108622"   # Glaz
+reason = "Claude's stage check: database check: The sentence means the bassist Yann Honoré, but the match is the rock group Glaz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q346480"   # Dave Evans
+reason = "Claude's stage check: database check: The sentence means the fingerstyle guitarist Dave Evans, but the item is the Australian singer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q773318"   # Quartier de Bercy
+reason = "Claude's stage check: database check: Bercy here means the concert arena, but the item is the administrative quarter of Paris."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10678"   # Yann-Fañch Kemener
+reason = "Claude's stage check: database check: The sentence only lists artists and does not say what they did or that they played with S."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q346480"   # Dave Evans
+reason = "Claude's stage check: database check: The sentence means the acoustic guitarist who recorded with Davey Graham and Duck Baker, but the item is an Australian singer."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3305180"   # Mellino
+reason = "Claude's stage check: database check: The sentence means the person Stéphane Mellino, but the item is the group Mellino."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q9005"   # Brussels metropolitan area
+reason = "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider Brussels metropolitan area."
+review = true

@@ -1,0 +1,14 @@
+# Gondwana
+artist = "wd:Q675448"
+
+[[reject]]
+role = "formed"
+place = "wd:Q2887"   # Santiago
+reason = "Claude's stage check: database check: Both sentences name the more specific La Pincoya in Santiago, but the fact gives only Santiago."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3516764"   # Teatro Monumental
+reason = "Claude's stage check: database check: The theatre meant is in the Chilean capital Santiago, but the item is the one in Madrid."
+review = true

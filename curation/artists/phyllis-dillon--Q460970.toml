@@ -1,0 +1,14 @@
+# Phyllis Dillon
+artist = "wd:Q460970"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1761483"   # The Grass Roots
+reason = "Claude's stage check: database check: The sentence only says she covered The Grass Roots' song, not that they wrote it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q333405"   # Perry Como
+reason = "Claude's stage check: database check: Perry Como is named as the singer of the song she covered, not as its writer."
+review = true

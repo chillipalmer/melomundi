@@ -1,0 +1,14 @@
+# Sean Kingston
+artist = "wd:Q216934"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2365265"   # Tomorowo Taguchi
+reason = "Claude's stage check: database check: Tomoro is a Japanese rapper, but the item is the actor Tomorowo Taguchi."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q243639"   # Jason Derulo
+reason = "Claude's stage check: database check: They were acts at the same carnival, which is a shared bill rather than playing together."
+review = true

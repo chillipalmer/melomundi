@@ -1,0 +1,14 @@
+# Amigos de Gines
+artist = "wd:Q5672623"
+
+[[reject]]
+role = "formed"
+place = "wd:Q8717"   # Seville
+reason = "Claude's stage check: database check: The sentence says Gines, Seville, and the fact gives only Seville."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2911992"   # Rodrigo Alfredo de Santiago Majó
+reason = "Claude's stage check: database check: The item is a Spanish conductor and musicologist, not Alfredo Santiago of Gines."
+review = true

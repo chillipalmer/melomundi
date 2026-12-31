@@ -1,0 +1,14 @@
+# Sun Ma Sze Tsang
+artist = "wd:Q8276684"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q709170"   # Lin Shusen
+reason = "Claude's stage check: database check: The item is a governor of Guizhou, not the Peking opera performer Lin Shusen."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q716344"   # Karl Maka
+reason = "Claude's stage check: database check: Karl Maka is a film actor, director and producer, plainly not a musician."
+review = true

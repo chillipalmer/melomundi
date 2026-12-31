@@ -1,0 +1,26 @@
+# Banda Calypso
+artist = "wd:Q1131682"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q762"   # Leonardo da Vinci
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Leonardo, not Leonardo da Vinci."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q8049826"   # Yasmin
+reason = "Claude's stage check: database check: The item is a British DJ and singer, not the daughter of Joelma and Ximbinha."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q762"   # Leonardo da Vinci
+reason = "Claude's stage check: database check: The sentence means the Brazilian singer Leonardo, not Leonardo da Vinci."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q8049826"   # Yasmin
+reason = "Claude's stage check: database check: The sentence means the daughter of Joelma and Ximbinha, not the British DJ Yasmin."
+review = true

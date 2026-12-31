@@ -1,0 +1,56 @@
+# Brigada Victor Jara
+artist = "wd:Q4967141"
+
+[[reject]]
+role = "performed"
+place = "wd:Q209036"   # São Miguel Island
+reason = "Claude's stage check: database check: The sentence says the concert was in Povoação, and the fact gives only the island of São Miguel."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q33946"   # Czechoslovakia
+reason = "Claude's stage check: database check: The sentence names Sokolov, and the fact gives only Czechoslovakia."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q939347"   # Sérgio Godinho
+reason = "Claude's stage check: database check: The sentence only lists both as participants on the same record, not as working together."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7322612"   # Ricardo Dias
+reason = "Claude's stage check: database check: The item is a Portuguese footballer, not the band's pianist and accordionist."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q9015054"   # João Afonso
+reason = "Claude's stage check: database check: Both are only listed as participants on a various-artists album, not as working on the same piece."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10288009"   # Gaiteiros de Lisboa
+reason = "Claude's stage check: database check: Both only take part in the same multi-artist disc, and no joint work between them is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q12804"   # Vienne
+reason = "Claude's stage check: database check: The sentence means the city of Vienne, but the item is the department of Vienne around Poitiers."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q45412"   # Coimbra
+reason = "Claude's stage check: database check: The sentences say the members came from Coimbra, not that the group was formed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q287359"   # Estádio José Alvalade
+reason = "Claude's stage check: database check: The concert was around 1994, in the former stadium (Q3059094), but the item is the present stadium that replaced it."
+review = true

@@ -1,0 +1,8 @@
+# Sparx
+artist = "wd:Q7573963"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1256457"   # Verónica Castro
+reason = "Claude's stage check: database check: The member is Verónica Sanchez, not the Mexican actress Verónica Castro."
+review = true

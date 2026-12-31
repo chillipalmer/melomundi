@@ -1,0 +1,20 @@
+# Juanita Reina
+artist = "wd:Q457655"
+
+[[reject]]
+role = "performed"
+place = "wd:Q182625"   # Windsor
+reason = "Claude's stage check: database check: The sentence means the Windsor hall in Madrid, but the item is Windsor in Ontario, Canada."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q8717"   # Seville
+reason = "Claude's stage check: database check: The sentence gives the more specific la Macarena district of Seville as her birthplace."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3847586"   # Maria Vidal
+reason = "Claude's stage check: database check: The item is an American singer, not the María Vidal of this Spanish concert in Seville."
+review = true

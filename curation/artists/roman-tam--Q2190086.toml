@@ -1,0 +1,26 @@
+# Roman Tam
+artist = "wd:Q2190086"
+
+[[reject]]
+role = "lived"
+place = "wd:Q52991794"   # Jiefang North Road
+reason = "Claude's stage check: database check: The sentence means Jiefang North Road in Guangzhou, but the item is a road in Tianjin."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q110000"   # Madison Square and Madison Square Park
+reason = "Claude's stage check: database check: The concert venue meant is Madison Square Garden, not the square and park."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1154170"   # Kenji Sawada
+reason = "Claude's stage check: database check: The influence stated is on his androgynous image and styling, not on his music."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q283983"   # Nina Li
+reason = "Claude's stage check: database check: Nina Li is an actress, plainly not a musician."
+review = true

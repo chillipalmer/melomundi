@@ -1,0 +1,26 @@
+# Sheila Majid
+artist = "wd:Q3273967"
+
+[[reject]]
+role = "performed"
+place = "wd:Q185184"   # Royalty Theatre
+reason = "Claude's stage check: database check: The item is the Royalty Theatre that closed in 1938, not the later West End theatre in use in 1996."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q22915199"   # Methodist Girls' School, Ipoh
+reason = "Claude's stage check: database check: Her school was in Kuala Lumpur, but the item is the school in Ipoh."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1142924"   # Universiti Malaya
+reason = "Claude's stage check: database check: The sentence names the hall, Dewan Tunku Canselor, and the fact gives only the university around it."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q6164438"   # Vina Panduwinata
+reason = "Claude's stage check: database check: She idolised the singer, but no influence on her music is stated."
+review = true

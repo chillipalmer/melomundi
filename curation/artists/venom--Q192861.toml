@@ -1,0 +1,8 @@
+# Venom
+artist = "wd:Q192861"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1146031"   # Steve White
+reason = "Claude's stage check: database check: The sentence means the guitarist from Atomkraft, not the English drummer Steve White."
+review = true

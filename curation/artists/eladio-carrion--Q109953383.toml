@@ -1,0 +1,56 @@
+# Eladio Carrión
+artist = "wd:Q109953383"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2889550"   # José Miguel Agrelot Coliseum
+reason = "Claude's stage check: database check: The sentence says only that he announced three dates there, not that he performed."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18857653"   # Ñejo & Dálmata
+reason = "Claude's stage check: database check: The sentence means Ñejo alone, but the match is the duo Ñejo & Dálmata."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q55641045"   # Members Only
+reason = "Claude's stage check: database check: The sentence means the rapper Danny Towers, not the collective Members Only."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: The sentence says Latin America, but the match is the whole of the Americas."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1558"   # Kansas
+reason = "Claude's stage check: database check: The sentences say Kansas City, Kansas, and the fact gives only the state."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18857653"   # Ñejo & Dálmata
+reason = "Claude's stage check: database check: The sentence names Ñejo alone, but the item is the duo Ñejo & Dálmata."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
+reason = "Claude's stage check: database check: Ovi here is the Cuban rapper, not the Romanian-Norwegian singer Ovidiu Cernăuțeanu."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q350341"   # Ovidiu Cernăuțeanu
+reason = "Claude's stage check: database check: Ovi here is the Cuban rapper, not the Romanian-Norwegian singer Ovidiu Cernăuțeanu."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q55641045"   # Members Only
+reason = "Claude's stage check: database check: The sentence names the rapper Danny Towers, but the item is the collective Members Only."
+review = true

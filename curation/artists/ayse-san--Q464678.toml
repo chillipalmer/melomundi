@@ -1,0 +1,14 @@
+# Ayşe Şan
+artist = "wd:Q464678"
+
+[[reject]]
+role = "active"
+place = "wd:Q483154"   # Gaziantep Province
+reason = "Claude's stage check: database check: The sentence names the radio of the city of Gaziantep (Q93338), but the item is the province."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q483154"   # Gaziantep Province
+reason = "Claude's stage check: database check: The sentence says the city of Entab, but the item is Gaziantep Province."
+review = true

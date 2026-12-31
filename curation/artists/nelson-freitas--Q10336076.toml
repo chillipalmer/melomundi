@@ -1,0 +1,14 @@
+# Nelson Freitas
+artist = "wd:Q10336076"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5189775"   # Crucial Conflict
+reason = "Claude's stage check: database check: The sentence names an artist called Crucial, not the Chicago hip-hop group Crucial Conflict."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5189775"   # Crucial Conflict
+reason = "Claude's stage check: database check: The sentence names an artist called Crucial, not the American hip-hop group Crucial Conflict."
+review = true

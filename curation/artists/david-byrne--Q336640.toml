@@ -1,0 +1,26 @@
+# David Byrne
+artist = "wd:Q336640"
+
+[[reject]]
+role = "performed"
+place = "wd:Q18125"   # Manchester
+reason = "Claude's stage check: database check: The sentence means Manchester, Tennessee, not Manchester in England."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q539955"   # Richard Thompson
+reason = "Claude's stage check: database check: The sentence states only a live performance together, which is played_with, not a shared credit."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7714592"   # The Artistics
+reason = "Claude's stage check: database check: The item is an American soul group, not the band Byrne formed with Chris Frantz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q908848"   # Devo
+reason = "Claude's stage check: database check: The sentence says he worked with members of Devo, not with the band itself."
+review = true

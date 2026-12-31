@@ -1,0 +1,20 @@
+# Peret
+artist = "wd:Q1388730"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q11916390"   # Cèlia Sànchez-Mústich
+reason = "Claude's stage check: database check: Peret took part in her book about him, which is not a musical collaboration, and she is a writer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q377828"   # Josep Maria Bardagí i Freixas
+reason = "Claude's stage check: database check: Bardagí is credited only with the arrangements, which does not count as collaboration."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q194333"   # Billy Joel
+reason = "Claude's stage check: database check: The sentence means a singer called Joel at the 1991 OTI Festival, not Billy Joel."
+review = true

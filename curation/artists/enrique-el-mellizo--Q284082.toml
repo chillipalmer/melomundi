@@ -1,0 +1,14 @@
+# Enrique el Mellizo
+artist = "wd:Q284082"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q2321682"   # Chano Lobato
+reason = "Claude's stage check: database check: The sentence says such singers kept his legacy alive, not that he influenced Lobato's music."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q81978"   # Cádiz Province
+reason = "Claude's stage check: database check: The sentence means the city of Cádiz, but the item is the whole province of Cádiz."
+review = true

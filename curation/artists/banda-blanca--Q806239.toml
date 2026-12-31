@@ -1,0 +1,26 @@
+# Banda Blanca
+artist = "wd:Q806239"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q19842080"   # Armando Martínez
+reason = "Claude's stage check: database check: The item is a Venezuelan singer and composer, not the member of this Honduran band."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11260"   # Broadway
+reason = "Claude's stage check: database check: The sentence means Broadway in Los Angeles, but the match is Broadway in New York."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2142493"   # Calle 8
+reason = "Claude's stage check: database check: The sentence means Calle 8 in Miami, not 8th Street in Manhattan."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10750565"   # José Luis Rodríguez
+reason = "Claude's stage check: database check: The sentences mean the band's drummer, not the Venezuelan singer José Luis Rodríguez."
+review = true

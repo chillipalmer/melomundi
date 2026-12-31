@@ -1,0 +1,14 @@
+# Biddu
+artist = "wd:Q4904074"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q8073435"   # Zohaib Hassan
+reason = "Claude's stage check: database check: The sentence only says Biddu signed him for an album, not that he performed Biddu's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3242258"   # Nazia Hassan
+reason = "Claude's stage check: database check: The sentence only says Biddu signed her for an album, not that she performed a work he wrote."
+review = true

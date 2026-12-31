@@ -1,0 +1,38 @@
+# Jimmie Rodgers
+artist = "wd:Q366358"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q302400"   # Aaron Neville
+reason = "Claude's stage check: database check: The sentence only lists artists and does not say Neville performed a work by Rodgers."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q79867"   # Birmingham
+reason = "Claude's stage check: database check: He quit the show as it reached Birmingham; the sentence does not say he performed there."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q23154"   # Bristol
+reason = "Claude's stage check: database check: The Bristol sessions took place in Bristol on the Tennessee-Virginia line, but the item is Bristol, England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7956431"   # WTTF
+reason = "Claude's stage check: database check: The item is a radio station in Tiffin, Ohio, while the sentence means a station in Washington, D.C."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4957814"   # Pine Springs
+reason = "Claude's stage check: database check: The sentence means Pine Springs near Meridian, Mississippi, but the item is in Arizona."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q713099"   # Dwight Yoakam
+reason = "Claude's stage check: database check: The sentence only lists artists and does not say they performed a work by Rodgers."
+review = true

@@ -1,0 +1,32 @@
+# Mustafa Zaman Abbasi
+artist = "wd:Q20810356"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q28092419"   # Abdul Halim Chowdhury
+reason = "Claude's stage check: database check: The sentence means a folk musician, but the item is a Bangladeshi politician of the same name."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12626487"   # Abdul Ghafoor Khan
+reason = "Claude's stage check: database check: The item is a field hockey player, not the music teacher."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q509572"   # Cooch Behar
+reason = "Claude's stage check: database check: The sentence names the village of Balarampur, so the state of Cooch Behar is less specific than stated."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3633212"   # Balarampur
+reason = "Claude's stage check: database check: The match is a census town in Purulia, while his childhood Balarampur is the village in Cooch Behar."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3633212"   # Balarampur
+reason = "Claude's stage check: database check: The birthplace is a village on the Kaljani in Cooch Behar, not the census town in Purulia matched."
+review = true

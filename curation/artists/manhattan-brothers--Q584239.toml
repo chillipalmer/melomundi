@@ -1,0 +1,8 @@
+# Manhattan Brothers
+artist = "wd:Q584239"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1882870"   # Mackay Davashe
+reason = "Claude's stage check: database check: The sentence says Davashe led their backing band, not that they performed a work he wrote."
+review = true

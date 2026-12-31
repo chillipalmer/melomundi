@@ -1,0 +1,14 @@
+# Straitjacket Fits
+artist = "wd:Q7621157"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6066018"   # Ira David Wood III
+reason = "Claude's stage check: database check: The item is an American actor, not the New Zealand bassist David Wood."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15453501"   # Paul Fox
+reason = "Claude's stage check: database check: The sentence means the American record producer Paul Fox, but the item is a British musician who died in 2007."
+review = true

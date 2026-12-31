@@ -1,0 +1,20 @@
+# Dion DiMucci
+artist = "wd:Q1226921"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1099503"   # Clear Lake (California)
+reason = "Claude's stage check: database check: The concert was in Clear Lake, Iowa, but the item is a lake in California."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q535900"   # Angelo D'Aleo
+reason = "Claude's stage check: database check: The sentence only says the label signed Dion's friends, not that they played together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1338839"   # Fred Milano
+reason = "Claude's stage check: database check: The sentence only says the Belmonts, Dion's friends, were signed, not that they played with him."
+review = true

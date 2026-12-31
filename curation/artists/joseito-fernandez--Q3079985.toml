@@ -1,0 +1,20 @@
+# Joseíto Fernández
+artist = "wd:Q3079985"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3269917"   # Ernesto Pérez
+reason = "Claude's stage check: database check: The item is a Spanish judoka, not the composer of the song's music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1054312"   # Centro Habana
+reason = "Claude's stage check: database check: The sentence gives his exact address, calle Gervasio 658, and the fact gives only the municipality."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1563"   # Havana
+reason = "Claude's stage check: database check: The sentence gives the more specific Barrio de Los Sitios, but the fact says only Havana."
+review = true

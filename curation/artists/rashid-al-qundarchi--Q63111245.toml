@@ -1,0 +1,14 @@
+# Rashid al-Qundarchi
+artist = "wd:Q63111245"
+
+[[reject]]
+role = "born"
+place = "wd:Q12190595"   # Oweina
+reason = "Claude's stage check: database check: The sentence means the al-Oweina quarter of Baghdad, not a village in Syria."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4703174"   # Al-Salihiyya
+reason = "Claude's stage check: database check: The sentence means the Salihiyya district of Baghdad, but the item is a village in Palestine."
+review = true

@@ -1,0 +1,32 @@
+# Farida Parveen
+artist = "wd:Q3066919"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3351614"   # Brojen Das
+reason = "Claude's stage check: database check: The item is the Bangladeshi swimmer Brojen Das, not the Lalon song teacher meant."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q13057376"   # M Osman Ghani
+reason = "Claude's stage check: database check: The item is a scientist and academic, not the music teacher Osman Gani of Kushtia."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2093361"   # Natore District
+reason = "Claude's stage check: database check: The Bengali sentence names a specific village in Singra upazila, and the fact gives only the district."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q16344915"   # আবদুল কাদের
+reason = "Claude's stage check: database check: The match is a recipient of the Bir Protik war medal, not the music teacher from Kushtia."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q103758769"   # Mohammad Yasin Shah
+reason = "Claude's stage check: database check: The item is a Kashmiri politician, not the Lalon singer who taught her."
+review = true

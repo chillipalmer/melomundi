@@ -1,0 +1,32 @@
+# Vieux Farka Touré
+artist = "wd:Q517506"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2719925"   # Soulive
+reason = "Claude's stage check: database check: The sentence means Eric Krasno himself, but the match is his band Soulive."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1772804"   # Idan Raichel
+reason = "Claude's stage check: database check: The sentence states only an impromptu get-together at a studio, with no shared work or credit."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: The sentence means the town of Woodstock, NY, not the Woodstock Festival."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q452258"   # Amadou & Mariam
+reason = "Claude's stage check: database check: The sentence means Amadou Bagayoko himself, but the match is the duo Amadou & Mariam."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q452258"   # Amadou & Mariam
+reason = "Claude's stage check: database check: The sentence names Amadou Bagayoko himself, but the item is the duo Amadou & Mariam."
+review = true

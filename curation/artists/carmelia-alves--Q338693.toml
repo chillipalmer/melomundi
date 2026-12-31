@@ -1,0 +1,8 @@
+# Carmélia Alves
+artist = "wd:Q338693"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q121655"   # Carmen Miranda
+reason = "Claude's stage check: database check: She covered hits sung by Carmen Miranda, and the sentence does not say Miranda wrote them."
+review = true

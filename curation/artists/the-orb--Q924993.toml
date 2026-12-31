@@ -1,0 +1,20 @@
+# The Orb
+artist = "wd:Q924993"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q366819"   # Simon Phillips
+reason = "Claude's stage check: database check: The Orb's Simon Phillips is a producer and bassist, but the item is the English drummer born in 1957."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1256129"   # Dreadzone
+reason = "Claude's stage check: database check: The sentence names Tim Bran himself, not his band Dreadzone."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1413921"   # Steeleye Span
+reason = "Claude's stage check: database check: The sentence names Violeta Vicci, but the item is the band Steeleye Span."
+review = true

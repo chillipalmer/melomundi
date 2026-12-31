@@ -1,0 +1,14 @@
+# H. R. Jothipala
+artist = "wd:Q13567235"
+
+[[reject]]
+role = "studied"
+place = "wd:Q7589481"   # St Lawrence College
+reason = "Claude's stage check: database check: The sentence means St Lawrence College in Maradana, Colombo, not the school in Ramsgate, England."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7588654"   # St. John's College, Jaffna
+reason = "Claude's stage check: database check: The sentence means St. John's College in Dematagoda, Colombo, but the item is the school in Jaffna."
+review = true

@@ -1,0 +1,26 @@
+# Bunji Garlin
+artist = "wd:Q4997720"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q140421402"   # Al Shami
+reason = "Claude's stage check: database check: The 2003 soca bhangra guest is not the young Syrian singer-songwriter Al Shami."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q36992295"   # Rita Jones
+reason = "Claude's stage check: database check: The item is a Welsh bowls player, not the singer featured on the song."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q140421402"   # Al Shami
+reason = "Claude's stage check: database check: The item is a present-day Syrian singer, not the Shami featured on a 2003 soca track."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q36992295"   # Rita Jones
+reason = "Claude's stage check: database check: The item is a Welsh bowls player, not the singer featured on the song."
+review = true

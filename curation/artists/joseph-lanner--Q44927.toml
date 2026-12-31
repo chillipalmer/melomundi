@@ -1,0 +1,14 @@
+# Joseph Lanner
+artist = "wd:Q44927"
+
+[[reject]]
+role = "born"
+place = "wd:Q1741"   # Vienna
+reason = "Claude's stage check: database check: The sentence gives St. Ulrich in Vienna, so Vienna alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q184178"   # Johann Strauss I
+reason = "Claude's stage check: database check: Strauss deputised for Lanner in a second orchestra, which does not say they played together."
+review = true

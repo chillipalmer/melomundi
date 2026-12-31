@@ -1,0 +1,14 @@
+# Luis Segura
+artist = "wd:Q3840416"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1708912"   # José Alberto, el Canario
+reason = "Claude's stage check: database check: The sentence is only a fragment with the name and states no collaboration."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1708912"   # José Alberto, el Canario
+reason = "Claude's stage check: database check: The sentence is only a fragment with the name and does not state that they played together."
+review = true

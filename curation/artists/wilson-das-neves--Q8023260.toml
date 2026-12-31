@@ -5,3 +5,21 @@ artist = "wd:Q8023260"
 type = "student_of"
 artist = "wd:Q18707764"   # Joaquim Naegele
 sources = [{ url = "https://pt.wikipedia.org/w/index.php?oldid=71858965", quote = "Estudou música com Joaquim Naegele e logo depois com Darci Barbosa." }]
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10396340"   # Érlon Chaves
+reason = "Claude's stage check: database check: Chaves only arranged the two records, and arranging is not collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q18708118"   # Sérgio de Carvalho
+reason = "Claude's stage check: database check: Sérgio Carvalho is a keyboardist who arranged, which is not collaboration, and the match is a record producer."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1336103"   # João Donato
+reason = "Claude's stage check: database check: The sentence says João Donato wrote arrangements, and arranging is not collaboration."
+review = true

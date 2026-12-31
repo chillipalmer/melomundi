@@ -1,0 +1,32 @@
+# Banjo Paterson
+artist = "wd:Q436699"
+
+[[reject]]
+role = "lived"
+place = "wd:Q65924251"   # Queen Street
+reason = "Claude's stage check: database check: The sentence means Queen Street in Woollahra, Sydney, but the item is a street in the City of London."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q8052489"   # Yeoval
+reason = "Claude's stage check: database check: The family lived on Buckinbah Station near Yeoval, not in Yeoval itself."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2918297"   # Woollahra
+reason = "Claude's stage check: database check: The sentence gives the home as Queen Street, Woollahra, more specific than the suburb."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1380121"   # Yass
+reason = "Claude's stage check: database check: The sentence says a property near Yass, not in Yass."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q580973"   # Orange
+reason = "Claude's stage check: database check: The birth place is Narrambla, near Orange, not Orange itself."
+review = true

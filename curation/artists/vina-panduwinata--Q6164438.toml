@@ -1,0 +1,26 @@
+# Vina Panduwinata
+artist = "wd:Q6164438"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9051722"   # Oddie Agam
+reason = "Claude's stage check: database check: The sentence only lists names and never says she performed their works."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5801203"   # Deddy Dhukun
+reason = "Claude's stage check: database check: The sentence only lists names and does not say she sang songs by Dhukun."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q137567818"   # Adjie Soetama
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say she performed a work by him."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4262957"   # Fariz RM
+reason = "Claude's stage check: database check: The sentence is only a list of names and does not say she performed his work."
+review = true

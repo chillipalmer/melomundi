@@ -1,0 +1,14 @@
+# Orchestra Maquis Original
+artist = "wd:Q3885016"
+
+[[reject]]
+role = "based"
+place = "wd:Q1960"   # Dar es Salaam
+reason = "Claude's stage check: database check: The sentence says they moved to Kinondoni, a district of Dar es Salaam, and the fact gives only the city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3894"   # Kampala
+reason = "Claude's stage check: database check: The sentence says only that they were invited to play in Kampala and performed in Tanzania on the way, not that they performed in Kampala."
+review = true

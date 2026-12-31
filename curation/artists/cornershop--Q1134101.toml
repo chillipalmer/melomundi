@@ -1,0 +1,14 @@
+# Cornershop
+artist = "wd:Q1134101"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q334652"   # Stereolab
+reason = "Claude's stage check: database check: Touring with Stereolab as separate bands is sharing a bill, not making music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11901"   # Beck
+reason = "Claude's stage check: database check: Touring on the same bill as Beck does not state that they made music together."
+review = true

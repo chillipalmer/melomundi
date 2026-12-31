@@ -1,0 +1,26 @@
+# Leenalchi
+artist = "wd:Q108208363"
+
+[[reject]]
+role = "performed"
+place = "wd:Q491511"   # Hongik University
+reason = "Claude's stage check: database check: The sentence means clubs in the Hongdae neighbourhood, not Hongik University itself."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q12612178"   # Lee Yong-jin
+reason = "Claude's stage check: database check: The sentence means the band's drummer, but the match is a comedian of the same name."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21825183"   # Choi Yeon-Jae
+reason = "Claude's stage check: database check: The item is the singer Choi Yeon-Jae, but the sentence means the playwright Kim Yeon-jae."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q387655"   # Noddy Holder
+reason = "Claude's stage check: database check: The sentence means a Korean bassist called Nodi, not Noddy Holder of Slade."
+review = true

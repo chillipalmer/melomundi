@@ -1,0 +1,50 @@
+# Fats Waller
+artist = "wd:Q310476"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q162530"   # Clarence Williams
+reason = "Claude's stage check: database check: The sentence only says his friend Williams helped him get involved with OKeh, not that they made a work together."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q6551052"   # Lincoln Theatre
+reason = "Claude's stage check: database check: The sentence means the Lincoln Theatre in Harlem, New York, but the match is the one in Washington, D.C."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q128891"   # Lafayette
+reason = "Claude's stage check: database check: The sentence means the Lafayette theatre in New York, but the item is the city of Lafayette, Louisiana."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q530846"   # Sara Martin
+reason = "Claude's stage check: database check: Waller failed to attend the session, so he did not accompany Sara Martin."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q49575"   # Dizzy Gillespie
+reason = "Claude's stage check: database check: Gillespie only cites Waller's style in an interview; the sentence states no influence on Gillespie's music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q21195"   # Scandinavia
+reason = "Claude's stage check: database check: The sentence says only that he spent September in Scandinavia, not that he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6551052"   # Lincoln Theatre
+reason = "Claude's stage check: database check: The item is the Lincoln Theatre in Washington, D.C., while Waller played at the one in Harlem, New York."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q62295"   # St. Albans
+reason = "Claude's stage check: database check: The sentence names Addisleigh Park, a section of St. Albans with its own item, so St. Albans is less specific."
+review = true

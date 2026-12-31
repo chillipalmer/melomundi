@@ -1,0 +1,20 @@
+# Winston Mankunku Ngozi
+artist = "wd:Q1527319"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1335425"   # Mike Campbell
+reason = "Claude's stage check: database check: The item is the American rock guitarist, not the player on this South African jazz album."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q27031728"   # Mike Perry
+reason = "Claude's stage check: database check: The item is a Swedish DJ, not the South African bassist Mike Perry."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q27031728"   # Mike Perry
+reason = "Claude's stage check: database check: The item is a Swedish DJ, not the musician who recorded with Mankunku in 1987."
+review = true

@@ -1,0 +1,14 @@
+# Isao Sasaki
+artist = "wd:Q1193064"
+
+[[reject]]
+role = "performed"
+place = "wd:Q681144"   # Zepp
+reason = "Claude's stage check: database check: The sentences mean Zepp Haneda in Tokyo, but the item is the whole Zepp chain, placed in Sapporo."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q907398"   # Musashi Province
+reason = "Claude's stage check: database check: The sentence means Musashi school, not the old Musashi Province."
+review = true

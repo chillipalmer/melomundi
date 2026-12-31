@@ -1,0 +1,14 @@
+# Nuova Compagnia di Canto Popolare
+artist = "wd:Q3879772"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q559894"   # Roberto De Simone
+reason = "Claude's stage check: database check: The sentence only says that meeting De Simone steered their research, not that they performed a work he wrote."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1648202"   # 99 Posse
+reason = "Claude's stage check: database check: The sentence names the singer Zulù as a person, but the item is his band 99 Posse."
+review = true

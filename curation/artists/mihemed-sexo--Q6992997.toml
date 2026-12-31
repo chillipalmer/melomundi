@@ -1,0 +1,14 @@
+# Mihemed Şêxo
+artist = "wd:Q6992997"
+
+[[reject]]
+role = "performed"
+place = "wd:Q16864824"   # Rivoli Cinema
+reason = "Claude's stage check: database check: The concert was at a Rivoli cinema in Lebanon, not the one in Melbourne, Australia."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q625702"   # Aram Tigran
+reason = "Claude's stage check: database check: The sentence states a sympathy for Tigran's music, not an influence on his own."
+review = true

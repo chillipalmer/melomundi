@@ -1,0 +1,32 @@
+# Tito Rodríguez
+artist = "wd:Q705847"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q683886"   # Cheo Feliciano
+reason = "Claude's stage check: database check: Feliciano was offered a job as band boy, which is not playing music together."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q1702401"   # Johnny Rodriguez
+reason = "Claude's stage check: database check: The item is another American singer of that name, not Tito's brother, the Puerto Rican singer and composer (Q66092180)."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence gives Barrio Obrero, Santurce, and the fact says only Puerto Rico."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1294658"   # Pacific Ocean Park
+reason = "Claude's stage check: database check: The house was in Ocean Park, Santurce, Puerto Rico, not Pacific Ocean Park in California."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q511729"   # Santurce
+reason = "Claude's stage check: database check: The sentence gives Ocean Park, Santurce, and the fact says only Santurce."
+review = true

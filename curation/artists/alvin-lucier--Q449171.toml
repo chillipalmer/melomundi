@@ -1,0 +1,26 @@
+# Alvin Lucier
+artist = "wd:Q449171"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q553493"   # Arthur Berger
+reason = "Claude's stage check: database check: The sentence only names a conversation with Thomas Moore and says nothing of Arthur Berger."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2033174"   # Quincy Porter
+reason = "Claude's stage check: database check: The sentence is only the title of an interview and does not mention Quincy Porter."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q16206743"   # Trevor Cox
+reason = "Claude's stage check: database check: Trevor Cox is an academic and broadcaster, plainly not a musician."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1634948"   # The Town Hall
+reason = "Claude's stage check: database check: The sentence only says he met two composers at a concert there, not that he performed."
+review = true

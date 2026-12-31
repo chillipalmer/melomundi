@@ -1,0 +1,14 @@
+# Julio Preciado
+artist = "wd:Q6309481"
+
+[[reject]]
+role = "performed"
+place = "wd:Q44244"   # Santa Fe
+reason = "Claude's stage check: database check: Santa Fe is a rodeo venue in Mexico City, but the item is the city in Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q828"   # Americas
+reason = "Claude's stage check: database check: Americano is the name of a rodeo venue in Mexico City, not the Americas."
+review = true

@@ -1,0 +1,20 @@
+# Tony Murena
+artist = "wd:Q3531839"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5121935"   # Ciro's
+reason = "Claude's stage check: database check: The sentence means the Ciro's club in France, but the item is the nightclub in West Hollywood."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q808539"   # Pierre Ferret
+reason = "Claude's stage check: database check: The sentence means Matelo Ferret, but the item is Pierre Ferret; Matelo has his own item, Q1908167."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3757"   # Java
+reason = "Claude's stage check: database check: Java here is a club in France, not the Indonesian island."
+review = true

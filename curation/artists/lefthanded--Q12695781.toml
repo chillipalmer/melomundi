@@ -1,0 +1,8 @@
+# Lefthanded
+artist = "wd:Q12695781"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q180453"   # Dolly Parton
+reason = "Claude's stage check: database check: Dolly is a singer of this Malaysian band, not Dolly Parton."
+review = true

@@ -1,0 +1,14 @@
+# Petit Yodé
+artist = "wd:Q3377226"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q48778115"   # Yodé & Siro
+reason = "Claude's stage check: database check: The sentence means his partner Siro, but the item is the duo Yodé & Siro, his own group."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q48778115"   # Yodé & Siro
+reason = "Claude's stage check: database check: The name read is Siro, the partner, but the match is the duo Yodé & Siro, which includes S himself."
+review = true

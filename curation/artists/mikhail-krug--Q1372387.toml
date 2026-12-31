@@ -1,0 +1,20 @@
+# Mikhail Krug
+artist = "wd:Q1372387"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2288"   # Tver
+reason = "Claude's stage check: database check: \"Tver\" here is the name of the studio, not a statement that he recorded in the city."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q512"   # Vladimir Vysotsky
+reason = "Claude's stage check: database check: The sentence only says Vysotsky was his idol, not that he performed his songs."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4380523"   # Proletarsky District
+reason = "Claude's stage check: database check: Krug's Proletarsky District is the one in Tver, not the one in Rostov-on-Don."
+review = true

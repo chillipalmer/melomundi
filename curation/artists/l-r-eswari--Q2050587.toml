@@ -1,0 +1,14 @@
+# L. R. Eswari
+artist = "wd:Q2050587"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The sentence means Soolamangalam Rajalakshmi alone, but the match is the duo Soolamangalam Sisters."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The sentence means the singer Soolamangalam Rajalakshmi, but the item is the duo Soolamangalam Sisters."
+review = true

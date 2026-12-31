@@ -1,0 +1,32 @@
+# Link Wray
+artist = "wd:Q252248"
+
+[[reject]]
+role = "performed"
+place = "wd:Q72259"   # Portsmouth
+reason = "Claude's stage check: database check: The sentence means Portsmouth, Virginia, but the match is Portsmouth in England."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q23109"   # Norfolk
+reason = "Claude's stage check: database check: The sentence means Norfolk, Virginia, but the item is the English county."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q72259"   # Portsmouth
+reason = "Claude's stage check: database check: The sentence means Portsmouth, Virginia, not Portsmouth in England."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1454"   # North Carolina
+reason = "Claude's stage check: database check: The birthplace is given as Dunn, North Carolina, but the fact says only North Carolina."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1370"   # Virginia
+reason = "Claude's stage check: database check: The sentence gives Portsmouth, Virginia, and the fact says only Virginia."
+review = true

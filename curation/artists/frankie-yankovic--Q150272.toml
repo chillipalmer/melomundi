@@ -1,0 +1,14 @@
+# Frankie Yankovic
+artist = "wd:Q150272"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15485458"   # Joey Miskulin
+reason = "Claude's stage check: database check: The sentence only says Miskulin played with Yankovic, not that they shared a credit."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q15485458"   # Joey Miskulin
+reason = "Claude's stage check: database check: The sentence only says Miskulin played with Yankovic, not that Yankovic performed a work written by him."
+review = true

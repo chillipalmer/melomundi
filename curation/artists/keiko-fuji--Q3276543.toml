@@ -1,0 +1,20 @@
+# Keiko Fuji
+artist = "wd:Q3276543"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7039629"   # Nippon Kan Theatre
+reason = "Claude's stage check: database check: The recital was at the Nihon Gekijo in Tokyo, not the Nippon Kan Theatre in Seattle."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q801017"   # Kinshichō Station
+reason = "Claude's stage check: database check: The sentences mean the Kinshichō neighbourhood and its theatre, not the railway station."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q11511835"   # Asahichō
+reason = "Claude's stage check: database check: The sentence means Asahichō in Asahikawa, Hokkaido, but the item is in Hachiōji, Tokyo."
+review = true

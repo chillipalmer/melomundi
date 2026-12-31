@@ -1,0 +1,20 @@
+# Ma Sze-tsang
+artist = "wd:Q14236877"
+
+[[reject]]
+role = "performed"
+place = "wd:Q16572"   # Guangzhou
+reason = "Claude's stage check: database check: The sentence names the Xiguan and Nanguan districts of Guangzhou, more specific than the city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q404763"   # Nanyang
+reason = "Claude's stage check: database check: Here 南洋 means Southeast Asia, but the match is the city of Nanyang in Henan, China."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q404763"   # Nanyang
+reason = "Claude's stage check: database check: Here 南洋 means maritime Southeast Asia, not the city of Nanyang in Henan."
+review = true

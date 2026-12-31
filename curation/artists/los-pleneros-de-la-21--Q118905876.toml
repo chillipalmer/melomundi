@@ -1,0 +1,20 @@
+# Los Pleneros de la 21
+artist = "wd:Q118905876"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5611381"   # Grove City College
+reason = "Claude's stage check: database check: The sentence means City College in New York, home of Aaron Davis Hall, not Grove City College in Pennsylvania."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1349443"   # Juan Gutiérrez de Padilla
+reason = "Claude's stage check: database check: The founder is a percussionist from Santurce, not the Baroque composer Juan Gutiérrez de Padilla."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6547379"   # Benjamin Flores Jr.
+reason = "Claude's stage check: database check: The item is an American child actor, not the percussionist of this group."
+review = true

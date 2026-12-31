@@ -1,0 +1,62 @@
+# Titiek Puspa
+artist = "wd:Q6147504"
+
+[[reject]]
+role = "active"
+place = "wd:Q1959679"   # Hotel Des Indes
+reason = "Claude's stage check: database check: The hotel was in Harmoni, Jakarta, but the item is the one in The Hague."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q17411362"   # Eddy Silitonga
+reason = "Claude's stage check: database check: The sentence does not mention Eddy Silitonga at all."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4944240"   # Euis Darliah
+reason = "Claude's stage check: database check: The sentence is only a record title and does not mention Euis Darliah."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q5896813"   # Hetty Koes Endang
+reason = "Claude's stage check: database check: The sentence does not mention Hetty Koes Endang at all."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q12499327"   # Muhaimin Iskandar
+reason = "Claude's stage check: database check: The item is the politician Muhaimin Iskandar, while the sentence means Iskandar, a songwriter and orchestra leader."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q732135"   # Chrisye
+reason = "Claude's stage check: database check: The sentence is only a record title and does not mention Chrisye."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q11229833"   # Itje Trisnawati
+reason = "Claude's stage check: database check: The sentence names neither Itje Trisnawati nor a work by Titiek Puspa."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q12495102"   # Lokananta
+reason = "Claude's stage check: database check: The sentence says she recorded for the Lokananta record label, not that she recorded at a place of that name."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3391654"   # Jessica Iskandar
+reason = "Claude's stage check: database check: The sentence means the songwriter Iskandar, but the item is an Indonesian actress."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q10114"   # South Jakarta
+reason = "Claude's stage check: database check: The sentence names Setiabudi in South Jakarta, and the fact gives only South Jakarta."
+review = true

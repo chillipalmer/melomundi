@@ -1,0 +1,20 @@
+# Los Temerarios
+artist = "wd:Q3244395"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3267860"   # L.A. Live
+reason = "Claude's stage check: database check: The sentence names the Nokia Theatre, but the item is the whole L.A. Live complex; the theatre has its own item."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3392"   # Nile
+reason = "Claude's stage check: database check: Río Nilo is a venue in Guadalajara, Jalisco, not the river Nile."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q5148245"   # Colonia Morelos
+reason = "Claude's stage check: database check: The sentence means Colonia Morelos in Fresnillo, Zacatecas, not the one in Mexico City."
+review = true

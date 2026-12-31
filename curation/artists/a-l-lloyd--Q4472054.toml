@@ -1,0 +1,14 @@
+# A. L. Lloyd
+artist = "wd:Q4472054"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1192339"   # Ewan MacColl
+reason = "Claude's stage check: database check: The sentence only quotes MacColl describing Lloyd and states no joint work."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1192339"   # Ewan MacColl
+reason = "Claude's stage check: database check: The sentence only quotes MacColl describing Lloyd and says nothing of playing together."
+review = true

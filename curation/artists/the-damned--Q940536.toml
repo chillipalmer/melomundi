@@ -1,0 +1,14 @@
+# The Damned
+artist = "wd:Q940536"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q431496"   # Davey Havok
+reason = "Claude's stage check: database check: Havok credits Dave Vanian personally as a vocal influence, not the band."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q809094"   # Barry Ryan
+reason = "Claude's stage check: database check: The sentence calls Eloise a hit by Barry Ryan, not a work he wrote."
+review = true

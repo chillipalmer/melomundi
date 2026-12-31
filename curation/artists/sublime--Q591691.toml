@@ -1,0 +1,26 @@
+# Sublime
+artist = "wd:Q591691"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1140560"   # Long Beach Peninsula
+reason = "Claude's stage check: database check: The sentence means Long Beach, California (Belmont Shore), not the Long Beach Peninsula in Washington State."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3259011"   # Long Beach Shortbus
+reason = "Claude's stage check: database check: The sentence names the guitarist Trey Pangborn, but the item is the band Long Beach Shortbus."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q918458"   # Mad Professor
+reason = "Claude's stage check: database check: He only remixed existing Sublime songs, which is not working on them together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q898207"   # Scientist
+reason = "Claude's stage check: database check: Scientist only remixed existing Sublime songs, which is not working together with the band."
+review = true

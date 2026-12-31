@@ -1,0 +1,26 @@
+# Hayedeh
+artist = "wd:Q3056796"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q17992956"   # Hooshmand Aghili
+reason = "Claude's stage check: database check: Hayedeh was the singer of \"Sarab\"; nothing says she wrote it."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q99"   # California
+reason = "Claude's stage check: database check: The sentences name San José, California, so California alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7903"   # Casablanca
+reason = "Claude's stage check: database check: Casablanca here is a nightclub in the San Francisco suburbs, not the city in Morocco."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3616"   # Tehran
+reason = "Claude's stage check: database check: The sentence says she lived in the Amirabad neighbourhood of Tehran, so Tehran alone is less specific than stated."
+review = true

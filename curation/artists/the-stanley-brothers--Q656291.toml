@@ -1,0 +1,38 @@
+# The Stanley Brothers
+artist = "wd:Q656291"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6128458"   # James Alan Shelton
+reason = "Claude's stage check: database check: The bare list line does not state membership of the Stanley Brothers, whose duo ended when Shelton was a child."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q170042"   # Bill Monroe
+reason = "Claude's stage check: database check: The sentence only reports Monroe's complaint that they copied him, not a stated influence."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6671741"   # Lonesome Pine Fiddlers
+reason = "Claude's stage check: database check: The sentence names the musician Melvin Goins, but the item is the band Lonesome Pine Fiddlers."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q23154"   # Bristol
+reason = "Claude's stage check: database check: The sentence means Bristol, Tennessee, but the match is Bristol in England."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q170042"   # Bill Monroe
+reason = "Claude's stage check: database check: Only Carter performed with Bill Monroe, not the Stanley Brothers as a group."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6141435"   # James Price
+reason = "Claude's stage check: database check: The item is a Danish composer, not the bluegrass fiddler of the Stanley Brothers."
+review = true

@@ -1,0 +1,38 @@
+# Yoko Ono
+artist = "wd:Q117012"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1659563"   # Ima Robot
+reason = "Claude's stage check: database check: Ima was Sean Lennon's 1990s band, not the American band Ima Robot."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q9614613"   # André Singer
+reason = "Claude's stage check: database check: The item is a Brazilian university teacher, not the Viennese-trained composer who taught at Sarah Lawrence."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1659563"   # Ima Robot
+reason = "Claude's stage check: database check: The sentence means Sean Lennon's band Ima, not the band Ima Robot."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q188626"   # Sonic Youth
+reason = "Claude's stage check: database check: Only the principal members of Sonic Youth interpreted her songs, not the band itself."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2599"   # Paul McCartney
+reason = "Claude's stage check: database check: The sentence is about a dispute over songwriting credits, not work they did together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q464109"   # Scissor Sisters
+reason = "Claude's stage check: database check: The sentence says members of Scissor Sisters sang her songs, not the band."
+review = true
