@@ -12,9 +12,3 @@ role = "performed"
 place = "wd:Q681144"   # Zepp
 reason = "Claude's stage check: database check: The sentences mean Zepp Osaka Bayside and Zepp Tokyo, but the match is the whole chain, placed in Sapporo."
 review = true
-
-[[reject_connection]]
-type = "collaborated"
-artist = "wd:Q630385"   # Flow
-reason = "Claude's stage check: database check: The sentence says only members of FLOW worked with them, not the group FLOW."
-review = true

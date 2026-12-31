@@ -19,12 +19,6 @@ place = "wd:Q463677"   # American Center
 reason = "Claude's stage check: database check: The matched item is a building in Southfield, Michigan, not the American Center in Paris."
 review = true
 
-[[reject_connection]]
-type = "influenced_by"
-artist = "wd:Q1398397"   # Seán Ó Riada
-reason = "Claude's stage check: database check: The sentence states enthusiasm for a parallel approach, not an influence on his music."
-review = true
-
 [[reject]]
 role = "performed"
 place = "wd:Q42295243"   # Cinéma Omnia République
