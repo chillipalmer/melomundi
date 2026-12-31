@@ -32,7 +32,9 @@ jobs:
             use=$(python3 .github/usage.py run.jsonl); set -- $use
             echo "$(date -u +%H:%M) $g: $(python3 top/check.py $g 2>&1 | tail -1); $(( $(date +%s) - t0 )) s; $use"
             echo "$(date -u +%FT%TZ) $g $(( $(date +%s) - t0 )) s $use" >> top/usage-$K.log
-            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$(cat top/usage_cap)') or '$3' == 'rejected' else 1)"; then echo "$g: $use" > top/stop; fi
+            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$(cat top/usage_cap)') else 1)"; then echo "$g: $use" > top/stop; fi
             git add top; git commit -qm "Leading musicians: $g" || true
             for i in 1 2 3 4 5 6; do git pull -q --rebase origin tools/top-lists && git push -q origin HEAD:tools/top-lists && break; sleep $((RANDOM % 10 + 3)); done
+            # leave a quarter of the 5-hour window to Noah: wait for the next one
+            w=$(python3 top/wait.py run.jsonl); [ "$w" -gt 0 ] && echo "waiting $w s for the 5-hour window" && sleep $w
           done
