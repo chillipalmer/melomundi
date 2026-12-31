@@ -1,32 +1,30 @@
 {
- "key": "Q2078494|fact|performed|wd:Q42735|",
- "musician": "Yvonne George",
- "musician_qid": "Q2078494",
+ "key": "Q16247519|fact|born|wd:Q134907|",
+ "musician": "Thomas Chauke",
+ "musician_qid": "Q16247519",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The Olympia is the Paris music hall, but the item is the city of Olympia in Washington State.",
+  "role": "born",
+  "place": "wd:Q134907",
+  "reason": "Claude's stage check: database check: The birthplace is given as Saselemani, Limpopo, but the fact says only Limpopo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q134907",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Olympia"
+    "Limpopo"
    ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [
-    "1922"
-   ],
+   "matched_label": "Limpopo",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371459774",
-     "n": 3,
-     "sentence": "George debuted at the Olympia in 1922, singer her famous Nous irons à Valparaiso (We will go to Valparaiso) and Good bye Farewell.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392863710",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Saselemani, Limpopo, South Africa",
      "status": "settled"
     }
    ]

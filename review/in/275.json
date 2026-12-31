@@ -1,32 +1,32 @@
 {
- "key": "Q1744189|fact|performed|wd:Q1798541|",
- "musician": "Los Mirlos",
- "musician_qid": "Q1744189",
+ "key": "Q108208363|link|has_member|wd:Q387655",
+ "musician": "Leenalchi",
+ "musician_qid": "Q108208363",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1798541",
-  "reason": "Claude's stage check: database check: The Bosques de la Plata are the park in La Plata where the festival was held, not the La Plata Museum.",
+  "type": "has_member",
+  "artist": "wd:Q387655",
+  "reason": "Claude's stage check: database check: The sentence means a Korean bassist called Nodi, not Noddy Holder of Slade.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1798541",
+ "matched_to": "Q387655",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Bosques de la Plata"
+    "노디"
    ],
-   "matched_label": "La Plata Museum",
+   "matched_label": "Noddy Holder",
    "how": "searched",
    "dates": [
-    "abril del 2012"
+    "2024년"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175793097",
-     "n": 13,
-     "sentence": "En abril del 2012 retornaron nuevamente a Argentina para presentarse en dos eventos populares, la primera junto a Los Gedes y en el cuarto Festival Internacional Folklórico de Buenos Aires - FIFBA al lado de El Arbolito + La Chilinga, Bruno Arias, Las Hermanitas Cari, donde asistieron más de 30,000 personas que llenaron los Bosques de la Plata.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42451476",
+     "n": 17,
+     "sentence": "이후 리듬 파트와 소리꾼 진용이 여러 차례 바뀌었으며, 2024년 시점에는 원년 멤버인 장영규와 안이호를 축으로 보컬 전효정·최수인, 베이스 노디, 드럼 이용진이 합류한 편성으로 재편되었다.",
      "status": "settled"
     }
    ]

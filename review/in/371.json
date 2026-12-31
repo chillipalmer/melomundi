@@ -1,32 +1,32 @@
 {
- "key": "Q7235184|link|has_member|wd:Q27917817",
- "musician": "Potshot",
- "musician_qid": "Q7235184",
+ "key": "Q3885016|fact|performed|wd:Q3894|",
+ "musician": "Orchestra Maquis Original",
+ "musician_qid": "Q3885016",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q27917817",
-  "reason": "Claude's stage check: database check: The drummer KOBAYASHI is not shown to be composer Shingo Kobayashi, born 1958.",
+  "role": "performed",
+  "place": "wd:Q3894",
+  "reason": "Claude's stage check: database check: The sentence says only that they were invited to play in Kampala and performed in Tanzania on the way, not that they performed in Kampala.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q27917817",
+ "matched_to": "Q3894",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "KOBAYASHI"
+    "Kampala"
    ],
-   "matched_label": "Shingo Kobayashi",
-   "how": "searched",
+   "matched_label": "Kampala",
+   "how": "link",
    "dates": [
-    "1998年4月"
+    "1972"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
-     "n": 64,
-     "sentence": "KOBAYASHI（ドラム）1998年4月にサポートで参加 - 1998年6月に正式に加入",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1255189617",
+     "n": 3,
+     "sentence": "In 1972, they were invited to play in Kampala, Uganda, and on the way there performed a few gigs in Tanzania.",
      "status": "settled"
     }
    ]

@@ -1,66 +1,50 @@
 {
- "key": "Q1990992|link|played_with|wd:Q213844",
- "musician": "Azis",
- "musician_qid": "Q1990992",
+ "key": "Q9609477|link|performed_work_by|wd:Q10343492",
+ "musician": "Amado Batista",
+ "musician_qid": "Q9609477",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q213844",
-  "reason": "Claude's stage check: database check: The item is the actress Judith Malina, not the Bulgarian singer Malina.",
+  "type": "performed_work_by",
+  "artist": "wd:Q10343492",
+  "reason": "Claude's stage check: database check: The item is the priest Padre Zezinho, not the songwriter José Fernandes.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q213844",
+ "matched_to": "Q10343492",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Малина"
+    "José Fernandes"
    ],
-   "matched_label": "Judith Malina",
+   "matched_label": "José Fernandes de Oliveira",
    "how": "searched",
-   "dates": [
-    "2006"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 16,
-     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
-     "status": "settled"
-    },
-    {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 19,
-     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
+     "n": 17,
+     "sentence": "Entre outras, tiveram sucesso as músicas \"Serenata\", composta por ele e José Fernandes , \"O Julgamento\", escrita Walter José e Sebastião Ferreira da Silva, \"O Acidente\", de Roberto Ney e Deny Wilson, \"Ah!",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Малина"
+    "José Fernandes"
    ],
-   "matched_label": "Judith Malina",
+   "matched_label": "José Fernandes de Oliveira",
    "how": "searched",
    "dates": [
-    "2006"
+    "1998"
    ],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 16,
-     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
-     "status": "settled"
-    },
-    {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 19,
-     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
+     "n": 20,
+     "sentence": "Em 1998, lançou seu primeiro álbum ao vivo, Amado Batista Ao Vivo, que teve músicas como \"Anjo Bom\", de Sebastião Ferreira da Silva e Ary Gonçalves, \"Seresteiro das Noites\", composta por José Fernandes, \"Vida Cor de Rosa\", escrita por Odair José, Xandó e Ricardo Noronha, além de músicas em parceria com Reginaldo Sodré, como \"Pra Que Fugir de Mim\" e \"Como Na Primeira Vez\".",
      "status": "settled"
     }
    ]

@@ -1,30 +1,73 @@
 {
- "key": "Q11856039|link|collaborated|wd:Q15613281",
- "musician": "Detty Kurnia",
- "musician_qid": "Q11856039",
+ "key": "Q2038255|link|collaborated|wd:Q55974070",
+ "musician": "Celina González",
+ "musician_qid": "Q2038255",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q15613281",
-  "reason": "Claude's stage check: database check: The item is the band Sandii & The Sunsetz, not the producer Makoto Kubota himself.",
+  "artist": "wd:Q55974070",
+  "reason": "Claude's stage check: database check: The sentences mean Reutilio Domínguez himself, but the item is the duo Celina & Reutilio.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q15613281",
+ "matched_to": "Q55974070",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Makoto Kubota"
+    "Reutilio Domínguez"
    ],
-   "matched_label": "Sandii & The Sunsetz",
-   "how": "searched",
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1342391544",
-     "n": 11,
-     "sentence": "For her international singing assignments she collaborated with Makoto Kubota, producer in Japan and released the album Rayungan, which was a remix released in Japan.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 1,
+     "sentence": "Es más sabida por ser coautora de A Santa Bárbara con su socio Reutilio Domínguez.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
      "status": "settled"
     }
    ]

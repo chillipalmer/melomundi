@@ -1,30 +1,32 @@
 {
- "key": "Q5484003|fact|lived|wd:Q2887|",
- "musician": "Francisco Ulloa",
- "musician_qid": "Q5484003",
+ "key": "Q1290210|fact|performed|wd:Q695|",
+ "musician": "Eduard Toldrà",
+ "musician_qid": "Q1290210",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2887",
-  "reason": "Claude's stage check: database check: The sentence means Santiago in the Dominican Republic, not Santiago in Chile.",
+  "role": "performed",
+  "place": "wd:Q695",
+  "reason": "Claude's stage check: database check: The Palau is the concert hall in Barcelona, not the Pacific country.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2887",
+ "matched_to": "Q695",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Santiago"
+    "Palau"
    ],
-   "matched_label": "Santiago",
+   "matched_label": "Palau",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "19 maig 1950"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1350008012",
-     "n": 2,
-     "sentence": "He currently resides in Santiago, Dominican Republic.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=38953189",
+     "n": 81,
+     "sentence": "Eduard Toldrà va efectuar la seva última actuació en públic com a violinista interpretant amb Francesc Costa el doble Concert de Bach en el Palau, el 19 maig 1950, acompanyats per l'Orquestra Municipal dirigida per Ernest Bour.",
      "status": "settled"
     }
    ]

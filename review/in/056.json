@@ -1,30 +1,30 @@
 {
- "key": "Q53567275|fact|lived|wd:Q4735979|",
- "musician": "Bryant Myers",
- "musician_qid": "Q53567275",
+ "key": "Q806239|fact|performed|wd:Q11260|",
+ "musician": "Banda Blanca",
+ "musician_qid": "Q806239",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4735979",
-  "reason": "Claude's stage check: database check: The sentence means Loma Alta in Carolina, Puerto Rico, but the item is Alta Loma in California.",
+  "role": "performed",
+  "place": "wd:Q11260",
+  "reason": "Claude's stage check: database check: The sentence means Broadway in Los Angeles, but the match is Broadway in New York.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4735979",
+ "matched_to": "Q11260",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Loma Alta"
+    "Calle Broadway"
    ],
-   "matched_label": "Alta Loma",
+   "matched_label": "Broadway",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385250383",
-     "n": 6,
-     "sentence": "Bryant Myers was born and grew up in a neighborhood called Loma Alta from Carolina, Puerto Rico, in what he describes as a hazardous environment (the alleys and streets).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
+     "n": 35,
+     "sentence": "* Carnaval de la Calle Broadway en Los Ángeles, California",
      "status": "settled"
     }
    ]

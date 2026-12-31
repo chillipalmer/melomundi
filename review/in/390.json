@@ -1,40 +1,30 @@
 {
- "key": "Q2670911|fact|performed|wd:Q11576098|",
- "musician": "Raquel Meller",
- "musician_qid": "Q2670911",
+ "key": "Q107288|link|student_of|wd:Q4747954",
+ "musician": "Queen Liliʻuokalani",
+ "musician_qid": "Q107288",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q11576098",
-  "reason": "Claude's stage check: database check: The sentence means a music lounge in 1908, not the Madrid clubhouse building of the Gran Peña society.",
+  "type": "student_of",
+  "artist": "wd:Q4747954",
+  "reason": "Claude's stage check: database check: He was a missionary who taught her general schooling in English, not a musician or music teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11576098",
+ "matched_to": "Q4747954",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "La Gran Peña"
+    "Amos Starr Cooke"
    ],
-   "matched_label": "Sede de la Gran Peña",
+   "matched_label": "Amos Starr Cooke",
    "how": "link",
-   "dates": [
-    "February 1908",
-    "febrero de 1908"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389148871",
-     "n": 14,
-     "sentence": "Under the tutelage of Oliver, the young singer made her debut in the lounge La Gran Peña in February 1908 under the name La Bella Rachel.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176437788",
-     "n": 10,
-     "sentence": "Bajo la tutela de Marta Oliver, Paca debutó en el salón La Gran Peña en febrero de 1908 bajo el nombre de La Bella Raquel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393834342",
+     "n": 35,
+     "sentence": "Liliʻuokalani later noted that these \"pupils were exclusively persons whose claims to the throne were acknowledged.\" She, along with her two older brothers James Kaliokalani and David Kalākaua, as well as her thirteen royal cousins, were taught in English by American missionaries Amos Starr Cooke and his wife, Juliette Montague Cooke.",
      "status": "settled"
     }
    ]

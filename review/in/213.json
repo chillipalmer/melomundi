@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|collaborated|wd:Q1220625",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q3056796|fact|lived|wd:Q3616|",
+ "musician": "Hayedeh",
+ "musician_qid": "Q3056796",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1220625",
-  "reason": "Claude's stage check: database check: The list is of separate performances on a tribute album, and El Cigala's is not with Valderrama.",
+  "role": "lived",
+  "place": "wd:Q3616",
+  "reason": "Claude's stage check: database check: The sentence says she lived in the Amirabad neighbourhood of Tehran, so Tehran alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1220625",
+ "matched_to": "Q3616",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Diego el Cigala"
+    "تهران"
    ],
-   "matched_label": "Diego El Cigala",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "Tehran",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Diego el Cigala"
-   ],
-   "matched_label": "Diego El Cigala",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45121167",
+     "n": 49,
+     "sentence": "هایده پس از ازدواج در محلهٔ امیرآباد تهران زندگی کرد و از این ازدواج صاحب سه فرزند شد.",
      "status": "settled"
     }
    ]

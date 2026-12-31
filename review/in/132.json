@@ -1,32 +1,30 @@
 {
- "key": "Q5195799|fact|performed|wd:Q5789792|",
- "musician": "Felpeyu",
- "musician_qid": "Q5195799",
+ "key": "Q729101|fact|studied|wd:Q20747611|",
+ "musician": "Dionysis Savvopoulos",
+ "musician_qid": "Q729101",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5789792",
-  "reason": "Claude's stage check: database check: Felpeyu is an Asturian band and Corvera most likely means Corvera de Asturias, not the village in Murcia.",
+  "role": "studied",
+  "place": "wd:Q20747611",
+  "reason": "Claude's stage check: database check: The sentence means the Law School of Thessaloniki, not the French School.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5789792",
+ "matched_to": "Q20747611",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Corvera"
+    "Νομική Σχολή Θεσσαλονίκης"
    ],
-   "matched_label": "Corvera",
+   "matched_label": "French School of Thessaloniki",
    "how": "searched",
-   "dates": [
-    "24 June 2006"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362594401",
-     "n": 16,
-     "sentence": "On 24 June 2006, as Felpeyu was travelling from a performance in Corvera to another venue in Barcelona, the group's van overturned on the road.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11981484",
+     "n": 6,
+     "sentence": "Το 1963 μετακόμισε στην Αθήνα και εγκατέλειψε τη Νομική Σχολή Θεσσαλονίκης, προκειμένου να ασχοληθεί με το τραγούδι.",
      "status": "settled"
     }
    ]

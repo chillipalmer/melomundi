@@ -1,30 +1,32 @@
 {
- "key": "Q602486|fact|lived|wd:Q18004562|",
- "musician": "Enric Morera",
- "musician_qid": "Q602486",
+ "key": "Q336640|link|member_of|wd:Q7714592",
+ "musician": "David Byrne",
+ "musician_qid": "Q336640",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q18004562",
-  "reason": "Claude's stage check: database check: The item is a farmhouse in Roses, not the one by Sant Sebastià beach in Sitges.",
+  "type": "member_of",
+  "artist": "wd:Q7714592",
+  "reason": "Claude's stage check: database check: The item is an American soul group, not the band Byrne formed with Chris Frantz.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q18004562",
+ "matched_to": "Q7714592",
  "facts": [
   {
-   "role": "lived",
+   "role": "member_of",
    "names_as_read": [
-    "Mas d'en Puig"
+    "Artistics"
    ],
-   "matched_label": "Mas Puig",
+   "matched_label": "The Artistics",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39432632",
-     "n": 53,
-     "sentence": "Durant diversos períodes va residir a la vila, en habitatges propers a la platja de Sant Sebastià, al Mas d'en Puig i a la propietat coneguda com la Sínia Morera.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392743131",
+     "n": 25,
+     "sentence": "He returned to Providence in 1973 and formed a band called the Artistics with fellow RISD student Chris Frantz.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q53567275|fact|born|wd:Q1183|",
- "musician": "Bryant Myers",
- "musician_qid": "Q53567275",
+ "key": "Q806239|fact|performed|wd:Q2142493|",
+ "musician": "Banda Blanca",
+ "musician_qid": "Q806239",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1183",
-  "reason": "Claude's stage check: database check: The sentence says Loma Alta, Puerto Rico; the fact gives only Puerto Rico.",
+  "role": "performed",
+  "place": "wd:Q2142493",
+  "reason": "Claude's stage check: database check: The sentence means Calle 8 in Miami, not 8th Street in Manhattan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1183",
+ "matched_to": "Q2142493",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Puerto Rico"
+    "Calle 8"
    ],
-   "matched_label": "Puerto Rico",
+   "matched_label": "Calle 8",
    "how": "searched",
-   "dates": [
-    "April 5, 1998"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385250383",
-     "n": 1,
-     "sentence": "Rohena was born in Loma Alta, Puerto Rico.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
+     "n": 34,
+     "sentence": "* Carnaval de La Calle 8 de Miami",
      "status": "settled"
     }
    ]

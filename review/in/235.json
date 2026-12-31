@@ -1,30 +1,32 @@
 {
- "key": "Q451858|fact|lived|wd:Q34692|",
- "musician": "King Tubby",
- "musician_qid": "Q451858",
+ "key": "Q112232463|fact|lived|wd:Q3921|",
+ "musician": "John Chibadura",
+ "musician_qid": "Q112232463",
  "mark": {
   "role": "lived",
-  "place": "wd:Q34692",
-  "reason": "Claude's stage check: database check: The sentence places his home in Duhaney Park, Kingston, so Kingston alone is less specific than stated.",
+  "place": "wd:Q3921",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific home, the town of Chitungwiza, and the fact says only Harare.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34692",
+ "matched_to": "Q3921",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Kingston"
+    "Harare"
    ],
-   "matched_label": "Kingston",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Harare",
+   "how": "link",
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
-     "n": 52,
-     "sentence": "King Tubby was shot dead on 6 February 1989, outside his home in Duhaney Park, Kingston, upon returning from a session at his Waterhouse studio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365409849",
+     "n": 7,
+     "sentence": "In 1980 he moved to Harare, where he lived in the town of Chitungwiza that later gave him his nickname \"Mr Chitungwiza\".",
      "status": "settled"
     }
    ]

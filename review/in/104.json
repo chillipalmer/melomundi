@@ -1,32 +1,30 @@
 {
- "key": "Q5276931|link|played_with|wd:Q49009",
- "musician": "Dillon Francis",
- "musician_qid": "Q5276931",
+ "key": "Q2962744|fact|lived|wd:Q1007103|",
+ "musician": "Cherif Kheddam",
+ "musician_qid": "Q2962744",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q49009",
-  "reason": "Claude's stage check: database check: They only shared the bill at the Fortnite event, with no statement that they played together.",
+  "role": "lived",
+  "place": "wd:Q1007103",
+  "reason": "Claude's stage check: database check: The item is a former commune in Eure, while the sentence means Épinay-sur-Seine next to Saint-Denis.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q49009",
+ "matched_to": "Q1007103",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Deadmau5"
+    "Épinay"
    ],
-   "matched_label": "Deadmau5",
+   "matched_label": "Épinay",
    "how": "link",
-   "dates": [
-    "May 2020"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761994",
-     "n": 36,
-     "sentence": "Francis performed at the Fortnite Party Royale premiere in May 2020 alongside Steve Aoki and Deadmau5.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242072755",
+     "n": 4,
+     "sentence": "Cinq ans plus tard il s’installe en France et s'établit à Saint-Denis puis à Épinay.",
      "status": "settled"
     }
    ]

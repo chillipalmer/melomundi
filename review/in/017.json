@@ -1,30 +1,37 @@
 {
- "key": "Q2296660|link|collaborated|wd:Q18216843",
- "musician": "Andrea",
- "musician_qid": "Q2296660",
+ "key": "Q621855|link|influenced_by|wd:Q83326",
+ "musician": "Abolhasan Saba",
+ "musician_qid": "Q621855",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q18216843",
-  "reason": "Claude's stage check: database check: The sentence names Buppy, not the Canadian duo Dzeko & Torres.",
+  "type": "influenced_by",
+  "artist": "wd:Q83326",
+  "reason": "Claude's stage check: database check: Bartók is only called a favourite, admired composer; no influence on Saba's music is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q18216843",
+ "matched_to": "Q83326",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Buppy"
+    "بلا بارتوک"
    ],
-   "matched_label": "Dzeko & Torres",
-   "how": "searched",
+   "matched_label": "Béla Bartók",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391592780",
-     "n": 13,
-     "sentence": "Sahara released another single called \"\" with Buppy and Geo Da Silva.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 260,
+     "sentence": "غیر از بتهوون، بلا بارتوک، زلتان کدای و سرگئی پروکوفیف نیز از آهنگسازان مورد علاقهٔ صبا بودند.",
+     "status": "settled"
+    },
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 261,
+     "sentence": "بارتوک را به دلیل این‌که آهنگ‌های محلی کشورش مجارستان را که به برخی نغمه‌های موسیقی ایرانی شباهت دارد، مورد استفاده قرار داده بود، تحسین می‌کرد.",
      "status": "settled"
     }
    ]

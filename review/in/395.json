@@ -1,30 +1,32 @@
 {
- "key": "Q7334080|fact|born|wd:Q2056273|",
- "musician": "Rikki Jai",
- "musician_qid": "Q7334080",
+ "key": "Q7305883|link|has_member|wd:Q1474932",
+ "musician": "Redgum",
+ "musician_qid": "Q7305883",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2056273",
-  "reason": "Claude's stage check: database check: The infobox names Friendship Village as the birth place, so Penal-Debe is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q1474932",
+  "reason": "Claude's stage check: database check: The sentence names the drummer Malcolm Wakeford, not Little River Band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2056273",
+ "matched_to": "Q1474932",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Penal-Debe"
+    "Malcolm Wakeford"
    ],
-   "matched_label": "Penal-Debe Regional Corporation",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Little River Band",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389589001",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Friendship Village, Penal-Debe, Trinidad and Tobago",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375055508",
+     "n": 63,
+     "sentence": "*Malcolm Wakeford (drums) 1987?",
      "status": "settled"
     }
    ]

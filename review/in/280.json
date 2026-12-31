@@ -1,32 +1,32 @@
 {
- "key": "Q4894358|link|set_text_by|wd:Q29473",
- "musician": "Luis de Misón",
- "musician_qid": "Q4894358",
+ "key": "Q541493|fact|performed|wd:Q12836435|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q29473",
-  "reason": "Claude's stage check: database check: The sentence only says Metastasio's libretto was translated in 1757, not that Misón set it to music.",
+  "role": "performed",
+  "place": "wd:Q12836435",
+  "reason": "Claude's stage check: database check: The sentence means the Theatre of Musical Comedy in Moscow, not the one in Baku.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q29473",
+ "matched_to": "Q12836435",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "performed",
    "names_as_read": [
-    "Pietro Metastasio"
+    "Театр музыкальной комедии"
    ],
-   "matched_label": "Pietro Metastasio",
-   "how": "link",
+   "matched_label": "Azerbaijan State Theatre of Musical Comedy",
+   "how": "searched",
    "dates": [
-    "1757"
+    "1921—1922"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176446338",
-     "n": 21,
-     "sentence": "En 1757 se tradujo al español la obra Le cinese cuyo libreto había escrito Pietro Metastasio (1698-1782), el más famoso de los libretistas italianos del y poeta cesáreo de la corte imperial austríaca.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 28,
+     "sentence": "В 1920-х годах продолжал выступать на эстраде и играть в различных театрах Москвы (Театр революционной сатиры, Театр музыкальной комедии, оперетта «Славянский базар») (1921—1922).",
      "status": "settled"
     }
    ]

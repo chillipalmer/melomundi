@@ -1,52 +1,30 @@
 {
- "key": "Q1337319|link|played_with|wd:Q1251487",
- "musician": "Congo Natty",
- "musician_qid": "Q1337319",
+ "key": "Q4967141|link|collaborated|wd:Q9015054",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1251487",
-  "reason": "Claude's stage check: database check: The sentence names the person Michael Menson, but the match is the group Double Trouble.",
+  "type": "collaborated",
+  "artist": "wd:Q9015054",
+  "reason": "Claude's stage check: database check: Both are only listed as participants on a various-artists album, not as working on the same piece.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1251487",
+ "matched_to": "Q9015054",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Double Trouble"
+    "João Afonso"
    ],
-   "matched_label": "Double Trouble",
+   "matched_label": "João Afonso",
    "how": "link",
-   "dates": [
-    "late 1980s"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
-     "n": 3,
-     "sentence": "In the late 1980s, West formed the group Double Trouble with Michael Menson, Karl Brown (more commonly known as the UK garage DJ Karl 'Tuff Enuff' Brown), and Leigh Guest.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Michael Menson"
-   ],
-   "matched_label": "Double Trouble",
-   "how": "searched",
-   "dates": [
-    "late 1980s"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
-     "n": 3,
-     "sentence": "In the late 1980s, West formed the group Double Trouble with Michael Menson, Karl Brown (more commonly known as the UK garage DJ Karl 'Tuff Enuff' Brown), and Leigh Guest.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
+     "n": 64,
+     "sentence": "Novas vos Trago é um disco com a participação de Amélia Muge, Sérgio Godinho, Gaiteiros de Lisboa, João Afonso e Brigada Victor Jara onde são interpretados dois \"romances\", género de música portuguesa de transmissão oral espalhado por várias partes do mundo.",
      "status": "settled"
     }
    ]

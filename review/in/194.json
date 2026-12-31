@@ -1,30 +1,32 @@
 {
- "key": "Q1066908|link|influenced_by|wd:Q23416892",
- "musician": "Joseph Lamb",
- "musician_qid": "Q1066908",
+ "key": "Q665090|fact|performed|wd:Q3422736|",
+ "musician": "G.E.M.",
+ "musician_qid": "Q665090",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q23416892",
-  "reason": "Claude's stage check: database check: James Scott the ragtime composer is matched to a modern Broadway actor.",
+  "role": "performed",
+  "place": "wd:Q3422736",
+  "reason": "Claude's stage check: database check: The sentence means the Red House in Ximen, Taipei, not the Red House in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q23416892",
+ "matched_to": "Q3422736",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "James Scott"
+    "Red House"
    ],
-   "matched_label": "Michael James Scott",
+   "matched_label": "Red House",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "28 July"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1361459833",
-     "n": 16,
-     "sentence": "The \"heavy\" rags are incorporated with Joplin's melody–dominated style and Scott's expansive use of the keyboard registers.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392621707",
+     "n": 47,
+     "sentence": "On 28 July, G.E.M. held her first concert in Taiwan at the Red House in Ximen.",
      "status": "settled"
     }
    ]

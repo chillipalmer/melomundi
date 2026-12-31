@@ -1,32 +1,30 @@
 {
- "key": "Q333333|link|played_with|wd:Q11236870",
- "musician": "LiSA",
- "musician_qid": "Q333333",
+ "key": "Q3667328|fact|lived|wd:Q181379|",
+ "musician": "Karacaoğlan",
+ "musician_qid": "Q3667328",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11236870",
-  "reason": "Claude's stage check: database check: The item is a voice actress and disc jockey, not the backing singer *Nona.",
+  "role": "lived",
+  "place": "wd:Q181379",
+  "reason": "Claude's stage check: database check: The sentence says he lived around the city of Osmaniye, not in the city itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11236870",
+ "matched_to": "Q181379",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Nona"
+    "Osmaniye"
    ],
-   "matched_label": "Nona",
-   "how": "searched",
-   "dates": [
-    "2020年"
-   ],
+   "matched_label": "Osmaniye",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
-     "n": 355,
-     "sentence": "2020年よりアコースティックライブから参加していた、*Nonaがコーラスに加入",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360853717",
+     "n": 2,
+     "sentence": "He lived around the city of Osmaniye.",
      "status": "settled"
     }
    ]

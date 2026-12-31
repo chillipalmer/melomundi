@@ -1,32 +1,30 @@
 {
- "key": "Q16139266|fact|born|wd:Q1525441|",
- "musician": "Sawalee Pakaphan",
- "musician_qid": "Q16139266",
+ "key": "Q7405392|fact|born|wd:Q334|",
+ "musician": "Saloma",
+ "musician_qid": "Q7405392",
  "mark": {
   "role": "born",
-  "place": "wd:Q1525441",
-  "reason": "Claude's stage check: database check: The sentence says Phra Nakhon province, the former Bangkok province, not today's smaller district.",
+  "place": "wd:Q334",
+  "reason": "Claude's stage check: database check: The birthplace is given as Pasir Panjang, Singapore, but the fact says only Singapore.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1525441",
+ "matched_to": "Q334",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "พระนคร"
+    "Singapore"
    ],
-   "matched_label": "Phra Nakhon District",
+   "matched_label": "Singapore",
    "how": "searched",
-   "dates": [
-    "6 สิงหาคม พ.ศ. 2474"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13407996",
-     "n": 6,
-     "sentence": "2474 ที่จังหวัดพระนคร มีชื่อจริงแต่แรกเกิดว่า เชอร์รี่ ฮอฟแมนน์ เป็นลูกครึ่งที่เกิดแต่บิดาชาวเดนมาร์กชื่อยอร์ช ฮอฟแมนน์ กับมารดาชาวไทยชื่อน้อม จิตต์ธรรม มีน้องได้แก่ มาลี อินทฤทธิ์ (มาลี ผกาพันธุ์) และบังอร นวลแข สวลีสำเร็จการศึกษาระดับมัธยมจากโรงเรียนสตรีมหาพฤฒาราม เมื่อปี พ.ศ.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379324037",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Pasir Panjang, Singapore, Straits Settlements, British Malaya",
      "status": "settled"
     }
    ]

@@ -1,30 +1,39 @@
 {
- "key": "Q716196|fact|lived|wd:Q48344|",
- "musician": "Chico Science",
- "musician_qid": "Q716196",
+ "key": "Q4967141|fact|formed|wd:Q45412|",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q48344",
-  "reason": "Claude's stage check: database check: The sentence says he lived on Rua da Aurora, and the fact gives only Recife.",
+  "role": "formed",
+  "place": "wd:Q45412",
+  "reason": "Claude's stage check: database check: The sentences say the members came from Coimbra, not that the group was formed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q48344",
+ "matched_to": "Q45412",
  "facts": [
   {
-   "role": "lived",
+   "role": "formed",
    "names_as_read": [
-    "Rua da Aurora"
+    "Coimbra"
    ],
-   "matched_label": "Recife",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Coimbra",
+   "how": "link",
+   "dates": [
+    "1975"
+   ],
    "sentences": [
     {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1344613903",
+     "n": 1,
+     "sentence": "The band was formed in 1975, by a group of young people from Coimbra that was participating in one of the massive literacy campaigns carried out by the provisional governments that administered Portugal in the years after the Carnation Revolution of 1974.",
+     "status": "settled"
+    },
+    {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73809704",
-     "n": 29,
-     "sentence": "A cidade de Recife criou três tributos a Chico Science: um Memorial Chico Science, no bairro São José; uma estátua de caranguejo, símbolo do Mangue Beat, na Rua da Aurora, onde o músico morou; e uma estátua de Science sobre um caranguejo na Rua da Moeda.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
+     "n": 1,
+     "sentence": "Começou como um grupo informal de jovens de Coimbra e tornou-se um dos mais duradouros e importantes grupos de música tradicional portuguesa.",
      "status": "settled"
     }
    ]

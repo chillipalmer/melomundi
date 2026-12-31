@@ -1,30 +1,52 @@
 {
- "key": "Q4801952|fact|born|wd:Q50261|",
- "musician": "Park Yeon",
- "musician_qid": "Q4801952",
+ "key": "Q6837869|link|played_with|wd:Q2406812",
+ "musician": "Michihiro Sato",
+ "musician_qid": "Q6837869",
  "mark": {
-  "role": "born",
-  "place": "wd:Q50261",
-  "reason": "Claude's stage check: database check: The sentence gives Godang-ri, Simcheon, in Yeongdong, but the fact says only Yeongdong County.",
+  "type": "played_with",
+  "artist": "wd:Q2406812",
+  "reason": "Claude's stage check: database check: The sentence means the improvising singer Tenko, but the match is the magician Princess Tenko.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q50261",
+ "matched_to": "Q2406812",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Godang-ri, Simcheon, Yeongdong"
+    "Tenko"
    ],
-   "matched_label": "Yeongdong County",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Princess Tenko",
+   "how": "searched",
+   "dates": [
+    "mid-1980s"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369850699",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Godang-ri, Simcheon, Yeongdong, Yanggwang Province, Goryeo",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381765495",
+     "n": 8,
+     "sentence": "Since the mid-1980s he has recorded with John Zorn, Bill Frisell, Fred Frith, Tenko, Mark Miller, Nicolas Collins, Christian Marclay, Steve Coleman, Toh Ban Djan (Ikue Mori and Luli Shioi), Semantics (Elliott Sharp, Samm Bennett, and Ned Rothenberg), Tom Cora, Joey Baron, Mark Dresser, and Gerry Hemingway.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tenko"
+   ],
+   "matched_label": "Princess Tenko",
+   "how": "searched",
+   "dates": [
+    "mid-1980s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381765495",
+     "n": 8,
+     "sentence": "Since the mid-1980s he has recorded with John Zorn, Bill Frisell, Fred Frith, Tenko, Mark Miller, Nicolas Collins, Christian Marclay, Steve Coleman, Toh Ban Djan (Ikue Mori and Luli Shioi), Semantics (Elliott Sharp, Samm Bennett, and Ned Rothenberg), Tom Cora, Joey Baron, Mark Dresser, and Gerry Hemingway.",
      "status": "settled"
     }
    ]

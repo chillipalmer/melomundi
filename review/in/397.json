@@ -1,32 +1,30 @@
 {
- "key": "Q309725|link|played_with|wd:Q7716482",
- "musician": "Ritchie Valens",
- "musician_qid": "Q309725",
+ "key": "Q269094|fact|composed|wd:Q183551|",
+ "musician": "Richard Rodgers",
+ "musician_qid": "Q269094",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7716482",
-  "reason": "Claude's stage check: database check: The sentence only bills them as separate acts on the same tour, which is not playing together.",
+  "role": "composed",
+  "place": "wd:Q183551",
+  "reason": "Claude's stage check: database check: The sentence means Waterford, Maine, but the item is Waterford in Ireland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7716482",
+ "matched_to": "Q183551",
  "facts": [
   {
-   "role": "played_with",
+   "role": "composed",
    "names_as_read": [
-    "Dion and the Belmonts"
+    "Waterford"
    ],
-   "matched_label": "The Belmonts",
-   "how": "link",
-   "dates": [
-    "January 23, 1959"
-   ],
+   "matched_label": "Waterford",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393873685",
-     "n": 59,
-     "sentence": "Valens was one of the five acts billed for the Winter Dance Party tour, performing with Buddy Holly, \"The Big Bopper\" J. P. Richardson, Dion and the Belmonts, and Frankie Sardo beginning on January 23, 1959, in Milwaukee, Wisconsin.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385611003",
+     "n": 11,
+     "sentence": "Rodgers spent his early teenage summers at Camp Wigwam in Waterford, Maine, where he composed some of his first songs.",
      "status": "settled"
     }
    ]

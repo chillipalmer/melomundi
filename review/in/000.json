@@ -1,30 +1,30 @@
 {
- "key": "Q20412721|fact|studied|wd:Q753906|",
- "musician": "Abdel Karim Karouma",
- "musician_qid": "Q20412721",
+ "key": "Q300430|fact|lived|wd:Q18125|",
+ "musician": "A Guy Called Gerald",
+ "musician_qid": "Q300430",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q753906",
-  "reason": "Claude's stage check: database check: He went to Atbarah to learn carpentry at a railway workshop, not to study music or attend a school.",
+  "role": "lived",
+  "place": "wd:Q18125",
+  "reason": "Claude's stage check: database check: The sentence names Moss Side as where he grew up, but the fact gives only Manchester.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q753906",
+ "matched_to": "Q18125",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "عطبرة"
+    "Manchester"
    ],
-   "matched_label": "Atbarah",
-   "how": "link",
+   "matched_label": "Manchester",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75263325",
-     "n": 8,
-     "sentence": "تلقى كرومة تعليمه الأولي في خلوة الفكي عبد الرحمن بمسقط رأسه لتعلم مباديء الكتابة وحفظ آيات القرآن وبعد بلوغه السن القانونية للتعليم الحكومي العام التحق بمدرسة الهجرة الأولية، ثم نقل إلى مدينة عطبرة لتعلم مهنة النجارة بقسم النجارين التابع لورشة السكة الحديدية هناك، لكنه سرعان ما غادر عطبرة عائدا إلى أم درمان حيث فتح محلاً لغسيل الملابس وكيّها، كذلك عمل في طلاء جدران المباني لفترة من الزمن قبل أن يتفرغ نهائيا لفن الطرب والغناء وامتهانه.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 4,
+     "sentence": "Simpson was influenced by his Jamaican roots; his father's blue beat, ska and Trojan reggae record collection, his mother's Pentecostal church sessions and the Jamaican sound system parties in Manchester's Moss Side area where he grew up.",
      "status": "settled"
     }
    ]

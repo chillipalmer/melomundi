@@ -1,32 +1,30 @@
 {
- "key": "Q330159|fact|performed|wd:Q1229996|",
- "musician": "Pepe Marchena",
- "musician_qid": "Q330159",
+ "key": "Q20810356|link|student_of|wd:Q12626487",
+ "musician": "Mustafa Zaman Abbasi",
+ "musician_qid": "Q20810356",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1229996",
-  "reason": "Claude's stage check: database check: The sentence only points to a website and says nothing about a performance.",
+  "type": "student_of",
+  "artist": "wd:Q12626487",
+  "reason": "Claude's stage check: database check: The item is a field hockey player, not the music teacher.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1229996",
+ "matched_to": "Q12626487",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "University of Seville"
+    "Abdul Ghafoor Khan"
    ],
-   "matched_label": "University of Seville",
+   "matched_label": "Abdul Ghafoor Khan",
    "how": "searched",
-   "dates": [
-    "February 28, 1972"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1331015753",
-     "n": 77,
-     "sentence": "More information in Elflamencovive.es",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393347369",
+     "n": 38,
+     "sentence": "Mustafa Zaman also trained with Gul Mohammad Khan, Abdul Ghafoor Khan and Yousuf Khan Quraishi and, for twelve years, with Munshi Raisuddin.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q1444676|link|has_member|wd:Q1398215",
- "musician": "Malicorne",
- "musician_qid": "Q1444676",
+ "key": "Q5979655|fact|performed|wd:Q138783768|",
+ "musician": "Los Destellos",
+ "musician_qid": "Q5979655",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q1398215",
-  "reason": "Claude's stage check: database check: The member is Brian Gulland, a person, but the item is his band Gryphon.",
+  "role": "performed",
+  "place": "wd:Q138783768",
+  "reason": "Claude's stage check: database check: The sentence means a cinema called Central in Lima, not a place in Bangkok.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1398215",
+ "matched_to": "Q138783768",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Brian Gulland"
+    "Central"
    ],
-   "matched_label": "Gryphon",
-   "how": "link",
+   "matched_label": "CenTRal cENtrAL",
+   "how": "searched",
    "dates": [
-    "1979–1980"
+    "1967"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1349213409",
-     "n": 78,
-     "sentence": "*Brian Gulland – 1979 (only guest recording musician on En public) , 1979–1980 – bassoon, cromorne, flute, harpsichord, keyboards, saxophone, oboe, vocals",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176960598",
+     "n": 4,
+     "sentence": "A mediados de 1967 comienzan a realizar presentaciones en las matinales de diversos cines limeños como Perricholi, Excélsior, Ídolo, Central, entre otros con Matías Fajardo (bajo), Guillermo Medina (segunda guitarra), Eduardo Rivera (batería) y Edith Delgado como diseñadora de los primeros LP y vestuarios.",
      "status": "settled"
     }
    ]

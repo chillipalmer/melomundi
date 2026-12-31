@@ -1,30 +1,32 @@
 {
- "key": "Q745741|link|has_member|wd:Q6395926",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q252248|fact|lived|wd:Q1370|",
+ "musician": "Link Wray",
+ "musician_qid": "Q252248",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q6395926",
-  "reason": "Claude's stage check: database check: The item is an American opera singer, not the band's live guitarist.",
+  "role": "lived",
+  "place": "wd:Q1370",
+  "reason": "Claude's stage check: database check: The sentence gives Portsmouth, Virginia, and the fact says only Virginia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6395926",
+ "matched_to": "Q1370",
  "facts": [
   {
-   "role": "has_member",
+   "role": "lived",
    "names_as_read": [
-    "Kevin Burdette"
+    "Virginia"
    ],
-   "matched_label": "Kevin Burdette",
+   "matched_label": "Virginia",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1942 to 1955"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 152,
-     "sentence": "At this time, Kevin Burdette joined as the band's guitarist for live appearances and also appeared in the videos for both \"Sorry\" and \"NW5\" in early 2007.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389880243",
+     "n": 10,
+     "sentence": "Wray lived with his family in Portsmouth, Virginia, from 1942 to 1955.",
      "status": "settled"
     }
    ]

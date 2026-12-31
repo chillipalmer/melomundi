@@ -1,37 +1,65 @@
 {
- "key": "Q1418687|fact|lived|wd:Q1015239|",
- "musician": "Chacalón",
- "musician_qid": "Q1418687",
+ "key": "Q4904074|link|work_performed_by|wd:Q3242258",
+ "musician": "Biddu",
+ "musician_qid": "Q4904074",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1015239",
-  "reason": "Claude's stage check: database check: The sentence means the San Cosme hill in La Victoria, Lima, not San Cosme in Argentina.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3242258",
+  "reason": "Claude's stage check: database check: The sentence only says Biddu signed her for an album, not that she performed a work he wrote.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1015239",
+ "matched_to": "Q3242258",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "San Cosme"
+    "Nazia Hassan"
    ],
-   "matched_label": "San Cosme",
+   "matched_label": "Nazia Hassan",
+   "how": "link",
+   "dates": [
+    "1980s",
+    "1982"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 10,
+     "sentence": "Following the decline of disco in the Western world, he later found success in Asia during the 1980s, where he launched the careers of the late Pakistani pop singer Nazia Hassan and her brother Zoheb; he produced their debut album Disco Deewane, which charted in fourteen countries and became the best-selling Asian pop album up until that time, and helped the duo eventually sell 60 million records worldwide.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 107,
+     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 112,
+     "sentence": "The 15-year-old teenage Pakistani singer Nazia Hassan became a household name across South Asia.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Nazia Hassan"
+   ],
+   "matched_label": "Nazia Hassan",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374926231",
-     "n": 4,
-     "sentence": "Lorenzo grew up on the urban hill of San Cosme in the La Victoria district under very poor conditions.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173906733",
-     "n": 7,
-     "sentence": "Desarrolló su infancia en los asentamientos humanos San Pedro y San Cosme, pasó su niñez y su juventud en un callejón del pasaje Carlos Bondy al pie del cerro San Cosme.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 107,
+     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q2157510|fact|lived|wd:Q849524|",
- "musician": "Cheikh Hamada",
- "musician_qid": "Q2157510",
+ "key": "Q4967141|fact|performed|wd:Q209036|",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q849524",
-  "reason": "Claude's stage check: database check: The sentence names the Tijdit quarter of Mostaganem; the fact gives only the city.",
+  "role": "performed",
+  "place": "wd:Q209036",
+  "reason": "Claude's stage check: database check: The sentence says the concert was in Povoação, and the fact gives only the island of São Miguel.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q849524",
+ "matched_to": "Q209036",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Mostaganem"
+    "Ilha de São Miguel"
    ],
-   "matched_label": "Mostaganem",
-   "how": "link",
+   "matched_label": "São Miguel Island",
+   "how": "searched",
    "dates": [
-    "Vers 1910"
+    "Agosto"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240320535",
-     "n": 5,
-     "sentence": "Vers 1910, après avoir été soupçonné du délit de braconnage, Hamada quitte son village avec sa famille et s’installe à Mostaganem, dans le quartier populaire Tijdit, non loin de Kadous El-Meddah, la place des poètes.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
+     "n": 54,
+     "sentence": "Em Agosto deslocam-se aos Açores para um concerto na Povoação (Ilha de São Miguel).",
      "status": "settled"
     }
    ]

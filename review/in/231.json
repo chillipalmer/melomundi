@@ -1,32 +1,32 @@
 {
- "key": "Q1712332|link|member_of|wd:Q2443296",
- "musician": "Julio Alberto Hernández",
- "musician_qid": "Q1712332",
+ "key": "Q10312566|link|work_performed_by|wd:Q4612",
+ "musician": "João do Vale",
+ "musician_qid": "Q10312566",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q2443296",
-  "reason": "Claude's stage check: database check: The Orquesta Sinfonica in Santo Domingo is matched to the Madrid Symphony Orchestra.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4612",
+  "reason": "Claude's stage check: database check: Marlene here is the Brazilian singer, not Marlene Dietrich.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2443296",
+ "matched_to": "Q4612",
  "facts": [
   {
-   "role": "member_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Orquesta Sinfonica"
+    "Marlene"
    ],
-   "matched_label": "Madrid Symphony Orchestra",
+   "matched_label": "Marlene Dietrich",
    "how": "searched",
    "dates": [
-    "1937"
+    "1953"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364420480",
-     "n": 4,
-     "sentence": "Moving to Santo Domingo, he was a founding member of the Sociedad de Conciertos and the Orquesta Sinfonica; he directed the latter until 1937.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71620623",
+     "n": 10,
+     "sentence": "Em 1953, Marlene lançou, em disco, Estrela miúda, que também teve êxito; outros cantores, como Luís Vieira e Dolores Duran, gravaram então músicas de sua autoria.",
      "status": "settled"
     }
    ]

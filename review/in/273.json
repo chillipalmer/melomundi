@@ -1,30 +1,48 @@
 {
- "key": "Q370400|link|influenced_by|wd:Q508202",
- "musician": "Los Lobos",
- "musician_qid": "Q370400",
+ "key": "Q108208363|link|has_member|wd:Q12612178",
+ "musician": "Leenalchi",
+ "musician_qid": "Q108208363",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q508202",
-  "reason": "Claude's stage check: database check: The sentence only says the members shared a love of his records, not that he influenced their music.",
+  "type": "has_member",
+  "artist": "wd:Q12612178",
+  "reason": "Claude's stage check: database check: The sentence means the band's drummer, but the match is a comedian of the same name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q508202",
+ "matched_to": "Q12612178",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "has_member",
    "names_as_read": [
-    "George Jones"
+    "Lee Yong-jin",
+    "이용진"
    ],
-   "matched_label": "George Jones",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Lee Yong-jin",
+   "how": "searched",
+   "dates": [
+    "2023-2025",
+    "2024년"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391507069",
-     "n": 31,
-     "sentence": "When he joined the band, Berlin spoke about his similar record collection to the other members of Los Lobos, where they shared loves for George Jones and Hank Williams.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383789013",
+     "n": 35,
+     "sentence": "* Lee Yong-jin&nbsp;– drums (2023-2025)",
+     "status": "settled"
+    },
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42451476",
+     "n": 17,
+     "sentence": "이후 리듬 파트와 소리꾼 진용이 여러 차례 바뀌었으며, 2024년 시점에는 원년 멤버인 장영규와 안이호를 축으로 보컬 전효정·최수인, 베이스 노디, 드럼 이용진이 합류한 편성으로 재편되었다.",
+     "status": "settled"
+    },
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42451476",
+     "n": 21,
+     "sentence": "드럼 이용진은 3박자의 국악과 4박자가 어긋나며 생기는 그루브를 적응의 실마리로 꼽았다.",
      "status": "settled"
     }
    ]

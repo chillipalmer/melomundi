@@ -1,39 +1,30 @@
 {
- "key": "Q5288209|link|played_with|wd:Q106203975",
- "musician": "Dog Murras",
- "musician_qid": "Q5288209",
+ "key": "Q43834|fact|lived|wd:Q1761462|",
+ "musician": "Clementina de Jesus",
+ "musician_qid": "Q43834",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q106203975",
-  "reason": "Claude's stage check: database check: The sentence means a musician of Eduardo Paím's circle in Angola, but the item is a Brazilian singer called Flay.",
+  "role": "lived",
+  "place": "wd:Q1761462",
+  "reason": "Claude's stage check: database check: The sentence means the Rio de Janeiro district, but the item is a municipality in São Paulo state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q106203975",
+ "matched_to": "Q1761462",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Flay"
+    "Osvaldo Cruz"
    ],
-   "matched_label": "Flay",
+   "matched_label": "Osvaldo Cruz",
    "how": "link",
-   "dates": [
-    "1998 and 1999"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
-     "n": 7,
-     "sentence": "In his early moves, he would be joined by Eduardo Paím's boys such as Flay, Gabriel Tchiema, Mister Kim, among others.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
-     "n": 11,
-     "sentence": "He provided his expertise in songs such as Luck Seimol's \"Sofro por Ti no Roque\", Mister Kim's \"Girl\", Flay's \"Com Doçura\" as well as in a re-release of Eduardo Paím's \"A Minha Vizinha\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371027027",
+     "n": 1,
+     "sentence": "Born in Carambita, a district on the outskirts of Valença, south of Rio de Janeiro, she moved with her family when she was eight years old to the district Osvaldo Cruz, in Rio de Janeiro.",
      "status": "settled"
     }
    ]

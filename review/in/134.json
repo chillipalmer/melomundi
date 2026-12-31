@@ -1,32 +1,30 @@
 {
- "key": "Q1406567|fact|performed|wd:Q98501260|",
- "musician": "Fernanda de Utrera",
- "musician_qid": "Q1406567",
+ "key": "Q533781|fact|active|wd:Q45368|",
+ "musician": "Diplo",
+ "musician_qid": "Q533781",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q98501260",
-  "reason": "Claude's stage check: database check: The sentence means the Torres Bermejas tablao in Madrid, not the castle in Granada.",
+  "role": "active",
+  "place": "wd:Q45368",
+  "reason": "Claude's stage check: database check: The Mausoleum is Diplo's studio and event space in Philadelphia, not the ancient tomb at Halicarnassus.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q98501260",
+ "matched_to": "Q45368",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Torres Bermejas"
+    "The Mausoleum"
    ],
-   "matched_label": "Torres Bermejas Castle",
+   "matched_label": "Mausoleum at Halicarnassus",
    "how": "searched",
-   "dates": [
-    "1957"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175798968",
-     "n": 5,
-     "sentence": "Ambas hermanas iniciaron su andadura profesional en 1957 de la mano de Antonio Mairena, quien las llevó a Madrid para actuar en los tablaos Zambra, El Corral de la Morería, Torres Bermejas y Las Brujas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390063552",
+     "n": 34,
+     "sentence": "With this goal in mind, Diplo built \"The Mausoleum\", a video studio, recording studio, record label office, gallery, and event space in Philadelphia.",
      "status": "settled"
     }
    ]

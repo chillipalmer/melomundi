@@ -1,30 +1,30 @@
 {
- "key": "Q330159|link|influenced|wd:Q638331",
- "musician": "Pepe Marchena",
- "musician_qid": "Q330159",
+ "key": "Q265499|fact|born|wd:Q7398942|",
+ "musician": "Myawaddy Mingyi U Sa",
+ "musician_qid": "Q265499",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q638331",
-  "reason": "Claude's stage check: database check: The sentence means the flamenco singer Arcángel, but the item is an American rapper.",
+  "role": "born",
+  "place": "wd:Q7398942",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birth place, Migyaungtet Chaung, and the fact has only the district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q638331",
+ "matched_to": "Q7398942",
  "facts": [
   {
-   "role": "influenced",
+   "role": "born",
    "names_as_read": [
-    "Arcángel"
+    "Sagaing District"
    ],
-   "matched_label": "Arcángel",
+   "matched_label": "Sagaing District",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1331015753",
-     "n": 36,
-     "sentence": "His influence was claimed by several outstanding singers, including Enrique Morente, Mayte Martín or Arcángel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379844630",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Migyaungtet Chaung, Sagaing District, Kingdom of Myanmar",
      "status": "settled"
     }
    ]

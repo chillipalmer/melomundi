@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|played_with|wd:Q5492371",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q5351463|fact|performed|wd:Q181146|",
+ "musician": "Jilguero del Huascarán",
+ "musician_qid": "Q5351463",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5492371",
-  "reason": "Claude's stage check: database check: The sentence means the flamenco singer Potito, but the item is Nyno Vargas, a different singer.",
+  "role": "performed",
+  "place": "wd:Q181146",
+  "reason": "Claude's stage check: database check: Dos de Mayo is a coliseum in Peru, but the item is the 1808 uprising in Madrid.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5492371",
+ "matched_to": "Q181146",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Potito"
+    "Dos de Mayo"
    ],
-   "matched_label": "Nyno Vargas",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "Dos de Mayo Uprising",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Potito"
-   ],
-   "matched_label": "Nyno Vargas",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176381228",
+     "n": 20,
+     "sentence": "Testigo de su éxito, el escritor comenta que, cuando el intérprete ancashino “se presenta en los escenarios de los Coliseos “Dos de Mayo” y “El Nacional” (…) todo el público aplaude y aún lanza alaridos de júbilo” \"El Coliseo todo es dominado por la voz, por la intención ardiente, siempre ardiente y sincera con que la bellísima voz del Jilguero trae al ambiente, ya estremecido, la imagen del mundo cíclopeo pero no tan adusto, no tan bravío del Callejón de Huaylas...\".José María Arguedas.(1962) En 1960 grabó un disco simple de 45 rpm con los huaynos Marujita y Negro destino, interpretados con el estilo de temple cajatambino.",
      "status": "settled"
     }
    ]

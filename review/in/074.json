@@ -1,32 +1,57 @@
 {
- "key": "Q1053260|link|work_performed_by|wd:Q6066801",
- "musician": "Cem Karaca",
- "musician_qid": "Q1053260",
+ "key": "Q4904074|link|work_performed_by|wd:Q8073435",
+ "musician": "Biddu",
+ "musician_qid": "Q4904074",
  "mark": {
   "type": "work_performed_by",
-  "artist": "wd:Q6066801",
-  "reason": "Claude's stage check: database check: The sentence names the singer Ayhan Yener, but the item is the group Haramiler.",
+  "artist": "wd:Q8073435",
+  "reason": "Claude's stage check: database check: The sentence only says Biddu signed him for an album, not that he performed Biddu's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6066801",
+ "matched_to": "Q8073435",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Ayhan Yener"
+    "Zoheb Hassan"
    ],
-   "matched_label": "Haramiler",
+   "matched_label": "Zohaib Hassan",
    "how": "link",
    "dates": [
-    "2005"
+    "1980s"
    ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38694487",
-     "n": 164,
-     "sentence": "2005 yılında Yavuz Bingöl, Edip Akbayram, Manga, Teoman, Deniz Seki, Volkan Konak, Haluk Levent, Suavi, Ayhan Yener, Tuğrul Arseven tarafından yorumlanan Cem Karaca şarkılarından oluşan Mutlaka Yavrum albümü yayınlandı.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 10,
+     "sentence": "Following the decline of disco in the Western world, he later found success in Asia during the 1980s, where he launched the careers of the late Pakistani pop singer Nazia Hassan and her brother Zoheb; he produced their debut album Disco Deewane, which charted in fourteen countries and became the best-selling Asian pop album up until that time, and helped the duo eventually sell 60 million records worldwide.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 107,
+     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Zoheb Hassan"
+   ],
+   "matched_label": "Zohaib Hassan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
+     "n": 107,
+     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q873384|fact|performed|wd:Q858513|",
- "musician": "Santana",
- "musician_qid": "Q873384",
+ "key": "Q12846195|fact|lived|wd:Q3912215|",
+ "musician": "Sakina Ismayilova",
+ "musician_qid": "Q12846195",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q858513",
-  "reason": "Claude's stage check: database check: The sentence means New Providence, New Jersey, but the item is the island in the Bahamas.",
+  "role": "lived",
+  "place": "wd:Q3912215",
+  "reason": "Claude's stage check: database check: The sentence says the family moved to the settlement \"8-й км\" in Nizami district, and the fact gives only the district.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q858513",
+ "matched_to": "Q3912215",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "New Providence"
+    "Низаминский район"
    ],
-   "matched_label": "New Providence",
-   "how": "searched",
-   "dates": [
-    "November 1969"
-   ],
+   "matched_label": "Nizami raion",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
-     "n": 38,
-     "sentence": "In November 1969, Santana performed at New Providence High School in New Providence, NJ.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=150330336",
+     "n": 2,
+     "sentence": "Позднее переехала с семьёй в посёлок «8-й км» в Низаминском районе города.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1155712|link|has_member|wd:Q16221230",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q2608238|link|student_of|wd:Q141162087",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16221230",
-  "reason": "Claude's stage check: database check: An original member from the 1920s cannot be the item, a present-day Cuban jazz pianist.",
+  "type": "student_of",
+  "artist": "wd:Q141162087",
+  "reason": "Claude's stage check: database check: The item is a Uruguayan football manager, not the Mexican jazz musician who taught him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16221230",
+ "matched_to": "Q141162087",
  "facts": [
   {
-   "role": "has_member",
+   "role": "student_of",
    "names_as_read": [
-    "José Manuel Valera"
+    "Mario Patrón"
    ],
-   "matched_label": "Manuel Valera",
-   "how": "link",
+   "matched_label": "Mario Patrón",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
-     "n": 7,
-     "sentence": "The other original members were Manuel \"Jimagua\" Sánchez (timbales), Ismael Goberna (cornet/trumpet), Domingo Medina, José Manuel Valera, Julio Gobín, Juan Bautista Llopis (guitarists), and Eugenio Pérez, vocalist.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387659151",
+     "n": 28,
+     "sentence": "It was arranged by his former teacher Mario Patrón, who was considered the best jazz musician of Mexico, and employed Brazilian percussionist Mayuto Correa, who was in Mexico City playing with bossa nova stars João Gilberto, Carlos Lyra, Leny Andrade, and Tamba Trio.",
      "status": "settled"
     }
    ]

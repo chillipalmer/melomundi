@@ -1,30 +1,32 @@
 {
- "key": "Q175195|fact|lived|wd:Q1986679|",
- "musician": "Peter Gabriel",
- "musician_qid": "Q175195",
+ "key": "Q185002|link|work_performed_by|wd:Q104549697",
+ "musician": "Mylène Farmer",
+ "musician_qid": "Q185002",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1986679",
-  "reason": "Claude's stage check: database check: The sentence says he was raised at Deep Pool Farm near Chobham, not in Chobham itself.",
+  "type": "work_performed_by",
+  "artist": "wd:Q104549697",
+  "reason": "Claude's stage check: database check: The sentence only says Farmer started working with Julia, not that Julia performed a work written by Farmer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1986679",
+ "matched_to": "Q104549697",
  "facts": [
   {
-   "role": "lived",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Chobham"
+    "Julia"
    ],
-   "matched_label": "Chobham",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Julia Friquet",
+   "how": "link",
+   "dates": [
+    "2020"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
-     "n": 34,
-     "sentence": "Gabriel was raised at Deep Pool Farm, a Victorian manor, near Chobham.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390798780",
+     "n": 127,
+     "sentence": "In 2020, Farmer and Boutonnat started working with upcoming French singer Julia.",
      "status": "settled"
     }
    ]

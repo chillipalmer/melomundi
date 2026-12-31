@@ -1,32 +1,32 @@
 {
- "key": "Q11855726|fact|performed|wd:Q13570134|",
- "musician": "Dallapé",
- "musician_qid": "Q11855726",
+ "key": "Q1029506|fact|performed|wd:Q40846|",
+ "musician": "Camilo Sesto",
+ "musician_qid": "Q1029506",
  "mark": {
   "role": "performed",
-  "place": "wd:Q13570134",
-  "reason": "Claude's stage check: database check: The sentence means a 1938 restaurant on Kaisaniemenkatu, but the item is the later social centre Lepakko elsewhere in Helsinki.",
+  "place": "wd:Q40846",
+  "reason": "Claude's stage check: database check: The sentence says Puerto de la Cruz, Tenerife, and the fact gives only the island.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q13570134",
+ "matched_to": "Q40846",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Lepakko"
+    "Tenerife"
    ],
-   "matched_label": "Lepakko",
-   "how": "searched",
+   "matched_label": "Tenerife",
+   "how": "link",
    "dates": [
-    "1938"
+    "mayo"
    ],
    "sentences": [
     {
-     "lang": "fi",
-     "url": "https://fi.wikipedia.org/w/index.php?oldid=24064737",
-     "n": 84,
-     "sentence": "Syksyllä 1938 orkesteri kävi kolmen viikon kierroksella Ruotsissa, ja talvella Ravintola Mikado vaihtui Kaisaniemenkadun Lepakko-ravintolaan.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
+     "n": 27,
+     "sentence": "En mayo, durante la última edición del Festival de la Canción del Atlántico en Puerto de la Cruz, Tenerife, obtuvo el tercer premio, con la canción «Mendigo de amor», compuesta por Juan Pardo.",
      "status": "settled"
     }
    ]

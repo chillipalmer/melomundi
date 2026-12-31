@@ -1,30 +1,32 @@
 {
- "key": "Q2165980|link|has_member|wd:Q6838582",
- "musician": "The Beat",
- "musician_qid": "Q2165980",
+ "key": "Q3485189|fact|born|wd:Q258|",
+ "musician": "Sipho Mchunu",
+ "musician_qid": "Q3485189",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q6838582",
-  "reason": "Claude's stage check: database check: A band that \"also featured\" the Beat's own drummer Everett Morton reads as the later offshoot band, not the Beat itself.",
+  "role": "born",
+  "place": "wd:Q258",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Kranskop, but the fact says only South Africa.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6838582",
+ "matched_to": "Q258",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "Mickey Billingham"
+    "South Africa"
    ],
-   "matched_label": "Mickey Billingham",
+   "matched_label": "South Africa",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1951"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391673504",
-     "n": 47,
-     "sentence": "The band also featured Everett Morton and Mickey Billingham on keyboards, formerly a member of Dexys Midnight Runners and General Public.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381431976",
+     "n": 0,
+     "sentence": "Sipho Mchunu (born 1951, Kranskop, South Africa) is a South African musician best known for his work in the band Juluka from the 1970s to the 1980s.",
      "status": "settled"
     }
    ]

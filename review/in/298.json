@@ -1,30 +1,70 @@
 {
- "key": "Q6006171|fact|performed|wd:Q6139759|",
- "musician": "Matilde Díaz",
- "musician_qid": "Q6006171",
+ "key": "Q6270848|link|has_member|wd:Q60648656",
+ "musician": "Los Huasos Quincheros",
+ "musician_qid": "Q6270848",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6139759",
-  "reason": "Claude's stage check: database check: The Teatro Municipal of that era was a separate Bogotá theatre, later demolished, not the Jorge Eliécer Gaitán.",
+  "type": "has_member",
+  "artist": "wd:Q60648656",
+  "reason": "Claude's stage check: database check: The item is a Canadian singer, not the Chilean founder of the group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6139759",
+ "matched_to": "Q60648656",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Teatro Municipal"
+    "Carlos Morgan"
    ],
-   "matched_label": "Teatro Jorge Eliécer Gaitán",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Carlos Morgan",
+   "how": "searched",
+   "dates": [
+    "April 1937",
+    "1937–1965",
+    "1937",
+    "1965"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
      "n": 3,
-     "sentence": "Comenzó a cantar junto a su hermana Elvira, con quien formó un dúo que interpretaba bambucos y pasillos en reuniones familiares, mientras escuchaba tangos, rancheras y las rumbas criollas de Emilio Sierra.Tras el traslado de la familia a Bogotá, presentadas como \"Las Hermanas Díaz\", ambas bajo la tutela de Emilio Murillo, famoso exponente del bambuco, cantaron en emisoras como la Radio Mundial, la Voz de Bogotá, la Voz de la Víctor, en la Radio Nacional, así como el Teatro Municipal, con el apoyo de músicos como Wiston Miranda.Cuentan que Murillo sólo les permitía cantar música colombiana en las emisoras.",
+     "sentence": "The original group was formed in April 1937 by Carlos Morgan, the brothers Pedro and Ernesto Amenábar, and Mario Besoaín.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
+     "n": 8,
+     "sentence": "Carlos Morgan and Jorge Montaldo decided to continue at any cost the traditions already established by Los Quincheros.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
+     "n": 50,
+     "sentence": "*Carlos Morgan, voice and guitar (1937–1965)",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175984323",
+     "n": 2,
+     "sentence": "El grupo original fue formado en 1937 por Carlos Morgan, los hermanos Pedro y Ernesto Amenábar, y Mario Besoaín, cuando cuatro amigos universitarios que se hicieron llamar Los Quincheros.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175984323",
+     "n": 8,
+     "sentence": "Carlos Morgan y Jorge Montaldo decidieron continuar a toda costa con el conjunto, invitando a Alfredo Sauvalle y Gerardo Ríos.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175984323",
+     "n": 15,
+     "sentence": "Tras la salida del grupo de Carlos Morgan en 1965, Benjamín Mackenna asumió el liderazgo de Los Huasos Quincheros.",
      "status": "settled"
     }
    ]

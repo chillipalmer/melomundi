@@ -1,30 +1,32 @@
 {
- "key": "Q1155712|link|has_member|wd:Q5663460",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q44927|link|played_with|wd:Q184178",
+ "musician": "Joseph Lanner",
+ "musician_qid": "Q44927",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5663460",
-  "reason": "Claude's stage check: database check: The item is a Spanish musician, not the bolero singer of La Sonora Matancera.",
+  "type": "played_with",
+  "artist": "wd:Q184178",
+  "reason": "Claude's stage check: database check: Strauss deputised for Lanner in a second orchestra, which does not say they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5663460",
+ "matched_to": "Q184178",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Alberto Pérez"
+    "Johann Strauss I"
    ],
-   "matched_label": "Alberto Pérez",
+   "matched_label": "Johann Strauss I",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1832"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 117,
-     "sentence": "Lo mismo hace Alberto Pérez con su primera grabación, el bolero de Humberto Jama \"Yo no sé qué me pasa\", el 13 de julio.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370776053",
+     "n": 9,
+     "sentence": "It was in 1832 that Lanner allowed his soon-to-be rival Johann Strauss I to deputise in a second, smaller orchestra that was formed that year to meet the busy schedule of the Carnival activities.",
      "status": "settled"
     }
    ]

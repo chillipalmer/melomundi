@@ -1,48 +1,30 @@
 {
- "key": "Q943904|link|collaborated|wd:Q3576985",
- "musician": "Fonseca",
- "musician_qid": "Q943904",
+ "key": "Q98113920|fact|born|wd:Q117|",
+ "musician": "E. K. Nyame",
+ "musician_qid": "Q98113920",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3576985",
-  "reason": "Claude's stage check: database check: The item is a Chilean singer and guitarist, not the Colombian vallenato accordionist the sentence means.",
+  "role": "born",
+  "place": "wd:Q117",
+  "reason": "Claude's stage check: database check: The sentence gives Kwahu, Ghana, so Ghana alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3576985",
+ "matched_to": "Q117",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Álvaro López"
+    "Ghana"
    ],
-   "matched_label": "Álvaro López",
+   "matched_label": "Ghana",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176591324",
-     "n": 42,
-     "sentence": "En el CD \"Homenaje\" de Fonseca contó con la participación de varios íconos de la música vallenata como Álvaro López (acordeón en Homenaje al Maestro), Cocha Molina (acordeón en Tres canciones, La ventana marroncita) y las voces de Chabuco (Brindo Con El Alma), Martín Elías (Mi primera cana) y Rafael Santos (Mi muchacho), fue ganador del Grammy Latino en 2016 como “Mejor álbum de Cumbia/Vallenato”.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Álvaro López"
-   ],
-   "matched_label": "Álvaro López",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176591324",
-     "n": 42,
-     "sentence": "En el CD \"Homenaje\" de Fonseca contó con la participación de varios íconos de la música vallenata como Álvaro López (acordeón en Homenaje al Maestro), Cocha Molina (acordeón en Tres canciones, La ventana marroncita) y las voces de Chabuco (Brindo Con El Alma), Martín Elías (Mi primera cana) y Rafael Santos (Mi muchacho), fue ganador del Grammy Latino en 2016 como “Mejor álbum de Cumbia/Vallenato”.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392643234",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Kwahu, Ghana",
      "status": "settled"
     }
    ]

@@ -1,37 +1,30 @@
 {
- "key": "Q2165980|link|played_with|wd:Q667389",
- "musician": "The Beat",
- "musician_qid": "Q2165980",
+ "key": "Q310332|fact|lived|wd:Q1342|",
+ "musician": "Smokey Robinson",
+ "musician_qid": "Q310332",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q667389",
-  "reason": "Claude's stage check: database check: The sentences only describe touring on the same bill as the Pretenders, not making music together.",
+  "role": "lived",
+  "place": "wd:Q1342",
+  "reason": "Claude's stage check: database check: The home is said to be used as a winery, which does not show that S lived in Pittsburgh.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q667389",
+ "matched_to": "Q1342",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "the Pretenders"
+    "Pittsburgh"
    ],
-   "matched_label": "The Pretenders",
+   "matched_label": "Pittsburgh",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391673504",
-     "n": 11,
-     "sentence": "The second Beat album, Wha'ppen? was supported by extensive touring, including a United States tour with the Pretenders and Talking Heads.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391673504",
-     "n": 16,
-     "sentence": "The Beat toured the world with well-known artists including David Bowie, the Clash, the Police, the Pretenders, R.E.M., the Specials and Talking Heads.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392823379",
+     "n": 115,
+     "sentence": "They own a home in Pittsburgh and use it as a winery.",
      "status": "settled"
     }
    ]

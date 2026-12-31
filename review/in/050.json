@@ -1,32 +1,30 @@
 {
- "key": "Q890110|fact|performed|wd:Q1856401|",
- "musician": "Bodyslam",
- "musician_qid": "Q890110",
+ "key": "Q464678|fact|active|wd:Q483154|",
+ "musician": "Ayşe Şan",
+ "musician_qid": "Q464678",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1856401",
-  "reason": "Claude's stage check: database check: The sentence names the amphitheatre at Siam Square One; the item is the whole Siam Square area.",
+  "role": "active",
+  "place": "wd:Q483154",
+  "reason": "Claude's stage check: database check: The sentence names the radio of the city of Gaziantep (Q93338), but the item is the province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1856401",
+ "matched_to": "Q483154",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "ลานอัฒจันทร์สยามสแควร์วัน"
+    "Entab"
    ],
-   "matched_label": "Siam Square",
+   "matched_label": "Gaziantep Province",
    "how": "searched",
-   "dates": [
-    "พ.ศ. 2561"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13465675",
-     "n": 51,
-     "sentence": "2561 บอดี้สแลมได้เผยแพร่เพลง \"ใครคือเรา\" เพลงแรกจากสตูดิโออัลบั้มชุดที่ 7 วิชาตัวเบา โดยแสดงสดครั้งแรกที่ลานอัฒจันทร์สยามสแควร์วัน กรุงเทพมหานคร เวลา 18.00 นาฬิกา พร้อมเผยแพร่มิวสิกวิดีโอในเวลาเดียวกัน ต่อมาในวันที่ 18 กรกฎาคม พ.ศ.",
+     "lang": "ku",
+     "url": "https://ku.wikipedia.org/w/index.php?oldid=2069927",
+     "n": 39,
+     "sentence": "Eyşe Şanê bi hevkariya zilamekî yê bi navê Naîl Baysû du salan li radiyoya bajarê Entabê bi zimanê tirkî stran gotin.",
      "status": "settled"
     }
    ]

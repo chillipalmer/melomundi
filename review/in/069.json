@@ -1,30 +1,32 @@
 {
- "key": "Q447989|fact|performed|wd:Q286179|",
- "musician": "Carmen Linares",
- "musician_qid": "Q447989",
+ "key": "Q4893307|fact|performed|wd:Q7953894|",
+ "musician": "Bernard Kabanda",
+ "musician_qid": "Q4893307",
  "mark": {
   "role": "performed",
-  "place": "wd:Q286179",
-  "reason": "Claude's stage check: database check: The sentence means the Auditorio Nacional in Madrid, but the match is the one in Mexico City.",
+  "place": "wd:Q7953894",
+  "reason": "Claude's stage check: database check: The sentence means WOMAD's Reading festival, but the item is WOMAD Charlton Park near Malmesbury, a different place.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q286179",
+ "matched_to": "Q7953894",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Auditorio Nacional"
+    "Reading"
    ],
-   "matched_label": "Auditorio Nacional",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "WOMAD Charlton Park",
+   "how": "link",
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175149167",
-     "n": 15,
-     "sentence": "Junto a directores de la talla de Frühbeck de Burgos, Josep Pons y Leo Brouwer se ha presentado cantando «El amor brujo» y «La vida breve» en el Teatro Colón de Buenos Aires, la Ópera de Sídney, Shinjuku Bunka Center de Tokio, Royal Albert Hall de Londres y el Auditorio Nacional de Madrid y Palacio de Euskalduna de Bilbao con el ballet de Víctor Ullate.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393679106",
+     "n": 1,
+     "sentence": "He had just realised fame in the world music circuit through his appearances at WOMAD in the US and the UK in 1999 before he died of AIDS less than two months after his performance at Womad's Reading festival, aged only 40.",
      "status": "settled"
     }
    ]

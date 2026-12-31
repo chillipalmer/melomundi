@@ -1,52 +1,48 @@
 {
- "key": "Q762682|link|played_with|wd:Q1156342",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q3056796|fact|died|wd:Q99|",
+ "musician": "Hayedeh",
+ "musician_qid": "Q3056796",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1156342",
-  "reason": "Claude's stage check: database check: The list pairs Poveda with the guitarist Juan Carmona on a tribute album, not with Valderrama.",
+  "role": "died",
+  "place": "wd:Q99",
+  "reason": "Claude's stage check: database check: The sentences name San José, California, so California alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1156342",
+ "matched_to": "Q99",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "Miguel Poveda"
+    "California",
+    "کالیفرنیا"
    ],
-   "matched_label": "Miguel Poveda",
-   "how": "link",
+   "matched_label": "California",
+   "how": "searched",
    "dates": [
-    "2003"
+    "20 January 1990",
+    "۲۰ ژانویهٔ ۱۹۹۰"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392849310",
+     "n": 57,
+     "sentence": "On 20 January 1990, during a midnight performance at the Casablanca Club, near San Francisco, California, Hayedeh died from a heart attack onstage.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Miguel Poveda"
-   ],
-   "matched_label": "Miguel Poveda",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45121167",
+     "n": 18,
+     "sentence": "هایده در ۲۰ ژانویهٔ ۱۹۹۰ (۳۰ دی ۱۳۶۸)، در ۴۷ سالگی، بر اثر سکتهٔ قلبی در سن‌خوزه، کالیفرنیا، درگذشت و در گورستان وست‌وود در لس‌آنجلس به خاک سپرده شد.",
+     "status": "settled"
+    },
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45121167",
+     "n": 227,
+     "sentence": "دانشنامهٔ ایرانیکا محل درگذشت او را شهر سن‌خوزه در ایالت کالیفرنیا ثبت کرده است.",
      "status": "settled"
     }
    ]

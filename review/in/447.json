@@ -1,32 +1,30 @@
 {
- "key": "Q1327973|link|has_member|wd:Q927112",
- "musician": "The Mighty Mighty Bosstones",
- "musician_qid": "Q1327973",
+ "key": "Q100717768|link|collaborated|wd:Q4459887",
+ "musician": "Sun-El Musician",
+ "musician_qid": "Q100717768",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q927112",
-  "reason": "Claude's stage check: database check: The player is Peter \"JR\" Wasilewski, but the fact is matched to the person's own band, Less Than Jake.",
+  "type": "collaborated",
+  "artist": "wd:Q4459887",
+  "reason": "Claude's stage check: database check: The item is an American rapper, not the South African Skillz featured with TNS.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q927112",
+ "matched_to": "Q4459887",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Peter \"JR\" Wasilewski"
+    "Skillz"
    ],
-   "matched_label": "Less Than Jake",
-   "how": "link",
-   "dates": [
-    "2018"
-   ],
+   "matched_label": "Skillz",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 144,
-     "sentence": "To temporarily fill in for Silva, the band brought in Roman Fleysher and Peter \"JR\" Wasilewski of Less Than Jake to play saxophone on select dates.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393756105",
+     "n": 41,
+     "sentence": "He released two singles in advance: \"Makwande\" featuring Fka Mash and Ami Faku, and \"Rata\" featuring TNS and Skillz.",
      "status": "settled"
     }
    ]

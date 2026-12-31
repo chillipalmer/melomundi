@@ -1,32 +1,30 @@
 {
- "key": "Q28843759|link|played_with|wd:Q1779639",
- "musician": "Rosalía",
- "musician_qid": "Q28843759",
+ "key": "Q2190086|fact|lived|wd:Q52991794|",
+ "musician": "Roman Tam",
+ "musician_qid": "Q2190086",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1779639",
-  "reason": "Claude's stage check: database check: She was accompanied by the Cor Jove, the youth choir, which is a different ensemble from the Orfeó Català itself.",
+  "role": "lived",
+  "place": "wd:Q52991794",
+  "reason": "Claude's stage check: database check: The sentence means Jiefang North Road in Guangzhou, but the item is a road in Tianjin.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1779639",
+ "matched_to": "Q52991794",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Cor Jove de l’Orfeó Català"
+    "解放北路"
    ],
-   "matched_label": "Orfeó Català",
-   "how": "link",
-   "dates": [
-    "2019"
-   ],
+   "matched_label": "Jiefang North Road",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176949895",
-     "n": 90,
-     "sentence": "A principios de 2019, participó en los Premios Goya cantando una versión de la canción «Me quedo contigo» de Los Chunguitos, acompañada por el Cor Jove de l’Orfeó Català.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96100311",
+     "n": 9,
+     "sentence": "後羅文一家隨廣西银行總部遷往香港，直到1949年，时局稳定後，罗父希望回广州生活，于是辞去银行职务，改到廣東省建筑公司任会计，羅文隨家人從香港移居廣州，住在解放北路，常與姐妹至附近中山紀念堂，觀看政府舉辦的音乐会演出。",
      "status": "settled"
     }
    ]

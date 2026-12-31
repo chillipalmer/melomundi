@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|collaborated|wd:Q1362160",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q366358|fact|performed|wd:Q79867|",
+ "musician": "Jimmie Rodgers",
+ "musician_qid": "Q366358",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1362160",
-  "reason": "Claude's stage check: database check: List misread: on this tribute album Pepe de Lucía is paired with El Paquete, not with Valderrama.",
+  "role": "performed",
+  "place": "wd:Q79867",
+  "reason": "Claude's stage check: database check: He quit the show as it reached Birmingham; the sentence does not say he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1362160",
+ "matched_to": "Q79867",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Pepe de Lucía"
+    "Birmingham, Alabama"
    ],
-   "matched_label": "Pepe de Lucía",
+   "matched_label": "Birmingham",
    "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Pepe de Lucía"
-   ],
-   "matched_label": "Pepe de Lucía",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 56,
+     "sentence": "He quit the show some weeks later as they reached Birmingham, Alabama, claiming the proprietor did not treat him well.",
      "status": "settled"
     }
    ]

@@ -1,52 +1,32 @@
 {
- "key": "Q762682|link|collaborated|wd:Q179263",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q13053635|fact|lived|wd:Q39560|",
+ "musician": "Hayrik Muradyan",
+ "musician_qid": "Q13053635",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q179263",
-  "reason": "Claude's stage check: database check: Niño Josele is paired with José el Francés on a separate track of a tribute album, not with Valderrama.",
+  "role": "lived",
+  "place": "wd:Q39560",
+  "reason": "Claude's stage check: database check: The item is the city of Artashat, while the sentence means the village now called Verin Artashat (Q2634738).",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q179263",
+ "matched_to": "Q39560",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Niño Josele"
+    "Арташат"
    ],
-   "matched_label": "Niño Josele",
-   "how": "link",
+   "matched_label": "Artashat",
+   "how": "searched",
    "dates": [
-    "2003"
+    "1921"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Niño Josele"
-   ],
-   "matched_label": "Niño Josele",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156497125",
+     "n": 15,
+     "sentence": "В 1921 году они переехали в Армению и поселились в селе Арташат (с 1945 года — Верин Арташат).",
      "status": "settled"
     }
    ]

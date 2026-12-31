@@ -1,32 +1,32 @@
 {
- "key": "Q4848972|fact|born|wd:Q5926048|",
- "musician": "Bak Sheut-sin",
- "musician_qid": "Q4848972",
+ "key": "Q5672623|link|has_member|wd:Q2911992",
+ "musician": "Amigos de Gines",
+ "musician_qid": "Q5672623",
  "mark": {
-  "role": "born",
-  "place": "wd:Q5926048",
-  "reason": "Claude's stage check: database check: The sentence means the Huangsha district of Guangzhou, but the item is a metro station.",
+  "type": "has_member",
+  "artist": "wd:Q2911992",
+  "reason": "Claude's stage check: database check: The item is a Spanish conductor and musicologist, not Alfredo Santiago of Gines.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5926048",
+ "matched_to": "Q2911992",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "黃沙區"
+    "Alfredo Santiago"
    ],
-   "matched_label": "Huangsha station",
+   "matched_label": "Rodrigo Alfredo de Santiago Majó",
    "how": "searched",
    "dates": [
-    "1928年5月19日"
+    "1969"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96028720",
-     "n": 3,
-     "sentence": "白雪仙，本名陳淑良，廣東順德人，1928年5月19日（農曆四月初一）生於廣東省廣州市黃沙區一個梨園家庭，父陳榮為粵劇名伶「小生王」白駒榮，母親為梁葉銓。",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=157732865",
+     "n": 1,
+     "sentence": "Fue creado y fundado en 1969 por los hermanos trianeros Luis Baras y Carlos Baras, así como Alfredo Santiago y Juan Antonio Hurtado nacidos en el pueblo aljarafeño de Gines (Sevilla) que le da su nombre.",
      "status": "settled"
     }
    ]

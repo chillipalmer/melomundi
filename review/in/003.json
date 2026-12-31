@@ -1,32 +1,30 @@
 {
- "key": "Q10681|fact|performed|wd:Q463677|",
- "musician": "Alan Stivell",
- "musician_qid": "Q10681",
+ "key": "Q300430|link|influenced_by|wd:Q366714",
+ "musician": "A Guy Called Gerald",
+ "musician_qid": "Q300430",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q463677",
-  "reason": "Claude's stage check: database check: The matched item is a building in Southfield, Michigan, not the American Center in Paris.",
+  "type": "influenced_by",
+  "artist": "wd:Q366714",
+  "reason": "Claude's stage check: database check: The sentence only says Atkins's music was played on Manchester radio, not that it influenced Gerald.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q463677",
+ "matched_to": "Q366714",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "American Center"
+    "Juan Atkins"
    ],
-   "matched_label": "American Center",
-   "how": "searched",
-   "dates": [
-    "janvier 1966"
-   ],
+   "matched_label": "Juan Atkins",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
-     "n": 97,
-     "sentence": "thumb|left|alt=Entrée historique de l'American Center (avant sa reconstruction)|L, où Alan Stivell se produit pour la première fois devant le public parisien, en janvier 1966. Il devient penn-soner (« chef d'orchestre ») du Bagad Bleimor en 1961.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 9,
+     "sentence": "Around 1983 with electro booming and early hip hop, breakdancing and b-boy culture from Detroit and Chicago – from producers such as Juan Atkins, Derrick May, Kevin Saunderson was being played by Stu Allan on Piccadilly Radio and imported directly into Manchester's specialist record shops.",
      "status": "settled"
     }
    ]

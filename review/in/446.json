@@ -1,32 +1,30 @@
 {
- "key": "Q1327973|fact|recorded|wd:Q350|",
- "musician": "The Mighty Mighty Bosstones",
- "musician_qid": "Q1327973",
+ "key": "Q3349745|fact|lived|wd:Q13060244|",
+ "musician": "Suchitra Mitra",
+ "musician_qid": "Q3349745",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q350",
-  "reason": "Claude's stage check: database check: The sentence means Cambridge, Massachusetts, but the item is Cambridge in England.",
+  "role": "lived",
+  "place": "wd:Q13060244",
+  "reason": "Claude's stage check: database check: It was the family's ancestral home, and the sentence does not say she lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q350",
+ "matched_to": "Q13060244",
  "facts": [
   {
-   "role": "recorded",
+   "role": "lived",
    "names_as_read": [
-    "Cambridge"
+    "হাতিবাগান"
    ],
-   "matched_label": "Cambridge",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "Hatibagan",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 70,
-     "sentence": "The album was recorded live in Cambridge, Massachusetts at The Middle East Restaurant and Nightclub during the band's annual end-of-the-year Hometown Throwdown from 1997.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223536",
+     "n": 14,
+     "sentence": "তাদের পৈতৃক নিবাস ছিল উত্তর কলকাতার হাতিবাগান অঞ্চলে।",
      "status": "settled"
     }
    ]

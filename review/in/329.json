@@ -1,52 +1,32 @@
 {
- "key": "Q1969558|link|collaborated|wd:Q56259927",
- "musician": "Otomo Yoshihide",
- "musician_qid": "Q1969558",
+ "key": "Q433222|fact|born|wd:Q597|",
+ "musician": "Maria Severa",
+ "musician_qid": "Q433222",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q56259927",
-  "reason": "Claude's stage check: database check: The sentence means the pianist Mi Yeon who works with Park Je Chun, not the K-pop singer Cho Mi-yeon of i-dle.",
+  "role": "born",
+  "place": "wd:Q597",
+  "reason": "Claude's stage check: database check: The sentence names the neighbourhood of Madragoa, so Lisbon is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q56259927",
+ "matched_to": "Q597",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Mi Yeon"
+    "Lisbon"
    ],
-   "matched_label": "Cho Mi-yeon",
-   "how": "searched",
+   "matched_label": "Lisbon",
+   "how": "link",
    "dates": [
-    "2003"
+    "1820"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
-     "n": 88,
-     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mi Yeon"
-   ],
-   "matched_label": "Cho Mi-yeon",
-   "how": "searched",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
-     "n": 88,
-     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1324561512",
+     "n": 3,
+     "sentence": "Maria Severa Onofriana was born in Lisbon, Portugal, in the neighborhood of Madragoa in 1820.",
      "status": "settled"
     }
    ]

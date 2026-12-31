@@ -1,30 +1,30 @@
 {
- "key": "Q309725|fact|performed|wd:Q816843|",
- "musician": "Ritchie Valens",
- "musician_qid": "Q309725",
+ "key": "Q7328112|link|played_with|wd:Q6886396",
+ "musician": "Richard Nunns",
+ "musician_qid": "Q7328112",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q816843",
-  "reason": "Claude's stage check: database check: The sentence means the city of San Fernando, but the item is the whole San Fernando Valley.",
+  "type": "played_with",
+  "artist": "wd:Q6886396",
+  "reason": "Claude's stage check: database check: The sentence means the band Moana and the Moahunters, but the item is the singer Moana herself.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q816843",
+ "matched_to": "Q6886396",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "San Fernando"
+    "Moana and the Moahunters"
    ],
-   "matched_label": "San Fernando Valley",
-   "how": "searched",
+   "matched_label": "Moana",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393873685",
-     "n": 28,
-     "sentence": "Swayed by the Little Richard comparison, Keane went to see Valenzuela play a Saturday-morning matinée at a movie theater in San Fernando.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386389024",
+     "n": 15,
+     "sentence": "He made recordings with musicians covering a wide variety of styles, including Moana and the Moahunters, the New Zealand Symphony Orchestra, the New Zealand String Quartet, King Kapisi, and Salmonella Dub.",
      "status": "settled"
     }
    ]

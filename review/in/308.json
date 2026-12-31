@@ -1,30 +1,32 @@
 {
- "key": "Q2251527|fact|performed|wd:Q146246|",
- "musician": "Moraíto Chico",
- "musician_qid": "Q2251527",
+ "key": "Q1872126|fact|born|wd:Q147120|",
+ "musician": "Louisa Mark",
+ "musician_qid": "Q1872126",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q146246",
-  "reason": "Claude's stage check: database check: The item is the medieval Frankish kingdom, not modern France.",
+  "role": "born",
+  "place": "wd:Q147120",
+  "reason": "Claude's stage check: database check: The sentence says Kensal Rise, a separate area with its own item, but the match is Kensal Green.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q146246",
+ "matched_to": "Q147120",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Francia"
+    "Kensal Rise"
    ],
-   "matched_label": "Francia",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kensal Green",
+   "how": "link",
+   "dates": [
+    "11 January 1960"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175798754",
-     "n": 12,
-     "sentence": "Su última aparición en los escenarios fue en el Festival de Flamenco de Nimes en una actuación en solitario en Francia.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388704331",
+     "n": 2,
+     "sentence": "Mark was born in Kensal Rise, London to Grenadian immigrant parents, and grew up in Shepherd's Bush.",
      "status": "settled"
     }
    ]

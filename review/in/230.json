@@ -1,30 +1,32 @@
 {
- "key": "Q1712332|link|member_of|wd:Q3487427",
- "musician": "Julio Alberto Hernández",
- "musician_qid": "Q1712332",
+ "key": "Q366358|link|work_performed_by|wd:Q713099",
+ "musician": "Jimmie Rodgers",
+ "musician_qid": "Q366358",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3487427",
-  "reason": "Claude's stage check: database check: The sentence means a society in Santo Domingo, but the item is the Sociedad de Conciertos de Madrid.",
+  "type": "work_performed_by",
+  "artist": "wd:Q713099",
+  "reason": "Claude's stage check: database check: The sentence only lists artists and does not say they performed a work by Rodgers.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3487427",
+ "matched_to": "Q713099",
  "facts": [
   {
-   "role": "member_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Sociedad de Conciertos"
+    "Dwight Yoakam"
    ],
-   "matched_label": "Sociedad de Conciertos de Madrid",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Dwight Yoakam",
+   "how": "link",
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364420480",
-     "n": 4,
-     "sentence": "Moving to Santo Domingo, he was a founding member of the Sociedad de Conciertos and the Orquesta Sinfonica; he directed the latter until 1937.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 269,
+     "sentence": "The artists included Bono, Alison Krauss & Union Station, Jerry Garcia, Dickey Betts, Dwight Yoakam, Aaron Neville, John Mellencamp, Willie Nelson and others.",
      "status": "settled"
     }
    ]

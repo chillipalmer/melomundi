@@ -1,30 +1,59 @@
 {
- "key": "Q85985733|link|collaborated|wd:Q30593184",
- "musician": "Lakou Mizik",
- "musician_qid": "Q85985733",
+ "key": "Q462257|link|member_of|wd:Q2525354",
+ "musician": "Judy Mowatt",
+ "musician_qid": "Q462257",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q30593184",
-  "reason": "Claude's stage check: database check: The sentence names the singer Tarriona \"Tank\" Ball, not the group Tank and the Bangas.",
+  "type": "member_of",
+  "artist": "wd:Q2525354",
+  "reason": "Claude's stage check: database check: She was a member of the I Threes, the backing trio, not of the matched band Bob Marley & The Wailers.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q30593184",
+ "matched_to": "Q2525354",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "Tarriona \"Tank\" Ball"
+    "I Threes"
    ],
-   "matched_label": "Tank and the Bangas",
+   "matched_label": "Bob Marley & The Wailers",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1974"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370025186",
-     "n": 11,
-     "sentence": "Several musicians from New Orleans festure on the album, including the Preservation Hall Jazz Band, Trombone Shorty, Tarriona \"Tank\" Ball, and Leyla McCalla.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366048518",
+     "n": 1,
+     "sentence": "As well as being a solo artist, from 1974 she was also a member of the I Threes, the trio of backing vocalists for Bob Marley & The Wailers.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366048518",
+     "n": 7,
+     "sentence": "In 1974, Mowatt got her big break by joining Bob Marley's backing vocal trio the \"I Threes\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bob Marley & The Wailers"
+   ],
+   "matched_label": "Bob Marley & The Wailers",
+   "how": "link",
+   "dates": [
+    "1974"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366048518",
+     "n": 1,
+     "sentence": "As well as being a solo artist, from 1974 she was also a member of the I Threes, the trio of backing vocalists for Bob Marley & The Wailers.",
      "status": "settled"
     }
    ]

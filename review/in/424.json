@@ -1,32 +1,40 @@
 {
- "key": "Q331450|link|played_with|wd:Q6163488",
- "musician": "Talvin Singh",
- "musician_qid": "Q331450",
+ "key": "Q193534|link|related|wd:Q469778",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6163488",
-  "reason": "Claude's stage check: database check: The item is an Australian singer, not the beatbox artist Jason Singh.",
+  "type": "related",
+  "artist": "wd:Q469778",
+  "reason": "Claude's stage check: database check: The sentences only say they shared a concert and state no family tie.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6163488",
+ "matched_to": "Q469778",
  "facts": [
   {
-   "role": "played_with",
+   "role": "family",
    "names_as_read": [
-    "Jason Singh"
+    "Nil Karaibrahimgil"
    ],
-   "matched_label": "Jason Singh",
-   "how": "searched",
+   "matched_label": "Nil Karaibrahimgil",
+   "how": "link",
    "dates": [
-    "2018"
+    "September",
+    "Eylül"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393959197",
-     "n": 26,
-     "sentence": "In 2018 he performed at the Royal Festival Hall alongside pianist Guy Sigsworth, with full ensemble including flautist Sriram Sampath, Beat Box artist Jason Singh and a live string section.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 190,
+     "sentence": "In September, to celebrate her 15th year of career, she gave a concert at Cemil Topuzlu Open-Air Theater together with Sezen Aksu, Levent Yüksel, Nil Karaibrahimgil, Fahir Atakoğlu, Özge Fışkın and Demir Demirkan.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 196,
+     "sentence": "Eylül'de, müzik kariyerinin on beşinci yılını kutlamak amacıyla Cemil Topuzlu Açıkhava Tiyatrosu'nda Sezen Aksu, Levent Yüksel, Nil Karaibrahimgil, Fahir Atakoğlu, Özge Fışkın ve Demir Demirkan eşliğinde bir konser verdi.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,30 @@
 {
- "key": "Q165846|link|influenced|wd:Q390590",
- "musician": "Operation Ivy",
- "musician_qid": "Q165846",
+ "key": "Q14236877|fact|studied|wd:Q404763|",
+ "musician": "Ma Sze-tsang",
+ "musician_qid": "Q14236877",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q390590",
-  "reason": "Claude's stage check: database check: The sentence calls the band Rancid's direct antecedent and states a stylistic influence only on other bands.",
+  "role": "studied",
+  "place": "wd:Q404763",
+  "reason": "Claude's stage check: database check: Here 南洋 means maritime Southeast Asia, not the city of Nanyang in Henan.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q390590",
+ "matched_to": "Q404763",
  "facts": [
   {
-   "role": "influenced",
+   "role": "studied",
    "names_as_read": [
-    "Rancid"
+    "南洋"
    ],
-   "matched_label": "Rancid",
-   "how": "link",
+   "matched_label": "Nanyang",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388480197",
-     "n": 3,
-     "sentence": "Although the band released just one full-length album (Energy) before breaking up in May 1989, Operation Ivy is well remembered as the direct antecedent of popular band Rancid and for wielding a lasting stylistic influence over numerous other bands in what became the third wave ska movement.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Rancid"
-   ],
-   "matched_label": "Rancid",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388480197",
-     "n": 36,
-     "sentence": "Additionally, Rancid have played Operation Ivy songs at its live performances.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95430475",
+     "n": 12,
+     "sentence": "1917年在廣州太平春教戲館學戲，不久便受聘於新加坡慶維新粵劇團，後轉投普長春粵劇團，並拜著名小武靚元亨為師，期間在南洋一帶學藝和演出，其间不滿班主失信，不讓他當丑生而當馬旦，憤而離班。",
      "status": "settled"
     }
    ]

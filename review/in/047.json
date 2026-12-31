@@ -1,42 +1,32 @@
 {
- "key": "Q31766865|fact|born|wd:Q28448|",
- "musician": "Bishnu Majhi",
- "musician_qid": "Q31766865",
+ "key": "Q16492076|fact|died|wd:Q597|",
+ "musician": "António Menano",
+ "musician_qid": "Q16492076",
  "mark": {
-  "role": "born",
-  "place": "wd:Q28448",
-  "reason": "Claude's stage check: database check: The sentence names Ratnapur VDC in Syangja District, but the fact gives only the district.",
+  "role": "died",
+  "place": "wd:Q597",
+  "reason": "Claude's stage check: database check: The sentence gives his home address in São Jorge de Arroios, so Lisbon alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q28448",
+ "matched_to": "Q597",
  "facts": [
   {
-   "role": "born",
+   "role": "died",
    "names_as_read": [
-    "Syangja",
-    "Syangja District",
-    "स्याङ्जा जिल्ला"
+    "Lisboa"
    ],
-   "matched_label": "Syangja District",
+   "matched_label": "Lisbon",
    "how": "link",
    "dates": [
-    "26 June 1986",
-    "२०४३ साल असार १२"
+    "11 de setembro de 1969"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
-     "n": 4,
-     "sentence": "Born to a poor family in rural Syangja, she was educated up to the fifth grade, and started singing at public events aged 13.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
-     "n": 7,
-     "sentence": "Majhi was born to father, Tara Bahadur Majhi, and mother, Dharma Kumari, on 26 June 1986 (12 Ashad 2043 BS) in Ratnapur VDC of Syangja District in Nepal.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73059324",
+     "n": 9,
+     "sentence": "Viria a falecer vítima de aterosclerose generalizada a 11 de setembro de 1969, na sua residência na rua José Falcão, n.º 57, 5.º esquerdo, freguesia de São Jorge de Arroios, em Lisboa.",
      "status": "settled"
     }
    ]

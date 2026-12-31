@@ -1,30 +1,52 @@
 {
- "key": "Q5209124|fact|performed|wd:Q127877|",
- "musician": "Daihachi Oguchi",
- "musician_qid": "Q5209124",
+ "key": "Q4997720|link|collaborated|wd:Q36992295",
+ "musician": "Bunji Garlin",
+ "musician_qid": "Q4997720",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q127877",
-  "reason": "Claude's stage check: database check: The Nagano Olympics are named for the city of Nagano (Q128849), but the item is the prefecture.",
+  "type": "collaborated",
+  "artist": "wd:Q36992295",
+  "reason": "Claude's stage check: database check: The item is a Welsh bowls player, not the singer featured on the song.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q127877",
+ "matched_to": "Q36992295",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "長野"
+    "Rita Jones"
    ],
-   "matched_label": "Nagano Prefecture",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Rita Jones",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=109533577",
-     "n": 8,
-     "sentence": "東京オリンピック、大阪万博、長野オリンピックにも出演し、NHK大河ドラマ(1998年武田信玄 (NHK大河ドラマ)、1999年映画天と地と、2007年風林火山 (NHK大河ドラマ))などでも御諏訪太鼓衆役で演奏した。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 43,
+     "sentence": "* \"Hardcore Loving\" (featuring Rita Jones) (2007)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Rita Jones"
+   ],
+   "matched_label": "Rita Jones",
+   "how": "same name",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 43,
+     "sentence": "* \"Hardcore Loving\" (featuring Rita Jones) (2007)",
      "status": "settled"
     }
    ]

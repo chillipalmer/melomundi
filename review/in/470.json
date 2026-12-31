@@ -1,30 +1,32 @@
 {
- "key": "Q935401|fact|based|wd:Q187807|",
- "musician": "Yerba Brava",
- "musician_qid": "Q935401",
+ "key": "Q656291|fact|performed|wd:Q23154|",
+ "musician": "The Stanley Brothers",
+ "musician_qid": "Q656291",
  "mark": {
-  "role": "based",
-  "place": "wd:Q187807",
-  "reason": "Claude's stage check: database check: Yerba Brava is an Argentine group from San Fernando in Buenos Aires Province, but the item is a city in Chile.",
+  "role": "performed",
+  "place": "wd:Q23154",
+  "reason": "Claude's stage check: database check: The sentence means Bristol, Tennessee, but the match is Bristol in England.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q187807",
+ "matched_to": "Q23154",
  "facts": [
   {
-   "role": "based",
+   "role": "performed",
    "names_as_read": [
-    "San Fernando"
+    "Bristol"
    ],
-   "matched_label": "San Fernando",
+   "matched_label": "Bristol",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "December 26, 1946"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175759153",
-     "n": 41,
-     "sentence": "Desde este año, nada iba a ser igual para el conjunto de San Fernando, ya que cambio su estilo música, sus letras más comprometidas y su música bien definida, los lleva a permanecer varios meses como números uno, pero no cambia su esencia, haciendo que cada show, sea una verdadera fiesta.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 12,
+     "sentence": "On December 26, 1946, the band began performing at radio station WCYB in Bristol, Tennessee as stalwarts of the famed Farm and Fun Time radio show.",
      "status": "settled"
     }
    ]

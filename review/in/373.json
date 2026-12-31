@@ -1,32 +1,32 @@
 {
- "key": "Q7235184|link|has_member|wd:Q2528827",
- "musician": "Potshot",
- "musician_qid": "Q7235184",
+ "key": "Q273233|fact|studied|wd:Q170027|",
+ "musician": "Paul Robeson",
+ "musician_qid": "Q273233",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q2528827",
-  "reason": "Claude's stage check: database check: The item is a house producer and DJ, not the band's guitarist SATOSHI.",
+  "role": "studied",
+  "place": "wd:Q170027",
+  "reason": "Claude's stage check: database check: The sentence names the School of Oriental and African Studies, so the university alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2528827",
+ "matched_to": "Q170027",
  "facts": [
   {
-   "role": "has_member",
+   "role": "studied",
    "names_as_read": [
-    "SATOSHI"
+    "University of London"
    ],
-   "matched_label": "Satoshi Tomiie",
-   "how": "searched",
+   "matched_label": "University of London",
+   "how": "link",
    "dates": [
-    "1997年5月"
+    "early 1934"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
-     "n": 17,
-     "sentence": "SATOSHI（ギター）1997年5月加入",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391458293",
+     "n": 131,
+     "sentence": "In early 1934, Robeson enrolled in the School of Oriental and African Studies, a constituent college of the University of London, where he studied phonetics and Swahili.",
      "status": "settled"
     }
    ]

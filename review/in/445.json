@@ -1,48 +1,30 @@
 {
- "key": "Q1327973|fact|performed|wd:Q350|",
- "musician": "The Mighty Mighty Bosstones",
- "musician_qid": "Q1327973",
+ "key": "Q3349745|fact|born|wd:Q1165|",
+ "musician": "Suchitra Mitra",
+ "musician_qid": "Q3349745",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q350",
-  "reason": "Claude's stage check: database check: The sentences mean Cambridge, Massachusetts, not Cambridge in England.",
+  "role": "born",
+  "place": "wd:Q1165",
+  "reason": "Claude's stage check: database check: The birth place is given as Gujhandi, Bihar, so Bihar alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q350",
+ "matched_to": "Q1165",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Cambridge"
+    "Bihar"
    ],
-   "matched_label": "Cambridge",
-   "how": "searched",
-   "dates": [
-    "1994 to 2002",
-    "1997",
-    "December 26–30, 2007"
-   ],
+   "matched_label": "Bihar",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 9,
-     "sentence": "From 1994 to 2002, and again from 2007 to 2019, they hosted the annual Hometown Throwdown music festival, held annually around Christmas time in Cambridge and later Boston.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 70,
-     "sentence": "The album was recorded live in Cambridge, Massachusetts at The Middle East Restaurant and Nightclub during the band's annual end-of-the-year Hometown Throwdown from 1997.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 113,
-     "sentence": "On October 11, 2007, on Boston Radio Station WBCN, Dicky Barrett confirmed what he called \"the worst kept secret in Boston\": the announcement that the Bosstones would indeed play a tenth official Hometown Throwdown at Cambridge's famed Middle East club on December 26–30, 2007.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392644475",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Gujhandi, Bihar, British India",
      "status": "settled"
     }
    ]

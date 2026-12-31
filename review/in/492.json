@@ -1,32 +1,37 @@
 {
- "key": "Q559269|link|work_performed_by|wd:Q376623",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q50385238|fact|studied|wd:Q2887|",
+ "musician": "Tomasa del Real",
+ "musician_qid": "Q50385238",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q376623",
-  "reason": "Claude's stage check: database check: The sentence only lists performers at an unnamed event and does not say GNR performed a work by Afonso.",
+  "role": "studied",
+  "place": "wd:Q2887",
+  "reason": "Claude's stage check: database check: She studied design in Santiago, and a city counts only where music was studied.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q376623",
+ "matched_to": "Q2887",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "studied",
    "names_as_read": [
-    "GNR"
+    "Santiago"
    ],
-   "matched_label": "GNR",
-   "how": "searched",
-   "dates": [
-    "1994"
-   ],
+   "matched_label": "Santiago",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 136,
-     "sentence": "Performers at this event included Brigada Victor Jara, Censurados, Delfins, Diva, Entre Aspas, Essa Entente, Frei Fado D'El Rei, GNR, Madredeus, Mão Morta, Opus Ensemble, Peste & Sida, Resistência, Ritual Tejo, Sérgio Godinho, Sétima Legião, Sitiados, Tubarões, UHF, Vozes da Rádio, and Xutos & Pontapés.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365692925",
+     "n": 3,
+     "sentence": "She studied design in Santiago, Chile.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=172823180",
+     "n": 2,
+     "sentence": "Antes de ingresar a la música, estudió diseño de modas en Santiago.",
      "status": "settled"
     }
    ]

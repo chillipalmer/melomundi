@@ -1,32 +1,50 @@
 {
- "key": "Q7636490|link|performed_work_by|wd:Q104154066",
- "musician": "Sulochana Chavan",
- "musician_qid": "Q7636490",
+ "key": "Q216934|link|played_with|wd:Q243639",
+ "musician": "Sean Kingston",
+ "musician_qid": "Q216934",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q104154066",
-  "reason": "Claude's stage check: database check: The matched item is an Indian politician, not the film composer Vasant Pawar.",
+  "type": "played_with",
+  "artist": "wd:Q243639",
+  "reason": "Claude's stage check: database check: They were acts at the same carnival, which is a shared bill rather than playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q104154066",
+ "matched_to": "Q243639",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Vasant Pawar"
+    "Jason Derulo"
    ],
-   "matched_label": "Vasant Pawar",
+   "matched_label": "Jason Derulo",
    "how": "link",
    "dates": [
-    "1962"
+    "November 2012"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387451862",
-     "n": 13,
-     "sentence": "Aaho Me Aahe Kolhapurchi, Mala Ho Mhantat Lavangi Mirchi\" for the 1962 film Rangalya Raatri Asha where the music was composed by Vasant Pawar and the lyrics were penned by Jagdish Khebudkar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392665401",
+     "n": 51,
+     "sentence": "In November 2012, Kingston performed in the Dubai Caribbean Carnival at Downtown Dubai with Jason Derulo and Bow Wow.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Jason Derulo"
+   ],
+   "matched_label": "Jason Derulo",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392665401",
+     "n": 28,
+     "sentence": "In the meantime, Kingston co-wrote labelmate Jason Derulo's debut single \"Whatcha Say\", which topped the Billboard Hot 100.",
      "status": "settled"
     }
    ]

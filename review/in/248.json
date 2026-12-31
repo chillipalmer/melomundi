@@ -1,32 +1,32 @@
 {
- "key": "Q1155712|link|has_member|wd:Q16540744",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q3079985|fact|born|wd:Q1563|",
+ "musician": "Joseíto Fernández",
+ "musician_qid": "Q3079985",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16540744",
-  "reason": "Claude's stage check: database check: The sentence means the group's singer, but the item is a Chilean footballer.",
+  "role": "born",
+  "place": "wd:Q1563",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Barrio de Los Sitios, but the fact says only Havana.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16540744",
+ "matched_to": "Q1563",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "Camilo Rodríguez"
+    "La Habana"
    ],
-   "matched_label": "Camilo Rodríguez",
+   "matched_label": "Havana",
    "how": "link",
    "dates": [
-    "1970"
+    "5 de septiembre de 1908"
    ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 129,
-     "sentence": "Para inicios de 1970 se retiran todos los cantantes ingresados desde 1966, quedando solamente Camilo Rodríguez, también se reincorporan por breve tiempo algunas de las voces legendarias del conjunto como Leo Marini, Celio González y Carlos Argentino para realizar nuevas producciones musicales grabadas con Orfeón en México.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176169276",
+     "n": 0,
+     "sentence": "José \"Joseíto\" Fernández Díaz (Barrio de Los Sitios, La Habana, Cuba, 5 de septiembre de 1908 - La Habana, Cuba, 11 de octubre de 1979) fue un músico y compositor cubano, autor de la conocida música de Guantanamera, adaptada sobre versos originales de José Martí (Versos sencillos), con agregados de su propia autoría.",
      "status": "settled"
     }
    ]

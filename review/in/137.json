@@ -1,32 +1,32 @@
 {
- "key": "Q8961801|fact|lived|wd:Q2868|",
- "musician": "Flor Pucarina",
- "musician_qid": "Q8961801",
+ "key": "Q5292913|link|collaborated|wd:Q6300847",
+ "musician": "Don Kikas",
+ "musician_qid": "Q5292913",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2868",
-  "reason": "Claude's stage check: database check: The sentence says she settled in La Parada in La Victoria, so Lima alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q6300847",
+  "reason": "Claude's stage check: database check: The item is a soccer player named Juan Ramos, not the Cape Verdean singer Johnny Ramos.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2868",
+ "matched_to": "Q6300847",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Lima"
+    "Johnny Ramos"
    ],
-   "matched_label": "Lima",
+   "matched_label": "Juan Ramos",
    "how": "link",
    "dates": [
-    "1944"
+    "2005"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
-     "n": 3,
-     "sentence": "Fue hija de Félix Chávez Tello y Alejandra Rojas Iparraguirre, con quien Leonor llegara a Lima en 1944, radicándose en La Parada, un barrio comercial y dinámico asentamiento de los provincianos marginados de ese entonces en el distrito de La Victoria, la recibió como a una de sus hijas predilectas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1240723429",
+     "n": 11,
+     "sentence": "2005 saw Kikas in a new career phase as he managed to round up high-profile musicians to record Viagem, a double-album in that presents a diverse range of styles from kizomba and zouk to the more traditional kazukuta and kilapanga and features singers such as Cape Verde's Tito Paris and Johnny Ramos as well as countryfellows Bonga and Deusa.",
      "status": "settled"
     }
    ]

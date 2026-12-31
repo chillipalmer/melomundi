@@ -1,32 +1,30 @@
 {
- "key": "Q10329026|link|performed_work_by|wd:Q27093742",
- "musician": "Mestre Marçal",
- "musician_qid": "Q10329026",
+ "key": "Q118905876|link|has_member|wd:Q1349443",
+ "musician": "Los Pleneros de la 21",
+ "musician_qid": "Q118905876",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q27093742",
-  "reason": "Claude's stage check: database check: The sentence only says he was the composer's son, not that he performed his works.",
+  "type": "has_member",
+  "artist": "wd:Q1349443",
+  "reason": "Claude's stage check: database check: The founder is a percussionist from Santurce, not the Baroque composer Juan Gutiérrez de Padilla.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q27093742",
+ "matched_to": "Q1349443",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "has_member",
    "names_as_read": [
-    "Armando Vieira Marçal"
+    "Juan Gutiérrez"
    ],
-   "matched_label": "Armando Marçal",
+   "matched_label": "Juan Gutiérrez de Padilla",
    "how": "searched",
-   "dates": [
-    "1978"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71859703",
-     "n": 1,
-     "sentence": "Mestre Marçal era filho do consagrado compositor Armando Vieira Marçal, um dos fundadores da escola de samba Recreio de Ramos (que originaria a atual Imperatriz Leopoldinense) e parceiro de Bide em sambas marcantes como \"Agora é Cinza\" e \"A Primeira Vez\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362217809",
+     "n": 3,
+     "sentence": "Los Pleneros 21 was founded by percussionist and educator Juan Gutiérrez, a native of Santurce, Puerto Rico.",
      "status": "settled"
     }
    ]

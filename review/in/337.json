@@ -1,30 +1,30 @@
 {
- "key": "Q530413|link|played_with|wd:Q2382996",
- "musician": "Palmy",
- "musician_qid": "Q530413",
+ "key": "Q6817688|fact|born|wd:Q1027|",
+ "musician": "Menwar",
+ "musician_qid": "Q6817688",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2382996",
-  "reason": "Claude's stage check: database check: The item is the American rapper T-Bone, whereas the Thai singer performed with the Thai band T-Bone.",
+  "role": "born",
+  "place": "wd:Q1027",
+  "reason": "Claude's stage check: database check: The sentence gives Cassis, Mauritius, and the fact says only Mauritius.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2382996",
+ "matched_to": "Q1027",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "T-Bone"
+    "Mauritius"
    ],
-   "matched_label": "T-Bone",
-   "how": "link",
+   "matched_label": "Mauritius",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388488243",
-     "n": 2,
-     "sentence": "She has performed live with T-Bone and appeared as a guest vocalist at other concerts and music festivals in Japan, South Korea, Singapore, Thailand, and the United Kingdom.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1358988913",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Cassis, Mauritius",
      "status": "settled"
     }
    ]

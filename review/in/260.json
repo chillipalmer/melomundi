@@ -1,32 +1,32 @@
 {
- "key": "Q333333|fact|lived|wd:Q45798|",
- "musician": "LiSA",
- "musician_qid": "Q333333",
+ "key": "Q746239|fact|active|wd:Q16426818|",
+ "musician": "Kallós Zoltán",
+ "musician_qid": "Q746239",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q45798",
-  "reason": "Claude's stage check: database check: The item is Gifu city, but 岐阜 beside 沖縄 here means her home prefecture, not the city.",
+  "role": "active",
+  "place": "wd:Q16426818",
+  "reason": "Claude's stage check: database check: The Lespezi where Kallós taught in 1956-1957 is the Csángó village in Bacău County (Lészped), not the commune in Iași County.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q45798",
+ "matched_to": "Q16426818",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "岐阜"
+    "Lespezi"
    ],
-   "matched_label": "Gifu",
-   "how": "searched",
+   "matched_label": "Lespezi",
+   "how": "link",
    "dates": [
-    "中2"
+    "1956-1957"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
-     "n": 17,
-     "sentence": "以降、沖縄の母親の知人宅に身を預けてレッスンに励むも、中2で岐阜に帰郷。",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=16864415",
+     "n": 4,
+     "sentence": "A fost profesor la Viștea (1946-1950) și Lespezi (1956-1957) și a studiat între timp la colegiul de muzică din Cluj (1955).",
      "status": "settled"
     }
    ]

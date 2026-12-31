@@ -1,32 +1,30 @@
 {
- "key": "Q253607|link|played_with|wd:Q65280590",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q3273967|fact|studied|wd:Q22915199|",
+ "musician": "Sheila Majid",
+ "musician_qid": "Q3273967",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q65280590",
-  "reason": "Claude's stage check: database check: The guest was Kan, the singer of The Parkinson, not the band.",
+  "role": "studied",
+  "place": "wd:Q22915199",
+  "reason": "Claude's stage check: database check: Her school was in Kuala Lumpur, but the item is the school in Ipoh.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q65280590",
+ "matched_to": "Q22915199",
  "facts": [
   {
-   "role": "played_with",
+   "role": "studied",
    "names_as_read": [
-    "กานต์ เดอะพาร์กินสัน"
+    "Methodist Girls Secondary School"
    ],
-   "matched_label": "The Parkinson",
-   "how": "link",
-   "dates": [
-    "2562"
-   ],
+   "matched_label": "Methodist Girls' School, Ipoh",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 153,
-     "sentence": "*2562 : Tata Young My Perfection Concert @ รอยัล พารากอน ฮอลล์ (11-12 ตุลาคม) ศิลปินรับเชิญ กานต์ เดอะพาร์กินสัน",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393270956",
+     "n": 6,
+     "sentence": "She attended Convent Goodshepherd Kindergarten, Methodist Girls Primary School and Methodist Girls Secondary School, all in Kuala Lumpur, Malaysia.",
      "status": "settled"
     }
    ]

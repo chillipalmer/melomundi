@@ -1,39 +1,30 @@
 {
- "key": "Q7720730|link|has_member|wd:Q7823087",
- "musician": "The Bushwackers",
- "musician_qid": "Q7720730",
+ "key": "Q7621157|link|collaborated|wd:Q15453501",
+ "musician": "Straitjacket Fits",
+ "musician_qid": "Q7621157",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7823087",
-  "reason": "Claude's stage check: database check: The item is the British writer Tony O'Neill, not the mandolin player of this Australian band.",
+  "type": "collaborated",
+  "artist": "wd:Q15453501",
+  "reason": "Claude's stage check: database check: The sentence means the American record producer Paul Fox, but the item is a British musician who died in 2007.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7823087",
+ "matched_to": "Q15453501",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Tony O'Neill"
+    "Paul Fox"
    ],
-   "matched_label": "Tony O'Neill",
+   "matched_label": "Paul Fox",
    "how": "searched",
-   "dates": [
-    "1983"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
-     "n": 20,
-     "sentence": "McManus was replaced by Tony O'Neill on mandolin, guitar and vocals and Harris rejoined in 1983 while Strauks was replaced on drums by Robbie Ross (ex-Goanna).",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
-     "n": 56,
-     "sentence": "* Tony O'Neill&nbsp;– mandolin, guitar, vocals",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387734002",
+     "n": 33,
+     "sentence": "The band then moved to California to record their third album Blow, with producer Paul Fox.",
      "status": "settled"
     }
    ]

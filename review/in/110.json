@@ -1,39 +1,30 @@
 {
- "key": "Q113948|fact|born|wd:Q988413|",
- "musician": "Eduardo Brito",
- "musician_qid": "Q113948",
+ "key": "Q1134101|link|played_with|wd:Q11901",
+ "musician": "Cornershop",
+ "musician_qid": "Q1134101",
  "mark": {
-  "role": "born",
-  "place": "wd:Q988413",
-  "reason": "Claude's stage check: database check: The Spanish sentence names El Higo in Luperón, Puerto Plata, but the fact gives only the city of Puerto Plata.",
+  "type": "played_with",
+  "artist": "wd:Q11901",
+  "reason": "Claude's stage check: database check: Touring on the same bill as Beck does not state that they made music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q988413",
+ "matched_to": "Q11901",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Puerto Plata"
+    "Beck"
    ],
-   "matched_label": "Puerto Plata",
+   "matched_label": "Beck",
    "how": "link",
-   "dates": [
-    "22 de enero de 1906"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348896908",
-     "n": 3,
-     "sentence": "Brito was born Eleuterio Brito in Puerto Plata, Dominican Republic.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
-     "n": 2,
-     "sentence": "Nació el 22 de enero de 1906 en la sección El higo de Luperón, Puerto Plata.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372106555",
+     "n": 15,
+     "sentence": "The band also toured Europe with Beck, Stereolab and Oasis.",
      "status": "settled"
     }
    ]

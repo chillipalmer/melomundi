@@ -1,52 +1,30 @@
 {
- "key": "Q1337319|link|played_with|wd:Q6648818",
- "musician": "Congo Natty",
- "musician_qid": "Q1337319",
+ "key": "Q2926060|fact|performed|wd:Q1478566|",
+ "musician": "Bronco",
+ "musician_qid": "Q2926060",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6648818",
-  "reason": "Claude's stage check: database check: The item is an American hip-hop duo, not the vocalist Little T on this British album.",
+  "role": "performed",
+  "place": "wd:Q1478566",
+  "reason": "Claude's stage check: database check: The sentence means the city of Santa Cruz in Bolivia, not a river in Argentina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6648818",
+ "matched_to": "Q1478566",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Little T"
+    "Santa Cruz"
    ],
-   "matched_label": "Little-T and One Track Mike",
+   "matched_label": "Santa Cruz River",
    "how": "searched",
-   "dates": [
-    "1992"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
-     "n": 10,
-     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Little T"
-   ],
-   "matched_label": "Little-T and One Track Mike",
-   "how": "searched",
-   "dates": [
-    "1992"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387178494",
-     "n": 10,
-     "sentence": "His third album Word, Sound and Power (released in 1992, also featuring vocals from Spikey T and Little T ) represented further exploration of increasingly politicised awareness, breakbeat hardcore, house, conscious spiritual roots reggae, dubwise, and hip hop, with two singles \"Rich Ah Getting Richer\" and \"I Can't Get No Sleep\" released from it.The album opens with Rebel's version of Lincoln Thompson’s \"Humanity (Love the Way It Should Be)\", whilst the track \"African Descendent\" opens with a sample from Lloyd Coxsone's iconic King of the Dub Rock ( pt 2 ) Tribesman label album track, “Black Wars Reggae”, spliced with a vocal refrain chant from Johnny Clarke.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176581772",
+     "n": 62,
+     "sentence": "En su presentación en Bolivia reunieron cerca de 25 mil personas en el estadio Ramón Tahuichi Aguilera de Santa Cruz, mientras que en Paraguay tuvieron más de 60 mil asistentes, también ocurrió Ciudad de Ñemby, Paraguay.",
      "status": "settled"
     }
    ]

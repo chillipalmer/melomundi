@@ -1,32 +1,56 @@
 {
- "key": "Q214959|fact|performed|wd:Q3921|",
- "musician": "Harry Belafonte",
- "musician_qid": "Q214959",
+ "key": "Q290167|link|played_with|wd:Q1048429",
+ "musician": "Étienne de Crécy",
+ "musician_qid": "Q290167",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3921",
-  "reason": "Claude's stage check: database check: Belafonte attended a symposium in Harare; no performance is stated.",
+  "type": "played_with",
+  "artist": "wd:Q1048429",
+  "reason": "Claude's stage check: database check: The sentence means Philippe Zdar himself, but the item is his band Cassius.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3921",
+ "matched_to": "Q1048429",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Harare"
+    "Philippe Zdar",
+    "Cassius"
    ],
-   "matched_label": "Harare",
-   "how": "searched",
-   "dates": [
-    "1988"
-   ],
+   "matched_label": "Cassius",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
-     "n": 80,
-     "sentence": "In the same year Belafonte, as UNICEF Goodwill Ambassador, attended a symposium in Harare, Zimbabwe, to focus attention on child survival and development in Southern African countries.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 3,
+     "sentence": "He then worked in Paris as a sound engineer at studio +XXX (\"plus thirty\") where he met Philippe Zdar of Cassius, with whom he worked as Motorbass for the album Pansoul, a preview of what would be his first solo album, Super Discount, released in 1996, with Air, Alex Gopher and other French artists on Solid.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 12,
+     "sentence": "Eight years after the first Super Discount album came Super Discount 2 with the original team, and the addition of Cassius.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Philippe Zdar"
+   ],
+   "matched_label": "Cassius",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 3,
+     "sentence": "He then worked in Paris as a sound engineer at studio +XXX (\"plus thirty\") where he met Philippe Zdar of Cassius, with whom he worked as Motorbass for the album Pansoul, a preview of what would be his first solo album, Super Discount, released in 1996, with Air, Alex Gopher and other French artists on Solid.",
      "status": "settled"
     }
    ]

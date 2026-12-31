@@ -1,41 +1,32 @@
 {
- "key": "Q939311|fact|performed|wd:Q681144|",
- "musician": "JAM Project",
- "musician_qid": "Q939311",
+ "key": "Q310476|link|collaborated|wd:Q162530",
+ "musician": "Fats Waller",
+ "musician_qid": "Q310476",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q681144",
-  "reason": "Claude's stage check: database check: The sentences mean Zepp Osaka Bayside and Zepp Tokyo, but the match is the whole chain, placed in Sapporo.",
+  "type": "collaborated",
+  "artist": "wd:Q162530",
+  "reason": "Claude's stage check: database check: The sentence only says his friend Williams helped him get involved with OKeh, not that they made a work together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q681144",
+ "matched_to": "Q162530",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Zepp Osaka Bayside",
-    "Zepp Tokyo"
+    "Clarence Williams"
    ],
-   "matched_label": "Zepp",
+   "matched_label": "Clarence Williams",
    "how": "link",
    "dates": [
-    "1月13日、1月14日",
-    "7月17日"
+    "1923"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
-     "n": 189,
-     "sentence": "* 1月13日、1月14日にZepp Osaka Baysideで、1月25日、1月26日に豊洲PITにて「SPECIAL LIVE 2019 A-ROCK」が行われた。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
-     "n": 197,
-     "sentence": "* 7月17日、Zepp Tokyoにて結成20周年スペシャルライブ「JAM PARTY 2019 〜20周年に向け「エイエイオー!」を開催。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 38,
+     "sentence": "Through his friend Clarence Williams, a Tin Pan Alley music publisher, Waller became involved with the new recording label OKeh Records in 1922.",
      "status": "settled"
     }
    ]

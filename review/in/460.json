@@ -1,30 +1,32 @@
 {
- "key": "Q610696|link|collaborated|wd:Q516603",
- "musician": "Tokyo Ska Paradise Orchestra",
- "musician_qid": "Q610696",
+ "key": "Q7679102|fact|performed|wd:Q938838|",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q516603",
-  "reason": "Claude's stage check: database check: The sentence names the singer Yoshie Nakano, not the group Ego-Wrappin'.",
+  "role": "performed",
+  "place": "wd:Q938838",
+  "reason": "Claude's stage check: database check: The sentence means the Hotel Kvarner in Opatija, not the Kvarner Gulf.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q516603",
+ "matched_to": "Q938838",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Yoshie Nakano"
+    "Кварнер"
    ],
-   "matched_label": "Ego-Wrappin'",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Kvarner Gulf",
+   "how": "searched",
+   "dates": [
+    "од 8 до 14 септември 1951 година"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 5,
-     "sentence": "They have collaborated with several vocalists outside of their band, including Shiina Ringo, Yoohei Kawakami, Akira Kobayashi, Kyōko Koizumi, Schadaraparr, Puffy, Yoshie Nakano, and Tamio Okuda.",
+     "lang": "mk",
+     "url": "https://mk.wikipedia.org/w/index.php?oldid=5558581",
+     "n": 207,
+     "sentence": "* Тале Огненовски ја доби првата награда на Југословенскиот (поранешна Југославија) народен музички фестивал во хотелот Кварнер во Опатија, Хрватска, од 8 до 14 септември 1951 година заедно со 11 играорци и пејачи и тапанарот Ламбе Петровски, сите членови на фолклорната група од Битолското село Нижеполе, Битола, Народна Република Македонија.",
      "status": "settled"
     }
    ]

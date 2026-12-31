@@ -1,32 +1,30 @@
 {
- "key": "Q188369|fact|studied|wd:Q193727|",
- "musician": "Colin McPhee",
- "musician_qid": "Q188369",
+ "key": "Q4967141|link|collaborated|wd:Q939347",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q193727",
-  "reason": "Claude's stage check: database check: The sentence names the Peabody Institute, but the fact gives only the wider Johns Hopkins University.",
+  "type": "collaborated",
+  "artist": "wd:Q939347",
+  "reason": "Claude's stage check: database check: The sentence only lists both as participants on the same record, not as working together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q193727",
+ "matched_to": "Q939347",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Johns Hopkins University"
+    "Sérgio Godinho"
    ],
-   "matched_label": "Johns Hopkins University",
+   "matched_label": "Sérgio Godinho",
    "how": "link",
-   "dates": [
-    "1918"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387404302",
-     "n": 6,
-     "sentence": "In 1918 he enrolled in the Peabody Institute at the Johns Hopkins University, studying composition with Gustav Strube and piano with Harold Randolph; subsequently he studied with the avant-garde composer Edgard Varèse before marrying Jane Belo, a disciple of Margaret Mead, in 1931.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
+     "n": 64,
+     "sentence": "Novas vos Trago é um disco com a participação de Amélia Muge, Sérgio Godinho, Gaiteiros de Lisboa, João Afonso e Brigada Victor Jara onde são interpretados dois \"romances\", género de música portuguesa de transmissão oral espalhado por várias partes do mundo.",
      "status": "settled"
     }
    ]

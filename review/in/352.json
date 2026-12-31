@@ -1,30 +1,40 @@
 {
- "key": "Q7161|link|arranged_work_by|wd:Q170209",
- "musician": "Pep Ventura",
- "musician_qid": "Q7161",
+ "key": "Q4831868|fact|died|wd:Q208005|",
+ "musician": "Muharrem Ertaş",
+ "musician_qid": "Q4831868",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q170209",
-  "reason": "Claude's stage check: database check: The compositions only recall La sonnambula; the sentence does not say Ventura arranged Bellini's work.",
+  "role": "died",
+  "place": "wd:Q208005",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Bağbaşı neighbourhood of Kırşehir as the place of death.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q170209",
+ "matched_to": "Q208005",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "died",
    "names_as_read": [
-    "Vincenzo Bellini"
+    "Kırşehir"
    ],
-   "matched_label": "Vincenzo Bellini",
+   "matched_label": "Kırşehir",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "3 December 1984",
+    "3 Aralık 1984"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
-     "n": 75,
-     "sentence": "Altres composicions remeten a La sonnambula, de Vincenzo Bellini, La muette de Portici, de Daniel Auber, i Un ballo in maschera, de Verdi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352961406",
+     "n": 22,
+     "sentence": "He died silently on 3 December 1984 at the age of 71 in a poor housing in the slum neighborhood Bağbaşı of Kırşehir.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38374423",
+     "n": 0,
+     "sentence": "Muharrem Ertaş, (1913, Yağmurlubüyükoba, Kırşehir - 3 Aralık 1984, Kırşehir), Türk saz ve söz ustası.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q48778115|fact|formed|wd:Q493643|",
- "musician": "Yodé & Siro",
- "musician_qid": "Q48778115",
+ "key": "Q656291|link|has_member|wd:Q6671741",
+ "musician": "The Stanley Brothers",
+ "musician_qid": "Q656291",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q493643",
-  "reason": "Claude's stage check: database check: The group formed in Treichville was Poussins Choc, a different group from Yodé & Siro.",
+  "type": "has_member",
+  "artist": "wd:Q6671741",
+  "reason": "Claude's stage check: database check: The sentence names the musician Melvin Goins, but the item is the band Lonesome Pine Fiddlers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q493643",
+ "matched_to": "Q6671741",
  "facts": [
   {
-   "role": "formed",
+   "role": "has_member",
    "names_as_read": [
-    "Treichville"
+    "Melvin Goins"
    ],
-   "matched_label": "Treichville",
+   "matched_label": "Lonesome Pine Fiddlers",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=238088937",
-     "n": 8,
-     "sentence": "Quelque temps plus tard, Yodé et Siro se retrouvent à Treichville et forment un autre groupe nommé \"Poussins Choc\" avec Petit Denis, Bedel et Fifi Django.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 77,
+     "sentence": "*Melvin Goins (bass, steel-string guitar)",
      "status": "settled"
     }
    ]

@@ -1,55 +1,30 @@
 {
- "key": "Q444857|link|played_with|wd:Q5250235",
- "musician": "Pauline Oliveros",
- "musician_qid": "Q444857",
+ "key": "Q12240515|fact|studied|wd:Q12193500|",
+ "musician": "Mohamed Ramadan",
+ "musician_qid": "Q12240515",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5250235",
-  "reason": "Claude's stage check: database check: The name read is David Gamper, a person, but the match is the band.",
+  "role": "studied",
+  "place": "wd:Q12193500",
+  "reason": "Claude's stage check: database check: The sentence concerns an Egyptian actor's schooling and means the institute in Cairo, not the one in Damascus.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5250235",
+ "matched_to": "Q12193500",
  "facts": [
   {
-   "role": "member_of",
+   "role": "studied",
    "names_as_read": [
-    "Deep Listening Band"
+    "Higher Institute of Dramatic Arts"
    ],
-   "matched_label": "Deep Listening Band",
-   "how": "link",
+   "matched_label": "Higher Institute of Dramatic Arts (Damascus)",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
-     "n": 32,
-     "sentence": "Stuart Dempster, Oliveros and Panaiotis then formed the Deep Listening Band, and deep listening became a program of the Pauline Oliveros Foundation, founded in 1985.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
-     "n": 35,
-     "sentence": "The Deep Listening Band, which included Oliveros, David Gamper (1947–2011) and Dempster, specialized in performing and recording in resonant or reverberant spaces such as caves, cathedrals and huge underground cisterns.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "David Gamper"
-   ],
-   "matched_label": "Deep Listening Band",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392310084",
-     "n": 35,
-     "sentence": "The Deep Listening Band, which included Oliveros, David Gamper (1947–2011) and Dempster, specialized in performing and recording in resonant or reverberant spaces such as caves, cathedrals and huge underground cisterns.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392280074",
+     "n": 11,
+     "sentence": "He began acting at an early age in his school’s theatre, where he was noticed by critic Ahmed Abdel Hamid, who wrote about him in Al-Gomhuria newspaper and convinced his mother to allow him to continue his education at the Higher Institute of Dramatic Arts.",
      "status": "settled"
     }
    ]

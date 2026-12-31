@@ -1,30 +1,73 @@
 {
- "key": "Q472535|fact|performed|wd:Q5123230|",
- "musician": "Desi Arnaz",
- "musician_qid": "Q472535",
+ "key": "Q2038255|link|played_with|wd:Q55974070",
+ "musician": "Celina González",
+ "musician_qid": "Q2038255",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5123230",
-  "reason": "Claude's stage check: database check: The sentence means the Birmingham army hospital in California, not City Hospital in Birmingham, England.",
+  "type": "played_with",
+  "artist": "wd:Q55974070",
+  "reason": "Claude's stage check: database check: The sentence means Reutilio Domínguez himself, but the match is the duo Celina & Reutilio.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5123230",
+ "matched_to": "Q55974070",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Birmingham Hospital"
+    "Reutilio Domínguez"
    ],
-   "matched_label": "City Hospital, Birmingham",
-   "how": "searched",
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391998005",
-     "n": 49,
-     "sentence": "He sang for troops in Birmingham Hospital with John Macchia and hired his childhood friend Marco Rizo to play piano and arrange for the orchestra.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 1,
+     "sentence": "Es más sabida por ser coautora de A Santa Bárbara con su socio Reutilio Domínguez.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
      "status": "settled"
     }
    ]

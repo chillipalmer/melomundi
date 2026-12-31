@@ -1,52 +1,32 @@
 {
- "key": "Q762682|link|collaborated|wd:Q5641367",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q3056796|fact|performed|wd:Q7903|",
+ "musician": "Hayedeh",
+ "musician_qid": "Q3056796",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5641367",
-  "reason": "Claude's stage check: database check: A tribute album listing separate artists' performances; the sentence does not show a shared work between Valderrama and Juan Carmona.",
+  "role": "performed",
+  "place": "wd:Q7903",
+  "reason": "Claude's stage check: database check: Casablanca here is a nightclub in the San Francisco suburbs, not the city in Morocco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5641367",
+ "matched_to": "Q7903",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Juan Carmona"
+    "کازابلانکا"
    ],
-   "matched_label": "Juan Habichuela",
-   "how": "link",
+   "matched_label": "Casablanca",
+   "how": "searched",
    "dates": [
-    "2003"
+    "۲۹ دی ۱۳۶۸"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Juan Carmona"
-   ],
-   "matched_label": "Juan Habichuela",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45121167",
+     "n": 222,
+     "sentence": "هایده در شامگاه جمعه ۲۹ دی ۱۳۶۸ (۱۹ ژانویهٔ ۱۹۹۰) در باشگاه شبانهٔ «کازابلانکا» در حومهٔ سان‌فرانسیسکو به اجرای برنامه پرداخت.",
      "status": "settled"
     }
    ]

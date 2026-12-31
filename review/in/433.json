@@ -1,68 +1,37 @@
 {
- "key": "Q3516085|link|played_with|wd:Q47068058",
- "musician": "Tatul Avoyan",
- "musician_qid": "Q3516085",
+ "key": "Q28947958|fact|born|wd:Q207799|",
+ "musician": "Singhari Shyamsundar Kar",
+ "musician_qid": "Q28947958",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q47068058",
-  "reason": "Claude's stage check: database check: The item is an opera singer matched only by name, which does not fit this popular song duet.",
+  "role": "born",
+  "place": "wd:Q207799",
+  "reason": "Claude's stage check: database check: The sentence gives Manikarnika Sahi, a neighbourhood of Puri, so Puri alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q47068058",
+ "matched_to": "Q207799",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Diana Harutyunyan",
-    "Դիանա Հարությունյան"
+    "ପୁରୀ"
    ],
-   "matched_label": "Diana Harutyunyan",
-   "how": "same name",
-   "dates": [
-    "2025"
-   ],
+   "matched_label": "Puri",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368172771",
-     "n": 106,
-     "sentence": "Diana Harutyunyan) (2025)",
+     "lang": "or",
+     "url": "https://or.wikipedia.org/w/index.php?oldid=610547",
+     "n": 5,
+     "sentence": "ଶ୍ୟାମସୁନ୍ଦର, ପୁରୀର ମଣିକର୍ଣ୍ଣିକା ସାହିରେ ଜନ୍ମଗ୍ରହଣ କରିଥିଲେ ।",
      "status": "settled"
     },
     {
-     "lang": "hy",
-     "url": "https://hy.wikipedia.org/w/index.php?oldid=10860368",
-     "n": 78,
-     "sentence": "* 2025 - Աչերդ (Դիանա Հարությունյանի հետ)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Diana Harutyunyan",
-    "Դիանա Հարությունյան"
-   ],
-   "matched_label": "Diana Harutyunyan",
-   "how": "same name",
-   "dates": [
-    "2025"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368172771",
-     "n": 106,
-     "sentence": "Diana Harutyunyan) (2025)",
-     "status": "settled"
-    },
-    {
-     "lang": "hy",
-     "url": "https://hy.wikipedia.org/w/index.php?oldid=10860368",
-     "n": 78,
-     "sentence": "* 2025 - Աչերդ (Դիանա Հարությունյանի հետ)",
+     "lang": "or",
+     "url": "https://or.wikipedia.org/w/index.php?oldid=610547",
+     "n": 22,
+     "sentence": "thumb|281x281_ପିକସେଲ|ପୁରୀରେ ସିଂହାରୀଙ୍କ ପ୍ରତିମୂର୍ତ୍ତି ସିଂହାରୀ ଶ୍ୟାମସୁନ୍ଦର କର ପୁରୀରେ ଜନ୍ମିତ ହୋଇଥିବାରୁ ତାଙ୍କ ଗାୟନ ଶୈଳୀରେ ପୁରୀର ଗଭୀର ଛାପ ରହିଛି ।",
      "status": "settled"
     }
    ]

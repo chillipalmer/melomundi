@@ -1,32 +1,32 @@
 {
- "key": "Q745741|link|played_with|wd:Q110442670",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q252248|fact|lived|wd:Q72259|",
+ "musician": "Link Wray",
+ "musician_qid": "Q252248",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q110442670",
-  "reason": "Claude's stage check: database check: The sentence means the trombonist Paul Burton, not the Paul McCartney Band.",
+  "role": "lived",
+  "place": "wd:Q72259",
+  "reason": "Claude's stage check: database check: The sentence means Portsmouth, Virginia, not Portsmouth in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q110442670",
+ "matched_to": "Q72259",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Paul Burton"
+    "Portsmouth"
    ],
-   "matched_label": "Paul McCartney Band",
-   "how": "link",
+   "matched_label": "Portsmouth",
+   "how": "searched",
    "dates": [
-    "2019"
+    "1942 to 1955"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 358,
-     "sentence": "* Paul Burton&nbsp;– trombone (2019) (live)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389880243",
+     "n": 10,
+     "sentence": "Wray lived with his family in Portsmouth, Virginia, from 1942 to 1955.",
      "status": "settled"
     }
    ]

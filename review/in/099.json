@@ -1,53 +1,73 @@
 {
- "key": "Q5226312|link|member_of|wd:Q94461509",
- "musician": "Darío Gómez",
- "musician_qid": "Q5226312",
+ "key": "Q2038255|link|related|wd:Q55974070",
+ "musician": "Celina González",
+ "musician_qid": "Q2038255",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q94461509",
-  "reason": "Claude's stage check: database check: The item is a Puerto Rican reggaeton production duo, not the Colombian group of 1977 to 1982.",
+  "type": "related",
+  "artist": "wd:Q55974070",
+  "reason": "Claude's stage check: database check: The sentence means her husband Reutilio Domínguez, but the match is the duo Celina & Reutilio.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q94461509",
+ "matched_to": "Q55974070",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Los Legendarios"
+    "Reutilio Domínguez"
    ],
-   "matched_label": "Los Legendarios",
-   "how": "searched",
-   "dates": [
-    "entre 1977 y 1982"
-   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393855263",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
      "n": 1,
-     "sentence": "He began his career with the group Los Legendarios, before setting up his own record label.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393855263",
-     "n": 9,
-     "sentence": "It was then when he decided to integrate with his brother Heriberto Gómez in the group \"Los Legendarios\".",
+     "sentence": "Es más sabida por ser coautora de A Santa Bárbara con su socio Reutilio Domínguez.",
      "status": "settled"
     },
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176287164",
-     "n": 2,
-     "sentence": "Su iniciación en la interpretación ocurrió con un grupo llamado Los Legendarios, hasta lograr conformar su propio sello disquero.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "family",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176287164",
-     "n": 20,
-     "sentence": "Fue entonces cuando decidió integrar a su hermano Heriberto Gómez con el grupo Los Legendarios, entre 1977 y 1982.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Reutilio Domínguez"
+   ],
+   "matched_label": "Celina & Reutilio",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174045230",
+     "n": 4,
+     "sentence": "A los 16 años, Celina conoció a Reutilio Domínguez en Santiago de Cuba, quien se convertiría en su socio de canto y marido, resultando en una colaboración que duró hasta la muerte de éste en Guantánamo en 1972.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q2029999|fact|studied|wd:Q1144673|",
- "musician": "Danish String Quartet",
- "musician_qid": "Q2029999",
+ "key": "Q1029506|fact|performed|wd:Q168383|",
+ "musician": "Camilo Sesto",
+ "musician_qid": "Q1029506",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1144673",
-  "reason": "Claude's stage check: database check: The sentence means the academy in Copenhagen, not the Royal Academy of Music in London.",
+  "role": "performed",
+  "place": "wd:Q168383",
+  "reason": "Claude's stage check: database check: The item is the film company Universal Pictures, not the venue at Universal Studios where he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1144673",
+ "matched_to": "Q168383",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Royal Academy of Music"
+    "Estudios Universal"
    ],
-   "matched_label": "Royal Academy of Music",
-   "how": "searched",
+   "matched_label": "Universal Pictures",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
-     "n": 8,
-     "sentence": "They later formed a serious string quartet during their teens while studying at the Royal Academy of Music, Copenhagen.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
+     "n": 102,
+     "sentence": "Camilo Sesto incursiona en Hollywood al presentarse en los Estudios Universal, en dos horas de actuación ante más de dieciséis mil personas, lo coloca como el artista extranjero más importante de ese año (Disco Show).",
      "status": "settled"
     }
    ]

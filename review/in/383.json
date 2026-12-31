@@ -1,32 +1,30 @@
 {
- "key": "Q42889668|fact|born|wd:Q5102046|",
- "musician": "Raju Pariyar",
- "musician_qid": "Q42889668",
+ "key": "Q460970|link|performed_work_by|wd:Q333405",
+ "musician": "Phyllis Dillon",
+ "musician_qid": "Q460970",
  "mark": {
-  "role": "born",
-  "place": "wd:Q5102046",
-  "reason": "Claude's stage check: database check: The sentence means Chisapani in Lamjung district, but the item is a different Chisapani in Bheri.",
+  "type": "performed_work_by",
+  "artist": "wd:Q333405",
+  "reason": "Claude's stage check: database check: Perry Como is named as the singer of the song she covered, not as its writer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q5102046",
+ "matched_to": "Q333405",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Chisapani"
+    "Perry Como"
    ],
-   "matched_label": "Chisapani, Bheri",
-   "how": "searched",
-   "dates": [
-    "28 June 1980"
-   ],
+   "matched_label": "Perry Como",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390924970",
-     "n": 4,
-     "sentence": "Pariyar was born on 28 June 1980 in a Gurung village in Chisapani, Lamjung district, Nepal, to Mangal Singh Pariyar and Santa Maya Pariyar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1335180864",
+     "n": 5,
+     "sentence": "While most of Dillon's subsequent recordings would be covers of popular and obscure American songs including Bettye Swann's \"Make Me Yours\", Perry Como's \"Tulips and Heather,\" The Grass Roots' \"Midnight Confessions,\" and Stephen Stills's \"Love the One You're With\"; \"Don't Stay Away\" was an original composition featuring Tommy McCook and the Supersonics as the backing band.",
      "status": "settled"
     }
    ]

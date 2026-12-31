@@ -1,48 +1,30 @@
 {
- "key": "Q5408744|link|collaborated|wd:Q5947755",
- "musician": "Cantores de Híspalis",
- "musician_qid": "Q5408744",
+ "key": "Q436699|fact|lived|wd:Q65924251|",
+ "musician": "Banjo Paterson",
+ "musician_qid": "Q436699",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5947755",
-  "reason": "Claude's stage check: database check: The item is a 17th-century scientist, not the sevillanas artist Juanini.",
+  "role": "lived",
+  "place": "wd:Q65924251",
+  "reason": "Claude's stage check: database check: The sentence means Queen Street in Woollahra, Sydney, but the item is a street in the City of London.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5947755",
+ "matched_to": "Q65924251",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Juanini"
+    "Queen Street"
    ],
-   "matched_label": "Juan Bautista Juanini",
-   "how": "link",
+   "matched_label": "Queen Street",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176863124",
-     "n": 17,
-     "sentence": "Artistas que participaron en Queridos Compañeros, La Gran Fiesta de las Sevillanas, Volumen II: Coro del Rocío de Coria del Río, Argentina, Los del Guadalquivir, Aires de Lebrija, Miguel de los Reyes, Los de la O, Paco Taranto, Los Doñana, Albahaca, El Mani, Sal Marina, Peregil, El Pali, Brumas, La Canastera, Chiquetete, Requiebros, Los Maravillas, Marisma, Ecos del Rocío, Siempre Así, Romero San Juan, Onuba, Manuel Linares, Las Soles, Manuel Orta, Los Rocieros, Pepe de Lucía, Tate Montoya, Coro de Julio Pardo, María del Monte, Manguara, Rafa Serna, Raya Real, Los Romeros de la Puebla, Los Marismeños, Los del Río, Amigos de Gines, Pedro Ricardo Miño, Ecos de las Marismas, Las Carlotas, María de la Colina, Juanini, Manuel Pareja Obregón, Arturo Pareja Obregón, Enrique Casellas, Isabel Fayos, Juan Valladares, Melhaza, Menta y Romero, Alejandro Hernández, Brisas del Guadiana, Paco Candela, Malandar, Cantares de Huelva, Lubricán, Raquel Morey, De Caramelo, Consejo de Bandas de la Ciudad de Sevilla y Coro Amigos de las Sevillanas.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Juanini"
-   ],
-   "matched_label": "Juan Bautista Juanini",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176863124",
-     "n": 17,
-     "sentence": "Artistas que participaron en Queridos Compañeros, La Gran Fiesta de las Sevillanas, Volumen II: Coro del Rocío de Coria del Río, Argentina, Los del Guadalquivir, Aires de Lebrija, Miguel de los Reyes, Los de la O, Paco Taranto, Los Doñana, Albahaca, El Mani, Sal Marina, Peregil, El Pali, Brumas, La Canastera, Chiquetete, Requiebros, Los Maravillas, Marisma, Ecos del Rocío, Siempre Así, Romero San Juan, Onuba, Manuel Linares, Las Soles, Manuel Orta, Los Rocieros, Pepe de Lucía, Tate Montoya, Coro de Julio Pardo, María del Monte, Manguara, Rafa Serna, Raya Real, Los Romeros de la Puebla, Los Marismeños, Los del Río, Amigos de Gines, Pedro Ricardo Miño, Ecos de las Marismas, Las Carlotas, María de la Colina, Juanini, Manuel Pareja Obregón, Arturo Pareja Obregón, Enrique Casellas, Isabel Fayos, Juan Valladares, Melhaza, Menta y Romero, Alejandro Hernández, Brisas del Guadiana, Paco Candela, Malandar, Cantares de Huelva, Lubricán, Raquel Morey, De Caramelo, Consejo de Bandas de la Ciudad de Sevilla y Coro Amigos de las Sevillanas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
+     "n": 40,
+     "sentence": "Their first home was in Queen Street, Woollahra.",
      "status": "settled"
     }
    ]

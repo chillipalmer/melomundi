@@ -1,30 +1,30 @@
 {
- "key": "Q2251527|link|played_with|wd:Q16294681",
- "musician": "Moraíto Chico",
- "musician_qid": "Q2251527",
+ "key": "Q965821|fact|studied|wd:Q202973|",
+ "musician": "Louise Bennett-Coverley",
+ "musician_qid": "Q965821",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q16294681",
-  "reason": "Claude's stage check: database check: The sentence is only a bare name in a list and does not state that they played together.",
+  "role": "studied",
+  "place": "wd:Q202973",
+  "reason": "Claude's stage check: database check: The schools are in Kingston, Jamaica, but the item is Kingston, Ontario.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16294681",
+ "matched_to": "Q202973",
  "facts": [
   {
-   "role": "played_with",
+   "role": "studied",
    "names_as_read": [
-    "Vicente Soto \"Sordera\""
+    "Kingston"
    ],
-   "matched_label": "Vicente Soto “Sordera”",
-   "how": "link",
+   "matched_label": "Kingston",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175798754",
-     "n": 30,
-     "sentence": "* Vicente Soto \"Sordera\"",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390096052",
+     "n": 5,
+     "sentence": "Bennett attended elementary school at Ebenezer and Calabar, continuing to St. Simon's College and Excelsior College, in Kingston.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q12240237|fact|born|wd:Q375630|",
- "musician": "Mohammed bin Faris",
- "musician_qid": "Q12240237",
+ "key": "Q3244395|fact|performed|wd:Q3392|",
+ "musician": "Los Temerarios",
+ "musician_qid": "Q3244395",
  "mark": {
-  "role": "born",
-  "place": "wd:Q375630",
-  "reason": "Claude's stage check: database check: The sentence says the city of Muharraq (Q270500), but the item is the wider governorate.",
+  "role": "performed",
+  "place": "wd:Q3392",
+  "reason": "Claude's stage check: database check: Río Nilo is a venue in Guadalajara, Jalisco, not the river Nile.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q375630",
+ "matched_to": "Q3392",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "المحرق"
+    "Río Nilo"
    ],
-   "matched_label": "Muharraq Governorate",
+   "matched_label": "Nile",
    "how": "searched",
    "dates": [
-    "1895"
+    "1993"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=71244224",
-     "n": 1,
-     "sentence": "ولد في العام 1312 هـ - 1895 م في مدينة المحرق.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859638",
+     "n": 42,
+     "sentence": "* \"Río Nilo\", Guadalajara Jalisco (1993): Los Temerarios, son los primeros en la historia de ese recinto, en llenarlo a su máxima capacidad (100 mil personas).",
      "status": "settled"
     }
    ]

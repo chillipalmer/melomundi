@@ -1,32 +1,30 @@
 {
- "key": "Q978147|link|collaborated|wd:Q510890",
- "musician": "Jesús Guridi",
- "musician_qid": "Q978147",
+ "key": "Q5475043|fact|performed|wd:Q160642|",
+ "musician": "Four Brothers",
+ "musician_qid": "Q5475043",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q510890",
-  "reason": "Claude's stage check: database check: E. Carlos is a librettist of the 1936 operetta Mari-Eli, not the Cheap Trick drummer Bun E. Carlos.",
+  "role": "performed",
+  "place": "wd:Q160642",
+  "reason": "Claude's stage check: database check: The sentence means Salisbury, now Harare, but the item is Salisbury in England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q510890",
+ "matched_to": "Q160642",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "E. Carlos"
+    "Salisbury"
    ],
-   "matched_label": "Bun E. Carlos",
+   "matched_label": "Salisbury",
    "how": "searched",
-   "dates": [
-    "1936"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386590579",
-     "n": 28,
-     "sentence": "It is also worth mentioning La Meiga (by the same authors), La Cautiva (The Captive, by LF Seville and A. Carreño), released in 1931, Mandolinata (A. C. de la Vega, 1934) and Mari-Eli, Basque operetta (E. Carlos and Arniches Garay, 1936) as well as the lyrical La bengala (The flare, by L. Weaver and J. Hollow, 1939), Peñamariana (Romero and Fernandez Shaw, 1944), and Acuarelas vascas (Basque Watercolours, 1948).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1311439742",
+     "n": 9,
+     "sentence": "They took up a residency position at the Saratoga bar in Salisbury (now Harare).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,37 @@
 {
- "key": "Q26690130|link|collaborated|wd:Q1543804",
- "musician": "Anuel AA",
- "musician_qid": "Q26690130",
+ "key": "Q318452|link|influenced_by|wd:Q44892",
+ "musician": "Air",
+ "musician_qid": "Q318452",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1543804",
-  "reason": "Claude's stage check: database check: The sentence means the rapper Randy alone, but the item is the duo Jowell & Randy.",
+  "type": "influenced_by",
+  "artist": "wd:Q44892",
+  "reason": "Claude's stage check: database check: The sentences say only that Dunckel grew up listening to Kraftwerk, which is not a stated influence.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1543804",
+ "matched_to": "Q44892",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Randy"
+    "Kraftwerk"
    ],
-   "matched_label": "Jowell & Randy",
+   "matched_label": "Kraftwerk",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393615962",
-     "n": 92,
-     "sentence": "The first announced single in the project was the collaboration \"Malo\" between Anuel and Puerto Rican singer Zion and Puerto Rican rapper Randy.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
+     "n": 59,
+     "sentence": "Dunckel grew up listening to both classical and electronic music, especially Kraftwerk, as well as the 1960s and 1970s music of Serge Gainsbourg.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
+     "n": 10,
+     "sentence": "Jean-Benoît Dunckel grandit en écoutant de la musique classique et de la musique électronique avec des groupes comme Kraftwerk, puis il s'intéresse à ce qu'il appelle le « rock sombre » anglais, avec des groupes comme Siouxsie and the Banshees et Joy Division.",
      "status": "settled"
     }
    ]

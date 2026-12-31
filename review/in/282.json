@@ -1,32 +1,67 @@
 {
- "key": "Q745741|fact|performed|wd:Q22890|",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q541493|fact|performed|wd:Q4592132|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
   "role": "performed",
-  "place": "wd:Q22890",
-  "reason": "Claude's stage check: database check: The sentence says Dublin, Ireland, and the fact gives only Ireland.",
+  "place": "wd:Q4592132",
+  "reason": "Claude's stage check: database check: The item is the Palace Theatre in London, while the sentences mean a Soviet operetta theatre called Palace.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q22890",
+ "matched_to": "Q4592132",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Ireland"
+    "Палас-театр"
    ],
-   "matched_label": "Ireland",
+   "matched_label": "Palace Theatre",
    "how": "searched",
    "dates": [
-    "2014"
+    "1924"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 199,
-     "sentence": "Following that, the band was the closing act to the new year celebration of 2014 in Dublin, Ireland.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 98,
+     "sentence": "Жильбера) — Франц (оперетта «Палас-театр», 1924)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 99,
+     "sentence": "* «Вице-адмирал» (оперетта К. Миллёкера) — матрос Пунто (оперетта «Палас-театр», 1924)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 100,
+     "sentence": "* «Сильва» (оперетта И. Кальмана) — Бони (оперетта «Палас-театр», 1924)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 101,
+     "sentence": "* «Прекрасная Елена» (оперетта Ж. Оффенбаха) — Менелай (оперетта «Палас-театр», 1924)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 102,
+     "sentence": "* «Мадам Помпадур» (оперетта Л. Фалля) (оперетта «Палас-театр»)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 104,
+     "sentence": "Кальмана) (оперетта «Палас-театр»)",
      "status": "settled"
     }
    ]

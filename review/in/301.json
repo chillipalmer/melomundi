@@ -1,30 +1,32 @@
 {
- "key": "Q6793578|fact|performed|wd:Q102911|",
- "musician": "Mauricio & Palo de Agua",
- "musician_qid": "Q6793578",
+ "key": "Q1870526|link|has_member|wd:Q24567397",
+ "musician": "Los Pibes Chorros",
+ "musician_qid": "Q1870526",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: The sentence lists countries and means the Netherlands, but the item is only the Holland region.",
+  "type": "has_member",
+  "artist": "wd:Q24567397",
+  "reason": "Claude's stage check: database check: The sentence names Ariel Salinas, but the matched item is called José de San Martín.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q24567397",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Holanda"
+    "Ariel Salinas"
    ],
-   "matched_label": "Holland",
+   "matched_label": "José de San Martín",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2000"
+   ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=165578181",
-     "n": 18,
-     "sentence": "Luego de su exitoso comienzo, la banda se propone lograr la consolidación en el ámbito internacional concretando múltiples conciertos en escenarios nacionales e internacionales, exhibiendo su música en los Estados Unidos, España, Italia, Suiza, Alemania, Holanda, Inglaterra, Polonia, Argentina, Perú, Ecuador, Venezuela, Puerto Rico y Panamá.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176943679",
+     "n": 1,
+     "sentence": "Fue fundado en 2000 en la ciudad de Berazategui, en la provincia de Buenos Aires, por el teclista y cantante Ariel Salinas, bajo la producción del sello discográfico Magenta Discos.",
      "status": "settled"
     }
    ]

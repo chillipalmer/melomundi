@@ -1,30 +1,39 @@
 {
- "key": "Q11762576|link|influenced_by|wd:Q93341",
- "musician": "Lord Flea",
- "musician_qid": "Q11762576",
+ "key": "Q3276543|fact|performed|wd:Q801017|",
+ "musician": "Keiko Fuji",
+ "musician_qid": "Q3276543",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q93341",
-  "reason": "Claude's stage check: database check: A song by him only mentions Miles Davis, and no influence on his music is stated.",
+  "role": "performed",
+  "place": "wd:Q801017",
+  "reason": "Claude's stage check: database check: The sentences mean the Kinshichō neighbourhood and its theatre, not the railway station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q93341",
+ "matched_to": "Q801017",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Miles Davis"
+    "錦糸町"
    ],
-   "matched_label": "Miles Davis",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Kinshichō Station",
+   "how": "searched",
+   "dates": [
+    "1月3日"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371868412",
-     "n": 37,
-     "sentence": "Charlie Parker receives a mention, the song refers to Miles Davis as a 'smasher', and Jazz legend Lionel Hampton is also recommended to the listener:",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113864",
+     "n": 42,
+     "sentence": "この時期純子は、蕎麦屋の店員や錦糸町や浅草などで母と流しをして生活した。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113864",
+     "n": 71,
+     "sentence": "1月3日、錦糸町の江東劇場で「藤圭子ショー」を開催し、藤はオープニングでドラムパフォーマンスと共に石原裕次郎の『嵐を呼ぶ男』を披露した。",
      "status": "settled"
     }
    ]

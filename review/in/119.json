@@ -1,32 +1,32 @@
 {
- "key": "Q18645729|fact|studied|wd:Q16258406|",
- "musician": "Elly Wamala",
- "musician_qid": "Q18645729",
+ "key": "Q336640|fact|performed|wd:Q18125|",
+ "musician": "David Byrne",
+ "musician_qid": "Q336640",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q16258406",
-  "reason": "Claude's stage check: database check: The sentence places the studies in Glasgow, but the item is the foundation's seat in London.",
+  "role": "performed",
+  "place": "wd:Q18125",
+  "reason": "Claude's stage check: database check: The sentence means Manchester, Tennessee, not Manchester in England.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16258406",
+ "matched_to": "Q18125",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Thompson foundation"
+    "Manchester"
    ],
-   "matched_label": "Thomson Foundation",
-   "how": "link",
+   "matched_label": "Manchester",
+   "how": "searched",
    "dates": [
-    "1966"
+    "2009"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348415729",
-     "n": 29,
-     "sentence": "In 1966, he studied television production at the Thompson foundation in Glasgow, Scotland.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392743131",
+     "n": 132,
+     "sentence": "In the same year, Byrne performed at Bonnaroo in Manchester, Tennessee.",
      "status": "settled"
     }
    ]

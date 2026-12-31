@@ -1,30 +1,32 @@
 {
- "key": "Q253607|fact|performed|wd:Q123258|",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q3273967|fact|performed|wd:Q185184|",
+ "musician": "Sheila Majid",
+ "musician_qid": "Q3273967",
  "mark": {
   "role": "performed",
-  "place": "wd:Q123258",
-  "reason": "Claude's stage check: database check: The sentence lists Fukuoka among six cities on the tour, but the item is Fukuoka Prefecture.",
+  "place": "wd:Q185184",
+  "reason": "Claude's stage check: database check: The item is the Royalty Theatre that closed in 1938, not the later West End theatre in use in 1996.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q123258",
+ "matched_to": "Q185184",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "ฟูกุโอกะ"
+    "Royalty Theatre"
    ],
-   "matched_label": "Fukuoka Prefecture",
+   "matched_label": "Royalty Theatre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "Mac 1996"
+   ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 44,
-     "sentence": "ในประเทศไต้หวัน ทาทาได้เกียรติให้แสดงในงานประกาศรางวัล โกลเดนเมโลดี และได้ทำงานร่วมกับศิลปินชั้นนำของไต้หวันอย่างแวนเนส วู (จากวงเอฟโฟร์), เจย์ โจว, หวัง ลี่หง จากความสำเร็จในงานดนตรีของเธอ เธอจึงขยายฐานแฟนเพลงสู่ประเทศญี่ปุ่น ในเพลง \"เซ็กซี, นอร์ตี, บิชชี\" เป็นเพลงแรกที่ขึ้นชาร์ตออริกอนของญี่ปุ่น มิวสิกวิดีโอของเธอได้ฉายทุกๆ 10 นาทีในจอยักษ์เขตชิบูยาของญี่ปุ่น ยอดขายอัลบั้มในญี่ปุ่นในอัลบั้มนี้มากกว่า 3 แสนชุด และจัดคอนเสิร์ตทัวร์ในญี่ปุ่นไปยังเมืองสำคัญ 6 เมืองได้แก่ ฟูกุโอกะ โอซากา โยโกฮามา นาโกยา เซ็นได และโตเกียว และระหว่างการจัดคอนเสิร์ตในประเทศเนปาล เธอได้รับแจ้งข่าวการเสียชีวิตของมารดาของเธอ จึงทำให้เธอยกเลิกการจัดคอนเสิร์ตและกลับประเทศไทยทันที",
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=6917435",
+     "n": 83,
+     "sentence": "Beliau telah mengadakan konsert sehingga melewati kota London di West End di Royalty Theatre pada Mac 1996.",
      "status": "settled"
     }
    ]

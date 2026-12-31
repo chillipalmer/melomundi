@@ -1,30 +1,32 @@
 {
- "key": "Q7720730|link|has_member|wd:Q7174751",
- "musician": "The Bushwackers",
- "musician_qid": "Q7720730",
+ "key": "Q591691|fact|performed|wd:Q1140560|",
+ "musician": "Sublime",
+ "musician_qid": "Q591691",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7174751",
-  "reason": "Claude's stage check: database check: The item is the British composer Peter Howell, not the bass guitarist of this Australian band.",
+  "role": "performed",
+  "place": "wd:Q1140560",
+  "reason": "Claude's stage check: database check: The sentence means Long Beach, California (Belmont Shore), not the Long Beach Peninsula in Washington State.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7174751",
+ "matched_to": "Q1140560",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Peter Howell"
+    "Long Beach Peninsula"
    ],
-   "matched_label": "Peter Howell",
+   "matched_label": "Long Beach Peninsula",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "4th of July, 1988"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
-     "n": 38,
-     "sentence": "* Peter Howell&nbsp;– bass guitar",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393311464",
+     "n": 21,
+     "sentence": "Sublime played its first gig on the 4th of July, 1988 on the Long Beach Peninsula in Belmont Shore.",
      "status": "settled"
     }
    ]

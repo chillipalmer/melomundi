@@ -1,32 +1,41 @@
 {
- "key": "Q810016|link|played_with|wd:Q7148998",
- "musician": "Basil Coetzee",
- "musician_qid": "Q810016",
+ "key": "Q16013146|fact|born|wd:Q1563|",
+ "musician": "Antonio Arcaño",
+ "musician_qid": "Q16013146",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7148998",
-  "reason": "Claude's stage check: database check: The item is an Australian bassist, not the South African who co-founded Sabenza with Coetzee.",
+  "role": "born",
+  "place": "wd:Q1563",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Atarés, Havana, but the fact says only Havana.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7148998",
+ "matched_to": "Q1563",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Paul Abrahams"
+    "Havana",
+    "La Habana"
    ],
-   "matched_label": "Paul Abrahams",
+   "matched_label": "Havana",
    "how": "link",
    "dates": [
-    "1986"
+    "29 December 1911",
+    "29 de diciembre de 1911"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368951000",
-     "n": 13,
-     "sentence": "In 1986, he founded the band Sabenza with Paul Abrahams, James Kibby and Vic Higgins.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1349048871",
+     "n": 0,
+     "sentence": "Antonio Arcaño Betancourt (Atarés, Havana 29 December 1911 – 1994) was a Cuban flautist, bandleader and founder of Arcaño y sus Maravillas, one of Cuba's most successful charangas.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175040158",
+     "n": 0,
+     "sentence": "Antonio Arcaño Betancourt (La Habana, 29 de diciembre de 1911-1994) fue un flautista y director de orquesta cubano, fundador de Arcaño y sus Maravillas, una de las charangas más exitosas del país.",
      "status": "settled"
     }
    ]

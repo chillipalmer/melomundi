@@ -1,30 +1,48 @@
 {
- "key": "Q10681|link|influenced_by|wd:Q1398397",
- "musician": "Alan Stivell",
- "musician_qid": "Q10681",
+ "key": "Q4472054|link|collaborated|wd:Q1192339",
+ "musician": "A. L. Lloyd",
+ "musician_qid": "Q4472054",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1398397",
-  "reason": "Claude's stage check: database check: The sentence states enthusiasm for a parallel approach, not an influence on his music.",
+  "type": "collaborated",
+  "artist": "wd:Q1192339",
+  "reason": "Claude's stage check: database check: The sentence only quotes MacColl describing Lloyd and states no joint work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1398397",
+ "matched_to": "Q1192339",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Seán Ó Riada"
+    "Ewan MacColl"
    ],
-   "matched_label": "Seán Ó Riada",
+   "matched_label": "Ewan MacColl",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
-     "n": 55,
-     "sentence": "Il a le même enthousiasme pour la démarche parallèle de l'Irlandais Seán Ó Riada.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
+     "n": 21,
+     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ewan MacColl"
+   ],
+   "matched_label": "Ewan MacColl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
+     "n": 21,
+     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
      "status": "settled"
     }
    ]

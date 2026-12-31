@@ -1,30 +1,52 @@
 {
- "key": "Q175195|link|collaborated|wd:Q1676898",
- "musician": "Peter Gabriel",
- "musician_qid": "Q175195",
+ "key": "Q10336076|link|collaborated|wd:Q5189775",
+ "musician": "Nelson Freitas",
+ "musician_qid": "Q10336076",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q1676898",
-  "reason": "Claude's stage check: database check: The sentence names the band Bayete, and the item is one person, its singer Jabu Khanyile.",
+  "artist": "wd:Q5189775",
+  "reason": "Claude's stage check: database check: The sentence names an artist called Crucial, not the American hip-hop group Crucial Conflict.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1676898",
+ "matched_to": "Q5189775",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Bayete"
+    "Crucial"
    ],
-   "matched_label": "Jabu Khanyile",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Crucial Conflict",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
-     "n": 283,
-     "sentence": "Gabriel is known for choosing top-flight collaborators, from co-producers such as Ezrin, Fripp, Lillywhite and Lanois to musicians such as Natalie Merchant, Elizabeth Fraser, L. Shankar, Trent Reznor, Youssou N'Dour, Larry Fast, Nusrat Fateh Ali Khan, Sinéad O'Connor, Kate Bush, Ane Brun, Paula Cole, John Giblin, Dave Gregory, Peter Hammill, Papa Wemba, Manu Katché, Bayete, Milton Nascimento, Phil Collins, Stewart Copeland and OneRepublic.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371028312",
+     "n": 10,
+     "sentence": "Some tracks features C4 Pedro on \"Bo Tem Mel\", a Creole song; Djodje on \"Bem Pa Mi\" in another Creole song; Anselmo Ralph on \"Drinks on Me\" and Eddy Parker and Crucial in \"All Upon You\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Crucial"
+   ],
+   "matched_label": "Crucial Conflict",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371028312",
+     "n": 10,
+     "sentence": "Some tracks features C4 Pedro on \"Bo Tem Mel\", a Creole song; Djodje on \"Bem Pa Mi\" in another Creole song; Anselmo Ralph on \"Drinks on Me\" and Eddy Parker and Crucial in \"All Upon You\".",
      "status": "settled"
     }
    ]

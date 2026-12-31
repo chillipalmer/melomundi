@@ -1,32 +1,30 @@
 {
- "key": "Q927112|fact|performed|wd:Q656|",
- "musician": "Less Than Jake",
- "musician_qid": "Q927112",
+ "key": "Q6309481|fact|performed|wd:Q44244|",
+ "musician": "Julio Preciado",
+ "musician_qid": "Q6309481",
  "mark": {
   "role": "performed",
-  "place": "wd:Q656",
-  "reason": "Claude's stage check: database check: The sentence means St. Petersburg, Florida, but the item is the Russian city.",
+  "place": "wd:Q44244",
+  "reason": "Claude's stage check: database check: Santa Fe is a rodeo venue in Mexico City, but the item is the city in Argentina.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q656",
+ "matched_to": "Q44244",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "St. Petersburg"
+    "Santa Fe"
    ],
-   "matched_label": "Saint Petersburg",
+   "matched_label": "Santa Fe",
    "how": "searched",
-   "dates": [
-    "February 2007"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375133302",
-     "n": 70,
-     "sentence": "The band played two shows each in Jacksonville, Orlando, and St. Petersburg, to be recorded for a possible DVD release.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174463377",
+     "n": 18,
+     "sentence": "Julio ha recorrido los principales escenarios de la República Mexicana, actuando en lugares como el Río Nilo de Guadalajara, Jalisco, y los rodeos Americano y Santa Fe en la Ciudad de México, con llenos totales.",
      "status": "settled"
     }
    ]

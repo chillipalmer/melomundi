@@ -1,40 +1,30 @@
 {
- "key": "Q6444994|fact|born|wd:Q80051|",
- "musician": "Şakiro",
- "musician_qid": "Q6444994",
+ "key": "Q2190086|link|influenced_by|wd:Q1154170",
+ "musician": "Roman Tam",
+ "musician_qid": "Q2190086",
  "mark": {
-  "role": "born",
-  "place": "wd:Q80051",
-  "reason": "Claude's stage check: database check: The sentences name the village of Navik in the Zêtka district, so Ağrı Province alone is less specific than stated.",
+  "type": "influenced_by",
+  "artist": "wd:Q1154170",
+  "reason": "Claude's stage check: database check: The influence stated is on his androgynous image and styling, not on his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q80051",
+ "matched_to": "Q1154170",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Agirî"
+    "澤田研二"
    ],
-   "matched_label": "Ağrı Province",
+   "matched_label": "Kenji Sawada",
    "how": "link",
-   "dates": [
-    "25 Kanûna paşîn 1936",
-    "1936"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ku",
-     "url": "https://ku.wikipedia.org/w/index.php?oldid=2038801",
-     "n": 1,
-     "sentence": "25 Kanûna paşîn 1936, Zêtka, Agirî – m.",
-     "status": "settled"
-    },
-    {
-     "lang": "ku",
-     "url": "https://ku.wikipedia.org/w/index.php?oldid=2038801",
-     "n": 8,
-     "sentence": "Şakirê Bedihê Mîr Mihê di sala 1936an de li gunde Navikê ku gundekî navçeya Zêtka ya bi ser parêzgeha Agirîyê ye, ji dayîk bûye.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96100311",
+     "n": 44,
+     "sentence": "在日時期羅文視歌手澤田研二為偶像，受其中性形象和造型影響甚深。",
      "status": "settled"
     }
    ]

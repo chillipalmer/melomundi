@@ -1,30 +1,32 @@
 {
- "key": "Q1870547|fact|performed|wd:Q1369495|",
- "musician": "Los Shapis",
- "musician_qid": "Q1870547",
+ "key": "Q541493|fact|performed|wd:Q4304032|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1369495",
-  "reason": "Claude's stage check: database check: The sentence is only a truncated title naming the stadium and does not state a performance.",
+  "place": "wd:Q4304032",
+  "reason": "Claude's stage check: database check: The sentence means the Theatre of Satire in Petrograd (Leningrad), but the item is the one in Moscow.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1369495",
+ "matched_to": "Q4304032",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Estadio Nacional de Perú"
+    "Театр Сатиры"
    ],
-   "matched_label": "National Stadium of Peru",
+   "matched_label": "Moscow Academic Theatre of Satire",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1928"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176481918",
-     "n": 19,
-     "sentence": "* Estadio Nacional de Perú: Chicha vs.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 29,
+     "sentence": "В 1922 году переехал жить в Петроград (ныне Санкт-Петербург), где играл в Свободном театре (1922—1927), Театре Сатиры (1928), оперетте «Палас-театр».",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q1702125|fact|lived|wd:Q2561304|",
- "musician": "Pablo Lescano",
- "musician_qid": "Q1702125",
+ "key": "Q933678|fact|active|wd:Q1902101|",
+ "musician": "Mateo Flecha el Joven",
+ "musician_qid": "Q933678",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2561304",
-  "reason": "Claude's stage check: database check: The sentence means a neighbourhood of San Fernando, Argentina, but the item is a city in Honduras.",
+  "role": "active",
+  "place": "wd:Q1902101",
+  "reason": "Claude's stage check: database check: He was abbot of the Benedictine abbey of La Portella in Berguedà, not in the Lleida municipality matched.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2561304",
+ "matched_to": "Q1902101",
  "facts": [
   {
-   "role": "lived",
+   "role": "active",
    "names_as_read": [
-    "La Esperanza"
+    "La Portella"
    ],
-   "matched_label": "La Esperanza",
+   "matched_label": "La Portella",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1599"
+   ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176705374",
-     "n": 5,
-     "sentence": "Fue criado en el barrio La Esperanza de San Fernando.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=161831531",
+     "n": 6,
+     "sentence": "En 1570, 1581 y 1586 visitó España para contratar cantantes para el coro de la capilla, retornando definitivamente en 1599, como Abad de La Portella, dejando la orden carmelita y pasando a la benedictina.",
      "status": "settled"
     }
    ]

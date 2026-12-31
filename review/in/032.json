@@ -1,37 +1,32 @@
 {
- "key": "Q12228807|fact|studied|wd:Q4703011|",
- "musician": "Awad Al-Doukhi",
- "musician_qid": "Q12228807",
+ "key": "Q449171|link|work_performed_by|wd:Q16206743",
+ "musician": "Alvin Lucier",
+ "musician_qid": "Q449171",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q4703011",
-  "reason": "Claude's stage check: database check: The item is a school in Al-Bireh, Palestine, not the school in Kuwait where he studied.",
+  "type": "work_performed_by",
+  "artist": "wd:Q16206743",
+  "reason": "Claude's stage check: database check: Trevor Cox is an academic and broadcaster, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4703011",
+ "matched_to": "Q16206743",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "مدرسة النجاح"
+    "Trevor Cox"
    ],
-   "matched_label": "Al-Najah Secondary School",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Trevor Cox",
+   "how": "link",
+   "dates": [
+    "2014"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78640836",
-     "n": 4,
-     "sentence": "ولِدَ عوض فرحان بن محمد بن فرحان دوخي الدوسري في فريج المطبّة (في منطقة شرق) عام ١٩٣٣ (و في أقوال تاريخيّة أخرى عام ١٩٣٠)، و تلقّى تعليمه بالطريقة التقليديّة على يد كتّاب مثل الملّا بلال قبل بدء تعليمه النظامي في مدرسة النجاح.",
-     "status": "settled"
-    },
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78640836",
-     "n": 10,
-     "sentence": "توفي والده وهو في عمر الخامسة، تلقى دروسه الأولى عند الملا بلال والملا زكريا حيث تعلم أصول القراءة والكتابة والقرآن الكريم، وبعد ذلك انتقل إلى مدرسة النجاح ودرس معه في تلك المرحلة شقيقة يوسف الدوخي كان مغرماً بالقراءة منذ صغره، ويهوى شراء كتب التاريخ والتراث، فاقتنى مؤلفات الراحل جورجي زيدان عام 1943 وهو لم يتجاوز الـ16 من عمره.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
+     "n": 114,
+     "sentence": "*I Am Sitting in a Room (1969). Performance by Trevor Cox from 2014 using the acoustics of the Inchindown oil tanks that hold the world record for the ‘longest echo‛.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q231345|fact|born|wd:Q34|",
- "musician": "Jenny Lind",
- "musician_qid": "Q231345",
+ "key": "Q5458212|fact|performed|wd:Q3817714|",
+ "musician": "Flavour N'abania",
+ "musician_qid": "Q5458212",
  "mark": {
-  "role": "born",
-  "place": "wd:Q34",
-  "reason": "Claude's stage check: database check: The sentence says Klara in central Stockholm, and the fact gives only Sweden.",
+  "role": "performed",
+  "place": "wd:Q3817714",
+  "reason": "Claude's stage check: database check: The sentence means the city of Enugu (City Centre, Enugu), not the state.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34",
+ "matched_to": "Q3817714",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Sweden"
+    "Enugu"
    ],
-   "matched_label": "Sweden",
+   "matched_label": "Enugu State",
    "how": "searched",
-   "dates": [
-    "6 October 1820"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385687330",
-     "n": 13,
-     "sentence": "Born in Klara in central Stockholm, Sweden, Lind was the illegitimate daughter of Niclas Jonas Lind, a bookkeeper, and Anne-Marie Fellborg, a schoolteacher.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391010947",
+     "n": 16,
+     "sentence": "After learning to play drums professionally, Flavour received an offer to perform at City Centre, Enugu.",
      "status": "settled"
     }
    ]

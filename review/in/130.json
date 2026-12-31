@@ -1,48 +1,30 @@
 {
- "key": "Q4262957|link|played_with|wd:Q12497093",
- "musician": "Fariz RM",
- "musician_qid": "Q4262957",
+ "key": "Q1226921|link|played_with|wd:Q1338839",
+ "musician": "Dion DiMucci",
+ "musician_qid": "Q1226921",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q12497093",
-  "reason": "Claude's stage check: database check: Marissa Haque is an actress who sang one duet, plainly not a musician.",
+  "artist": "wd:Q1338839",
+  "reason": "Claude's stage check: database check: The sentence only says the Belmonts, Dion's friends, were signed, not that they played with him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12497093",
+ "matched_to": "Q1338839",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Marissa Haque"
+    "Fred Milano"
    ],
-   "matched_label": "Marissa Haque",
+   "matched_label": "Fred Milano",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
-     "n": 39,
-     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Marissa Haque"
-   ],
-   "matched_label": "Marissa Haque",
-   "how": "same name",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
-     "n": 39,
-     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389016590",
+     "n": 37,
+     "sentence": "Bob and Gene Schwartz signed Dion's friends, the Belmonts: Carlo Mastrangelo, Fred Milano, and Angelo D'Aleo.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,84 @@
 {
- "key": "Q28089406|fact|lived|wd:Q81725|",
- "musician": "Zakes Bantwini",
- "musician_qid": "Q28089406",
+ "key": "Q6147504|link|work_performed_by|wd:Q4944240",
+ "musician": "Titiek Puspa",
+ "musician_qid": "Q6147504",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q81725",
-  "reason": "Claude's stage check: database check: The sentence says he was raised in KwaMashu F-section, so the province alone is less specific than stated.",
+  "type": "work_performed_by",
+  "artist": "wd:Q4944240",
+  "reason": "Claude's stage check: database check: The sentence is only a record title and does not mention Euis Darliah.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q81725",
+ "matched_to": "Q4944240",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "KwaZulu-Natal"
+    "Euis Darliah"
    ],
-   "matched_label": "KwaZulu-Natal",
+   "matched_label": "Euis Darliah",
+   "how": "same name",
+   "dates": [
+    "1984"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389742363",
+     "n": 22,
+     "sentence": "In 1984, Puspa and Euis Darliah won the Bronze Prize at the World Song Festival in Los Angeles with the song \"\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389742363",
+     "n": 113,
+     "sentence": "* \"Horas Kasih\" (1984), with Euis Darliah",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Euis Darliah"
+   ],
+   "matched_label": "Euis Darliah",
+   "how": "same name",
+   "dates": [
+    "1984"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389742363",
+     "n": 22,
+     "sentence": "In 1984, Puspa and Euis Darliah won the Bronze Prize at the World Song Festival in Los Angeles with the song \"\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389742363",
+     "n": 113,
+     "sentence": "* \"Horas Kasih\" (1984), with Euis Darliah",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Euis Darliah"
+   ],
+   "matched_label": "Euis Darliah",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393670232",
-     "n": 1,
-     "sentence": "Zakhele Madida was born and raised in KwaMashu F-section in the province of KwaZulu-Natal.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30285931",
+     "n": 115,
+     "sentence": "* Sok Teu (J&B. JBL-28837)",
      "status": "settled"
     }
    ]

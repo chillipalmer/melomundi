@@ -1,30 +1,47 @@
 {
- "key": "Q711406|fact|lived|wd:Q4863711|",
- "musician": "Frankie Ruiz",
- "musician_qid": "Q711406",
+ "key": "Q109953383|fact|born|wd:Q1558|",
+ "musician": "Eladio Carrión",
+ "musician_qid": "Q109953383",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4863711",
-  "reason": "Claude's stage check: database check: The match is a place in Panama, while Ruiz's family settled in the Barrio Balboa of Mayagüez, Puerto Rico.",
+  "role": "born",
+  "place": "wd:Q1558",
+  "reason": "Claude's stage check: database check: The sentences say Kansas City, Kansas, and the fact gives only the state.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4863711",
+ "matched_to": "Q1558",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Barrio Balboa"
+    "Kansas"
    ],
-   "matched_label": "Barrio Balboa",
+   "matched_label": "Kansas",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "November 14, 1994",
+    "14 de noviembre de 1994"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392475883",
-     "n": 22,
-     "sentence": "There they settled at Barrio Balboa to live with his grandmother, and other family members.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392005497",
+     "n": 2,
+     "sentence": "Eladio Carrión Morales was born on November 14, 1994, in Kansas City, Kansas, into a Puerto Rican family.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176776010",
+     "n": 0,
+     "sentence": "Eladio Carrión (Kansas City, Kansas, 14 de noviembre de 1994) es un cantante y compositor estadounidense de música urbana latina.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176776010",
+     "n": 12,
+     "sentence": "Eladio Carrión nació el 14 de noviembre de 1994 en Kansas City, Kansas, en el seno de una familia puertorriqueña, debido a que su padre Josué Daniel Carrión Rodríguez era militar y estaba constantemente en movimiento.",
      "status": "settled"
     }
    ]

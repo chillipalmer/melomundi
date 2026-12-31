@@ -1,32 +1,30 @@
 {
- "key": "Q85985733|link|collaborated|wd:Q7748538",
- "musician": "Lakou Mizik",
- "musician_qid": "Q85985733",
+ "key": "Q11268431|fact|studied|wd:Q13521|",
+ "musician": "Juli Garreta",
+ "musician_qid": "Q11268431",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7748538",
-  "reason": "Claude's stage check: database check: The sentence names the producer Eric Heigle, not the band Lost Bayou Ramblers.",
+  "role": "studied",
+  "place": "wd:Q13521",
+  "reason": "Claude's stage check: database check: The name read is the music school, but the item is only the town, less specific than the sentence.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7748538",
+ "matched_to": "Q13521",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Eric Heigle"
+    "Escola de Música de Sant Feliu de Guíxols"
    ],
-   "matched_label": "The Lost Bayou Ramblers",
-   "how": "link",
-   "dates": [
-    "2019"
-   ],
+   "matched_label": "Sant Feliu de Guíxols",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1370025186",
-     "n": 10,
-     "sentence": "It was produced by Eric Heigle.",
+     "lang": "ca",
+     "url": "https://ca.wikipedia.org/w/index.php?oldid=39216611",
+     "n": 8,
+     "sentence": "Va estudiar música a l'Escola de Música de Sant Feliu de Guíxols, de la mà d'un italià anomenat Giannini.",
      "status": "settled"
     }
    ]

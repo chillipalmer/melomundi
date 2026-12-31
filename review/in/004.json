@@ -1,30 +1,30 @@
 {
- "key": "Q10681|fact|performed|wd:Q42295243|",
- "musician": "Alan Stivell",
- "musician_qid": "Q10681",
+ "key": "Q300430|link|influenced_by|wd:Q923090",
+ "musician": "A Guy Called Gerald",
+ "musician_qid": "Q300430",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42295243",
-  "reason": "Claude's stage check: database check: The item is a cinema in Rouen, while the sentence means the Omnia in Brest.",
+  "type": "influenced_by",
+  "artist": "wd:Q923090",
+  "reason": "Claude's stage check: database check: The sentence only says his productions were played on radio and sold in Manchester, not that they influenced Gerald.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q42295243",
+ "matched_to": "Q923090",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "cinéma Omnia"
+    "Kevin Saunderson"
    ],
-   "matched_label": "Cinéma Omnia République",
-   "how": "searched",
+   "matched_label": "Kevin Saunderson",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
-     "n": 123,
-     "sentence": "Auparavant, il s'était produit au Centre Élysée-Bretagne, dans le cadre des soirées de ' celtique retransmises à la télévision, où il rencontre sa future épouse, et au cinéma Omnia de Brest accompagné par des musiciens dont Dan Ar Braz.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 9,
+     "sentence": "Around 1983 with electro booming and early hip hop, breakdancing and b-boy culture from Detroit and Chicago – from producers such as Juan Atkins, Derrick May, Kevin Saunderson was being played by Stu Allan on Piccadilly Radio and imported directly into Manchester's specialist record shops.",
      "status": "settled"
     }
    ]

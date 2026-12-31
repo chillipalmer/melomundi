@@ -1,48 +1,32 @@
 {
- "key": "Q4028|link|played_with|wd:Q4039",
- "musician": "Paul Simon",
- "musician_qid": "Q4028",
+ "key": "Q6992997|fact|performed|wd:Q16864824|",
+ "musician": "Mihemed Şêxo",
+ "musician_qid": "Q6992997",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4039",
-  "reason": "Claude's stage check: database check: The sentence only says they performed together in a school play, not that they sang or played music.",
+  "role": "performed",
+  "place": "wd:Q16864824",
+  "reason": "Claude's stage check: database check: The concert was at a Rivoli cinema in Lebanon, not the one in Melbourne, Australia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4039",
+ "matched_to": "Q16864824",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Art Garfunkel"
+    "صالة سينما ريفولي"
    ],
-   "matched_label": "Art Garfunkel",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Rivoli Cinema",
+   "how": "searched",
+   "dates": [
+    "1972"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
-     "n": 0,
-     "sentence": "Paul Frederic Simon (born October 13, 1941) is an American singer-songwriter and guitarist, known for his solo work and his collaborations with Art Garfunkel.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Art Garfunkel"
-   ],
-   "matched_label": "Art Garfunkel",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
-     "n": 34,
-     "sentence": "Simon met Art Garfunkel when they were 11 years old and performed together in a production of Alice in Wonderland for their sixth-grade graduation.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78555331",
+     "n": 4,
+     "sentence": "وفي حفلة صالة سينما ريفولي عام 1972 بحضور رئيس الوزراء اللبناني الأسبق صائب سلام قدم محمد شيخو ولاول مرة بعض اغانيه على مسرحٍ كبير، واصبح عضواً في اتحاد فنانين لبنان، وتعرف على العديد من الفنانين اللبنانيين الكبار امثال نصري شمس الدين، فيروز، وديع الصافي، عاصي الرحباني وسميرة توفيق.",
      "status": "settled"
     }
    ]

@@ -1,57 +1,32 @@
 {
- "key": "Q559269|link|work_performed_by|wd:Q939347",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q705847|fact|lived|wd:Q1294658|",
+ "musician": "Tito Rodríguez",
+ "musician_qid": "Q705847",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q939347",
-  "reason": "Claude's stage check: database check: The sentence only lists performers at an event and does not say Godinho performed a work by Afonso.",
+  "role": "lived",
+  "place": "wd:Q1294658",
+  "reason": "Claude's stage check: database check: The house was in Ocean Park, Santurce, Puerto Rico, not Pacific Ocean Park in California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q939347",
+ "matched_to": "Q1294658",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Sérgio Godinho"
+    "Ocean Park"
    ],
-   "matched_label": "Sérgio Godinho",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 106,
-     "sentence": "It includes the participation of other Portuguese artists such as Adriano Correia de Oliveira and Sérgio Godinho.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73343030",
-     "n": 74,
-     "sentence": "O álbum acaba por ser completado por José Mário Branco, Sérgio Godinho, Júlio Pereira, Né Ladeiras, Helena Vieira, Fausto e Luís Represas, entre outros.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Sérgio Godinho"
-   ],
-   "matched_label": "Sérgio Godinho",
-   "how": "link",
+   "matched_label": "Pacific Ocean Park",
+   "how": "searched",
    "dates": [
-    "1994"
+    "1966"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 136,
-     "sentence": "Performers at this event included Brigada Victor Jara, Censurados, Delfins, Diva, Entre Aspas, Essa Entente, Frei Fado D'El Rei, GNR, Madredeus, Mão Morta, Opus Ensemble, Peste & Sida, Resistência, Ritual Tejo, Sérgio Godinho, Sétima Legião, Sitiados, Tubarões, UHF, Vozes da Rádio, and Xutos & Pontapés.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391194137",
+     "n": 42,
+     "sentence": "Rodríguez returned to Puerto Rico in 1966 and built a Japanese-style house in Ocean Park, Santurce, where he lived with his family.",
      "status": "settled"
     }
    ]

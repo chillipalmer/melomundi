@@ -1,30 +1,39 @@
 {
- "key": "Q11762576|link|influenced_by|wd:Q313525",
- "musician": "Lord Flea",
- "musician_qid": "Q11762576",
+ "key": "Q3276543|fact|performed|wd:Q7039629|",
+ "musician": "Keiko Fuji",
+ "musician_qid": "Q3276543",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q313525",
-  "reason": "Claude's stage check: database check: A song only mentions and recommends Hampton; no influence on the music is stated.",
+  "role": "performed",
+  "place": "wd:Q7039629",
+  "reason": "Claude's stage check: database check: The recital was at the Nihon Gekijo in Tokyo, not the Nippon Kan Theatre in Seattle.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q313525",
+ "matched_to": "Q7039629",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Lionel Hampton"
+    "日本劇場"
    ],
-   "matched_label": "Lionel Hampton",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Nippon Kan Theatre",
+   "how": "searched",
+   "dates": [
+    "1979年5月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371868412",
-     "n": 37,
-     "sentence": "Charlie Parker receives a mention, the song refers to Miles Davis as a 'smasher', and Jazz legend Lionel Hampton is also recommended to the listener:",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113864",
+     "n": 115,
+     "sentence": "1979年5月には、日本劇場にてデビュー10周年のリサイタルを開くも、舞台に上がり歌うことに強い恐怖感と精神的苦痛を感じるようになる。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113864",
+     "n": 186,
+     "sentence": "* 1979年 - 5月、日本劇場にて「10周年記念リサイタル～圭子のすべて！」を開催。",
      "status": "settled"
     }
    ]

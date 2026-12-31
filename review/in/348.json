@@ -1,30 +1,30 @@
 {
- "key": "Q4028|link|performed_work_by|wd:Q1173430",
- "musician": "Paul Simon",
- "musician_qid": "Q4028",
+ "key": "Q1372387|fact|lived|wd:Q4380523|",
+ "musician": "Mikhail Krug",
+ "musician_qid": "Q1372387",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1173430",
-  "reason": "Claude's stage check: database check: The sentence says only that Simon learned the instrumental, not that he performed or recorded it.",
+  "role": "lived",
+  "place": "wd:Q4380523",
+  "reason": "Claude's stage check: database check: Krug's Proletarsky District is the one in Tver, not the one in Rostov-on-Don.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1173430",
+ "matched_to": "Q4380523",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "lived",
    "names_as_read": [
-    "Davey Graham"
+    "Пролетарский район"
    ],
-   "matched_label": "Davey Graham",
-   "how": "link",
+   "matched_label": "Proletarsky District",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
-     "n": 68,
-     "sentence": "I was 21, 22, and emotionally open to everything.\" He wrote \"Homeward Bound\" and \"I Am a Rock\", and learned Davey Graham's guitar instrumental \"Anji\".",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156880042",
+     "n": 10,
+     "sentence": "Детство и юность провёл в старом Пролетарском районе, о котором впоследствии написал песню «Морозовский городок».",
      "status": "settled"
     }
    ]

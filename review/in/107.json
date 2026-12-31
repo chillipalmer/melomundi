@@ -1,52 +1,32 @@
 {
- "key": "Q5288209|link|played_with|wd:Q16939983",
- "musician": "Dog Murras",
- "musician_qid": "Q5288209",
+ "key": "Q43834|fact|lived|wd:Q8678|",
+ "musician": "Clementina de Jesus",
+ "musician_qid": "Q43834",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q16939983",
-  "reason": "Claude's stage check: database check: He only lent expertise to a re-release of Paím's song, which does not state playing together.",
+  "role": "lived",
+  "place": "wd:Q8678",
+  "reason": "Claude's stage check: database check: The sentence names the district Osvaldo Cruz in Rio de Janeiro, and the fact gives only the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16939983",
+ "matched_to": "Q8678",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Eduardo Paím"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Eduardo Paím",
-   "how": "searched",
+   "matched_label": "Rio de Janeiro",
+   "how": "link",
    "dates": [
-    "1999"
+    "1940"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
-     "n": 12,
-     "sentence": "In 1999, Dog Murras recorded his debut album Sui Generis, having Nelo Paím as instrumentalist and co-producer and Eduardo Paím, the owner of EP Estúdios, as the album's executive producer.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Eduardo Paím"
-   ],
-   "matched_label": "Eduardo Paím",
-   "how": "searched",
-   "dates": [
-    "1998 and 1999"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373388171",
-     "n": 11,
-     "sentence": "He provided his expertise in songs such as Luck Seimol's \"Sofro por Ti no Roque\", Mister Kim's \"Girl\", Flay's \"Com Doçura\" as well as in a re-release of Eduardo Paím's \"A Minha Vizinha\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371027027",
+     "n": 1,
+     "sentence": "Born in Carambita, a district on the outskirts of Valença, south of Rio de Janeiro, she moved with her family when she was eight years old to the district Osvaldo Cruz, in Rio de Janeiro.",
      "status": "settled"
     }
    ]

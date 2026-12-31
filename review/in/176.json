@@ -1,32 +1,40 @@
 {
- "key": "Q939311|fact|performed|wd:Q58294|",
- "musician": "JAM Project",
- "musician_qid": "Q939311",
+ "key": "Q310476|fact|lived|wd:Q62295|",
+ "musician": "Fats Waller",
+ "musician_qid": "Q310476",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q58294",
-  "reason": "Claude's stage check: database check: 麗水 here is Yeosu in South Korea, not Lishui in China.",
+  "role": "lived",
+  "place": "wd:Q62295",
+  "reason": "Claude's stage check: database check: The sentence names Addisleigh Park, a section of St. Albans with its own item, so St. Albans is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q58294",
+ "matched_to": "Q62295",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "麗水"
+    "Addisleigh Park",
+    "St. Albans, Queens"
    ],
-   "matched_label": "Lishui",
-   "how": "searched",
+   "matched_label": "St. Albans",
+   "how": "link",
    "dates": [
-    "6月2日"
+    "1938"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
-     "n": 111,
-     "sentence": "* 6月2日 韓国・麗水国際博覧会「ジャパン・アニメーション・ステージ」に出演した。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 117,
+     "sentence": "In 1938, Waller was one of the first African Americans to purchase a home in the Addisleigh Park section of St. Albans, Queens, a New York City community with racially restrictive covenants.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 117,
+     "sentence": "In 1938, Waller was one of the first African Americans to purchase a home in the Addisleigh Park section of St. Albans, Queens, a New York City community with racially restrictive covenants.",
      "status": "settled"
     }
    ]

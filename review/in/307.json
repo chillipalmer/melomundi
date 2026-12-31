@@ -1,32 +1,32 @@
 {
- "key": "Q3860333|link|has_member|wd:Q29621524",
- "musician": "Mombasa Roots",
- "musician_qid": "Q3860333",
+ "key": "Q3244395|fact|formed|wd:Q5148245|",
+ "musician": "Los Temerarios",
+ "musician_qid": "Q3244395",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q29621524",
-  "reason": "Claude's stage check: database check: The item is an association football player, not the band's co-founder and manager.",
+  "role": "formed",
+  "place": "wd:Q5148245",
+  "reason": "Claude's stage check: database check: The sentence means Colonia Morelos in Fresnillo, Zacatecas, not the one in Mexico City.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q29621524",
+ "matched_to": "Q5148245",
  "facts": [
   {
-   "role": "has_member",
+   "role": "formed",
    "names_as_read": [
-    "Saeed Juma"
+    "Colonia Morelos"
    ],
-   "matched_label": "Saeed Juma",
-   "how": "link",
+   "matched_label": "Colonia Morelos",
+   "how": "searched",
    "dates": [
     "1977"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1292910088",
-     "n": 3,
-     "sentence": "The band was founded in 1977 by the \"Juma Brothers\" from Mombasa, i.e., Suleiman Juma (keyboards, vocals), Saeed Juma (band manager) and Ebrahim Juma (guitar).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859638",
+     "n": 0,
+     "sentence": "Los Temerarios fueron una agrupación mexicana del género grupero proveniente de Colonia Morelos Fresnillo, Zacatecas, México; formado en 1977 por los hermanos Adolfo Ángel y Gustavo Ángel Alba.",
      "status": "settled"
     }
    ]

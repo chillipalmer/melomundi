@@ -1,30 +1,30 @@
 {
- "key": "Q17385586|fact|performed|wd:Q1214|",
- "musician": "Antonia Apodaca",
- "musician_qid": "Q17385586",
+ "key": "Q621855|link|teacher_of|wd:Q16047091",
+ "musician": "Abolhasan Saba",
+ "musician_qid": "Q621855",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1214",
-  "reason": "Claude's stage check: database check: The sentence says Max played with a band in Wyoming, not that Antonia performed there.",
+  "type": "teacher_of",
+  "artist": "wd:Q16047091",
+  "reason": "Claude's stage check: database check: The sentence is only a list of singers and does not say Saba taught him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1214",
+ "matched_to": "Q16047091",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Wyoming"
+    "احمد ابراهیمی"
    ],
-   "matched_label": "Wyoming",
-   "how": "searched",
+   "matched_label": "Q16047091",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348825142",
-     "n": 12,
-     "sentence": "Max played with a band of German musicians in Wyoming for several years, and he and Antonia continued to perform together for both the Hispanic and Anglo communities at dances and local events.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 377,
+     "sentence": "آواز: احمد ابراهیمی، ملکه برومند، غلامحسین بنان، حسین خواجه امیری (ایرج)، اکبر گلپایگانی (گلپا)، منوچهر همایون‌پور، رضاقلی‌میرزا ظلی.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,81 @@
 {
- "key": "Q5351010|link|has_member|wd:Q1282759",
- "musician": "El Chicano",
- "musician_qid": "Q5351010",
+ "key": "Q10695|link|collaborated|wd:Q346480",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q1282759",
-  "reason": "Claude's stage check: database check: The drummer Eddie Avila of El Chicano is matched to a Puerto Rican rapper.",
+  "type": "collaborated",
+  "artist": "wd:Q346480",
+  "reason": "Claude's stage check: database check: The sentence means the fingerstyle guitarist Dave Evans, but the item is the Australian singer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1282759",
+ "matched_to": "Q346480",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Eddie Avila"
+    "Dave Evans"
    ],
-   "matched_label": "Eddie Ávila",
-   "how": "searched",
+   "matched_label": "Dave Evans",
+   "how": "link",
    "dates": [
-    "2010–present"
+    "1979",
+    "1990"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764076",
-     "n": 17,
-     "sentence": "* Eddie Avila, drums (2010–present)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394039444",
+     "n": 21,
+     "sentence": "Braz released a collegian album of Irish jigs and reels in 1979, entitled Irish Reels, Jigs, Hornpipes and Airs with a band featuring Davey Graham, Dave Evans, and Duck Baker.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394039444",
+     "n": 84,
+     "sentence": "* Irish Reels, Jigs, Hornpipes and Airs (1979) (with Duck Baker, Dave Evans, Davey Graham)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394039444",
+     "n": 85,
+     "sentence": "* Irish Reels, Jigs, Airs and Hornpipe's: Arranged for Finger Picking Solo Guitar (1990) (with Dave Evans, Duck Baker)",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 104,
+     "sentence": "Cette même année, accompagné de Dave Evans et , il explore la musique irlandaise dans l'album Irish reels, jigs, airs and hornpipes, enregistré avec Davey Graham, Dave Evans et Duck Baker, et produit par Stefan Grossman.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Dave Evans"
+   ],
+   "matched_label": "Dave Evans",
+   "how": "link",
+   "dates": [
+    "1979"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394039444",
+     "n": 21,
+     "sentence": "Braz released a collegian album of Irish jigs and reels in 1979, entitled Irish Reels, Jigs, Hornpipes and Airs with a band featuring Davey Graham, Dave Evans, and Duck Baker.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 104,
+     "sentence": "Cette même année, accompagné de Dave Evans et , il explore la musique irlandaise dans l'album Irish reels, jigs, airs and hornpipes, enregistré avec Davey Graham, Dave Evans et Duck Baker, et produit par Stefan Grossman.",
      "status": "settled"
     }
    ]

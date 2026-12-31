@@ -1,32 +1,48 @@
 {
- "key": "Q1786810|link|has_member|wd:Q538634",
- "musician": "Lords of Acid",
- "musician_qid": "Q1786810",
+ "key": "Q2050587|link|played_with|wd:Q7562666",
+ "musician": "L. R. Eswari",
+ "musician_qid": "Q2050587",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q538634",
-  "reason": "Claude's stage check: database check: The sentence names Jack Tankersley, but the item is the singer Wednesday 13.",
+  "type": "played_with",
+  "artist": "wd:Q7562666",
+  "reason": "Claude's stage check: database check: The sentence means the singer Soolamangalam Rajalakshmi, but the item is the duo Soolamangalam Sisters.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q538634",
+ "matched_to": "Q7562666",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Jack Tankersley"
+    "Soolamangalam Rajalakshmi"
    ],
-   "matched_label": "Wednesday 13",
+   "matched_label": "Soolamangalam Sisters",
    "how": "link",
-   "dates": [
-    "2026"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391728347",
-     "n": 63,
-     "sentence": "*Jack Tankersley - live guitars (2026)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388140430",
+     "n": 16,
+     "sentence": "She also sang duets with female singers, most notably with P. Suseela, S. Janaki, Vani Jayaram, K. Jamuna Rani, M. S. Rajeswari and Soolamangalam Rajalakshmi.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Soolamangalam Rajalakshmi"
+   ],
+   "matched_label": "Soolamangalam Sisters",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388140430",
+     "n": 16,
+     "sentence": "She also sang duets with female singers, most notably with P. Suseela, S. Janaki, Vani Jayaram, K. Jamuna Rani, M. S. Rajeswari and Soolamangalam Rajalakshmi.",
      "status": "settled"
     }
    ]

@@ -1,40 +1,32 @@
 {
- "key": "Q2321682|fact|born|wd:Q15682|",
- "musician": "Chano Lobato",
- "musician_qid": "Q2321682",
+ "key": "Q27967811|link|collaborated|wd:Q9081183",
+ "musician": "Black Motion",
+ "musician_qid": "Q27967811",
  "mark": {
-  "role": "born",
-  "place": "wd:Q15682",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Santa María neighborhood of Cádiz.",
+  "type": "collaborated",
+  "artist": "wd:Q9081183",
+  "reason": "Claude's stage check: database check: The sentence means South African trumpeter Mo-T, but the item is American rapper T-Mo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15682",
+ "matched_to": "Q9081183",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Cádiz"
+    "Mo-T"
    ],
-   "matched_label": "Cádiz",
-   "how": "link",
+   "matched_label": "T-Mo",
+   "how": "searched",
    "dates": [
-    "December 1927",
-    "7 de diciembre de 1927"
+    "2019"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393886921",
-     "n": 1,
-     "sentence": "Born in the Santa María neighborhood of Cádiz, he began performing at nightclubs in his hometown and later moved to Madrid, where he joined Alejandro Vega's Flamenco dance group.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175268756",
-     "n": 0,
-     "sentence": "Chano Lobato (Juan Miguel Ramírez Sarabia: Cádiz, 7 de diciembre de 1927 - Sevilla, 5 de abril de 2009) fue un cantaor español de flamenco.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392110646",
+     "n": 19,
+     "sentence": "Towards the end of 2019, they announced \"Everything\" featuring South African singer Afrotraction and trumpeter Mo-T. The song was released on November 15, 2020.",
      "status": "settled"
     }
    ]

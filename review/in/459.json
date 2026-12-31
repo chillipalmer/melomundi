@@ -1,30 +1,41 @@
 {
- "key": "Q610696|link|has_member|wd:Q24899582",
- "musician": "Tokyo Ska Paradise Orchestra",
- "musician_qid": "Q610696",
+ "key": "Q7679102|fact|performed|wd:Q4306609|",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q24899582",
-  "reason": "Claude's stage check: database check: The matched item is a band called Sembello, not the keyboardist Yuichi Oki.",
+  "role": "performed",
+  "place": "wd:Q4306609",
+  "reason": "Claude's stage check: database check: The concert was in Philadelphia's Academy of Music, but the item is the former New York theatre.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q24899582",
+ "matched_to": "Q4306609",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "沖祐市"
+    "Academy of Music",
+    "“Академијата за музика“"
    ],
-   "matched_label": "Sembello",
+   "matched_label": "Academy of Music",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "February 7, 1956",
+    "7 февруари 1956 година"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
-     "n": 9,
-     "sentence": "* クリーンヘッド・ギムラ、青木達之の加入を契機に川上つよし、沖祐市、武内雄平が相次いで加入。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372341014",
+     "n": 121,
+     "sentence": "The concert in Philadelphia was performed in the 2,897-seats Academy of Music on February 7, 1956.",
+     "status": "settled"
+    },
+    {
+     "lang": "mk",
+     "url": "https://mk.wikipedia.org/w/index.php?oldid=5558581",
+     "n": 126,
+     "sentence": "За концертот во “Академијата за музика“ (Academy of Music) во Филаделфија, Пенсилванија на 7 февруари 1956 година, ' музичкиот критичар Самуел Сингер (Samuel Singer) на весникот The Philadelphia Inquirer коментира, „„ Танец “ значи 'танц', но 'танц' во поголема форма од вообичаеното.",
      "status": "settled"
     }
    ]

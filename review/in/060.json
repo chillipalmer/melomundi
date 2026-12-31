@@ -1,30 +1,48 @@
 {
- "key": "Q1027200|link|influenced_by|wd:Q611466",
- "musician": "Calle 13",
- "musician_qid": "Q1027200",
+ "key": "Q1131682|link|played_with|wd:Q762",
+ "musician": "Banda Calypso",
+ "musician_qid": "Q1131682",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q611466",
-  "reason": "Claude's stage check: database check: The sentence says they admired him when choosing a label, not that his music influenced theirs.",
+  "type": "played_with",
+  "artist": "wd:Q762",
+  "reason": "Claude's stage check: database check: The sentence means the Brazilian singer Leonardo, not Leonardo da Vinci.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q611466",
+ "matched_to": "Q762",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Tego Calderón"
+    "Leonardo"
    ],
-   "matched_label": "Tego Calderón",
-   "how": "link",
+   "matched_label": "Leonardo da Vinci",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393646837",
-     "n": 32,
-     "sentence": "They decided to pursue a deal at White Lion Records, because Tego Calderón was on the label, whom the two admired.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
+     "n": 84,
+     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Leonardo"
+   ],
+   "matched_label": "Leonardo da Vinci",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
+     "n": 84,
+     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
      "status": "settled"
     }
    ]

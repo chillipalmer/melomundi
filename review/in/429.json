@@ -1,30 +1,55 @@
 {
- "key": "Q253607|link|collaborated|wd:Q3629487",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q3273967|link|influenced_by|wd:Q6164438",
+ "musician": "Sheila Majid",
+ "musician_qid": "Q3273967",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3629487",
-  "reason": "Claude's stage check: database check: The sentence means the Thai group B5, but the item is an American R&B group.",
+  "type": "influenced_by",
+  "artist": "wd:Q6164438",
+  "reason": "Claude's stage check: database check: She idolised the singer, but no influence on her music is stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3629487",
+ "matched_to": "Q6164438",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "บีไฟฟ์"
+    "Vina Panduwinata"
    ],
-   "matched_label": "B5",
-   "how": "searched",
+   "matched_label": "Vina Panduwinata",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 46,
-     "sentence": "ภายหลังการประชาสัมพันธ์อัลบั้ม ไอบีลีฟ ทาทาได้ออกอัลบั้มภาษาไทยในชื่อว่า แดนเจอรัสทาทา ()) โดยมีเพลง \"แดนเจอรัส\" เป็นซิงเกิลแรก เพลงดังกล่าวได้ขับร้องร่วมกับไทยเทเนี่ยม นอกจากนี้อัลบั้มดังกล่าวยังได้ร่วมงานกับศิลปินอื่นๆ อาทิ นภ พรชำนิ, ศักดิ์สิทธิ์ เวชสุภาพร, ตรัย ภูมิรัตน์ และบีไฟฟ์ (B5) มียอดจำหน่ายในวันแรกกว่า 1 แสนชุดทำให้ได้รับรางวัลแผ่นเสียงทองคำขาว (Platinum) ในวันแรกที่ออกจำหน่าย",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393270956",
+     "n": 34,
+     "sentence": "In a VOI interview, Sheila Majid revealed that she had idolized Indonesian pop kreatif singer Vina Panduwinata for a very long time and expressed her desire to collaborate if the opportunity arose.",
+     "status": "settled"
+    },
+    {
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=6917435",
+     "n": 130,
+     "sentence": "Kemudian, Sheila menjayakan rakaman televisyen Zona Memori 80an di sana bersama penyanyi veteran Indonesia yang juga idolanya, Vina Panduwinata.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Vina Panduwinata"
+   ],
+   "matched_label": "Vina Panduwinata",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=6917435",
+     "n": 130,
+     "sentence": "Kemudian, Sheila menjayakan rakaman televisyen Zona Memori 80an di sana bersama penyanyi veteran Indonesia yang juga idolanya, Vina Panduwinata.",
      "status": "settled"
     }
    ]

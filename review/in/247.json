@@ -1,32 +1,30 @@
 {
- "key": "Q1155712|link|played_with|wd:Q16494683",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q3079985|fact|lived|wd:Q1054312|",
+ "musician": "Joseíto Fernández",
+ "musician_qid": "Q3079985",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q16494683",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not say Cortés performed with the ensemble.",
+  "role": "lived",
+  "place": "wd:Q1054312",
+  "reason": "Claude's stage check: database check: The sentence gives his exact address, calle Gervasio 658, and the fact gives only the municipality.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16494683",
+ "matched_to": "Q1054312",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Tito Cortés"
+    "Centro Habana"
    ],
-   "matched_label": "Tito Cortés",
+   "matched_label": "Centro Habana",
    "how": "link",
-   "dates": [
-    "década de 1950"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 105,
-     "sentence": "Es el caso de Orlando Vallejo, Sarita Arceo, Tito Cortés, Caridad Cuervo, Polito Galíndez y Manolo Barquín, entre otros.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176169276",
+     "n": 25,
+     "sentence": "La vivienda que habitó el compositor durante varias décadas, situada en la calle Gervasio n.º 658 (entre Salud y Jesús Peregrino), en el municipio de Centro Habana, fue restaurada y convertida en la Casa Museo Joseíto Fernández.",
      "status": "settled"
     }
    ]

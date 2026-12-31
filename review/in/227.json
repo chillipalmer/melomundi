@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|collaborated|wd:Q447989",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q366358|fact|performed|wd:Q7956431|",
+ "musician": "Jimmie Rodgers",
+ "musician_qid": "Q366358",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q447989",
-  "reason": "Claude's stage check: database check: Carmen Linares is listed as a separate performer on a tribute album, not working with Valderrama.",
+  "role": "performed",
+  "place": "wd:Q7956431",
+  "reason": "Claude's stage check: database check: The item is a radio station in Tiffin, Ohio, while the sentence means a station in Washington, D.C.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q447989",
+ "matched_to": "Q7956431",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Carmen Linares"
+    "WTTF"
    ],
-   "matched_label": "Carmen Linares",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "WTTF",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Carmen Linares"
-   ],
-   "matched_label": "Carmen Linares",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 97,
+     "sentence": "In Washington, D.C., Rodgers worked a stint for the station WTTF with the backing of the \"Jimmie Rodgers' Southerners\", while he continued to make records for the label.",
      "status": "settled"
     }
    ]

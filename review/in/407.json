@@ -1,32 +1,30 @@
 {
- "key": "Q873384|fact|performed|wd:Q7757213|",
- "musician": "Santana",
- "musician_qid": "Q873384",
+ "key": "Q12846195|fact|lived|wd:Q28509222|",
+ "musician": "Sakina Ismayilova",
+ "musician_qid": "Q12846195",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7757213",
-  "reason": "Claude's stage check: database check: The Pinnacle meant is a venue in Nashville, Tennessee, not the Pinnacle@Duxton in Singapore.",
+  "role": "lived",
+  "place": "wd:Q28509222",
+  "reason": "Claude's stage check: database check: The sentence means a settlement in the Nizami district of her city, but the item is in the Russian Far East.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7757213",
+ "matched_to": "Q28509222",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "The Pinnacle"
+    "8-й км"
    ],
-   "matched_label": "The Pinnacle@Duxton",
+   "matched_label": "8-y km",
    "how": "searched",
-   "dates": [
-    "29 April 2025"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
-     "n": 129,
-     "sentence": "On 16 April 2025 in Highland, California at the Yaamava’ Resort & Casino at San Manuel, Santana embarked on the eight-date Oneness North American tour, which ended on 29 April 2025 in Nashville, Tennessee at The Pinnacle.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=150330336",
+     "n": 2,
+     "sentence": "Позднее переехала с семьёй в посёлок «8-й км» в Низаминском районе города.",
      "status": "settled"
     }
    ]

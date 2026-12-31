@@ -1,32 +1,32 @@
 {
- "key": "Q8961801|fact|performed|wd:Q6320079|",
- "musician": "Flor Pucarina",
- "musician_qid": "Q8961801",
+ "key": "Q201392|link|work_performed_by|wd:Q239002",
+ "musician": "Domenico Modugno",
+ "musician_qid": "Q201392",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6320079",
-  "reason": "Claude's stage check: database check: The item is a district of Trujillo, while the sentence means the El Porvenir neighbourhood of La Victoria, Lima.",
+  "type": "work_performed_by",
+  "artist": "wd:Q239002",
+  "reason": "Claude's stage check: database check: The sentence says they won a festival together with the song, not that Modugno wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6320079",
+ "matched_to": "Q239002",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "El Porvenir"
+    "Ornella Vanoni"
    ],
-   "matched_label": "El Porvenir District",
-   "how": "searched",
+   "matched_label": "Ornella Vanoni",
+   "how": "link",
    "dates": [
-    "4 de diciembre de 1960"
+    "1964"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
-     "n": 4,
-     "sentence": "Descubierta y bautizada como Flor Pucarina por Teófilo y Alejandro Galván, debutó en el Coliseo Nacional ubicado también en La Victoria en el barrio El Porvenir, el 4 de diciembre de 1960 con el huayno de Emilio Alanya, \"Falsía\".",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153890207",
+     "n": 85,
+     "sentence": "Nel 1964 vinse il Festival di Napoli con Ornella Vanoni con la canzone Tu si' 'na cosa grande; nel 1965 ha partecipato a Un disco per l'estate con Come si fa a non volerti bene.",
      "status": "settled"
     }
    ]

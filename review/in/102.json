@@ -1,30 +1,30 @@
 {
- "key": "Q3424313|link|student_of|wd:Q12976965",
- "musician": "Deva",
- "musician_qid": "Q3424313",
+ "key": "Q1062320|fact|lived|wd:Q485186|",
+ "musician": "Chano Pozo",
+ "musician_qid": "Q1062320",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q12976965",
-  "reason": "Claude's stage check: database check: The music teacher Krishna is matched to an Indian actor.",
+  "role": "lived",
+  "place": "wd:Q485186",
+  "reason": "Claude's stage check: database check: The sentence means the Cayo Hueso neighbourhood of Havana, not Key West in Florida.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12976965",
+ "matched_to": "Q485186",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "கிருஷ்ணா"
+    "Cayo Hueso"
    ],
-   "matched_label": "Kreshna",
+   "matched_label": "Key West",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4739024",
-     "n": 19,
-     "sentence": "கிருஷ்ணாவிடம் பாரம்பரிய இசையைக் கற்றுக்கொள்ளத் தொடங்கிய இவர், தன்ராஜுடன் தொடர்ந்து இலண்டனிலுள்ள டிரினிட்டி இசைக் கல்லூரியில் மேற்கத்திய இசையில் ஒரு படிப்பை முடித்துள்ளார்.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176858137",
+     "n": 9,
+     "sentence": "La familia vivió durante muchos años en el Solar África (barrio de Cayo Hueso), un solar de gente humilde que, según todos los relatos, era un lugar cerrado para únicamente la gente conocida, donde se decía que hasta Policía temían aventurarse.",
      "status": "settled"
     }
    ]

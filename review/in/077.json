@@ -1,30 +1,30 @@
 {
- "key": "Q2321682|fact|performed|wd:Q5964615|",
- "musician": "Chano Lobato",
- "musician_qid": "Q2321682",
+ "key": "Q115053295|fact|lived|wd:Q813337|",
+ "musician": "Blakkayo",
+ "musician_qid": "Q115053295",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5964615",
-  "reason": "Claude's stage check: database check: The item is a settlement in Granada province, not the Venta La Palma in Cádiz.",
+  "role": "lived",
+  "place": "wd:Q813337",
+  "reason": "Claude's stage check: database check: The sentence names the Plaisance neighbourhood in Rose Hill, but the fact gives only the whole town of Beau Bassin-Rose Hill.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5964615",
+ "matched_to": "Q813337",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Venta La Palma"
+    "Rose Hill"
    ],
-   "matched_label": "La Palma",
-   "how": "searched",
+   "matched_label": "Beau Bassin-Rose Hill",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175268756",
-     "n": 1,
-     "sentence": "Nacido en el Barrio de Santa María, se inició en los tablaos de su ciudad natal, en la Venta La Palma, junto a Aurelio Sellés, Servando Roa y Antonio El Herrero.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240369276",
+     "n": 3,
+     "sentence": "Il grandit dans le quartier difficile de Roche Bois avant de s'installer à l'adolescence dans le quartier de Plaisance à Rose Hill.",
      "status": "settled"
     }
    ]

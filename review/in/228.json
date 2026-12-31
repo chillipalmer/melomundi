@@ -1,52 +1,39 @@
 {
- "key": "Q762682|link|collaborated|wd:Q3050176",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q366358|fact|lived|wd:Q4957814|",
+ "musician": "Jimmie Rodgers",
+ "musician_qid": "Q366358",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q3050176",
-  "reason": "Claude's stage check: database check: El Pele is paired with Vicente Amigo on a separate track of a tribute album, not with Valderrama.",
+  "role": "lived",
+  "place": "wd:Q4957814",
+  "reason": "Claude's stage check: database check: The sentence means Pine Springs near Meridian, Mississippi, but the item is in Arizona.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3050176",
+ "matched_to": "Q4957814",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "El Pele"
+    "Pine Springs"
    ],
-   "matched_label": "Manuel Moreno \"El Pele\"",
-   "how": "link",
+   "matched_label": "Pine Springs",
+   "how": "searched",
    "dates": [
-    "2003"
+    "1906"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 26,
+     "sentence": "The Rodgers family then temporarily settled in the community of Pine Springs, north of Meridian.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "El Pele"
-   ],
-   "matched_label": "Manuel Moreno \"El Pele\"",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 45,
+     "sentence": "In 1906, he was sent to live with his older brother Talmage and their aunt Dora Bozeman in Pine Springs, while his brother Jake was sent to other relatives.",
      "status": "settled"
     }
    ]

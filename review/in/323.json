@@ -1,52 +1,30 @@
 {
- "key": "Q2031558|link|played_with|wd:Q544283",
- "musician": "Orquesta Aragón",
- "musician_qid": "Q2031558",
+ "key": "Q16150687|link|student_of|wd:Q691490",
+ "musician": "Malini Awasthi",
+ "musician_qid": "Q16150687",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q544283",
-  "reason": "Claude's stage check: database check: The sentence only lists acts side by side and does not say they played together.",
+  "type": "student_of",
+  "artist": "wd:Q691490",
+  "reason": "Claude's stage check: database check: The sentence names Rahat Ali Khan, a different teacher from the Pakistani singer Rahat Fateh Ali Khan.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q544283",
+ "matched_to": "Q691490",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Carlos Puebla"
+    "Rahat Ali Khan"
    ],
-   "matched_label": "Carlos Puebla",
+   "matched_label": "Rahat Fateh Ali Khan",
    "how": "searched",
-   "dates": [
-    "1976"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
-     "n": 47,
-     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Carlos Puebla"
-   ],
-   "matched_label": "Carlos Puebla",
-   "how": "searched",
-   "dates": [
-    "1976"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
-     "n": 47,
-     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394087703",
+     "n": 14,
+     "sentence": "Along with her academic training from Mount Carmel College, she received tutelage from Rahat Ali Khan.",
      "status": "settled"
     }
    ]

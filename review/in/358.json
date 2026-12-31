@@ -1,32 +1,32 @@
 {
- "key": "Q330159|fact|performed|wd:Q6062723|",
- "musician": "Pepe Marchena",
- "musician_qid": "Q330159",
+ "key": "Q20810356|fact|born|wd:Q3633212|",
+ "musician": "Mustafa Zaman Abbasi",
+ "musician_qid": "Q20810356",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6062723",
-  "reason": "Claude's stage check: database check: La Bombilla here is in Madrid, but the item is a park in Mexico City.",
+  "role": "born",
+  "place": "wd:Q3633212",
+  "reason": "Claude's stage check: database check: The birthplace is a village on the Kaljani in Cooch Behar, not the census town in Purulia matched.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6062723",
+ "matched_to": "Q3633212",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "La Bombilla"
+    "Balarampur"
    ],
-   "matched_label": "Parque de la Bombilla",
+   "matched_label": "Balarampur",
    "how": "searched",
    "dates": [
-    "1921"
+    "8 December 1937"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176094670",
-     "n": 27,
-     "sentence": "El propio Rafael Pareja recomienda a Marchena para que debute en Madrid, acontecimiento que sucede en el año 1921 en el merendero \"Casa Juan\", sito en La Bombilla.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393347369",
+     "n": 9,
+     "sentence": "Mustafa Zaman was born on 8 December 1937 in Balarampur, a village on the Kaljani river in the princely state of Cooch Behar.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q1207860|fact|performed|wd:Q5104654|",
+ "musician": "Zhou Xuan",
+ "musician_qid": "Q1207860",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5104654",
+  "reason": "Claude's stage check: database check: The sentence means a theatre in Shanghai, but the item is the Chongqing Grand Theatre.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5104654",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "大光明戲院"
+   ],
+   "matched_label": "Chongqing Grand Theatre",
+   "how": "searched",
+   "dates": [
+    "1945年6月"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95199604",
+     "n": 18,
+     "sentence": "1945年兩次舉行演唱會，分別是3月在金都大戲院的三場，和6月在大光明戲院一場，門票雖然昂貴，可是開售不久即售罄，轟動全上海。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,39 +1,32 @@
 {
- "key": "Q451858|fact|active|wd:Q34692|",
- "musician": "King Tubby",
- "musician_qid": "Q451858",
+ "key": "Q6271933|fact|performed|wd:Q3921|",
+ "musician": "Jonah Sithole",
+ "musician_qid": "Q6271933",
  "mark": {
-  "role": "active",
-  "place": "wd:Q34692",
-  "reason": "Claude's stage check: database check: The sentences name Drumalie Avenue and Waterhouse, so Kingston alone is too broad.",
+  "role": "performed",
+  "place": "wd:Q3921",
+  "reason": "Claude's stage check: database check: The sentence gives Mbare, Harare, and the fact says only Harare.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q34692",
+ "matched_to": "Q3921",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Kingston"
+    "Harare"
    ],
-   "matched_label": "Kingston",
+   "matched_label": "Harare",
    "how": "searched",
    "dates": [
-    "1980s"
+    "1970"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
-     "n": 8,
-     "sentence": "Tubby owned an electrical repair shop on Drumalie Avenue, Kingston, that fixed televisions and radios.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388565480",
-     "n": 51,
-     "sentence": "In the 1980s, he built a new, larger studio in the Waterhouse neighbourhood of Kingston with increased capabilities, and focused on the management of his labels Firehouse, Waterhouse, Kingston 11, and Taurus, which released his productions of Anthony Red Rose, Sugar Minott, Conroy Smith, King Everald and other popular musicians.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343222267",
+     "n": 6,
+     "sentence": "A few months later, in 1970, the band got a bar contract in Mbare, Harare and became known as the Delphans.",
      "status": "settled"
     }
    ]

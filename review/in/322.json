@@ -1,30 +1,30 @@
 {
- "key": "Q2031558|link|has_member|wd:Q12399120",
- "musician": "Orquesta Aragón",
- "musician_qid": "Q2031558",
+ "key": "Q16150687|fact|active|wd:Q5062466|",
+ "musician": "Malini Awasthi",
+ "musician_qid": "Q16150687",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q12399120",
-  "reason": "Claude's stage check: database check: The matched item is a Cuban footballer, not the band's double bass player.",
+  "role": "active",
+  "place": "wd:Q5062466",
+  "reason": "Claude's stage check: database check: The sentence means the Centre for Media Studies at Jawaharlal Nehru University, not an Australian think tank.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12399120",
+ "matched_to": "Q5062466",
  "facts": [
   {
-   "role": "has_member",
+   "role": "active",
    "names_as_read": [
-    "Roberto Espinosa"
+    "Centre for Media Studies"
    ],
-   "matched_label": "Roberto Espinosa",
+   "matched_label": "Centre for Independent Studies",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
-     "n": 20,
-     "sentence": "*Roberto Espinosa - Contrabajo",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394087703",
+     "n": 6,
+     "sentence": "She worked as a visiting professor at Centre for Media Studies, Jawaharlal Nehru University .",
      "status": "settled"
     }
    ]

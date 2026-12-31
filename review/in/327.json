@@ -1,30 +1,52 @@
 {
- "key": "Q1969558|link|played_with|wd:Q155700",
- "musician": "Otomo Yoshihide",
- "musician_qid": "Q1969558",
+ "key": "Q234918|link|collaborated|wd:Q131285",
+ "musician": "Maria Farantouri",
+ "musician_qid": "Q234918",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q155700",
-  "reason": "Claude's stage check: database check: The sentence means the electronics player Chris Brown, not the American R&B singer matched.",
+  "type": "collaborated",
+  "artist": "wd:Q131285",
+  "reason": "Claude's stage check: database check: The album is with the guitarist John Williams, not the film composer.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q155700",
+ "matched_to": "Q131285",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "John Williams"
+   ],
+   "matched_label": "John Williams",
+   "how": "searched",
+   "dates": [
+    "1974"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388880208",
+     "n": 10,
+     "sentence": "* John Williams Maria Farandouri: Mikis Theodorakis – Songs Of Freedom (1974)",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "クリス・ブラウン"
+    "John Williams"
    ],
-   "matched_label": "Chris Brown",
+   "matched_label": "John Williams",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1974"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
-     "n": 144,
-     "sentence": "メンバーはジョン・ラスキン(sax)、ラリー・オークス(sax)、ブルース・アクリー(sax)、スティーブ・アダムス(sax)、クリス・ブラウン（エレクトロニクス）、カーラ・キールシュテット（violin）、ジェニー・シェインマン(violin)、ニルス・クライン(g)、フレッド・フリス（el-b）、大友良英（tt）、イクエ・モリ（drum machine）、ハミッド・ドレイク(ds)、ドン・ロビンソン(ds)。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388880208",
+     "n": 10,
+     "sentence": "* John Williams Maria Farandouri: Mikis Theodorakis – Songs Of Freedom (1974)",
      "status": "settled"
     }
    ]

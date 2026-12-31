@@ -1,37 +1,32 @@
 {
- "key": "Q2886126|link|work_arranged_by|wd:Q100272557",
- "musician": "Bartolomé Cárceres",
- "musician_qid": "Q2886126",
+ "key": "Q261542|link|played_with|wd:Q5134643",
+ "musician": "Anne Briggs",
+ "musician_qid": "Q261542",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q100272557",
-  "reason": "Claude's stage check: database check: The sentences only compare salaries and say nothing about arranging.",
+  "type": "played_with",
+  "artist": "wd:Q5134643",
+  "reason": "Claude's stage check: database check: The sentence names the group COB, not Clive Palmer himself, so a person stands in for his band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q100272557",
+ "matched_to": "Q5134643",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "played_with",
    "names_as_read": [
-    "Juan de Cepa"
+    "COB"
    ],
-   "matched_label": "Juan de Cepa",
+   "matched_label": "Clive Palmer",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1971"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392651776",
-     "n": 2,
-     "sentence": "His salary was half that of the maestro de capilla, Juan de Cepa.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=129969400",
-     "n": 2,
-     "sentence": "Su salario era la mitad de la del maestro de capilla, Juan de Cepa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860324",
+     "n": 43,
+     "sentence": "Briggs performed along with the folk-rock group COB (Clive's Original Band) at the Royal Festival Hall in 1971.",
      "status": "settled"
     }
    ]

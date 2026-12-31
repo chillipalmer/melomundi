@@ -1,30 +1,37 @@
 {
- "key": "Q2723290|fact|born|wd:Q100139|",
- "musician": "Sharda Sinha",
- "musician_qid": "Q2723290",
+ "key": "Q7405392|link|performed_work_by|wd:Q3048518",
+ "musician": "Saloma",
+ "musician_qid": "Q7405392",
  "mark": {
-  "role": "born",
-  "place": "wd:Q100139",
-  "reason": "Claude's stage check: database check: The birthplace stated is Hulas, a village, not the whole Supaul district.",
+  "type": "performed_work_by",
+  "artist": "wd:Q3048518",
+  "reason": "Claude's stage check: database check: Gibbs is only the singer associated with the song, not stated to have written it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q100139",
+ "matched_to": "Q3048518",
  "facts": [
   {
-   "role": "born",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Hulas"
+    "Georgia Gibbs"
    ],
-   "matched_label": "Supaul district",
+   "matched_label": "Georgia Gibbs",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388067412",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Hulas, Bihar, India",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379324037",
+     "n": 20,
+     "sentence": "She was then asked to perform the song \"Seven Lonely Days\" by Georgia Gibbs.",
+     "status": "settled"
+    },
+    {
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=7018751",
+     "n": 25,
+     "sentence": "Beliau kemudian diminta untuk menyanyikan sebuah lagu berjudul \"Seven Lonely Days\" nyanyian asal Georgia Gibbs.",
      "status": "settled"
     }
    ]

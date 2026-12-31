@@ -1,30 +1,30 @@
 {
- "key": "Q2281974|fact|performed|wd:Q8717|",
- "musician": "El Fillo",
- "musician_qid": "Q2281974",
+ "key": "Q10695|link|played_with|wd:Q10678",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q8717",
-  "reason": "Claude's stage check: database check: The sentence speaks of the province of Seville, not the city.",
+  "type": "played_with",
+  "artist": "wd:Q10678",
+  "reason": "Claude's stage check: database check: The sentence only lists artists and does not say what they did or that they played with S.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8717",
+ "matched_to": "Q10678",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Sevilla"
+    "Yann-Fañch Kemener"
    ],
-   "matched_label": "Seville",
-   "how": "searched",
+   "matched_label": "Yann-Fañch Kemener",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175798714",
-     "n": 10,
-     "sentence": "El Fillo fue el gran patriarca del cante gitano andaluz y gran maestro de todos, dominando todos los cantes puramente gitanos, dándolos a conocer por los puertos de Cádiz, Jerez de la Frontera y gran parte de la provincia de Sevilla.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 132,
+     "sentence": "Outre les artistes déjà cités, on retrouve également Gilles Servat, Nollaig Casey, Yann-Fañch Kemener, Didier Squiban, Donald Shaw et bien d'autres.",
      "status": "settled"
     }
    ]

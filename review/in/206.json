@@ -1,52 +1,32 @@
 {
- "key": "Q762682|link|played_with|wd:Q1362160",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q740461|link|member_of|wd:Q12738577",
+ "musician": "Grigoraș Dinicu",
+ "musician_qid": "Q740461",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1362160",
-  "reason": "Claude's stage check: database check: The sentence lists separate performances on a tribute album, and Pepe de Lucía's is with El Paquete.",
+  "type": "member_of",
+  "artist": "wd:Q12738577",
+  "reason": "Claude's stage check: database check: The item is a Romanian rock band, not the Pro Musica orchestra of 1938-1940.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1362160",
+ "matched_to": "Q12738577",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "Pepe de Lucía"
+    "Pro Musica"
    ],
-   "matched_label": "Pepe de Lucía",
-   "how": "link",
+   "matched_label": "Pro Musica",
+   "how": "searched",
    "dates": [
-    "2003"
+    "1938-1940"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Pepe de Lucía"
-   ],
-   "matched_label": "Pepe de Lucía",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=17974566",
+     "n": 16,
+     "sentence": "A fost violonist concertist al Filarmonicii, șef de orchestră de muzică populară (1906-1946), concertmaistru al orchestrei Pro Musica (1938-1940).",
      "status": "settled"
     }
    ]

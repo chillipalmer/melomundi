@@ -1,40 +1,38 @@
 {
- "key": "Q1365889|fact|performed|wd:Q972334|",
- "musician": "Thongchai McIntyre",
- "musician_qid": "Q1365889",
+ "key": "Q13020481|link|has_member|wd:Q78455",
+ "musician": "Suntaraporn",
+ "musician_qid": "Q13020481",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q972334",
-  "reason": "Claude's stage check: database check: The sentence names Royal Paragon Hall; the item is the whole shopping mall, which is less specific.",
+  "type": "has_member",
+  "artist": "wd:Q78455",
+  "reason": "Claude's stage check: database check: He was the official who directed and held the earlier band, not a stated member of Suntaraporn.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q972334",
+ "matched_to": "Q78455",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Royal Paragon Hall",
-    "รอยัล พารากอน ฮอลล์"
+    "Phra Chenduriyang",
+    "พระเจนดุริยางค์"
    ],
-   "matched_label": "Siam Paragon",
-   "how": "searched",
-   "dates": [
-    "2562"
-   ],
+   "matched_label": "Phra Chenduriyang (Piti Wathayakon)",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394019708",
-     "n": 172,
-     "sentence": "Additionally, he held three more shows under the Singing Bird concert series, which took place at Royal Paragon Hall.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359586631",
+     "n": 7,
+     "sentence": "When the company closed down, the band belonged to Phra Chenduriyang who was the band director at the time and Phra Chenduriyang was the Fine Arts Department's government officer.",
      "status": "settled"
     },
     {
      "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13484826",
-     "n": 96,
-     "sentence": "2562 รวมแล้วจำนวน 7 รอบ และในปีเดียวกันมีคอนเสิร์ต Singing Bird จำนวน 3 รอบ ซึ่งจัดที่รอยัล พารากอน ฮอลล์ [[ไฟล์:Celebration event for The Coronation of King Rama X by Trisorn Triboon 09.jpg|thumb|225px|right|ธงไชยในงานมหรสพสมโภช เนื่องในโอกาสมหามงคลพระราชพิธีบรมราชาภิเษก พุทธศักราช 2562]]ในช่วงเดือนพฤษภาคม พ.ศ.",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13458975",
+     "n": 4,
+     "sentence": "2479 วงดนตรีได้แสดงให้กับบริษัท ไทยฟิล์ม จำกัด ของพระเจ้าวรวงศ์เธอ พระองค์เจ้าภาณุพันธุ์ยุคล หรือ เสด็จพระองค์ชายใหญ่ เมื่อบริษัทปิดตัวลง วงดนตรีตกเป็นของพระเจนดุริยางค์ (ปิติ วาทยะกร) ซึ่งเป็นผู้ควบคุมวงในขณะนั้น และพระเจนดุริยางค์เป็นข้าราชการกรมศิลปากร วิลาศ โอสถานนท์ สมาชิกคณะราษฎร อธิบดีกรมโฆษณาการ (ต่อมาเปลี่ยนเป็น กรมประชาสัมพันธ์) ในขณะนั้น ต้องการให้วงดนตรีมาแสดงในช่วงรายงานข่าวทางวิทยุ กรมโฆษณาการขอให้กรมศิลปากรโอนสมาชิกวงให้มารับราชการที่กรมโฆษณาการ เอื้อเป็นหัวหน้าวง ขณะที่เวส สุนทรจามร เพื่อนสนิทของเอื้อเป็นผู้ช่วยหัวหน้าวง",
      "status": "settled"
     }
    ]

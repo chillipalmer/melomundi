@@ -1,41 +1,30 @@
 {
- "key": "Q333333|fact|performed|wd:Q681144|",
- "musician": "LiSA",
- "musician_qid": "Q333333",
+ "key": "Q6309481|fact|performed|wd:Q828|",
+ "musician": "Julio Preciado",
+ "musician_qid": "Q6309481",
  "mark": {
   "role": "performed",
-  "place": "wd:Q681144",
-  "reason": "Claude's stage check: database check: The sentences name Zepp Tokyo, but the match is the whole Zepp chain, placed in Sapporo.",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: Americano is the name of a rodeo venue in Mexico City, not the Americas.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q681144",
+ "matched_to": "Q828",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Zepp Tokyo",
-    "ZeppTokyo"
+    "Americano"
    ],
-   "matched_label": "Zepp",
+   "matched_label": "Americas",
    "how": "searched",
-   "dates": [
-    "12月23日",
-    "2016年6月11日"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
-     "n": 58,
-     "sentence": ":*12月23日、東京・ Zepp Tokyo でワンマンライブ「LiVE is Smile Always〜LiSANTALAND〜」を開催。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112320664",
-     "n": 371,
-     "sentence": "2016年6月11日、ZeppTokyoのライブで「ロックヒロイン」の二つ名を背負う覚悟が出来たと報告。",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174463377",
+     "n": 18,
+     "sentence": "Julio ha recorrido los principales escenarios de la República Mexicana, actuando en lugares como el Río Nilo de Guadalajara, Jalisco, y los rodeos Americano y Santa Fe en la Ciudad de México, con llenos totales.",
      "status": "settled"
     }
    ]

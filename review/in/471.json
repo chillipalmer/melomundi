@@ -1,32 +1,30 @@
 {
- "key": "Q935401|fact|formed|wd:Q998798|",
- "musician": "Yerba Brava",
- "musician_qid": "Q935401",
+ "key": "Q656291|link|has_member|wd:Q6128458",
+ "musician": "The Stanley Brothers",
+ "musician_qid": "Q656291",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q998798",
-  "reason": "Claude's stage check: database check: The sentence says San Fernando, and the fact gives only Greater Buenos Aires.",
+  "type": "has_member",
+  "artist": "wd:Q6128458",
+  "reason": "Claude's stage check: database check: The bare list line does not state membership of the Stanley Brothers, whose duo ended when Shelton was a child.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q998798",
+ "matched_to": "Q6128458",
  "facts": [
   {
-   "role": "formed",
+   "role": "has_member",
    "names_as_read": [
-    "Gran Buenos Aires"
+    "James Alan Shelton"
    ],
-   "matched_label": "Greater Buenos Aires",
-   "how": "link",
-   "dates": [
-    "1998"
-   ],
+   "matched_label": "James Alan Shelton",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175759153",
-     "n": 0,
-     "sentence": "Yerba Brava es un grupo musical argentino de cumbia villera, formado en 1998 en San Fernando, localidad del Gran Buenos Aires.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 74,
+     "sentence": "*James Alan Shelton (guitar)",
      "status": "settled"
     }
    ]

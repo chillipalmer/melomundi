@@ -1,32 +1,52 @@
 {
- "key": "Q5209779|fact|born|wd:Q128323|",
- "musician": "Daisy Voisin",
- "musician_qid": "Q5209779",
+ "key": "Q4997720|link|played_with|wd:Q36992295",
+ "musician": "Bunji Garlin",
+ "musician_qid": "Q4997720",
  "mark": {
-  "role": "born",
-  "place": "wd:Q128323",
-  "reason": "Claude's stage check: database check: The sentence gives Carapal Erin, Trinidad, but the fact gives only Trinidad.",
+  "type": "played_with",
+  "artist": "wd:Q36992295",
+  "reason": "Claude's stage check: database check: The item is a Welsh bowls player, not the singer featured on the song.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q128323",
+ "matched_to": "Q36992295",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Trinidad"
+    "Rita Jones"
    ],
-   "matched_label": "Trinidad",
-   "how": "searched",
+   "matched_label": "Rita Jones",
+   "how": "link",
    "dates": [
-    "23 September 1924"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382758665",
-     "n": 1,
-     "sentence": "Voisin was born and grew up in Carapal Erin, Trinidad.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 43,
+     "sentence": "* \"Hardcore Loving\" (featuring Rita Jones) (2007)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Rita Jones"
+   ],
+   "matched_label": "Rita Jones",
+   "how": "same name",
+   "dates": [
+    "2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 43,
+     "sentence": "* \"Hardcore Loving\" (featuring Rita Jones) (2007)",
      "status": "settled"
     }
    ]

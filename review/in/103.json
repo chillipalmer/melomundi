@@ -1,32 +1,32 @@
 {
- "key": "Q5276931|link|played_with|wd:Q459955",
- "musician": "Dillon Francis",
- "musician_qid": "Q5276931",
+ "key": "Q2743459|fact|performed|wd:Q19600070|",
+ "musician": "Cheikh Raymond Leyris",
+ "musician_qid": "Q2743459",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q459955",
-  "reason": "Claude's stage check: database check: They only appeared at the same event, which is sharing a bill, not playing together.",
+  "role": "performed",
+  "place": "wd:Q19600070",
+  "reason": "Claude's stage check: database check: The 1954 concert was at the Université populaire, not the later University of Constantine 2.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q459955",
+ "matched_to": "Q19600070",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Steve Aoki"
+    "Université populaire de Constantine"
    ],
-   "matched_label": "Steve Aoki",
-   "how": "link",
+   "matched_label": "University of Constantine 2",
+   "how": "searched",
    "dates": [
-    "May 2020"
+    "1954"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387761994",
-     "n": 36,
-     "sentence": "Francis performed at the Fortnite Party Royale premiere in May 2020 alongside Steve Aoki and Deadmau5.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242675937",
+     "n": 22,
+     "sentence": "En 2011, Bertrand Dicale publie une biographie de Cheikh Raymond, complétée par une anthologie de ses morceaux sortie par Universal, le principal enregistrement disponible jusque-là étant celui d'un concert donné en 1954 à l'Université populaire de Constantine, sorti en 1994 sur le label Al Sur.",
      "status": "settled"
     }
    ]

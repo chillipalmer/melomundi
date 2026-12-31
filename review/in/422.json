@@ -1,32 +1,62 @@
 {
- "key": "Q7639216|fact|died|wd:Q6900807|",
- "musician": "Sundar Popo",
- "musician_qid": "Q7639216",
+ "key": "Q193534|link|collaborated|wd:Q7939487",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "role": "died",
-  "place": "wd:Q6900807",
-  "reason": "Claude's stage check: database check: The item is a village in Belize, not the Monkey Town in Trinidad where he died.",
+  "type": "collaborated",
+  "artist": "wd:Q7939487",
+  "reason": "Claude's stage check: database check: The item is the American group Voice Male, while the duet was with the Belgian band of that name (Q2443845).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6900807",
+ "matched_to": "Q7939487",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Monkey Town"
+    "Voice Male"
    ],
-   "matched_label": "Monkey River Town",
-   "how": "searched",
-   "dates": [
-    "2 May 2000"
-   ],
+   "matched_label": "Voice Male",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
-     "n": 27,
-     "sentence": "On 2 May 2000, he died at the home he had built on Lal Beharry Trace in Monkey Town from heart and kidney ailments relating to diabetes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 124,
+     "sentence": "It was later re-released as a duet with Voice Male.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 129,
+     "sentence": "Daha sonradan Voice Male ile düet yapılarak yeniden yayımlandı.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Voice Male"
+   ],
+   "matched_label": "Voice Male",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 124,
+     "sentence": "It was later re-released as a duet with Voice Male.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 129,
+     "sentence": "Daha sonradan Voice Male ile düet yapılarak yeniden yayımlandı.",
      "status": "settled"
     }
    ]

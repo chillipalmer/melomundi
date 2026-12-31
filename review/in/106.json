@@ -1,30 +1,32 @@
 {
- "key": "Q96375829|fact|performed|wd:Q5018060|",
- "musician": "DJ Lag",
- "musician_qid": "Q96375829",
+ "key": "Q43834|fact|died|wd:Q3798753|",
+ "musician": "Clementina de Jesus",
+ "musician_qid": "Q43834",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5018060",
-  "reason": "Claude's stage check: database check: The item is a New York club, while the sentence means the Cake Shop in Seoul.",
+  "role": "died",
+  "place": "wd:Q3798753",
+  "reason": "Claude's stage check: database check: The sentence says only Rio de Janeiro, but the item is the neighbourhood of Inhaúma.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5018060",
+ "matched_to": "Q3798753",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "Cake Shop"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Cake Shop NYC",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Inhaúma",
+   "how": "link",
+   "dates": [
+    "19 de julho de 1987"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386464266",
-     "n": 11,
-     "sentence": "In late 2016 at the age of 21, DJ Lag made his live global debut at the Unsound Festival in Poland and finishing up at Seoul's Cake Shop nearly a month later.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73634980",
+     "n": 0,
+     "sentence": "Clementina de Jesus da Silva (Valença, 7 de fevereiro de 1901 — Rio de Janeiro, 19 de julho de 1987), também conhecida como Tina ou Quelé, foi uma cantora brasileira.",
      "status": "settled"
     }
    ]

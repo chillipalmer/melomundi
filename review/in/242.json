@@ -1,37 +1,47 @@
 {
- "key": "Q5964783|link|played_with|wd:Q2251527",
- "musician": "La Perla de Cádiz",
- "musician_qid": "Q5964783",
+ "key": "Q2608238|fact|born|wd:Q994867|",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2251527",
-  "reason": "Claude's stage check: database check: The guitarist meant is most likely the elder Moraíto Chico, not his son born in 1956.",
+  "role": "born",
+  "place": "wd:Q994867",
+  "reason": "Claude's stage check: database check: The sentence states the more specific Clavería, Azcapotzalco, but the fact says only Azcapotzalco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2251527",
+ "matched_to": "Q994867",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Moraito Chico"
+    "Azcapotzalco"
    ],
-   "matched_label": "Moraíto Chico II",
+   "matched_label": "Azcapotzalco",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "17 February 1948",
+    "17 de febrero de 1948"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1271993781",
-     "n": 19,
-     "sentence": "Accompanied on guitar by Paco Aguilera, Moraito Chico, Félix de Utrera, Antonio Arenas, Melchor de Marchena, Enrique de Melchor, Eugenio Salas and Paco Cepero.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387659151",
+     "n": 14,
+     "sentence": "José Rómulo Sosa Ortiz was born on 17 February 1948 in Clavería, Azcapotzalco, Mexico City.",
      "status": "settled"
     },
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176727036",
-     "n": 14,
-     "sentence": "Acompañada a la guitarra por Paco Aguilera, Paco Cepero, Moraito Chico, Félix de Utrera, Antonio Arenas, Melchor de Marchena, Enrique de Melchor y Eugenio Salas.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664664",
+     "n": 17,
+     "sentence": "Su imagen y legado quedaron inmortalizados con diversos homenajes, incluidos una estatua que se le erigió en vida, señaléticas colocadas en su colonia natal en Azcapotzalco, y remasterizaciones y lanzamientos musicales póstumos.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664664",
+     "n": 18,
+     "sentence": "José Rómulo Sosa Ortiz nació el 17 de febrero de 1948 en Clavería, Azcapotzalco, Ciudad de México, siendo hijo del cantante de ópera José Sosa Esquivel y de la pianista Margarita Ortiz.",
      "status": "settled"
     }
    ]

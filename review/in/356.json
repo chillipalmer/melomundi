@@ -1,30 +1,32 @@
 {
- "key": "Q7161|link|arranged_work_by|wd:Q2335557",
- "musician": "Pep Ventura",
- "musician_qid": "Q7161",
+ "key": "Q20810356|fact|born|wd:Q509572|",
+ "musician": "Mustafa Zaman Abbasi",
+ "musician_qid": "Q20810356",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q2335557",
-  "reason": "Claude's stage check: database check: Ventura composed his own sardanes on Clavé's themes, which is not arranging Clavé's work.",
+  "role": "born",
+  "place": "wd:Q509572",
+  "reason": "Claude's stage check: database check: The sentence names the village of Balarampur, so the state of Cooch Behar is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2335557",
+ "matched_to": "Q509572",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "born",
    "names_as_read": [
-    "Josep Anselm Clavé"
+    "Cooch Behar"
    ],
-   "matched_label": "Josep Anselm Clavé",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Cooch Behar",
+   "how": "link",
+   "dates": [
+    "8 December 1937"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
-     "n": 93,
-     "sentence": "Ventura també va compondre vuit sardanes a partir de temes corals de Josep Anselm Clavé: tres sobre Les nines del Ter i cinc més basades en Lo somni d'una verge, La nina dels ulls blaus, De bon matí, Cap al tard i Les flors de maig.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393347369",
+     "n": 9,
+     "sentence": "Mustafa Zaman was born on 8 December 1937 in Balarampur, a village on the Kaljani river in the princely state of Cooch Behar.",
      "status": "settled"
     }
    ]

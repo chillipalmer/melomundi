@@ -1,30 +1,30 @@
 {
- "key": "Q113948|fact|performed|wd:Q1683459|",
- "musician": "Eduardo Brito",
- "musician_qid": "Q113948",
+ "key": "Q10695|fact|performed|wd:Q773318|",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
   "role": "performed",
-  "place": "wd:Q1683459",
-  "reason": "Claude's stage check: database check: The sentence means a venue in the Dominican capital, not the gardens in Paris.",
+  "place": "wd:Q773318",
+  "reason": "Claude's stage check: database check: Bercy here means the concert arena, but the item is the administrative quarter of Paris.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1683459",
+ "matched_to": "Q773318",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Trocadero"
+    "Bercy"
    ],
-   "matched_label": "jardins du Trocadéro",
+   "matched_label": "Quartier de Bercy",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
-     "n": 16,
-     "sentence": "Cuando apenas había cumplido 17 años de edad, la capital de la República lo acogió y, después de debutar en el Coney Island, fue contratado para presentarse en el Hotel Fausto, la plaza más codiciada entonces por los artistas del género; en el Trocadero y en el Café Arriete.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 160,
+     "sentence": "Enregistré à Bruxelles, un nouvel album intitulé Les Perches du Nil sort le chez Sony Music lors de la Nuit de la Saint-Patrick à Bercy, où il interprète la chanson Le nom du vent écrite par Christian Lemoine.",
      "status": "settled"
     }
    ]

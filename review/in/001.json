@@ -1,32 +1,48 @@
 {
- "key": "Q10681|fact|performed|wd:Q115805566|",
- "musician": "Alan Stivell",
- "musician_qid": "Q10681",
+ "key": "Q300430|link|played_with|wd:Q7535347",
+ "musician": "A Guy Called Gerald",
+ "musician_qid": "Q300430",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q115805566",
-  "reason": "Claude's stage check: database check: The matched item is a restaurant in Seattle, not the cabaret where he played in France in 1956.",
+  "type": "played_with",
+  "artist": "wd:Q7535347",
+  "reason": "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q115805566",
+ "matched_to": "Q7535347",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Le Pichet"
+    "Wendy Page"
    ],
-   "matched_label": "Le Pichet",
-   "how": "searched",
-   "dates": [
-    "1956"
-   ],
+   "matched_label": "Skin Games",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734282",
-     "n": 69,
-     "sentence": "En 1956, à douze ans, il se produit à l'académie de musique Raymond-Duncan, au cabaret Le Pichet, au Festival des cornemuses à Brest et, à l'automne, il réalise son premier passage à la télévision nationale, avec Sylvie Raynaud-Zurfluh, se qualifiant pour le grand concours national du « Royaume de la musique ».",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 37,
+     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Wendy Page"
+   ],
+   "matched_label": "Skin Games",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 37,
+     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
      "status": "settled"
     }
    ]

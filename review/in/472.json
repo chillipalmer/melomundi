@@ -1,32 +1,52 @@
 {
- "key": "Q935401|fact|formed|wd:Q1971695|",
- "musician": "Yerba Brava",
- "musician_qid": "Q935401",
+ "key": "Q656291|link|influenced_by|wd:Q170042",
+ "musician": "The Stanley Brothers",
+ "musician_qid": "Q656291",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q1971695",
-  "reason": "Claude's stage check: database check: The sentence means the locality of San Fernando (Q2241864), but the item is the wider partido.",
+  "type": "influenced_by",
+  "artist": "wd:Q170042",
+  "reason": "Claude's stage check: database check: The sentence only reports Monroe's complaint that they copied him, not a stated influence.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1971695",
+ "matched_to": "Q170042",
  "facts": [
   {
-   "role": "formed",
+   "role": "influenced_by",
    "names_as_read": [
-    "San Fernando"
+    "Bill Monroe"
    ],
-   "matched_label": "San Fernando Partido",
+   "matched_label": "Bill Monroe",
    "how": "link",
    "dates": [
-    "1998"
+    "November 1946"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175759153",
-     "n": 0,
-     "sentence": "Yerba Brava es un grupo musical argentino de cumbia villera, formado en 1998 en San Fernando, localidad del Gran Buenos Aires.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 17,
+     "sentence": "During this time, Bill Monroe was not particularly fond of groups like the Stanley Brothers and Flatt & Scruggs who he believed \"stole\" his music by copying it; they were seen as \"economic threats.\"",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bill Monroe"
+   ],
+   "matched_label": "Bill Monroe",
+   "how": "searched",
+   "dates": [
+    "summer of 1951"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 20,
+     "sentence": "Eventually, Monroe and the Stanley Brothers became friends, and Carter performed for several months with Bill Monroe in the summer of 1951.",
      "status": "settled"
     }
    ]

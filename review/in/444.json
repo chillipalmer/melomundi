@@ -1,32 +1,32 @@
 {
- "key": "Q1327973|fact|performed|wd:Q36687|",
- "musician": "The Mighty Mighty Bosstones",
- "musician_qid": "Q1327973",
+ "key": "Q591691|link|collaborated|wd:Q898207",
+ "musician": "Sublime",
+ "musician_qid": "Q591691",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q36687",
-  "reason": "Claude's stage check: database check: The sentence means Victoria, British Columbia, not the Australian state.",
+  "type": "collaborated",
+  "artist": "wd:Q898207",
+  "reason": "Claude's stage check: database check: Scientist only remixed existing Sublime songs, which is not working together with the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q36687",
+ "matched_to": "Q898207",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Victoria"
+    "Scientist"
    ],
-   "matched_label": "Victoria",
-   "how": "searched",
+   "matched_label": "Scientist",
+   "how": "link",
    "dates": [
-    "2009"
+    "2021"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393868138",
-     "n": 131,
-     "sentence": "The band continued to tour through the summer of 2009 with shows in Buffalo, New York, Providence, Rhode Island, Asbury Park, New Jersey, Seattle, Washington, San Francisco, California, Anaheim, California, Hampton Beach, New Hampshire, and Victoria, British Columbia where they performed at the Victoria Ska Fest with Voodoo Glow Skulls, The Slackers and Chris Murray.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393311464",
+     "n": 84,
+     "sentence": "The new collection of eight Sublime songs were remixed by dub musicians Scientist and Mad Professor.",
      "status": "settled"
     }
    ]

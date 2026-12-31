@@ -1,65 +1,30 @@
 {
- "key": "Q1155712|link|performed_work_by|wd:Q2917758",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q2608238|link|influenced_by|wd:Q4700",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q2917758",
-  "reason": "Claude's stage check: database check: The sentence means the composer of a bolero; the item is a Spanish journalist.",
+  "type": "influenced_by",
+  "artist": "wd:Q4700",
+  "reason": "Claude's stage check: database check: The sentence states a listening preference for Debussy, not an influence on his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2917758",
+ "matched_to": "Q4700",
  "facts": [
   {
-   "role": "has_member",
+   "role": "influenced_by",
    "names_as_read": [
-    "Javier Vázquez"
+    "Debussy"
    ],
-   "matched_label": "Javier Vázquez",
+   "matched_label": "Claude Debussy",
    "how": "link",
-   "dates": [
-    "1957",
-    "1976"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
-     "n": 146,
-     "sentence": "Refresquito retired in 1957, and Javier Vázquez, another son of Bubú, then became the principal arranger.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 94,
-     "sentence": "El puesto de arreglista principal fue ocupado por Javier Vázquez, hijo de Pablo \"Bubú\" Vázquez.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 135,
-     "sentence": "En 1976 por problemas de salud abandona el conjunto el mítico pianista Lino Frías y es reemplazado por Javier Vázquez.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Javier Vázquez"
-   ],
-   "matched_label": "Javier Vázquez",
-   "how": "same name",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 116,
-     "sentence": "Luego ingresan a la agrupación Willy Rodríguez, \"El Baby\", grabando su primer tema el 13 de agosto, el bolero de Javier Vázquez \"Estoy Loco\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387659151",
+     "n": 175,
+     "sentence": "His musical preferences were classical musicians such as Ravel, Debussy and Musorgsky, jazz, and bossa nova.",
      "status": "settled"
     }
    ]

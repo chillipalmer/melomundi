@@ -1,32 +1,30 @@
 {
- "key": "Q2514348|fact|performed|wd:Q175|",
- "musician": "Titica",
- "musician_qid": "Q2514348",
+ "key": "Q7679102|fact|lived|wd:Q2739197|",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q175",
-  "reason": "Claude's stage check: database check: The sentence lists cities and means the city of São Paulo, but the item is the state.",
+  "role": "lived",
+  "place": "wd:Q2739197",
+  "reason": "Claude's stage check: database check: The sentence means Brusnik near Bitola, but the item is a village in eastern Serbia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q175",
+ "matched_to": "Q2739197",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "São Paulo"
+    "Brusnik"
    ],
-   "matched_label": "São Paulo",
-   "how": "link",
-   "dates": [
-    "2015"
-   ],
+   "matched_label": "Brusnik",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73479494",
-     "n": 13,
-     "sentence": "No Brasil, a cantora angolana tem sido presença constante desde 2012, tendo participado de diversos shows e festivais, como no Viradão Carioca (Rio de Janeiro, 2012), 'Mês da Cultura Independente' (São Paulo, 2015), Favela Sounds (Brasília, 2017), e também em programas de TV de grande audiência, como o Mais Você (2012), Esquenta! (2013), Encontro com Fátima Bernardes (2017)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372341014",
+     "n": 191,
+     "sentence": "His music repertoire is folk dances, jazz (besides others he includes works by Benny Goodman and Artie Shaw), concerts from Carl Maria von Weber Mozart and Ernesto Cavallini...This is Tale Ognenovski who began to play the clarinet in the village of Brusnik near Bitola, who with this wooden instrument toured the world and received well-deserved applause wherever he performed.\" Macedonian Radio-Television produced the cassette MP 2137 (1989).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q2050497|fact|lived|wd:Q812|",
- "musician": "Papa San",
- "musician_qid": "Q2050497",
+ "key": "Q3308117|fact|born|wd:Q1899651|",
+ "musician": "Michael Coleman",
+ "musician_qid": "Q3308117",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q812",
-  "reason": "Claude's stage check: database check: The sentence says Weston, Florida, so Florida alone is too broad.",
+  "role": "born",
+  "place": "wd:Q1899651",
+  "reason": "Claude's stage check: database check: The birthplace given is Knockgrania, near Ballymote, not Ballymote itself.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q812",
+ "matched_to": "Q1899651",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Florida"
+    "Ballymote"
    ],
-   "matched_label": "Florida",
-   "how": "searched",
+   "matched_label": "Ballymote",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392759268",
-     "n": 11,
-     "sentence": "He has six children and lives in Weston, Florida, with five of them and his wife, Debbie Thompson.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355448114",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Knockgrania, near Ballymote, County Sligo, Ireland",
      "status": "settled"
     }
    ]

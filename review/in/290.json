@@ -1,32 +1,52 @@
 {
- "key": "Q745741|link|played_with|wd:Q1477423",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q6680621|link|played_with|wd:Q463826",
+ "musician": "Lorenzo Antonio",
+ "musician_qid": "Q6680621",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q1477423",
-  "reason": "Claude's stage check: database check: The sentence names John \"Segs\" Jennings, a person, not his band The Ruts.",
+  "artist": "wd:Q463826",
+  "reason": "Claude's stage check: database check: Byanka, on a Spanish-language song with Joan Sebastian, is not the Belarusian-born singer Bianka.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1477423",
+ "matched_to": "Q463826",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "John \"Segs\" Jennings"
+    "Byanka"
    ],
-   "matched_label": "The Ruts",
-   "how": "link",
+   "matched_label": "Bianka",
+   "how": "searched",
    "dates": [
-    "2005"
+    "1988"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 354,
-     "sentence": "* John \"Segs\" Jennings&nbsp;– guitar (2005) (live and studio)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384683420",
+     "n": 26,
+     "sentence": "In 1988, Antonio collaborated with Joan Sebastian, Lisa Lopez, Los Joao, and Byanka on the song \"El Amigo Es,\" written by Enzo Malepasso and Joan Sebastian.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Byanka"
+   ],
+   "matched_label": "Bianka",
+   "how": "searched",
+   "dates": [
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384683420",
+     "n": 26,
+     "sentence": "In 1988, Antonio collaborated with Joan Sebastian, Lisa Lopez, Los Joao, and Byanka on the song \"El Amigo Es,\" written by Enzo Malepasso and Joan Sebastian.",
      "status": "settled"
     }
    ]

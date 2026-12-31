@@ -1,32 +1,30 @@
 {
- "key": "Q6444994|fact|born|wd:Q199575|",
- "musician": "Şakiro",
- "musician_qid": "Q6444994",
+ "key": "Q2190086|link|teacher_of|wd:Q283983",
+ "musician": "Roman Tam",
+ "musician_qid": "Q2190086",
  "mark": {
-  "role": "born",
-  "place": "wd:Q199575",
-  "reason": "Claude's stage check: database check: The sentence says Eleşkirt, Ağrı, and the fact gives only Ağrı.",
+  "type": "teacher_of",
+  "artist": "wd:Q283983",
+  "reason": "Claude's stage check: database check: Nina Li is an actress, plainly not a musician.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q199575",
+ "matched_to": "Q283983",
  "facts": [
   {
-   "role": "born",
+   "role": "teacher_of",
    "names_as_read": [
-    "Ağrı"
+    "利智"
    ],
-   "matched_label": "Ağrı",
+   "matched_label": "Nina Li",
    "how": "link",
-   "dates": [
-    "December 25, 1936"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368211433",
-     "n": 0,
-     "sentence": "Şakir Deniz, also known as Şakiro (December 25, 1936, Eleşkirt, Ağrı — June 5, 1996, İzmir), was a Kurdish Dengbêj singer.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96100311",
+     "n": 120,
+     "sentence": "羅文淡出後廣收徒弟，首位學生是鄭伊健，其後容祖兒、陈小春、關淑怡、周海媚、譚小環、彭羚、利智、胡兵等，均曾向他拜師學藝。",
      "status": "settled"
     }
    ]

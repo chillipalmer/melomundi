@@ -1,32 +1,30 @@
 {
- "key": "Q810016|fact|born|wd:Q5465|",
- "musician": "Basil Coetzee",
- "musician_qid": "Q810016",
+ "key": "Q574142|fact|lived|wd:Q7401398|",
+ "musician": "Anthony Williams",
+ "musician_qid": "Q574142",
  "mark": {
-  "role": "born",
-  "place": "wd:Q5465",
-  "reason": "Claude's stage check: database check: The sentence names the District Six neighbourhood, but the fact gives only Cape Town.",
+  "role": "lived",
+  "place": "wd:Q7401398",
+  "reason": "Claude's stage check: database check: The sentence names Nepal Street, St. James, so the district alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5465",
+ "matched_to": "Q7401398",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Cape Town"
+    "St. James"
    ],
-   "matched_label": "Cape Town",
+   "matched_label": "Saint James",
    "how": "link",
-   "dates": [
-    "2 February 1944"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368951000",
-     "n": 2,
-     "sentence": "Basil Coetzee was born in the multicultural District Six neighbourhood of Cape Town, South Africa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1170105259",
+     "n": 1,
+     "sentence": "Williams was born on 24 June 1931, at the General Hospital in Port-of-Spain, Trinidad and Tobago and grew up in Nepal Street, St. James.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,48 @@
 {
- "key": "Q28598814|fact|studied|wd:Q4118876|",
- "musician": "Alem",
- "musician_qid": "Q28598814",
+ "key": "Q4472054|link|played_with|wd:Q1192339",
+ "musician": "A. L. Lloyd",
+ "musician_qid": "Q4472054",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q4118876",
-  "reason": "Claude's stage check: database check: The academy is in Chelyabinsk, Russia, but the match is the Academy of Arts in Cairo, Egypt.",
+  "type": "played_with",
+  "artist": "wd:Q1192339",
+  "reason": "Claude's stage check: database check: The sentence only quotes MacColl describing Lloyd and says nothing of playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4118876",
+ "matched_to": "Q1192339",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Мәдениет және өнер академиясы"
+    "Ewan MacColl"
    ],
-   "matched_label": "Academy of Arts",
-   "how": "searched",
+   "matched_label": "Ewan MacColl",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "kk",
-     "url": "https://kk.wikipedia.org/w/index.php?oldid=3537566",
-     "n": 43,
-     "sentence": "Ресейдегі Челябі қаласында Мәдениет және өнер академиясын аяқтаған, сонымен қатар музыка мектебінің домбыра классында оқыған.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
+     "n": 21,
+     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ewan MacColl"
+   ],
+   "matched_label": "Ewan MacColl",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
+     "n": 21,
+     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
      "status": "settled"
     }
    ]

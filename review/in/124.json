@@ -1,32 +1,32 @@
 {
- "key": "Q259405|fact|performed|wd:Q7855290|",
- "musician": "Erkin Koray",
- "musician_qid": "Q259405",
+ "key": "Q5247804|fact|studied|wd:Q5611381|",
+ "musician": "Debabrata Biswas",
+ "musician_qid": "Q5247804",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7855290",
-  "reason": "Claude's stage check: database check: The concert was in Harbiye, the Istanbul district, not at the Military Academy in Ankara.",
+  "role": "studied",
+  "place": "wd:Q5611381",
+  "reason": "Claude's stage check: database check: The sentence means City College in Kolkata, but the item is Grove City College in Pennsylvania.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7855290",
+ "matched_to": "Q5611381",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Harbiye"
+    "সিটি কলেজ"
    ],
-   "matched_label": "Turkish Military Academy",
-   "how": "link",
+   "matched_label": "Grove City College",
+   "how": "searched",
    "dates": [
-    "30 Temmuz 2007"
+    "১৯২৭"
    ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38622724",
-     "n": 105,
-     "sentence": "Koray 30 Temmuz 2007'de 50. sanat yılını kutladığı Harbiye'deki konserine başlarken bu duruma açıklık getirmeye çalıştı.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121544",
+     "n": 12,
+     "sentence": "১৯২৭ সালে ম্যাট্রিক পাস করে কলকাতার সিটি কলেজে ভর্তি হন।",
      "status": "settled"
     }
    ]

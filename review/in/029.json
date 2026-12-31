@@ -1,30 +1,32 @@
 {
- "key": "Q467250|link|collaborated|wd:Q16846774",
- "musician": "Augustus Pablo",
- "musician_qid": "Q467250",
+ "key": "Q449171|fact|performed|wd:Q1634948|",
+ "musician": "Alvin Lucier",
+ "musician_qid": "Q449171",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q16846774",
-  "reason": "Claude's stage check: database check: The item is a Belgian techno group, not the Jamaican reggae act Pablo worked with.",
+  "role": "performed",
+  "place": "wd:Q1634948",
+  "reason": "Claude's stage check: database check: The sentence only says he met two composers at a concert there, not that he performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16846774",
+ "matched_to": "Q1634948",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "the Immortals"
+    "Town Hall"
    ],
-   "matched_label": "The Immortals",
+   "matched_label": "The Town Hall",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1963"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1358429522",
-     "n": 14,
-     "sentence": "He has also worked with Dillinger, I-Roy, Jacob Miller, the Immortals, Paul Blackman, Earl Sixteen, Roman Stewart, Lacksley Castell, the Heptones, Bob Marley, Delroy Wilson, Junior Delgado, Horace Andy and Freddy McKay.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
+     "n": 8,
+     "sentence": "At a 1963 Chamber Chorus concert at New York's Town Hall, Lucier met Gordon Mumma and Robert Ashley, experimental composers who were also directors of the ONCE Festival.",
      "status": "settled"
     }
    ]

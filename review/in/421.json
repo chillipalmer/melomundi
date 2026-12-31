@@ -1,30 +1,62 @@
 {
- "key": "Q7639216|fact|recorded|wd:Q7696957|",
- "musician": "Sundar Popo",
- "musician_qid": "Q7639216",
+ "key": "Q193534|link|played_with|wd:Q7939487",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q7696957",
-  "reason": "Claude's stage check: database check: The item is a building in London, not the Television House in Trinidad.",
+  "type": "played_with",
+  "artist": "wd:Q7939487",
+  "reason": "Claude's stage check: database check: The item is the American group Voice Male, while the duet was with the Belgian band of that name (Q2443845).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7696957",
+ "matched_to": "Q7939487",
  "facts": [
   {
-   "role": "recorded",
+   "role": "collaborated",
    "names_as_read": [
-    "Television House"
+    "Voice Male"
    ],
-   "matched_label": "Television House",
-   "how": "searched",
+   "matched_label": "Voice Male",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
-     "n": 8,
-     "sentence": "After listening to Nani and Nana, a song with lyrics in both Trinidadian Hindustani and Trinidadian English, describing the daily lives of an Indian maternal grandmother (Nani) and maternal grandfather (Nana), Mohammed got maestro Harry Mahabir to record the song at Television House, accompanied by the British West Indies Airways (BWIA) National Indian Orchestra.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 124,
+     "sentence": "It was later re-released as a duet with Voice Male.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 129,
+     "sentence": "Daha sonradan Voice Male ile düet yapılarak yeniden yayımlandı.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Voice Male"
+   ],
+   "matched_label": "Voice Male",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 124,
+     "sentence": "It was later re-released as a duet with Voice Male.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 129,
+     "sentence": "Daha sonradan Voice Male ile düet yapılarak yeniden yayımlandı.",
      "status": "settled"
     }
    ]

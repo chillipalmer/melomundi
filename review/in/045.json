@@ -1,32 +1,30 @@
 {
- "key": "Q4901706|fact|born|wd:Q1755440|",
- "musician": "Bhikhari Thakur",
- "musician_qid": "Q4901706",
+ "key": "Q3619860|link|played_with|wd:Q5937784",
+ "musician": "Antonio María Romeu",
+ "musician_qid": "Q3619860",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1755440",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Kutubpur, but the fact says only Chhapra.",
+  "type": "played_with",
+  "artist": "wd:Q5937784",
+  "reason": "Claude's stage check: database check: The item is a Spanish singer, not the flautist of Romeu's Cuban orchestra.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1755440",
+ "matched_to": "Q5937784",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Chhapra"
+    "José Antonio Díaz"
    ],
-   "matched_label": "Chhapra",
-   "how": "link",
-   "dates": [
-    "18 December 1887"
-   ],
+   "matched_label": "José Antonio Díaz Fernández",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387770984",
-     "n": 14,
-     "sentence": "Thakur was born in a barber family on 18 December 1887 in Kutubpur or Qutubpur diyara village of Chhapra.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=173854222",
+     "n": 12,
+     "sentence": "En los años veinte la orquesta incluye a Francisco Delabart (flauta); Augusto Valdés (clarinete); Juan Quevedo (violín); Aurelio Valdés y Félix Vásquez (güiro); Antonio María Romeu hijo (violín); Pedro Hernández (violín); Dihigo (trompeta); Regueira (trombón) y José Antonio Díaz (flauta).",
      "status": "settled"
     }
    ]

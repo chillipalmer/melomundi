@@ -1,62 +1,46 @@
 {
- "key": "Q5922934|link|played_with|wd:Q4935112",
- "musician": "Issa El Saieh",
- "musician_qid": "Q5922934",
+ "key": "Q310476|fact|performed|wd:Q6551052|",
+ "musician": "Fats Waller",
+ "musician_qid": "Q310476",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4935112",
-  "reason": "Claude's stage check: database check: The arranger who worked with El-Saieh's Haitian orchestra does not fit the matched American bluegrass fiddler.",
+  "role": "performed",
+  "place": "wd:Q6551052",
+  "reason": "Claude's stage check: database check: The item is the Lincoln Theatre in Washington, D.C., while Waller played at the one in Harlem, New York.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4935112",
+ "matched_to": "Q6551052",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Bobby Hicks"
+    "Lincoln Theatre"
    ],
-   "matched_label": "Bobby Hicks",
+   "matched_label": "Lincoln Theatre",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1926"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386410013",
-     "n": 33,
-     "sentence": "El-Saieh ordered original scores from foreign arrangers such as: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado and Bebo Valdés, and invited these musicians, as well as American pianist Billy Taylor, to participate in rehearsal sessions as well as recordings with the Orchestre Saieh.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 26,
+     "sentence": "In 1921, Waller was invited to accompany the vaudeville group Liza and Her Shufflin' Six on a tour of the Northeastern U.S., having impressed Liza with his organ playing at the Lincoln Theatre.",
      "status": "settled"
     },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242136804",
-     "n": 33,
-     "sentence": "El-Saieh commanda diverses partitions originales à des arrangeurs étrangers tels que: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado et Bebo Valdés.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Bobby Hicks"
-   ],
-   "matched_label": "Bobby Hicks",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386410013",
-     "n": 33,
-     "sentence": "El-Saieh ordered original scores from foreign arrangers such as: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado and Bebo Valdés, and invited these musicians, as well as American pianist Billy Taylor, to participate in rehearsal sessions as well as recordings with the Orchestre Saieh.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 56,
+     "sentence": "The same year, Waller performed in productions named Creole Follies (at the Lafayette) and Signor Fats Waller's Lincolnians (at the Lincoln Theatre).",
      "status": "settled"
     },
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242136804",
-     "n": 33,
-     "sentence": "El-Saieh commanda diverses partitions originales à des arrangeurs étrangers tels que: Bobby Hicks, Albert J. \"Budd\" Johnson, Pérez Prado et Bebo Valdés. De plus, il invitait régulièrement ces musiciens, ainsi que le pianiste américain Billy Taylor à participer à des séances de répétition et enregistrements avec lOrchestre Saieh.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 114,
+     "sentence": "Waller married Anita Rutherford, whom he knew in childhood and met again while playing at the Lincoln Theatre, in 1926.",
      "status": "settled"
     }
    ]

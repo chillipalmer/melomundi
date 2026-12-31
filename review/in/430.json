@@ -1,32 +1,30 @@
 {
- "key": "Q253607|link|collaborated|wd:Q7053634",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q339248|fact|born|wd:Q81725|",
+ "musician": "Simon \"Mahlathini\" Nkabinde",
+ "musician_qid": "Q339248",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7053634",
-  "reason": "Claude's stage check: database check: The sentence names the singer Thanh Bùi, but the match is the boy band North.",
+  "role": "born",
+  "place": "wd:Q81725",
+  "reason": "Claude's stage check: database check: The sentence gives Newcastle, KwaZulu-Natal, but the fact says only the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7053634",
+ "matched_to": "Q81725",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Thanh Bùi"
+    "KwaZulu-Natal"
    ],
-   "matched_label": "North",
+   "matched_label": "KwaZulu-Natal",
    "how": "searched",
-   "dates": [
-    "2555"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 99,
-     "sentence": "* 2555 : - Where Do We Go (Feat.Thanh Bùi)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1342650088",
+     "n": 4,
+     "sentence": "Nkabinde was born in Newcastle, KwaZulu-Natal and grew up in Alexandra, Gauteng.",
      "status": "settled"
     }
    ]

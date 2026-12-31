@@ -1,32 +1,30 @@
 {
- "key": "Q984122|link|member_of|wd:Q913059",
- "musician": "Rafael Cortijo",
- "musician_qid": "Q984122",
+ "key": "Q460970|link|performed_work_by|wd:Q1761483",
+ "musician": "Phyllis Dillon",
+ "musician_qid": "Q460970",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q913059",
-  "reason": "Claude's stage check: database check: El Combo in 1954 was Cortijo's own group, not El Gran Combo de Puerto Rico, a later band.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1761483",
+  "reason": "Claude's stage check: database check: The sentence only says she covered The Grass Roots' song, not that they wrote it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q913059",
+ "matched_to": "Q1761483",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed_work_by",
    "names_as_read": [
-    "El Combo"
+    "The Grass Roots"
    ],
-   "matched_label": "El Gran Combo de Puerto Rico",
-   "how": "searched",
-   "dates": [
-    "1954"
-   ],
+   "matched_label": "The Grass Roots",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351609713",
-     "n": 8,
-     "sentence": "By 1954, Cortijo was a member of \"El Combo\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1335180864",
+     "n": 5,
+     "sentence": "While most of Dillon's subsequent recordings would be covers of popular and obscure American songs including Bettye Swann's \"Make Me Yours\", Perry Como's \"Tulips and Heather,\" The Grass Roots' \"Midnight Confessions,\" and Stephen Stills's \"Love the One You're With\"; \"Don't Stay Away\" was an original composition featuring Tommy McCook and the Supersonics as the backing band.",
      "status": "settled"
     }
    ]

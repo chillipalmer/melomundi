@@ -1,30 +1,52 @@
 {
- "key": "Q919666|link|played_with|wd:Q2429704",
- "musician": "Guillermo Portabales",
- "musician_qid": "Q919666",
+ "key": "Q290167|link|collaborated|wd:Q21585381",
+ "musician": "Étienne de Crécy",
+ "musician_qid": "Q290167",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2429704",
-  "reason": "Claude's stage check: database check: The sentence names the Trío Matamoros, but the item is Miguel Matamoros the person.",
+  "type": "collaborated",
+  "artist": "wd:Q21585381",
+  "reason": "Claude's stage check: database check: The sentence names the singer Delilah Holliday, but the item is her band Skinny Girl Diet.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2429704",
+ "matched_to": "Q21585381",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Delilah Holliday"
+   ],
+   "matched_label": "Skinny Girl Diet",
+   "how": "searched",
+   "dates": [
+    "2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 23,
+     "sentence": "* B.E.D (2018, PIAS, collaboration with Baxter Dury and Delilah Holliday) - FR No. 153, BE (WA) No. 108",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Trío Matamoros"
+    "Delilah Holliday"
    ],
-   "matched_label": "Miguel Matamoros",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Skinny Girl Diet",
+   "how": "searched",
+   "dates": [
+    "2018"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169639482",
-     "n": 12,
-     "sentence": "Ya en La Habana, Portabales realizó presentaciones en vivo con el Trío Matamoros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 23,
+     "sentence": "* B.E.D (2018, PIAS, collaboration with Baxter Dury and Delilah Holliday) - FR No. 153, BE (WA) No. 108",
      "status": "settled"
     }
    ]

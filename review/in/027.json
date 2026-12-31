@@ -1,32 +1,32 @@
 {
- "key": "Q727394|link|has_member|wd:Q11980687",
- "musician": "Asian Dub Foundation",
- "musician_qid": "Q727394",
+ "key": "Q237378|fact|performed|wd:Q38888|",
+ "musician": "Ajda Pekkan",
+ "musician_qid": "Q237378",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q11980687",
-  "reason": "Claude's stage check: database check: The member meant is the vocalist Al Rumjen, but the match is his other band King Prawn.",
+  "role": "performed",
+  "place": "wd:Q38888",
+  "reason": "Claude's stage check: database check: The sentence means the Olympia music hall in Paris, but the item is Olympia in Greece.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11980687",
+ "matched_to": "Q38888",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Al Rumjen"
+    "Olympia"
    ],
-   "matched_label": "King Prawn",
+   "matched_label": "Olympia",
    "how": "searched",
    "dates": [
-    "August 2007"
+    "1976"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367696504",
-     "n": 36,
-     "sentence": "In August 2007, Asian Dub Foundation played with two new vocalists, Al Rumjen (previously and subsequently with King Prawn) and Aktarv8r, who returned after MC Spex was asked to leave the band due to personal issues.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38694390",
+     "n": 55,
+     "sentence": "Ajda Pekkan 1976 yılında Olympia, Paris müzikholünde pek çok şarkısının Türkçe versiyonlarını seslendirdiği Fransız şarkıcı Enrico Macias ile seri konserler vermiştir.",
      "status": "settled"
     }
    ]

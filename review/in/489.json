@@ -1,32 +1,32 @@
 {
- "key": "Q559269|link|work_performed_by|wd:Q978933",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q705847|fact|lived|wd:Q511729|",
+ "musician": "Tito Rodríguez",
+ "musician_qid": "Q705847",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q978933",
-  "reason": "Claude's stage check: database check: The sentence only lists performers at an event and does not say they performed a work of his.",
+  "role": "lived",
+  "place": "wd:Q511729",
+  "reason": "Claude's stage check: database check: The sentence gives Ocean Park, Santurce, and the fact says only Santurce.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q978933",
+ "matched_to": "Q511729",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "lived",
    "names_as_read": [
-    "Sétima Legião"
+    "Santurce"
    ],
-   "matched_label": "Sétima Legião",
+   "matched_label": "Santurce",
    "how": "link",
    "dates": [
-    "1994"
+    "1966"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 136,
-     "sentence": "Performers at this event included Brigada Victor Jara, Censurados, Delfins, Diva, Entre Aspas, Essa Entente, Frei Fado D'El Rei, GNR, Madredeus, Mão Morta, Opus Ensemble, Peste & Sida, Resistência, Ritual Tejo, Sérgio Godinho, Sétima Legião, Sitiados, Tubarões, UHF, Vozes da Rádio, and Xutos & Pontapés.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391194137",
+     "n": 42,
+     "sentence": "Rodríguez returned to Puerto Rico in 1966 and built a Japanese-style house in Ocean Park, Santurce, where he lived with his family.",
      "status": "settled"
     }
    ]

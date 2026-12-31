@@ -1,32 +1,30 @@
 {
- "key": "Q1355084|fact|performed|wd:Q127513|",
- "musician": "Mitsuko Horie",
- "musician_qid": "Q1355084",
+ "key": "Q118905876|link|has_member|wd:Q6547379",
+ "musician": "Los Pleneros de la 21",
+ "musician_qid": "Q118905876",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q127513",
-  "reason": "Claude's stage check: database check: The sentence names Hadano City Cultural Hall, so the prefecture alone is too broad.",
+  "type": "has_member",
+  "artist": "wd:Q6547379",
+  "reason": "Claude's stage check: database check: The item is an American child actor, not the percussionist of this group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q127513",
+ "matched_to": "Q6547379",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "神奈川県"
+    "Benjamin Flores"
    ],
-   "matched_label": "Kanagawa Prefecture",
+   "matched_label": "Benjamin Flores Jr.",
    "how": "searched",
-   "dates": [
-    "2012年4月15日"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112111249",
-     "n": 265,
-     "sentence": "*BS日本のうた（NHK BSプレミアム、2012年4月15日）（神奈川県・秦野市文化会館で公開収録）",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362217809",
+     "n": 8,
+     "sentence": "In addition to Gutiérrez and Arvelo, early members included singer/percussionists Pablo “Gallito” Ortiz, Sammy Tanco, Nelly Tanco, Francisco “Paquito” Rivera, José Rivera, Alberto “Tito” Cepeda, and Benjamin Flores; dancer Eugenia Ramos; and cuatro player Edgardo Miranda and keyboardist Carlos Suárez.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q8961801|fact|lived|wd:Q5964653|",
- "musician": "Flor Pucarina",
- "musician_qid": "Q8961801",
+ "key": "Q201392|fact|lived|wd:Q220|",
+ "musician": "Domenico Modugno",
+ "musician_qid": "Q201392",
  "mark": {
   "role": "lived",
-  "place": "wd:Q5964653",
-  "reason": "Claude's stage check: database check: La Parada here is a district of Lima, but the item is a settlement in Cantabria, Spain.",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentence places his house in piazza Consalvi, so Rome alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5964653",
+ "matched_to": "Q220",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "La Parada"
+    "Roma"
    ],
-   "matched_label": "La Parada",
-   "how": "searched",
-   "dates": [
-    "1944"
-   ],
+   "matched_label": "Rome",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
-     "n": 3,
-     "sentence": "Fue hija de Félix Chávez Tello y Alejandra Rojas Iparraguirre, con quien Leonor llegara a Lima en 1944, radicándose en La Parada, un barrio comercial y dinámico asentamiento de los provincianos marginados de ese entonces en el distrito de La Victoria, la recibió como a una de sus hijas predilectas.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153890207",
+     "n": 51,
+     "sentence": "I racconti sulla nascita del testo da parte degli autori sono contrastanti e variano a seconda della ricostruzione del momento: Gianni Borgna li ha raccolti, e così si scopre che i primi tempi Modugno sosteneva che l'idea del ritornello Volare, oh oh gli era venuta una mattina osservando il cielo azzurro dalla finestra della sua casa di piazza Consalvi a Roma, mentre Migliacci invece affermava che l'idea era venuta a lui, osservando il quadro Le coq rouge di Marc Chagall, e che solo in seguito ne aveva parlato al cantautore pugliese.",
      "status": "settled"
     }
    ]

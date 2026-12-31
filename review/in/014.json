@@ -1,30 +1,30 @@
 {
- "key": "Q2296660|fact|performed|wd:Q102911|",
- "musician": "Andrea",
- "musician_qid": "Q2296660",
+ "key": "Q621855|link|teacher_of|wd:Q5957804",
+ "musician": "Abolhasan Saba",
+ "musician_qid": "Q621855",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: \"Холандия\" in a list of countries means the Netherlands (Q55), not the region of Holland.",
+  "type": "teacher_of",
+  "artist": "wd:Q5957804",
+  "reason": "Claude's stage check: database check: The sentence is only a list of names under 'violin' and does not state that Saba taught them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q5957804",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Холандия"
+    "ساسان سپنتا"
    ],
-   "matched_label": "Holland",
+   "matched_label": "Sasan Sepanta",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114880",
-     "n": 138,
-     "sentence": "Концерти зад граница – Великобритания, Македония, Сърбия, Турция, Гърция, Холандия, Белгия, Русия, Германия, Румъния, САЩ",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 369,
+     "sentence": "ویلن: قدرت‌الله انتظامی، حبیب‌الله بدیعی، رحمت‌الله بدیعی، محمدعلی بهارلو، محمود تاجبخش، علی تجویدی، پرویز تناولی، عبدالله جهان‌پناه، اسماعیل چشم‌آذر، مهدی خالدی، همایون خرم، حسین دهلوی، محمود ذوالفنون، ساسان سپنتا، عباس شاپوری، فرهاد فخرالدینی، ابراهیم قنبری‌مهر، لطف‌الله مفخم پایان، مهدی مفتاح، محمد میرنقیبی، اسدالله ملک، پرویز یاحقی.",
      "status": "settled"
     }
    ]

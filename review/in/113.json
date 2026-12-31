@@ -1,32 +1,30 @@
 {
- "key": "Q113948|fact|died|wd:Q1366107|",
- "musician": "Eduardo Brito",
- "musician_qid": "Q113948",
+ "key": "Q10695|link|played_with|wd:Q2866054",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
-  "role": "died",
-  "place": "wd:Q1366107",
-  "reason": "Claude's stage check: database check: The sentence gives the asylum at Nigua as the place of death, but the fact gives only the province.",
+  "type": "played_with",
+  "artist": "wd:Q2866054",
+  "reason": "Claude's stage check: database check: The sentence means the guitarist David Er Porh, but the item is the band Arvest.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1366107",
+ "matched_to": "Q2866054",
  "facts": [
   {
-   "role": "died",
+   "role": "played_with",
    "names_as_read": [
-    "San Cristóbal"
+    "David Er Porh"
    ],
-   "matched_label": "San Cristóbal Province",
-   "how": "searched",
-   "dates": [
-    "5 de enero de 1946"
-   ],
+   "matched_label": "Arvest",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176834450",
-     "n": 37,
-     "sentence": "Es una etapa muy penosa de su existencia que solo terminaría con su muerte, que se produjo el 5 de enero de 1946 en el manicomio de Nigua, provincia San Cristóbal.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 180,
+     "sentence": "La grande formation bretonne se compose du Bagad Kemper (au complet ou mini-formation), de Clarisse Lavanant et Morwenn Le Normand au chant, Ronan Le Bars aux uilleann pipes, cornemuse et whistles, David Er Porh aux guitares, Patrick Péron aux claviers, Stéphane Rama à la basse et Patrick Boileau à la batterie.",
      "status": "settled"
     }
    ]

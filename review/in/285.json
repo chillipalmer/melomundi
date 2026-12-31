@@ -1,32 +1,30 @@
 {
- "key": "Q745741|link|played_with|wd:Q477080",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q252248|fact|performed|wd:Q23109|",
+ "musician": "Link Wray",
+ "musician_qid": "Q252248",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q477080",
-  "reason": "Claude's stage check: database check: The matched item is an American guitarist, not the saxophonist who played with Madness.",
+  "role": "performed",
+  "place": "wd:Q23109",
+  "reason": "Claude's stage check: database check: The sentence means Norfolk, Virginia, but the item is the English county.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q477080",
+ "matched_to": "Q23109",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Steve Turner"
+    "Norfolk"
    ],
-   "matched_label": "Steve Turner",
+   "matched_label": "Norfolk",
    "how": "searched",
-   "dates": [
-    "2003, 2005 – c. 2016"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 352,
-     "sentence": "* Steve Turner&nbsp;– saxophone (2003, 2005 – c. 2016) (live and studio)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389880243",
+     "n": 11,
+     "sentence": "He and his brothers Ray and Doug drove cabs during the day while working at night clubs in the Portsmouth and Norfolk, Virginia, area.",
      "status": "settled"
     }
    ]

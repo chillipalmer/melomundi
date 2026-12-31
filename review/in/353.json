@@ -1,30 +1,32 @@
 {
- "key": "Q7161|link|arranged_work_by|wd:Q9726",
- "musician": "Pep Ventura",
- "musician_qid": "Q7161",
+ "key": "Q4831868|fact|born|wd:Q208005|",
+ "musician": "Muharrem Ertaş",
+ "musician_qid": "Q4831868",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q9726",
-  "reason": "Claude's stage check: database check: He wrote his own sardana based on Rossini's opera, which is borrowing its themes, not arranging the work.",
+  "role": "born",
+  "place": "wd:Q208005",
+  "reason": "Claude's stage check: database check: The sentence names the village of Yağmurlu Büyükoba, so Kırşehir is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q9726",
+ "matched_to": "Q208005",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "born",
    "names_as_read": [
-    "Gioachino Rossini"
+    "Kırşehir"
    ],
-   "matched_label": "Gioachino Rossini",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Kırşehir",
+   "how": "searched",
+   "dates": [
+    "1913"
+   ],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
-     "n": 74,
-     "sentence": "També va escriure la Sardana sobre motius del Faust, inspirada en Faust de Charles Gounod, i la Sardana del Barbero de Sevilla, basada en Il barbiere di Siviglia de Gioachino Rossini.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38374423",
+     "n": 3,
+     "sentence": "Muharrem Ertaş, 1913 yılında Kırşehir'in Yağmurlu Büyükoba Köyü'nde doğdu.",
      "status": "settled"
     }
    ]

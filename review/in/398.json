@@ -1,32 +1,30 @@
 {
- "key": "Q309725|link|played_with|wd:Q295919",
- "musician": "Ritchie Valens",
- "musician_qid": "Q309725",
+ "key": "Q7334215|fact|performed|wd:Q19878186|",
+ "musician": "Riley Lee",
+ "musician_qid": "Q7334215",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q295919",
-  "reason": "Claude's stage check: database check: They only appeared on the same bill at a fundraiser, and playing together is not stated.",
+  "role": "performed",
+  "place": "wd:Q19878186",
+  "reason": "Claude's stage check: database check: The sentence means London's Roundhouse, but the item is a theatre in Brisbane.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q295919",
+ "matched_to": "Q19878186",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Sam Cooke"
+    "Roundhouse Theatre"
    ],
-   "matched_label": "Sam Cooke",
-   "how": "link",
-   "dates": [
-    "January 17, 1959"
-   ],
+   "matched_label": "Roundhouse Theatre",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393873685",
-     "n": 49,
-     "sentence": "On January 17, 1959, he appeared at West Covina High School with Sam Cooke for a student organized fundraiser called \"The Teen Canteen Foundation\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393240433",
+     "n": 12,
+     "sentence": "They performed with the Boston Symphony Orchestra and other groups, and at venues such as the Kennedy Center, London's Roundhouse Theatre, Espace Pierre Cardin in Paris, and the Boston Symphony Hall.",
      "status": "settled"
     }
    ]

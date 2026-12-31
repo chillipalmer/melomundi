@@ -1,32 +1,61 @@
 {
- "key": "Q4894358|fact|active|wd:Q1131807|",
- "musician": "Luis de Misón",
- "musician_qid": "Q4894358",
+ "key": "Q541493|fact|performed|wd:Q4733944|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1131807",
-  "reason": "Claude's stage check: database check: He played in the orchestra at the Buen Retiro royal theatre and palace, not in the present-day park.",
+  "role": "performed",
+  "place": "wd:Q4733944",
+  "reason": "Claude's stage check: database check: The sentence means the Free Theatre in Petrograd, not a theatre in London.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1131807",
+ "matched_to": "Q4733944",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "Buen Retiro"
+    "Свободный театр"
    ],
-   "matched_label": "Parque del Buen Retiro",
+   "matched_label": "Almost Free Theatre",
    "how": "searched",
    "dates": [
-    "entre 1747 y 1758"
+    "1922—1927",
+    "1926"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176446338",
-     "n": 6,
-     "sentence": "En el del Buen Retiro formó parte de la orquesta al menos entre 1747 y 1758 y también participó en aquellas que se desplazaban esporádicamente a Aranjuez bajo el reinado de Fernando VI.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 29,
+     "sentence": "В 1922 году переехал жить в Петроград (ныне Санкт-Петербург), где играл в Свободном театре (1922—1927), Театре Сатиры (1928), оперетте «Палас-театр».",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 105,
+     "sentence": "* «Мендель Маранц» (по Д. Фридману — Мендель (Свободный театр, 1926)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 106,
+     "sentence": "* «Статья 114-я Уголовного Кодекса» (пьеса В. Е. Ардова и Л. В. Никулина) — Магазаник (Свободный театр, 1926)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 107,
+     "sentence": "* «Матадор Дон Прицкер» — Прицкер (Свободный театр, 1926)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 108,
+     "sentence": "* «Певец своей печали» (комедия О. Дымова) — Иошка-музыкант (Свободный театр)",
      "status": "settled"
     }
    ]

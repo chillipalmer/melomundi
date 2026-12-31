@@ -1,30 +1,30 @@
 {
- "key": "Q4848972|fact|lived|wd:Q13426199|",
- "musician": "Bak Sheut-sin",
- "musician_qid": "Q4848972",
+ "key": "Q4762297|link|has_member|wd:Q120401617",
+ "musician": "Ángel Viloria",
+ "musician_qid": "Q4762297",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q13426199",
-  "reason": "Claude's stage check: database check: The item is the 1912-1949 Republic of China, but the sentence means present-day China, where she is based.",
+  "type": "has_member",
+  "artist": "wd:Q120401617",
+  "reason": "Claude's stage check: database check: The item is a footballer, not the tambora player of the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q13426199",
+ "matched_to": "Q120401617",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "China"
+    "Luis Quintero"
    ],
-   "matched_label": "Republic of China",
+   "matched_label": "Luis Quintero",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388448362",
-     "n": 0,
-     "sentence": "Pak Suet Sin (born 19 May 1928 in Guangzhou, Guangdong, China), also known as Bai Xuexian, is a retired Cantonese opera actress and singer based in China and Hong Kong.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1285019611",
+     "n": 2,
+     "sentence": "The band featured Angel Viloria on the accordion (the accordion player was the traditional leader), Ramón E. García on alto saxophone, Luis Quintero on tambora and Dioris Valladares on vocals.",
      "status": "settled"
     }
    ]

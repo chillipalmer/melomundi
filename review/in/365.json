@@ -1,30 +1,52 @@
 {
- "key": "Q175195|fact|lived|wd:Q22889|",
- "musician": "Peter Gabriel",
- "musician_qid": "Q175195",
+ "key": "Q10336076|link|played_with|wd:Q5189775",
+ "musician": "Nelson Freitas",
+ "musician_qid": "Q10336076",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q22889",
-  "reason": "Claude's stage check: database check: The sentence places his home in the Woolley Valley near Bath, not in Bath.",
+  "type": "played_with",
+  "artist": "wd:Q5189775",
+  "reason": "Claude's stage check: database check: The sentence names an artist called Crucial, not the Chicago hip-hop group Crucial Conflict.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q22889",
+ "matched_to": "Q5189775",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Bath"
+    "Crucial"
    ],
-   "matched_label": "Bath",
+   "matched_label": "Crucial Conflict",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2013"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
-     "n": 388,
-     "sentence": "He previously lived in the Woolley Valley near Bath, Somerset.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371028312",
+     "n": 10,
+     "sentence": "Some tracks features C4 Pedro on \"Bo Tem Mel\", a Creole song; Djodje on \"Bem Pa Mi\" in another Creole song; Anselmo Ralph on \"Drinks on Me\" and Eddy Parker and Crucial in \"All Upon You\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Crucial"
+   ],
+   "matched_label": "Crucial Conflict",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371028312",
+     "n": 10,
+     "sentence": "Some tracks features C4 Pedro on \"Bo Tem Mel\", a Creole song; Djodje on \"Bem Pa Mi\" in another Creole song; Anselmo Ralph on \"Drinks on Me\" and Eddy Parker and Crucial in \"All Upon You\".",
      "status": "settled"
     }
    ]

@@ -1,30 +1,68 @@
 {
- "key": "Q10307615|fact|performed|wd:Q841235|",
- "musician": "Joelma",
- "musician_qid": "Q10307615",
+ "key": "Q150272|link|collaborated|wd:Q15485458",
+ "musician": "Frankie Yankovic",
+ "musician_qid": "Q150272",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q841235",
-  "reason": "Claude's stage check: database check: The fair is in Almeirim, Pará, Brazil, but the match is the municipality in Portugal.",
+  "type": "collaborated",
+  "artist": "wd:Q15485458",
+  "reason": "Claude's stage check: database check: The sentence only says Miskulin played with Yankovic, not that they shared a credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q841235",
+ "matched_to": "Q15485458",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Almeirim"
+    "Joey Miskulin"
    ],
-   "matched_label": "Almeirim",
-   "how": "searched",
+   "matched_label": "Joey Miskulin",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391940876",
-     "n": 21,
-     "sentence": "At the age of 19, he made his local debut performing for the first time at the Art and Culture Fair of Almeirim (Fearca).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384229304",
+     "n": 64,
+     "sentence": "* Joey Miskulin - Began playing with Yankovic in 1962 at the age of 13.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Joey Miskulin"
+   ],
+   "matched_label": "Joey Miskulin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384229304",
+     "n": 64,
+     "sentence": "* Joey Miskulin - Began playing with Yankovic in 1962 at the age of 13.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Joey Miskulin"
+   ],
+   "matched_label": "Joey Miskulin",
+   "how": "link",
+   "dates": [
+    "1962"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384229304",
+     "n": 64,
+     "sentence": "* Joey Miskulin - Began playing with Yankovic in 1962 at the age of 13.",
      "status": "settled"
     }
    ]

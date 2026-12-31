@@ -1,30 +1,34 @@
 {
- "key": "Q1155712|fact|performed|wd:Q5062781|",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q2608238|fact|born|wd:Q1489|",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5062781",
-  "reason": "Claude's stage check: database check: The sentence lists Havana venues, so this is Havana's Centro Asturiano and not the one in Tampa.",
+  "role": "born",
+  "place": "wd:Q1489",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Clavería, a neighbourhood of Mexico City.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5062781",
+ "matched_to": "Q1489",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Centro Asturiano"
+    "Mexico City",
+    "Ciudad de México"
    ],
-   "matched_label": "Centro Asturiano de Tampa",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mexico City",
+   "how": "link",
+   "dates": [
+    "17 February 1948",
+    "17 de febrero de 1948"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
-     "n": 93,
-     "sentence": "Later that same decade Sonora Matancera frequently played in such top dance venues as El Club Atlético Santiago de Las Vegas, Quibikán, Centro Gallego, El Edén Concert, Sans Souci, El Tropicana and Centro Asturiano.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664664",
+     "n": 0,
+     "sentence": "José Rómulo Sosa Ortiz (Clavería, Ciudad de México, 17 de febrero de 1948-Homestead, Florida, 28 de septiembre de 2019), conocido como José José, fue un cantante y actor mexicano.",
      "status": "settled"
     }
    ]

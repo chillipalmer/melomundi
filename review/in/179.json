@@ -1,32 +1,32 @@
 {
- "key": "Q550541|fact|performed|wd:Q1634948|",
- "musician": "James P. Johnson",
- "musician_qid": "Q550541",
+ "key": "Q310476|link|influenced|wd:Q49575",
+ "musician": "Fats Waller",
+ "musician_qid": "Q310476",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1634948",
-  "reason": "Claude's stage check: database check: He heard his works at Town Hall; the sentence does not say he performed there.",
+  "type": "influenced",
+  "artist": "wd:Q49575",
+  "reason": "Claude's stage check: database check: Gillespie only cites Waller's style in an interview; the sentence states no influence on Gillespie's music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1634948",
+ "matched_to": "Q49575",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced",
    "names_as_read": [
-    "Town Hall"
+    "Dizzy Gillespie"
    ],
-   "matched_label": "The Town Hall",
+   "matched_label": "Dizzy Gillespie",
    "how": "link",
    "dates": [
-    "1945"
+    "1981"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390393965",
-     "n": 43,
-     "sentence": "In 1945, Johnson performed with Louis Armstrong and heard his works at Carnegie Hall and Town Hall in New York City.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 131,
+     "sentence": "Dizzy Gillespie cited his distinctive style in a 1981 interview: \"I am serious about my music, but I like to have fun, too.",
      "status": "settled"
     }
    ]

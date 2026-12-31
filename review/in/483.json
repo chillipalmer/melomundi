@@ -1,32 +1,30 @@
 {
- "key": "Q559269|fact|active|wd:Q8673|",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q6147504|link|student_of|wd:Q12499327",
+ "musician": "Titiek Puspa",
+ "musician_qid": "Q6147504",
  "mark": {
-  "role": "active",
-  "place": "wd:Q8673",
-  "reason": "Claude's stage check: database check: The school in Lagos where the Portuguese singer taught is in Lagos, Portugal, not Lagos in Nigeria.",
+  "type": "student_of",
+  "artist": "wd:Q12499327",
+  "reason": "Claude's stage check: database check: The item is the politician Muhaimin Iskandar, while the sentence means Iskandar, a songwriter and orchestra leader.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8673",
+ "matched_to": "Q12499327",
  "facts": [
   {
-   "role": "active",
+   "role": "student_of",
    "names_as_read": [
-    "Lagos"
+    "Iskandar"
    ],
-   "matched_label": "Lagos",
+   "matched_label": "Muhaimin Iskandar",
    "how": "searched",
-   "dates": [
-    "29 de Outubro de 1957"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73343030",
-     "n": 26,
-     "sentence": "Inicia as suas funções como professor em Lagos no dia 29 de Outubro de 1957, na Escola Comercial e Industrial Vitorino Damásio.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30285931",
+     "n": 17,
+     "sentence": "Saat itu ia banyak mendapat bimbingan dari Iskandar (pencipta lagu dan pemimpin orkes) dan Zainal Ardi (suaminya sendiri seorang penyiar RRI Jakarta).",
      "status": "settled"
     }
    ]

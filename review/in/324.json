@@ -1,52 +1,32 @@
 {
- "key": "Q2031558|link|collaborated|wd:Q544283",
- "musician": "Orquesta Aragón",
- "musician_qid": "Q2031558",
+ "key": "Q6746561|link|performed_work_by|wd:Q18390801",
+ "musician": "Manabendra Mukhopadhyay",
+ "musician_qid": "Q6746561",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q544283",
-  "reason": "Claude's stage check: database check: The sentence only lists names and states no joint work or shared credit.",
+  "type": "performed_work_by",
+  "artist": "wd:Q18390801",
+  "reason": "Claude's stage check: database check: The sentence only says Chattopadhyay composed music for a film, not that Mukhopadhyay performed it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q544283",
+ "matched_to": "Q18390801",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Carlos Puebla"
+    "Robin Chattopadhyay"
    ],
-   "matched_label": "Carlos Puebla",
-   "how": "searched",
+   "matched_label": "Robin Chatterjee",
+   "how": "link",
    "dates": [
-    "1976"
+    "1958"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
-     "n": 47,
-     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Carlos Puebla"
-   ],
-   "matched_label": "Carlos Puebla",
-   "how": "searched",
-   "dates": [
-    "1976"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=169238298",
-     "n": 47,
-     "sentence": "Aragón, Ela Calvo, Carlos Puebla y sus Tradicionales y Los Papines.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376444855",
+     "n": 31,
+     "sentence": "In 1958, Robin Chattopadhyay composed music for a film titled Lalu Bhulu, the story of two handicapped boys.",
      "status": "settled"
     }
    ]

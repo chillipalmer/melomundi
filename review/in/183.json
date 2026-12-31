@@ -1,30 +1,30 @@
 {
- "key": "Q61858058|fact|performed|wd:Q102911|",
- "musician": "Jesús Gracia",
- "musician_qid": "Q61858058",
+ "key": "Q5458212|link|collaborated|wd:Q106473472",
+ "musician": "Flavour N'abania",
+ "musician_qid": "Q5458212",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: \"Holanda\" in a list of countries means the Netherlands (Q55), not the region of Holland.",
+  "type": "collaborated",
+  "artist": "wd:Q106473472",
+  "reason": "Claude's stage check: database check: Odumeje is a clergyman, plainly not a musician, who made a guest appearance on the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q106473472",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Holanda"
+    "Odumeje"
    ],
-   "matched_label": "Holland",
-   "how": "searched",
+   "matched_label": "Chukwuemeka Ohanemere (Odumeje)",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174778344",
-     "n": 9,
-     "sentence": "Con su agrupación, Ronda Aragonesa, cantó en gran parte de España y en Francia, Bélgica, Italia, Holanda, Portugal, Cuba y Colombia.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391010947",
+     "n": 53,
+     "sentence": "Featuring Waga G, Qing Madi, Pheelz, Kizz Daniel, Azzy, and Odumeje, Afroculture was met with critical acclaim.",
      "status": "settled"
     }
    ]

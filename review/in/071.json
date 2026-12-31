@@ -1,32 +1,30 @@
 {
- "key": "Q447989|link|played_with|wd:Q638331",
- "musician": "Carmen Linares",
- "musician_qid": "Q447989",
+ "key": "Q2397929|fact|performed|wd:Q7927082|",
+ "musician": "Bert Williams",
+ "musician_qid": "Q2397929",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q638331",
-  "reason": "Claude's stage check: database check: The item is the American rapper Arcángel, not the Spanish flamenco singer.",
+  "role": "performed",
+  "place": "wd:Q7927082",
+  "reason": "Claude's stage check: database check: The item is the Victoria Theater in Harlem, not the vaudeville house near Times Square where Williams was billed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q638331",
+ "matched_to": "Q7927082",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Arcángel"
+    "Victoria Theater"
    ],
-   "matched_label": "Arcángel",
+   "matched_label": "Victoria Theater",
    "how": "searched",
-   "dates": [
-    "2021/2022"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347600103",
-     "n": 20,
-     "sentence": "This shows has an setlist with women styles, Federico García Lorca lyrics, a tribute to Paco de Lucía and Enrique Morente and guest artists in every shows as Estrella Morente, Luz Casal, Miguel Poveda, Arcángel, Joan Manuel Serrat, and Silvia Pérez Cruz.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393982785",
+     "n": 119,
+     "sentence": "The Victoria Theater responded by cutting Williams to secondary billing, but putting his name on the marquee in lettering twice as large as that of the nominal headliner.",
      "status": "settled"
     }
    ]

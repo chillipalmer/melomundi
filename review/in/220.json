@@ -1,52 +1,40 @@
 {
- "key": "Q762682|link|played_with|wd:Q5641367",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q1193064|fact|performed|wd:Q681144|",
+ "musician": "Isao Sasaki",
+ "musician_qid": "Q1193064",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5641367",
-  "reason": "Claude's stage check: database check: The list pairs Juan Carmona with Miguel Poveda on a separate track, not with Valderrama.",
+  "role": "performed",
+  "place": "wd:Q681144",
+  "reason": "Claude's stage check: database check: The sentences mean Zepp Haneda in Tokyo, but the item is the whole Zepp chain, placed in Sapporo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5641367",
+ "matched_to": "Q681144",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Juan Carmona"
+    "Zepp Haneda"
    ],
-   "matched_label": "Juan Habichuela",
+   "matched_label": "Zepp",
    "how": "link",
    "dates": [
-    "2003"
+    "4月27日",
+    "7月20日"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112326608",
+     "n": 57,
+     "sentence": "その後もリハビリを続け、同年4月27日、東京・Zepp Hanedaで開催されたライブイベント「スーパーロボット魂2025東京〜stage terra〜」で復帰。",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Juan Carmona"
-   ],
-   "matched_label": "Juan Habichuela",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112326608",
+     "n": 58,
+     "sentence": "7月20日には、同じZepp Hanedaでライブ「ささきいさおデビュー65周年記念～仲間と祝う復活祭～」が開催された。",
      "status": "settled"
     }
    ]

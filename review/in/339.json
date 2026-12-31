@@ -1,30 +1,37 @@
 {
- "key": "Q2050497|link|collaborated|wd:Q434263",
- "musician": "Papa San",
- "musician_qid": "Q2050497",
+ "key": "Q488387|link|influenced_by|wd:Q2587829",
+ "musician": "Michel Teló",
+ "musician_qid": "Q488387",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q434263",
-  "reason": "Claude's stage check: database check: The sentence is a title fragment that does not state any work with Papa San.",
+  "type": "influenced_by",
+  "artist": "wd:Q2587829",
+  "reason": "Claude's stage check: database check: The sentence means the sertanejo singer Leonardo, but the item is Jader Moreci Teixeira, a different musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q434263",
+ "matched_to": "Q2587829",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Lady G"
+    "Leonardo"
    ],
-   "matched_label": "Lady G",
-   "how": "searched",
+   "matched_label": "Jader Moreci Teixeira",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392759268",
-     "n": 4,
-     "sentence": "Lady G & Maddy Maddy Cry.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73891344",
+     "n": 14,
+     "sentence": "Teló é inspirado por artistas da música popular brasileira como Roberto Carlos e Luiz Gonzaga, além de nomes da música sertaneja como Leonardo e Chitãozinho & Xororó.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73891344",
+     "n": 150,
+     "sentence": "Vários artistas influenciaram o cantor, dentre eles: Luiz Gonzaga, Roberto Carlos, Chitãozinho & Xororó, Leonardo e Zezé Di Camargo & Luciano.",
      "status": "settled"
     }
    ]

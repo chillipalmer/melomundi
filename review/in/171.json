@@ -1,32 +1,32 @@
 {
- "key": "Q34580|fact|performed|wd:Q17192807|",
- "musician": "Ichirou Mizuki",
- "musician_qid": "Q34580",
+ "key": "Q707255|fact|performed|wd:Q1324167|",
+ "musician": "Fatoumata Diawara",
+ "musician_qid": "Q707255",
  "mark": {
   "role": "performed",
-  "place": "wd:Q17192807",
-  "reason": "Claude's stage check: database check: The sentence breaks off after naming an event held at the mall and never says Mizuki performed there.",
+  "place": "wd:Q1324167",
+  "reason": "Claude's stage check: database check: The sentence means Kings Cross in London, but the item is the neighbourhood in Sydney.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q17192807",
+ "matched_to": "Q1324167",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "イオンモール石巻"
+    "Kings Cross"
    ],
-   "matched_label": "AEON MALL Ishinomaki",
-   "how": "link",
+   "matched_label": "Kings Cross",
+   "how": "searched",
    "dates": [
-    "7月10日"
+    "September 2012"
    ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112017446",
-     "n": 120,
-     "sentence": "7月10日、イオンモール石巻で開催された、東日本大震災復興支援イベント「がんばれ東北!",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376237260",
+     "n": 19,
+     "sentence": "The show culminated in a 4.5k venue in Kings Cross where Fatoumata performed with Paul McCartney.",
      "status": "settled"
     }
    ]

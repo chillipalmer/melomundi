@@ -1,32 +1,32 @@
 {
- "key": "Q873384|link|has_member|wd:Q56253122",
- "musician": "Santana",
- "musician_qid": "Q873384",
+ "key": "Q12846195|fact|born|wd:Q9248|",
+ "musician": "Sakina Ismayilova",
+ "musician_qid": "Q12846195",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q56253122",
-  "reason": "Claude's stage check: database check: The item is the British YouTuber Boyinaband, not Santana's bassist David Brown.",
+  "role": "born",
+  "place": "wd:Q9248",
+  "reason": "Claude's stage check: database check: The sentence places the birth on Sovetskaya in Baku, so Baku alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q56253122",
+ "matched_to": "Q9248",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "David Brown"
+    "Баку"
    ],
-   "matched_label": "Boyinaband",
-   "how": "searched",
+   "matched_label": "Baku",
+   "how": "link",
    "dates": [
-    "1971"
+    "24 февраля 1956 года"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392689526",
-     "n": 55,
-     "sentence": "The fourth album, Caravanserai (1972), marked a number of line-up changes; bassist David Brown left in 1971 before recording started and was replaced by Doug Rauch and Tom Rutley.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=150330336",
+     "n": 1,
+     "sentence": "Сакина Исмаилова родилась 24 февраля 1956 года в Баку на «Советской».",
      "status": "settled"
     }
    ]

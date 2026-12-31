@@ -1,32 +1,30 @@
 {
- "key": "Q5351010|link|has_member|wd:Q7801099",
- "musician": "El Chicano",
- "musician_qid": "Q5351010",
+ "key": "Q10695|link|played_with|wd:Q3108622",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7801099",
-  "reason": "Claude's stage check: database check: The member is Steve Salas, a person, but the item is the band Tierra.",
+  "type": "played_with",
+  "artist": "wd:Q3108622",
+  "reason": "Claude's stage check: database check: The sentence means the bassist Yann Honoré, but the match is the rock group Glaz.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7801099",
+ "matched_to": "Q3108622",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Steve Salas"
+    "Yann Honoré"
    ],
-   "matched_label": "Tierra",
-   "how": "link",
-   "dates": [
-    "1970"
-   ],
+   "matched_label": "Glaz",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393764076",
-     "n": 34,
-     "sentence": "* Steve Salas, vocals – 1970; died February 10, 2022",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 111,
+     "sentence": "Il se produit aussi occasionnellement au sein du groupe Flying Mosquito, avec le batteur Gérard Macé, le bassiste Yann Honoré et le claviériste David Jarno, en reprenant un répertoire de classiques du rock anglo-américain.",
      "status": "settled"
     }
    ]

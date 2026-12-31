@@ -1,30 +1,32 @@
 {
- "key": "Q1396434|fact|lived|wd:Q23298|",
- "musician": "Nitin Sawhney",
- "musician_qid": "Q1396434",
+ "key": "Q965821|fact|born|wd:Q34692|",
+ "musician": "Louise Bennett-Coverley",
+ "musician_qid": "Q965821",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q23298",
-  "reason": "Claude's stage check: database check: The sentence says Rochester, Kent, so Kent alone is less specific.",
+  "role": "born",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence gives North Street in Kingston, so Kingston alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q23298",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Kent"
+    "Kingston"
    ],
-   "matched_label": "Kent",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kingston",
+   "how": "link",
+   "dates": [
+    "7 September 1919"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392018431",
-     "n": 12,
-     "sentence": "Nitin Sawhney was raised in Rochester, Kent, England, by first-generation British Indian parents.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390096052",
+     "n": 2,
+     "sentence": "Bennett was born on 7 September 1919 on North Street in Kingston, Jamaica.",
      "status": "settled"
     }
    ]

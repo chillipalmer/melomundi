@@ -1,32 +1,32 @@
 {
- "key": "Q253607|link|collaborated|wd:Q87450753",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q3273967|fact|performed|wd:Q1142924|",
+ "musician": "Sheila Majid",
+ "musician_qid": "Q3273967",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q87450753",
-  "reason": "Claude's stage check: database check: The duet partner is a businesswoman, plainly not a musician.",
+  "role": "performed",
+  "place": "wd:Q1142924",
+  "reason": "Claude's stage check: database check: The sentence names the hall, Dewan Tunku Canselor, and the fact gives only the university around it.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q87450753",
+ "matched_to": "Q1142924",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "จักรพงษ์ จักราจุฑาธิบดิ์"
+    "Universiti Malaya"
    ],
-   "matched_label": "Jakkaphong Jakrajutatip",
+   "matched_label": "Universiti Malaya",
    "how": "link",
    "dates": [
-    "2561"
+    "September 1989"
    ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 93,
-     "sentence": "* 2561 : - เธอคนนั้นที่ฉันเห็นในกระจก ร้องร่วมกับ จักรพงษ์ จักราจุฑาธิบดิ์ (เพลงประกอบละคร รักกระชากใจ เดอะซีรีส์ ตอน เงากุหลาบ)",
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=6917435",
+     "n": 47,
+     "sentence": "Pada awal September 1989, Sheila mengadakan persembahan di konsert solonya yang diadakan di Dewan Tunku Canselor, Universiti Malaya (UM).",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q16215736|fact|performed|wd:Q175289|",
- "musician": "Black Coffee",
- "musician_qid": "Q16215736",
+ "key": "Q535188|fact|born|wd:Q12574|",
+ "musician": "Aristide Bruant",
+ "musician_qid": "Q535188",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q175289",
-  "reason": "Claude's stage check: database check: The sentence says only that Africa Rising was launched there, not that he performed.",
+  "role": "born",
+  "place": "wd:Q12574",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Courtenay, so Loiret alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q175289",
+ "matched_to": "Q12574",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Moses Mabhida Stadium"
+    "Loiret"
    ],
-   "matched_label": "Moses Mabhida Stadium",
+   "matched_label": "Loiret",
    "how": "link",
    "dates": [
-    "2011"
+    "6 May 1851"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393393806",
-     "n": 29,
-     "sentence": "In 2011, Africa Rising was launched at Moses Mabhida Stadium in Durban.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1307947942",
+     "n": 3,
+     "sentence": "Born Louis Armand Aristide Bruand in the village of Courtenay, Loiret in France, Bruant left his home in 1866 at age fifteen, following his father's death, to find employment.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q5984781|fact|lived|wd:Q180921|",
- "musician": "Ibrahim al-Kashif",
- "musician_qid": "Q5984781",
+ "key": "Q3066919|link|student_of|wd:Q16344915",
+ "musician": "Farida Parveen",
+ "musician_qid": "Q3066919",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q180921",
-  "reason": "Claude's stage check: database check: The sentence says he lived in the Al-Mawrada neighbourhood, but the fact gives only Omdurman.",
+  "type": "student_of",
+  "artist": "wd:Q16344915",
+  "reason": "Claude's stage check: database check: The match is a recipient of the Bir Protik war medal, not the music teacher from Kushtia.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q180921",
+ "matched_to": "Q16344915",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "أم درمان"
+    "আবদুল কাদের"
    ],
-   "matched_label": "Omdurman",
-   "how": "link",
+   "matched_label": "আবদুল কাদের",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77799076",
-     "n": 8,
-     "sentence": "واصبح يعرف بـلقب «إبراهيم مدني»، ومنها انتقل إلى مدينة أم درمان وأقام في حي الموردة حيث عمل بالتجارة.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223029",
+     "n": 18,
+     "sentence": "তার নজরুল সঙ্গীতের প্রথম গুরু হচ্ছেন কুষ্টিয়ার ওস্তাদ আবদুল কাদের।",
      "status": "settled"
     }
    ]

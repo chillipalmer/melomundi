@@ -1,30 +1,30 @@
 {
- "key": "Q2296660|fact|performed|wd:Q60|",
- "musician": "Andrea",
- "musician_qid": "Q2296660",
+ "key": "Q621855|link|teacher_of|wd:Q5608827",
+ "musician": "Abolhasan Saba",
+ "musician_qid": "Q621855",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q60",
-  "reason": "Claude's stage check: database check: The sentence only lists cities the singer visited and does not say she performed there.",
+  "type": "teacher_of",
+  "artist": "wd:Q5608827",
+  "reason": "Claude's stage check: database check: The sentence only lists santur players and does not say he taught them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q60",
+ "matched_to": "Q5608827",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Ню Йорк"
+    "حسین صبا"
    ],
-   "matched_label": "New York City",
+   "matched_label": "Hossein Saba",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114880",
-     "n": 61,
-     "sentence": "Ето някои от градовете, които певицата посети: Ню Йорк, Торонто, Канада.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 370,
+     "sentence": "سنتور: فرامرز پایور، منوچهر جهانبگلو، محمد حیدری، رضا شفیعیان، منوچهر صادقی، منصور صارمی، حسین صبا، مرتضی عبدالرسولی، طلیعه کامران، حسین ملک، مهدی ناظمی.",
      "status": "settled"
     }
    ]

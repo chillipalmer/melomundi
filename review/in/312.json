@@ -1,32 +1,30 @@
 {
- "key": "Q2606502|fact|lived|wd:Q19660|",
- "musician": "Nicolae Guță",
- "musician_qid": "Q2606502",
+ "key": "Q965821|fact|studied|wd:Q4572396|",
+ "musician": "Louise Bennett-Coverley",
+ "musician_qid": "Q965821",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q19660",
-  "reason": "Claude's stage check: database check: The sentence names the Piața Alba Iulia for his apartment, so Bucharest is less specific than stated.",
+  "role": "studied",
+  "place": "wd:Q4572396",
+  "reason": "Claude's stage check: database check: The item is an online university in the United States, while the sentence means the school in Kingston, Jamaica.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q19660",
+ "matched_to": "Q4572396",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "București"
+    "Excelsior College"
    ],
-   "matched_label": "Bucharest",
+   "matched_label": "Excelsior College",
    "how": "searched",
-   "dates": [
-    "2007"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ro",
-     "url": "https://ro.wikipedia.org/w/index.php?oldid=17973426",
-     "n": 136,
-     "sentence": "Sediul companiei a fost instalat în apartamentul cântărețului din Piața Alba Iulia, București.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390096052",
+     "n": 5,
+     "sentence": "Bennett attended elementary school at Ebenezer and Calabar, continuing to St. Simon's College and Excelsior College, in Kingston.",
      "status": "settled"
     }
    ]

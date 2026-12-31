@@ -1,30 +1,32 @@
 {
- "key": "Q1365889|fact|performed|wd:Q456685|",
- "musician": "Thongchai McIntyre",
- "musician_qid": "Q1365889",
+ "key": "Q7663688|fact|born|wd:Q601142|",
+ "musician": "System Tazvida",
+ "musician_qid": "Q7663688",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q456685",
-  "reason": "Claude's stage check: database check: The item is a defunct hotel in Los Angeles, not the Ambassador Hotel in Bangkok.",
+  "role": "born",
+  "place": "wd:Q601142",
+  "reason": "Claude's stage check: database check: The sentence gives Zaka in Masvingo as the birthplace, and the fact gives only the city of Masvingo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q456685",
+ "matched_to": "Q601142",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "โรงแรมแอมบาสเดอร์"
+    "Masvingo"
    ],
-   "matched_label": "Ambassador Hotel",
+   "matched_label": "Masvingo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2 May 1968"
+   ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13484826",
-     "n": 17,
-     "sentence": "ระหว่างที่ธงไชยทำงานอยู่แผนกต่างประเทศของธนาคารกสิกรไทย สาขาท่าพระ เขายังทำงานเสริมอื่น ๆ เช่น ถ่ายแบบ ถ่ายโฆษณา รวมถึงเป็นพนักงานเปิดประตูในดิสโก้เธคชื่อ ฟามิงโก ในโรงแรมแอมบาสเดอร์ ที่ซึ่งเขาพบกับผู้จัดละคร วรายุฑ มิลินทจินดา ซึ่งเป็นแขกของโรงแรม เขาร้องเต้นสร้างความบันเทิงให้กับแขกจนวรายุฑชักชวนให้มาเล่นละครเรื่อง น้ำตาลไหม้ (พ.ศ.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377803552",
+     "n": 0,
+     "sentence": "Funuel Nyasha Tazvida, best known as System Tazvida, was a Zimbabwean musician born on 2 May 1968 in Zaka Masvingo (Fort Victoria ) during the Rhodesia era of modern day Zimbabwe, who was very popular in his home country mainly in the 1990s, though not as well known internationally.",
      "status": "settled"
     }
    ]

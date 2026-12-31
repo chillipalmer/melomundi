@@ -1,52 +1,41 @@
 {
- "key": "Q762682|link|collaborated|wd:Q505159",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q740461|fact|born|wd:Q19660|",
+ "musician": "Grigoraș Dinicu",
+ "musician_qid": "Q740461",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q505159",
-  "reason": "Claude's stage check: database check: The list pairs Vicente Amigo with El Pele on a separate track, not with Valderrama.",
+  "role": "born",
+  "place": "wd:Q19660",
+  "reason": "Claude's stage check: database check: The sentences name the Scaune neighbourhood of Bucharest, so Bucharest alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q505159",
+ "matched_to": "Q19660",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Vicente Amigo"
+    "Bucharest",
+    "București"
    ],
-   "matched_label": "Vicente Amigo",
+   "matched_label": "Bucharest",
    "how": "link",
    "dates": [
-    "2003"
+    "April 3, 1889",
+    "3 aprilie 1889"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366416128",
+     "n": 5,
+     "sentence": "He was born in Bucharest, in the neighborhood of the lăutari named Scaune (Chairs).",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Vicente Amigo"
-   ],
-   "matched_label": "Vicente Amigo",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "ro",
+     "url": "https://ro.wikipedia.org/w/index.php?oldid=17974566",
+     "n": 5,
+     "sentence": "Grigoraș Dinicu s-a născut la 3 aprilie 1889 în cartierul „Scaune” al lăutarilor bucureșteni, într-o modestă casă pe strada Sfinților, și a trăit de mic copil în atmosfera muzicii populare.",
      "status": "settled"
     }
    ]

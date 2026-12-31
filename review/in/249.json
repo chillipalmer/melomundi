@@ -1,32 +1,30 @@
 {
- "key": "Q1155712|link|has_member|wd:Q10308171",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q3079985|link|collaborated|wd:Q3269917",
+ "musician": "Joseíto Fernández",
+ "musician_qid": "Q3079985",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q10308171",
-  "reason": "Claude's stage check: database check: The item is an Argentine footballer, not the singer who joined the Sonora.",
+  "type": "collaborated",
+  "artist": "wd:Q3269917",
+  "reason": "Claude's stage check: database check: The item is a Spanish judoka, not the composer of the song's music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10308171",
+ "matched_to": "Q3269917",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Jorge Maldonado"
+    "Ernesto Pérez"
    ],
-   "matched_label": "Jorge Maldonado",
+   "matched_label": "Ernesto Pérez",
    "how": "link",
-   "dates": [
-    "enero de 1976"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 136,
-     "sentence": "Desde finales de 1975 se sabía que Welfo Gutiérrez salía como cantante de la Sonora y gracias a las recomendaciones del trompetista Nelson Feliciano y del cantante \"Yayo el Indio\", en enero de 1976 Rogelio Martínez integró como cantante a Jorge Maldonado.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381514657",
+     "n": 5,
+     "sentence": "* \"Los Babilonios\", Joseíto Fernández (words), Ernesto Pérez (es) (music)",
      "status": "settled"
     }
    ]

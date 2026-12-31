@@ -1,30 +1,32 @@
 {
- "key": "Q2719292|fact|lived|wd:Q14657|",
- "musician": "Viljo Vesterinen",
- "musician_qid": "Q2719292",
+ "key": "Q940536|link|performed_work_by|wd:Q809094",
+ "musician": "The Damned",
+ "musician_qid": "Q940536",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q14657",
-  "reason": "Claude's stage check: database check: The sentence only says he travelled to Viipuri, where his brother was in the army, not that he lived there.",
+  "type": "performed_work_by",
+  "artist": "wd:Q809094",
+  "reason": "Claude's stage check: database check: The sentence calls Eloise a hit by Barry Ryan, not a work he wrote.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q14657",
+ "matched_to": "Q809094",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Viipuri"
+    "Barry Ryan"
    ],
-   "matched_label": "Vyborg",
+   "matched_label": "Barry Ryan",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "January 1986"
+   ],
    "sentences": [
     {
-     "lang": "fi",
-     "url": "https://fi.wikipedia.org/w/index.php?oldid=24339746",
-     "n": 20,
-     "sentence": "Hän asui aluksi kummisetänsä luona Uudellakirkolla, ja kerättyään soittamalla rahaa matkalippuun hän matkusti muutaman viikon kuluttua Viipuriin, jossa hänen Rudolf-veljensä oli jo suorittamassa asepalvelusta.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390654428",
+     "n": 70,
+     "sentence": "In January 1986, the non-album single \"Eloise\", a cover version of the 1968 hit by Barry Ryan, became a No.&nbsp;3 chart success in the UK, the band's highest chart placing to date.",
      "status": "settled"
     }
    ]

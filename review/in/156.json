@@ -1,30 +1,48 @@
 {
- "key": "Q12315639|fact|active|wd:Q304985|",
- "musician": "Harald Haugaard",
- "musician_qid": "Q12315639",
+ "key": "Q290167|link|collaborated|wd:Q56129924",
+ "musician": "Étienne de Crécy",
+ "musician_qid": "Q290167",
  "mark": {
-  "role": "active",
-  "place": "wd:Q304985",
-  "reason": "Claude's stage check: database check: The item is the Royal College of Music in London, but the sentence means the one in Stockholm.",
+  "type": "collaborated",
+  "artist": "wd:Q56129924",
+  "reason": "Claude's stage check: database check: The sentence means Dave of De La Soul, not the artist and burn survivor Dave Dave.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q304985",
+ "matched_to": "Q56129924",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Royal College of Music"
+    "Dave"
    ],
-   "matched_label": "Royal College of Music",
+   "matched_label": "Dave Dave",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1306364500",
-     "n": 5,
-     "sentence": "He also taught at the Norwegian Music College, the Vestjysk Music Conservatory, Ollerup Efterskole, and the Royal College of Music, Stockholm.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242423007",
+     "n": 38,
+     "sentence": "L'album repose sur de nombreux featuring avec notamment Kilo Kish, Pos & Dave (De la Soul), la chanteuse Madeline Follin (Cults), Baxter Dury, ou encore Tom Burke du groupe anglais Citizens!.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Dave"
+   ],
+   "matched_label": "Dave Dave",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242423007",
+     "n": 38,
+     "sentence": "L'album repose sur de nombreux featuring avec notamment Kilo Kish, Pos & Dave (De la Soul), la chanteuse Madeline Follin (Cults), Baxter Dury, ou encore Tom Burke du groupe anglais Citizens!.",
      "status": "settled"
     }
    ]

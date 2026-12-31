@@ -1,32 +1,30 @@
 {
- "key": "Q3047098|link|performed_work_by|wd:Q5651212",
- "musician": "Ecos del Rocío",
- "musician_qid": "Q3047098",
+ "key": "Q1134101|link|played_with|wd:Q334652",
+ "musician": "Cornershop",
+ "musician_qid": "Q1134101",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q5651212",
-  "reason": "Claude's stage check: database check: The item is a Spanish football player, not the songwriter who wrote for the album.",
+  "type": "played_with",
+  "artist": "wd:Q334652",
+  "reason": "Claude's stage check: database check: Touring with Stereolab as separate bands is sharing a bill, not making music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5651212",
+ "matched_to": "Q334652",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "José Manuel Moya"
+    "Stereolab"
    ],
-   "matched_label": "José Manuel Moya",
+   "matched_label": "Stereolab",
    "how": "link",
-   "dates": [
-    "1984"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176809500",
-     "n": 7,
-     "sentence": "En este trabajo participaron como autores Maestro Oliva y José Manuel Moya, mientras que Miguel Moyares, integrante de la formación, aportó dos composiciones propias: Amor en la viña y Mi guitarra campera.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372106555",
+     "n": 15,
+     "sentence": "The band also toured Europe with Beck, Stereolab and Oasis.",
      "status": "settled"
     }
    ]

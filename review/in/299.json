@@ -1,66 +1,30 @@
 {
- "key": "Q6006171|link|collaborated|wd:Q17274531",
- "musician": "Matilde Díaz",
- "musician_qid": "Q6006171",
+ "key": "Q4043191|link|has_member|wd:Q22232767",
+ "musician": "Los Incas",
+ "musician_qid": "Q4043191",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q17274531",
-  "reason": "Claude's stage check: database check: Armani only played in the backing orchestra, which is played_with and not shared credit.",
+  "type": "has_member",
+  "artist": "wd:Q22232767",
+  "reason": "Claude's stage check: database check: The item is an Argentine politician, not the musician Martín Torres who played in Los Incas.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q17274531",
+ "matched_to": "Q22232767",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Eduardo Armani"
+    "Martín Torres"
    ],
-   "matched_label": "Eduardo Armani",
-   "how": "searched",
-   "dates": [
-    "1946"
-   ],
+   "matched_label": "Carlos Martín Torres",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
-     "n": 15,
-     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
-     "status": "settled"
-    },
-    {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
-     "n": 8,
-     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Eduardo Armani"
-   ],
-   "matched_label": "Eduardo Armani",
-   "how": "searched",
-   "dates": [
-    "1946"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392066188",
-     "n": 15,
-     "sentence": "In 1946, Díaz travelled to Buenos Aires, where she recorded for RCA Victor with Lucho Bermúdez and an orchestra of Argentine musicians that included Eduardo Armani and Eugenio Nobile.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176789336",
-     "n": 8,
-     "sentence": "En 1946 viajó a Buenos Aires junto con Bermúdez, donde realizó grabaciones con una orquesta de músicos argentinos, incluidos Eduardo Armani y Eugenio Nobile, para la RCA Víctor.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=171919782",
+     "n": 10,
+     "sentence": "Entre los innumerables músicos que formaron posteriormente el grupo se encuentran Jorge Cumbo, Jorge Milchberg, Uña Ramos, Pablo Trosman, Hernán Pagola, Martín Torres, Emilio Arteaga, Juan Dalera, Lucho González, Fidel Guigui, Etc.",
      "status": "settled"
     }
    ]

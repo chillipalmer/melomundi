@@ -1,30 +1,30 @@
 {
- "key": "Q477644|link|performed_work_by|wd:Q72839",
- "musician": "Moğollar",
- "musician_qid": "Q477644",
+ "key": "Q3244395|fact|performed|wd:Q3267860|",
+ "musician": "Los Temerarios",
+ "musician_qid": "Q3244395",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q72839",
-  "reason": "Claude's stage check: database check: The Box Tops only recorded the original of \"The Letter\"; the sentence does not say they wrote it.",
+  "role": "performed",
+  "place": "wd:Q3267860",
+  "reason": "Claude's stage check: database check: The sentence names the Nokia Theatre, but the item is the whole L.A. Live complex; the theatre has its own item.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q72839",
+ "matched_to": "Q3267860",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "The Box Tops"
+    "Nokia Theatre"
    ],
-   "matched_label": "The Box Tops",
+   "matched_label": "L.A. Live",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38611609",
-     "n": 23,
-     "sentence": "\"Mektup\", orijinali The Box Tops'a ait \"The Letter\" şarkısının o dönem Ajda Pekkan ile çalışan Fecri Ebcioğlu tarafından yapılmış Türkçe aranjmanıydı.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176859638",
+     "n": 45,
+     "sentence": "* \"Auditorio Nacional\", \"Palacio de los deportes\", \"Foro Sol\", \"Hard Rock Live\" de la Ciudad de México\", \"Radio City Music Hall\" de la Ciudad de Nueva York, \"Gibson Amphitheater\" de la Ciudad de Universal City, California, y el más reciente en el \"Nokia Theatre\" de Los Ángeles, entre otros.",
      "status": "settled"
     }
    ]

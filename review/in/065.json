@@ -1,30 +1,30 @@
 {
- "key": "Q5041158|fact|born|wd:Q1095557|",
- "musician": "Carlene Davis",
- "musician_qid": "Q5041158",
+ "key": "Q436699|fact|lived|wd:Q8052489|",
+ "musician": "Banjo Paterson",
+ "musician_qid": "Q436699",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1095557",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Colonels Ridge, but the fact says only Clarendon Parish.",
+  "role": "lived",
+  "place": "wd:Q8052489",
+  "reason": "Claude's stage check: database check: The family lived on Buckinbah Station near Yeoval, not in Yeoval itself.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1095557",
+ "matched_to": "Q8052489",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Clarendon Parish"
+    "Yeoval"
    ],
-   "matched_label": "Clarendon Parish",
+   "matched_label": "Yeoval",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375262736",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Colonels Ridge, Clarendon Parish, Jamaica",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
+     "n": 5,
+     "sentence": "Paterson's family lived on the isolated Buckinbah Station near Yeoval NSW until he was five when his father lost his wool clip in a flood and was forced to sell up.",
      "status": "settled"
     }
    ]

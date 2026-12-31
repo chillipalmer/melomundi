@@ -1,32 +1,30 @@
 {
- "key": "Q18645729|fact|active|wd:Q15228724|",
- "musician": "Elly Wamala",
- "musician_qid": "Q18645729",
+ "key": "Q10695|link|played_with|wd:Q3305180",
+ "musician": "Dan Ar Braz",
+ "musician_qid": "Q10695",
  "mark": {
-  "role": "active",
-  "place": "wd:Q15228724",
-  "reason": "Claude's stage check: database check: The sentence means the institute in Uganda, not the one in Ireland.",
+  "type": "played_with",
+  "artist": "wd:Q3305180",
+  "reason": "Claude's stage check: database check: The sentence means the person Stéphane Mellino, but the item is the group Mellino.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15228724",
+ "matched_to": "Q3305180",
  "facts": [
   {
-   "role": "active",
+   "role": "played_with",
    "names_as_read": [
-    "Institute of Public Administration"
+    "Stéphane Mellino"
    ],
-   "matched_label": "Institute of Public Administration (Ireland)",
-   "how": "searched",
-   "dates": [
-    "Between 1980 and 1981"
-   ],
+   "matched_label": "Mellino",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348415729",
-     "n": 33,
-     "sentence": "Between 1980 and 1981, Wamala taught television production at the Institute of Public Administration (now Uganda Management Institute).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
+     "n": 206,
+     "sentence": "En 2008 il enregistre le titre An dro en compagnie de Red Cardell qui paraît sur Le Banquet de cristal, l'album des quinze ans du groupe quimpérois, puis participe à la tournée en compagnie du trio et des nombreux invités (Jimme O'Neil, Gérard Blanchard, Thomas Fersen, Stéphane Mellino...) et enregistre le titre Gare de Guer qui paraît en 2009 sur le live La Fête au village.",
      "status": "settled"
     }
    ]

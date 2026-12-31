@@ -1,32 +1,30 @@
 {
- "key": "Q28843759|fact|lived|wd:Q662761|",
- "musician": "Rosalía",
- "musician_qid": "Q28843759",
+ "key": "Q7334215|fact|born|wd:Q3476984|",
+ "musician": "Riley Lee",
+ "musician_qid": "Q7334215",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q662761",
-  "reason": "Claude's stage check: database check: La Morera is a house near Manresa in the sentence, not the municipality in Extremadura matched.",
+  "role": "born",
+  "place": "wd:Q3476984",
+  "reason": "Claude's stage check: database check: The sentence means Plainview, Texas, but the item is Plainview, New York.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q662761",
+ "matched_to": "Q3476984",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "La Morera"
+    "Plainview"
    ],
-   "matched_label": "La Morera",
+   "matched_label": "Plainview",
    "how": "searched",
-   "dates": [
-    "2022"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176949895",
-     "n": 308,
-     "sentence": "En 2022, compraron La Morera, una casa modernista construida en 1905 en las afueras de Manresa por 2,2 millones de euros, declarada bien cultural de interés local.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393240433",
+     "n": 5,
+     "sentence": "Riley Lee was born in Plainview, Texas, of a Chinese father and Caucasian mother.",
      "status": "settled"
     }
    ]

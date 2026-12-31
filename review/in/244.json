@@ -1,40 +1,30 @@
 {
- "key": "Q1155712|fact|formed|wd:Q272471|",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q2608238|link|influenced_by|wd:Q1178",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q272471",
-  "reason": "Claude's stage check: database check: Sentence names the neighbourhood Barrio Ojo de Agua in Matanzas; the fact gives only the city.",
+  "type": "influenced_by",
+  "artist": "wd:Q1178",
+  "reason": "Claude's stage check: database check: The sentence states only his listening preferences, not an influence of Ravel on his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q272471",
+ "matched_to": "Q1178",
  "facts": [
   {
-   "role": "formed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Matanzas"
+    "Ravel"
    ],
-   "matched_label": "Matanzas",
+   "matched_label": "Maurice Ravel",
    "how": "link",
-   "dates": [
-    "January 12, 1924",
-    "década de 1920"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392921954",
-     "n": 3,
-     "sentence": "The group was founded on January 12, 1924 in Barrio Ojo de Agua, a neighborhood in the city of Matanzas.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 0,
-     "sentence": "La Sonora Matancera es una agrupación musical cubana fundada en la década de 1920 en la ciudad de Matanzas.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387659151",
+     "n": 175,
+     "sentence": "His musical preferences were classical musicians such as Ravel, Debussy and Musorgsky, jazz, and bossa nova.",
      "status": "settled"
     }
    ]

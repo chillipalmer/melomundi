@@ -1,32 +1,32 @@
 {
- "key": "Q1158232|fact|formed|wd:Q998798|",
- "musician": "Damas Gratis",
- "musician_qid": "Q1158232",
+ "key": "Q1029506|fact|performed|wd:Q6507418|",
+ "musician": "Camilo Sesto",
+ "musician_qid": "Q1029506",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q998798",
-  "reason": "Claude's stage check: database check: The sentence says it was founded in San Fernando, so Greater Buenos Aires is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q6507418",
+  "reason": "Claude's stage check: database check: The sentence means a venue in Chicago, but the item is a hotel in New Orleans.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q998798",
+ "matched_to": "Q6507418",
  "facts": [
   {
-   "role": "formed",
+   "role": "performed",
    "names_as_read": [
-    "Gran Buenos Aires"
+    "Le Pavillon"
    ],
-   "matched_label": "Greater Buenos Aires",
-   "how": "link",
+   "matched_label": "Le Pavillon Hotel",
+   "how": "searched",
    "dates": [
-    "23 de septiembre del año 2000"
+    "11 de mayo"
    ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176705693",
-     "n": 0,
-     "sentence": "Damas Gratis es un grupo de cumbia villera argentina fundado en San Fernando, Gran Buenos Aires, el 23 de septiembre del año 2000 por el tecladista, compositor y cantante Pablo Lescano.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
+     "n": 110,
+     "sentence": "El 11 de mayo Sesto actúa en Chicago, donde reúne a más de quince mil personas en Le Pavillon.",
      "status": "settled"
     }
    ]

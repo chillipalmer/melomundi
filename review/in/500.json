@@ -1,0 +1,35 @@
+{
+ "key": "Q982300|fact|lived|wd:Q4384778|",
+ "musician": "Vasily Andreyev",
+ "musician_qid": "Q982300",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q4384778",
+  "reason": "Claude's stage check: database check: The item is a street in Izhevsk, not the Saint Petersburg street of Andreyev's address.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4384778",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Пушкинская улица, 1"
+   ],
+   "matched_label": "Pushkinskaya street",
+   "how": "searched",
+   "dates": [
+    "1894"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=153918148",
+     "n": 43,
+     "sentence": "* 1894 год — Пушкинская улица, 1.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

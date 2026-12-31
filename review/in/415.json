@@ -1,32 +1,30 @@
 {
- "key": "Q6544452|fact|performed|wd:Q637555|",
- "musician": "Stitchie",
- "musician_qid": "Q6544452",
+ "key": "Q7414122|link|teacher_of|wd:Q28777216",
+ "musician": "San Francisco Taiko Dojo",
+ "musician_qid": "Q7414122",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q637555",
-  "reason": "Claude's stage check: database check: Stitchie was hurt in a crash on the way to Montego Bay, and the sentence does not say a performance took place.",
+  "type": "teacher_of",
+  "artist": "wd:Q28777216",
+  "reason": "Claude's stage check: database check: The item is an American biostatistician, not the taiko player.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q637555",
+ "matched_to": "Q28777216",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Montego Bay"
+    "Susan Horn"
    ],
-   "matched_label": "Montego Bay",
-   "how": "link",
-   "dates": [
-    "August 1997"
-   ],
+   "matched_label": "Susan Horn",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391178732",
-     "n": 13,
-     "sentence": "Stitchie was injured in a car crash in August 1997 while driving to Montego Bay to perform at the Reggae Sumfest festival, receiving cuts which required hospital treatment.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390184135",
+     "n": 63,
+     "sentence": "* Yuri Morita & Susan Horn (Emeryville Taiko)",
      "status": "settled"
     }
    ]

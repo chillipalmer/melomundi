@@ -1,30 +1,52 @@
 {
- "key": "Q5209124|link|teacher_of|wd:Q11575959",
- "musician": "Daihachi Oguchi",
- "musician_qid": "Q5209124",
+ "key": "Q4997720|link|collaborated|wd:Q140421402",
+ "musician": "Bunji Garlin",
+ "musician_qid": "Q4997720",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q11575959",
-  "reason": "Claude's stage check: database check: The matched item is a Japanese politician (1926-2003), not the San Francisco Taiko Dojo founder.",
+  "type": "collaborated",
+  "artist": "wd:Q140421402",
+  "reason": "Claude's stage check: database check: The item is a present-day Syrian singer, not the Shami featured on a 2003 soca track.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q11575959",
+ "matched_to": "Q140421402",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "collaborated",
    "names_as_read": [
-    "田中誠一"
+    "Shami"
    ],
-   "matched_label": "Seiichi Tanaka",
+   "matched_label": "Al Shami",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2003"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=109533577",
-     "n": 23,
-     "sentence": "アメリカ合衆国での和太鼓奏者育成に貢献した「サンフランシスコ太鼓道場」の創設者・田中誠一も小口の弟子であり、北米の和太鼓チーム数は2011年時で300を超えると言われる。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 37,
+     "sentence": "* \"Soca Bhangra\" (featuring Shami) (2003)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Shami"
+   ],
+   "matched_label": "Al Shami",
+   "how": "searched",
+   "dates": [
+    "2003"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1359611435",
+     "n": 37,
+     "sentence": "* \"Soca Bhangra\" (featuring Shami) (2003)",
      "status": "settled"
     }
    ]

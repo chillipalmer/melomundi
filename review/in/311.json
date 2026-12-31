@@ -1,30 +1,30 @@
 {
- "key": "Q2606502|fact|lived|wd:Q631967|",
- "musician": "Nicolae Guță",
- "musician_qid": "Q2606502",
+ "key": "Q965821|fact|studied|wd:Q844091|",
+ "musician": "Louise Bennett-Coverley",
+ "musician_qid": "Q965821",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q631967",
-  "reason": "Claude's stage check: database check: The sentence says only that he owns an apartment there among several properties, not that he lived in it.",
+  "role": "studied",
+  "place": "wd:Q844091",
+  "reason": "Claude's stage check: database check: The sentence means Calabar elementary school in Jamaica, not the city in Nigeria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q631967",
+ "matched_to": "Q844091",
  "facts": [
   {
-   "role": "lived",
+   "role": "studied",
    "names_as_read": [
-    "Bulevardul Unirii"
+    "Calabar"
    ],
-   "matched_label": "Bulevardul Unirii",
-   "how": "link",
+   "matched_label": "Calabar",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ro",
-     "url": "https://ro.wikipedia.org/w/index.php?oldid=17973426",
-     "n": 183,
-     "sentence": "Este proprietarul a două apartamente situate în centrul Bucureștiului (bulevardul Unirii și Piața Alba Iulia), al unei case în Bucureștii Noi și a celor trei vile deja amintite, ridicate în Petroșani (imobilele cântărețului sunt estimate la un total de 1,6 milioane de euro).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390096052",
+     "n": 5,
+     "sentence": "Bennett attended elementary school at Ebenezer and Calabar, continuing to St. Simon's College and Excelsior College, in Kingston.",
      "status": "settled"
     }
    ]

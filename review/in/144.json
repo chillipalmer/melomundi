@@ -1,30 +1,52 @@
 {
- "key": "Q711406|fact|performed|wd:Q3436866|",
- "musician": "Frankie Ruiz",
- "musician_qid": "Q711406",
+ "key": "Q109953383|link|played_with|wd:Q18857653",
+ "musician": "Eladio Carrión",
+ "musician_qid": "Q109953383",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3436866",
-  "reason": "Claude's stage check: database check: The sentence means a park in Trenton, not the state park in the Bronx.",
+  "type": "played_with",
+  "artist": "wd:Q18857653",
+  "reason": "Claude's stage check: database check: The sentence means Ñejo alone, but the match is the duo Ñejo & Dálmata.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3436866",
+ "matched_to": "Q18857653",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Roberto Clemente Park"
+    "Ñejo"
    ],
-   "matched_label": "Roberto Clemente State Park",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Ñejo & Dálmata",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392475883",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392005497",
      "n": 14,
-     "sentence": "At the age of 5, Ruiz played percussion instruments at the Roberto Clemente Park in Trenton and at other city venues.",
+     "sentence": "In 2019 he was again collaborating with artists such as Rauw Alejandro in \"Dice Que No\", Ñejo in \"Periódico de Ayer\", Noriel \"Se Moja\" and his most important collaboration was with the Spanish rapper Maikel Delacalle in \"Si Tú Me Quisieras\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ñejo"
+   ],
+   "matched_label": "Ñejo & Dálmata",
+   "how": "link",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392005497",
+     "n": 14,
+     "sentence": "In 2019 he was again collaborating with artists such as Rauw Alejandro in \"Dice Que No\", Ñejo in \"Periódico de Ayer\", Noriel \"Se Moja\" and his most important collaboration was with the Spanish rapper Maikel Delacalle in \"Si Tú Me Quisieras\".",
      "status": "settled"
     }
    ]

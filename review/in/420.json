@@ -1,37 +1,37 @@
 {
- "key": "Q7639216|fact|lived|wd:Q6900807|",
- "musician": "Sundar Popo",
- "musician_qid": "Q7639216",
+ "key": "Q193534|link|influenced_by|wd:Q483203",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q6900807",
-  "reason": "Claude's stage check: database check: The item is a village in Belize, while Popo's Monkey Town is in Trinidad.",
+  "type": "influenced_by",
+  "artist": "wd:Q483203",
+  "reason": "Claude's stage check: database check: The sentences only say Sting was a favourite she listened to, not that he influenced her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q6900807",
+ "matched_to": "Q483203",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "Monkey Town"
+    "Sting"
    ],
-   "matched_label": "Monkey River Town",
-   "how": "searched",
+   "matched_label": "Sting",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
-     "n": 27,
-     "sentence": "On 2 May 2000, he died at the home he had built on Lal Beharry Trace in Monkey Town from heart and kidney ailments relating to diabetes.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 278,
+     "sentence": "Alanis Morissette, Sting and Tina Turner were among her favorite artists.",
      "status": "settled"
     },
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
-     "n": 37,
-     "sentence": "There are negotiations going on to rename Monkey Town, the small village Popo was from, to Sundar Popo Village and to rename the street he lived on, Lal Beharry Trace to Sundar Popo Road.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 284,
+     "sentence": "Alanis Morissette, Sting ve Tina Turner'ı severek dinlediğinden söz etti.",
      "status": "settled"
     }
    ]

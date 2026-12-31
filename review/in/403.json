@@ -1,30 +1,30 @@
 {
- "key": "Q48784634|link|collaborated|wd:Q7063989",
- "musician": "Rudeboyz",
- "musician_qid": "Q48784634",
+ "key": "Q2190086|fact|performed|wd:Q110000|",
+ "musician": "Roman Tam",
+ "musician_qid": "Q2190086",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7063989",
-  "reason": "Claude's stage check: database check: The sentence names the singer Jory alone, but the item is the duo Nova & Jory.",
+  "role": "performed",
+  "place": "wd:Q110000",
+  "reason": "Claude's stage check: database check: The concert venue meant is Madison Square Garden, not the square and park.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7063989",
+ "matched_to": "Q110000",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Jory"
+    "麦迪逊广场"
    ],
-   "matched_label": "Nova & Jory",
-   "how": "searched",
+   "matched_label": "Madison Square and Madison Square Park",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=162351600",
-     "n": 9,
-     "sentence": "Su catálogo de artistas cuenta con nombres como Jennifer Lopez, Shakira, Prince Royce, Yandel, Maluma, Reykon, Arcángel, Lali, Jory, J Alvarez, Cosculluela, Luigi 21 Plus, Andy Rivera, Sebastian Yatra, Feid, Kimberly Loaiza, Golpe a Golpe, Pipe Calderon, Mau y Ricky, )entre muchos otros.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96100311",
+     "n": 62,
+     "sentence": "隨著音樂會文化的興起，自1978年起，羅文多次在利舞臺戲院舉行個人演唱會，並把表演事業拓展至海外，成为首位于英国伦敦皇家阿爾伯特音樂廳演出（1979年）的東方歌手，以及首位於美國紐約林肯中心表演（1980年）的華人歌手，及后还在美国纽约麦迪逊广场及新加坡国家剧场举行个人演唱会，并成为首位在前者举行个人演唱会的华人歌手。",
      "status": "settled"
     }
    ]

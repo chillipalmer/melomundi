@@ -1,32 +1,32 @@
 {
- "key": "Q549233|fact|performed|wd:Q15928039|",
- "musician": "Sam Hui",
- "musician_qid": "Q549233",
+ "key": "Q11241314|link|has_member|wd:Q18991171",
+ "musician": "Rude Bones",
+ "musician_qid": "Q11241314",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15928039",
-  "reason": "Claude's stage check: database check: The item is a hotel in Macau, not the President Hotel in Hong Kong where he sang.",
+  "type": "has_member",
+  "artist": "wd:Q18991171",
+  "reason": "Claude's stage check: database check: The item is a Japanese violinist, not the band's tenor saxophonist OKABE.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15928039",
+ "matched_to": "Q18991171",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "總統酒店"
+    "OKABE"
    ],
-   "matched_label": "Hotel Presidente",
+   "matched_label": "Machi Okabe",
    "how": "searched",
    "dates": [
-    "1965年"
+    "2007年"
    ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96004146",
-     "n": 17,
-     "sentence": "1965年「Harmonicks」樂隊解散，他即加入「'Bar Six」，在總統酒店地牢的Fire Cracker酒吧演唱。",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=107575798",
+     "n": 27,
+     "sentence": "* OKABE（Tenor.sax） - 2007年脱退",
      "status": "settled"
     }
    ]

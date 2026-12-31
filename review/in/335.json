@@ -1,52 +1,32 @@
 {
- "key": "Q530413|link|collaborated|wd:Q1225141",
- "musician": "Palmy",
- "musician_qid": "Q530413",
+ "key": "Q310582|fact|performed|wd:Q829|",
+ "musician": "Matisyahu",
+ "musician_qid": "Q310582",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1225141",
-  "reason": "Claude's stage check: database check: T-Bone here is a Thai reggae band, not the American producer T Bone Burnett.",
+  "role": "performed",
+  "place": "wd:Q829",
+  "reason": "Claude's stage check: database check: The sentence gives Park City, Utah, so Utah alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1225141",
+ "matched_to": "Q829",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "T-Bone"
+    "Utah"
    ],
-   "matched_label": "T Bone Burnett",
+   "matched_label": "Utah",
    "how": "searched",
    "dates": [
-    "July 24, 2007"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388488243",
-     "n": 49,
-     "sentence": "This acoustic album released on July 24, 2007 is a collaboration between Palmy and T-Bone, a Thai reggae band.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "T-Bone"
-   ],
-   "matched_label": "T Bone Burnett",
-   "how": "searched",
-   "dates": [
-    "July 24, 2007"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388488243",
-     "n": 49,
-     "sentence": "This acoustic album released on July 24, 2007 is a collaboration between Palmy and T-Bone, a Thai reggae band.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392796139",
+     "n": 47,
+     "sentence": "While attending the festival, he performed in an impromptu concert at the Park City Film Music Festival in Park City, Utah.",
      "status": "settled"
     }
    ]

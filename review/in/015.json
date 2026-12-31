@@ -1,30 +1,50 @@
 {
- "key": "Q2296660|fact|performed|wd:Q172|",
- "musician": "Andrea",
- "musician_qid": "Q2296660",
+ "key": "Q621855|link|teacher_of|wd:Q109551676",
+ "musician": "Abolhasan Saba",
+ "musician_qid": "Q621855",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q172",
-  "reason": "Claude's stage check: database check: The sentence only says the singer visited Toronto; no performance is stated.",
+  "type": "teacher_of",
+  "artist": "wd:Q109551676",
+  "reason": "Claude's stage check: database check: The sentence only lists names under vocals and does not say Saba taught them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q172",
+ "matched_to": "Q109551676",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Торонто"
+    "ملکه برومند"
    ],
-   "matched_label": "Toronto",
+   "matched_label": "Q109551676",
+   "how": "link",
+   "dates": [
+    "۱۳۱۷"
+   ],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 156,
+     "sentence": "در این سفر که چهار ماه به‌طول انجامید هنرمندانی نظیر مرتضی محجوبی، جواد بدیع‌زاده، جلال‌الدین تاج اصفهانی، حسین‌قلی طاطایی، ملوک ضرابی و ملکه برومند، آثاری از صبا، مهرتاش و حسین یاحقی را با صدای تاج اصفهانی و ملکه برومند (با نام مستعار «م.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "ملکه برومند"
+   ],
+   "matched_label": "Q109551676",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114880",
-     "n": 61,
-     "sentence": "Ето някои от градовете, които певицата посети: Ню Йорк, Торонто, Канада.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
+     "n": 377,
+     "sentence": "آواز: احمد ابراهیمی، ملکه برومند، غلامحسین بنان، حسین خواجه امیری (ایرج)، اکبر گلپایگانی (گلپا)، منوچهر همایون‌پور، رضاقلی‌میرزا ظلی.",
      "status": "settled"
     }
    ]

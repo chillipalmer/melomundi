@@ -1,32 +1,65 @@
 {
- "key": "Q762682|link|played_with|wd:Q3050176",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q1382521|link|played_with|wd:Q4072940",
+ "musician": "Harout Pamboukjian",
+ "musician_qid": "Q1382521",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q3050176",
-  "reason": "Claude's stage check: database check: The list is misread: El Pele is paired with Vicente Amigo on a tribute album, not with Valderrama.",
+  "artist": "wd:Q4072940",
+  "reason": "Claude's stage check: database check: The line fragments give only a name and year and do not show that they performed together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3050176",
+ "matched_to": "Q4072940",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "El Pele"
+    "Ruben Hakhverdyan"
    ],
-   "matched_label": "Manuel Moreno \"El Pele\"",
-   "how": "link",
+   "matched_label": "Ruben Hakhverdyan",
+   "how": "searched",
    "dates": [
-    "2003"
+    "2000",
+    "2012"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 13,
+     "sentence": "He is most fond of Ruben Hakhverdyan, who he produced the almost all-acoustic \"Yerke Nayev Aghotk E\" (, meaning \"Songs Are Also Prayers\") album with in the year 2000.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 43,
+     "sentence": "Ruben Hakhverdyan) (2000)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 81,
+     "sentence": "Ruben Hakhverdyan) (2012)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Ruben Hakhverdyan"
+   ],
+   "matched_label": "Ruben Hakhverdyan",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 11,
+     "sentence": "Harout has interpreted songs composed by artists such as Ruben Hakhverdyan, Harout Bedrossian and Arthur Meschian.",
      "status": "settled"
     }
    ]
@@ -34,19 +67,27 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "El Pele"
+    "Ruben Hakhverdyan"
    ],
-   "matched_label": "Manuel Moreno \"El Pele\"",
-   "how": "link",
+   "matched_label": "Ruben Hakhverdyan",
+   "how": "searched",
    "dates": [
-    "2003"
+    "2000",
+    "2012"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 43,
+     "sentence": "Ruben Hakhverdyan) (2000)",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372856832",
+     "n": 81,
+     "sentence": "Ruben Hakhverdyan) (2012)",
      "status": "settled"
     }
    ]

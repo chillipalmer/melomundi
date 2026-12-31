@@ -1,58 +1,32 @@
 {
- "key": "Q610696|link|played_with|wd:Q512076",
- "musician": "Tokyo Ska Paradise Orchestra",
- "musician_qid": "Q610696",
+ "key": "Q7679102|link|work_performed_by|wd:Q2003839",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q512076",
-  "reason": "Claude's stage check: database check: The sentence only lists them as guests appearing, not as playing with the band.",
+  "type": "work_performed_by",
+  "artist": "wd:Q2003839",
+  "reason": "Claude's stage check: database check: The sentence describes transcriptions of traditional music and does not say Ognenovski wrote the work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q512076",
+ "matched_to": "Q2003839",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Asian Kung-Fu Generation",
-    "Asian Kung Fu Generation"
+    "Simon Trpčeski"
    ],
-   "matched_label": "Asian Kung-Fu Generation",
-   "how": "link",
+   "matched_label": "Simon Trpčeski",
+   "how": "searched",
    "dates": [
-    "07/02/2014"
+    "May 18, 2017"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 59,
-     "sentence": "For the release of Ska Me Forever, the album featured guest vocals from 10-Feet, MONGOL800, and Asian Kung-Fu Generation.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 123,
-     "sentence": "Asian Kung Fu Generation \"Wake Up!\"- (07/02/2014 Cutting Edge/Justa Records)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "ASIAN KUNG-FU GENERATION"
-   ],
-   "matched_label": "Asian Kung-Fu Generation",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
-     "n": 158,
-     "sentence": "ゲストに10-FEET、MONGOL800、ASIAN KUNG-FU GENERATION、亀田誠治らが出演する。",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372341014",
+     "n": 250,
+     "sentence": "Virtuoso pianist Simon Trpčeski performed this music project \"MAKEDONISSIMO\"\"- Transcriptions of Macedonian traditional music at Ludwigsburg Schossfestspiele, Germany on May 18, 2017.",
      "status": "settled"
     }
    ]

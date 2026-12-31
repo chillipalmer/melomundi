@@ -1,32 +1,32 @@
 {
- "key": "Q732505|link|has_member|wd:Q558085",
- "musician": "Oreskaband",
- "musician_qid": "Q732505",
+ "key": "Q27973956|link|played_with|wd:Q862910",
+ "musician": "Magín Díaz",
+ "musician_qid": "Q27973956",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q558085",
-  "reason": "Claude's stage check: database check: The item is an illustrator, not the band's bassist Tomi.",
+  "type": "played_with",
+  "artist": "wd:Q862910",
+  "reason": "Claude's stage check: database check: The sentence names the orchestra Billo's Caracas Boys, but the match is the person Billo Frómeta.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q558085",
+ "matched_to": "Q862910",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Tomi"
+    "Billo's Caracas Boys"
    ],
-   "matched_label": "Tomi Ungerer",
-   "how": "searched",
+   "matched_label": "Billo Frómeta",
+   "how": "link",
    "dates": [
-    "2003-2020"
+    "1940s"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372516031",
-     "n": 44,
-     "sentence": "*Tomi - bass and vocals (2003-2020)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1357896513",
+     "n": 18,
+     "sentence": "In the 1940s, Díaz then moved to Venezuela and occasionally performed with the tropical orchestra Billo's Caracas Boys, alongside Cheo García.",
      "status": "settled"
     }
    ]

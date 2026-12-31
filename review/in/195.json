@@ -1,30 +1,32 @@
 {
- "key": "Q12488088|fact|lived|wd:Q476317|",
- "musician": "Joseph Shabalala",
- "musician_qid": "Q12488088",
+ "key": "Q665090|fact|performed|wd:Q7600733|",
+ "musician": "G.E.M.",
+ "musician_qid": "Q665090",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q476317",
-  "reason": "Claude's stage check: database check: Tugela is the name of a farm in the sentence, not the river matched.",
+  "role": "performed",
+  "place": "wd:Q7600733",
+  "reason": "Claude's stage check: database check: Star Hall is a venue in Kowloon Bay, Hong Kong, but the item is a church in Manchester.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q476317",
+ "matched_to": "Q7600733",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Tugela"
+    "九龍灣國際展貿中心匯星"
    ],
-   "matched_label": "Tugela River",
+   "matched_label": "Star Hall",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2009年11月"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369854648",
-     "n": 2,
-     "sentence": "His parents, Jonathan Mluwane Shabalala and Nomandla Elina Shabalala, raised Joseph and his six siblings on a white-owned farm called Tugela.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96274433",
+     "n": 49,
+     "sentence": "同年11月20日、21日及22日，鄧紫棋於九龍灣國際展貿中心匯星（Star hall）舉辦首個個人演唱會《G.E.M. 18 Live 2009演唱會》，並邀請側田和林海峰擔任嘉賓。",
      "status": "settled"
     }
    ]

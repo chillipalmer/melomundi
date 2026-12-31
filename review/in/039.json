@@ -1,53 +1,30 @@
 {
- "key": "Q9645980|link|performed_work_by|wd:Q298209",
- "musician": "Banda Uó",
- "musician_qid": "Q9645980",
+ "key": "Q261542|link|influenced|wd:Q6249792",
+ "musician": "Anne Briggs",
+ "musician_qid": "Q261542",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q298209",
-  "reason": "Claude's stage check: database check: The band wrote its own new version of a song tied to Willow Smith as singer, and she is not named as its writer.",
+  "type": "influenced",
+  "artist": "wd:Q6249792",
+  "reason": "Claude's stage check: database check: The sentence names the band James Yorkston and the Athletes, but the match is Yorkston the person.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q298209",
+ "matched_to": "Q6249792",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "influenced",
    "names_as_read": [
-    "Willow Smith"
+    "James Yorkston and the Athletes"
    ],
-   "matched_label": "Willow Smith",
+   "matched_label": "James Yorkston",
    "how": "link",
-   "dates": [
-    "2011"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393414053",
-     "n": 6,
-     "sentence": "They released another cover–this time of Willow Smith's \"Whip My Hair\", called \"Shake de Amor\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393414053",
-     "n": 24,
-     "sentence": "The band eventually released the music video for \"Shake de Amor,\" a cover of Willow Smith's Whip My Hair, which ended up winning \"Best Music Video\" at the 2011 MTV Video Music Brasil (VMBs).",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73377972",
-     "n": 1,
-     "sentence": "Composta pelos vocalistas Davi Sabbag, Mateus Carrilho e Candy Mel, a banda ganhou destaque na internet com uma versão da canção \"Whip My Hair\", da cantora americana Willow Smith, intitulada \"Shake de Amor\".",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73377972",
-     "n": 21,
-     "sentence": "A banda acabou lançando posteriormente o videoclipe da canção \"Shake de Amor\", baseada na música \"Whip My Hair\", da cantora Willow Smith, que acabou tornou-os conhecidos nacionalmente e vencendo a categoria Webclipe pelo MTV Video Music Brasil 2011.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860324",
+     "n": 67,
+     "sentence": "Charlotte Greig and the Scottish band James Yorkston and the Athletes have said Briggs was an influence on them.",
      "status": "settled"
     }
    ]

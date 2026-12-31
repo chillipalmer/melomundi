@@ -1,30 +1,30 @@
 {
- "key": "Q2913667|fact|active|wd:Q705718|",
- "musician": "Ureuk",
- "musician_qid": "Q2913667",
+ "key": "Q940536|link|influenced|wd:Q431496",
+ "musician": "The Damned",
+ "musician_qid": "Q940536",
  "mark": {
-  "role": "active",
-  "place": "wd:Q705718",
-  "reason": "Claude's stage check: database check: The sentence means Geumgok north of Goryeong, not a metro station in Busan.",
+  "type": "influenced",
+  "artist": "wd:Q431496",
+  "reason": "Claude's stage check: database check: Havok credits Dave Vanian personally as a vocal influence, not the band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q705718",
+ "matched_to": "Q431496",
  "facts": [
   {
-   "role": "active",
+   "role": "influenced",
    "names_as_read": [
-    "금곡"
+    "Davey Havok"
    ],
-   "matched_label": "Geumgok Station",
-   "how": "searched",
+   "matched_label": "Davey Havok",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=41596006",
-     "n": 11,
-     "sentence": "《대동지지》(大東地志) 및 《고령군지》(高靈郡誌)에는, 고령읍 북쪽에 있는 금곡(琴曲)은 우륵이 공인(工人)을 인솔하여 가야금을 연습한 곳이라고 한다.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390654428",
+     "n": 145,
+     "sentence": "As one of the first gothic rock bands, the Damned, particularly Dave Vanian's baritone singing, dark lyrics and vampire-themed costume, were a major influence on the goth subculture, and Davey Havok from AFI, has credited Vanian as a vocal influence.",
      "status": "settled"
     }
    ]

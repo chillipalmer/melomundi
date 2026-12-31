@@ -1,32 +1,30 @@
 {
- "key": "Q4342319|link|played_with|wd:Q2719292",
- "musician": "Esa Pakarinen",
- "musician_qid": "Q4342319",
+ "key": "Q5247804|link|student_of|wd:Q6733740",
+ "musician": "Debabrata Biswas",
+ "musician_qid": "Q5247804",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2719292",
-  "reason": "Claude's stage check: database check: The sentence only lists artists on union tours and does not say Pakarinen played with Vesterinen.",
+  "type": "student_of",
+  "artist": "wd:Q6733740",
+  "reason": "Claude's stage check: database check: The item is a member of parliament, not the teacher of patriotic songs in the sentence.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2719292",
+ "matched_to": "Q6733740",
  "facts": [
   {
-   "role": "played_with",
+   "role": "student_of",
    "names_as_read": [
-    "Viljo Vesterinen"
+    "মহেন্দ্র রায়"
    ],
-   "matched_label": "Viljo Vesterinen",
-   "how": "link",
-   "dates": [
-    "1946"
-   ],
+   "matched_label": "Mahendra Kumar Raya",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389491956",
-     "n": 25,
-     "sentence": "In 1946, SAK (\"Finnish Federation of Trade Unions\") began organizing program tours featuring renowned artists such as Siiri Angerkoski, Eugen Malmstén and Viljo Vesterinen.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121544",
+     "n": 10,
+     "sentence": "মহেন্দ্র রায়ের কাছে দেশাত্মবোধক গান শেখেন এবং কিশোরগঞ্জের স্বদেশী সভায় অল্পবয়স থেকেই গান গাইতেন।",
      "status": "settled"
     }
    ]

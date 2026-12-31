@@ -1,75 +1,37 @@
 {
- "key": "Q253607|fact|performed|wd:Q972334|",
- "musician": "Tata Young",
- "musician_qid": "Q253607",
+ "key": "Q193534|link|influenced_by|wd:Q130742",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q972334",
-  "reason": "Claude's stage check: database check: The venue is Royal Paragon Hall, but the item is the Siam Paragon shopping mall that houses it.",
+  "type": "influenced_by",
+  "artist": "wd:Q130742",
+  "reason": "Claude's stage check: database check: The sentences only say Alanis Morissette was a favourite artist she enjoyed listening to, with no influence on her music stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q972334",
+ "matched_to": "Q130742",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "รอยัล พารากอน ฮอลล์"
+    "Alanis Morissette"
    ],
-   "matched_label": "Siam Paragon",
-   "how": "searched",
-   "dates": [
-    "22-23 มีนาคม 2557",
-    "11-12 ตุลาคม 2562",
-    "2556",
-    "2557",
-    "2558",
-    "7–8–9 ตุลาคม 2559",
-    "7 พฤษภาคม 2560",
-    "24-26 พฤษภาคม 2562",
-    "24-25 กันยายน 2565"
-   ],
+   "matched_label": "Alanis Morissette",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 152,
-     "sentence": "*2557 : Turn Back Time With Tata @ รอยัล พารากอน ฮอลล์ (22-23 มีนาคม) ศิลปินรับเชิญ เจ เจตริน, มอส ปฏิภาณ, บิลลี่ โอแกน",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 278,
+     "sentence": "Alanis Morissette, Sting and Tina Turner were among her favorite artists.",
      "status": "settled"
     },
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 153,
-     "sentence": "*2562 : Tata Young My Perfection Concert @ รอยัล พารากอน ฮอลล์ (11-12 ตุลาคม) ศิลปินรับเชิญ กานต์ เดอะพาร์กินสัน",
-     "status": "settled"
-    },
-    {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 165,
-     "sentence": "*2556 : คอนเสิร์ต 6.2.13 จัดร่วมกับ คริสติน่า อากีล่าร์, มอส ปฏิภาณ, นัท มีเรีย, ยูเอชที, เจ เจตริน @ รอยัล พารากอน ฮอลล์",
-     "status": "settled"
-    },
-    {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 167,
-     "sentence": "*2557 : คอนเสิร์ต Patiparn Party 25 ปี Mr.Mos จัดร่วมกับ มอส ปฏิภาณ, เต๋า สมชาย, กบ ทรงสิทธิ์, อ้อม สุนิสา @ รอยัล พารากอน ฮอลล์",
-     "status": "settled"
-    },
-    {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 169,
-     "sentence": "*2558 : คอนเสิร์ต 10 YEARS OF ATIME SHOWBIZ จัดร่วมกับ มอส ปฏิภาณ, เจ เจตริน, คริสติน่า อากีล่าร์, แอม เสาวลักษณ์, เจนนิเฟอร์ คิ้ม, บอย Peacemaker, ออฟ ปองศักดิ์, ป๊อป ปองกูล, ว่าน ธนกฤต, ปีเตอร์ คอร์ป ไดเรนดัล @ รอยัล พารากอน ฮอลล์",
-     "status": "settled"
-    },
-    {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13353933",
-     "n": 170,
-     "sentence": "*2559 : คอนเสิร์ต ล้านตลับ จัดร่วมกับ คริสติน่า อากีล่าร์, ใหม่ เจริญปุระ, นิโคล เทริโอ, นัท มีเรีย, โบ สุนิตา @ รอยัล พารากอน ฮอลล์ (7–8–9 ตุลาคม)",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38765127",
+     "n": 284,
+     "sentence": "Alanis Morissette, Sting ve Tina Turner'ı severek dinlediğinden söz etti.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q104531104|fact|born|wd:Q43106|",
- "musician": "Rikki Ililonga",
- "musician_qid": "Q104531104",
+ "key": "Q7305883|link|has_member|wd:Q60694598",
+ "musician": "Redgum",
+ "musician_qid": "Q7305883",
  "mark": {
-  "role": "born",
-  "place": "wd:Q43106",
-  "reason": "Claude's stage check: database check: The sentence means the town of Zambezi in north-western Zambia, not the river.",
+  "type": "has_member",
+  "artist": "wd:Q60694598",
+  "reason": "Claude's stage check: database check: The item is an Australian actor, not Redgum's 1975 bassist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q43106",
+ "matched_to": "Q60694598",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Sambesi"
+    "Bruce Barry"
    ],
-   "matched_label": "Zambezi River",
+   "matched_label": "Bruce Barry",
    "how": "searched",
    "dates": [
-    "1949"
+    "1975"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=266142668",
-     "n": 2,
-     "sentence": "Rikki kam 1949 in Sambesi im Nordwesten von Sambia zur Welt.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375055508",
+     "n": 47,
+     "sentence": "*Bruce Barry (bass, guitar) 1975",
      "status": "settled"
     }
    ]

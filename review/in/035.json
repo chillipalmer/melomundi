@@ -1,66 +1,32 @@
 {
- "key": "Q1990992|link|collaborated|wd:Q213844",
- "musician": "Azis",
- "musician_qid": "Q1990992",
+ "key": "Q5672623|fact|formed|wd:Q8717|",
+ "musician": "Amigos de Gines",
+ "musician_qid": "Q5672623",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q213844",
-  "reason": "Claude's stage check: database check: The item is the actress Judith Malina, not the Bulgarian singer Malina.",
+  "role": "formed",
+  "place": "wd:Q8717",
+  "reason": "Claude's stage check: database check: The sentence says Gines, Seville, and the fact gives only Seville.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q213844",
+ "matched_to": "Q8717",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "formed",
    "names_as_read": [
-    "Малина"
+    "Seville"
    ],
-   "matched_label": "Judith Malina",
+   "matched_label": "Seville",
    "how": "searched",
    "dates": [
-    "2006"
+    "1969"
    ],
    "sentences": [
     {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 16,
-     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
-     "status": "settled"
-    },
-    {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 19,
-     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Малина"
-   ],
-   "matched_label": "Judith Malina",
-   "how": "searched",
-   "dates": [
-    "2006"
-   ],
-   "sentences": [
-    {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 16,
-     "sentence": "Азис издава компилационен албум с дуети, включващ 14 песни, изпълнявани от него с певци като Устата, Деси Слава, Малина, Глория и други.",
-     "status": "settled"
-    },
-    {
-     "lang": "bg",
-     "url": "https://bg.wikipedia.org/w/index.php?oldid=13114761",
-     "n": 19,
-     "sentence": "Малина и Азис представят видеоклип на третия си дует „Черните очи“.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1239202513",
+     "n": 0,
+     "sentence": "The Amigos de Gines are a traditional Spanish singing group for the singing of sevillanas formed in Gines, Seville in 1969.",
      "status": "settled"
     }
    ]

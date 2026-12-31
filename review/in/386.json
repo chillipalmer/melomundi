@@ -1,30 +1,32 @@
 {
- "key": "Q1386904|fact|active|wd:Q961966|",
- "musician": "Ramón Montoya",
- "musician_qid": "Q1386904",
+ "key": "Q209182|fact|performed|wd:Q13036408|",
+ "musician": "Public Enemy",
+ "musician_qid": "Q209182",
  "mark": {
-  "role": "active",
-  "place": "wd:Q961966",
-  "reason": "Claude's stage check: database check: La Marina was a flamenco café, not the settlement near Elche.",
+  "role": "performed",
+  "place": "wd:Q13036408",
+  "reason": "Claude's stage check: database check: The sentence means Wingate Park in Brooklyn, but the item is a settlement in South Africa.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q961966",
+ "matched_to": "Q13036408",
  "facts": [
   {
-   "role": "active",
+   "role": "performed",
    "names_as_read": [
-    "La Marina"
+    "Wingate Park"
    ],
-   "matched_label": "La Marina Elche -Alicante-",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Wingate Park",
+   "how": "link",
+   "dates": [
+    "July 30, 2012"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175800956",
-     "n": 20,
-     "sentence": "En el de “La Marina” permaneció Montoya durante 8 años como primer guitarrista, reivindicando su faceta como solista de guitarra, coincidiendo con el mayor auge de este café cantante.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393908209",
+     "n": 61,
+     "sentence": "On July 30, 2012, Public Enemy performed a free concert with Salt-N-Pepa and Kid 'n Play at Wingate Park in Brooklyn, New York City, as part of the Martin Luther King Jr. Concert Series.",
      "status": "settled"
     }
    ]

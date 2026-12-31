@@ -1,30 +1,39 @@
 {
- "key": "Q4342319|fact|performed|wd:Q829866|",
- "musician": "Esa Pakarinen",
- "musician_qid": "Q4342319",
+ "key": "Q5247804|link|related|wd:Q130223556",
+ "musician": "Debabrata Biswas",
+ "musician_qid": "Q5247804",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q829866",
-  "reason": "Claude's stage check: database check: The sentence means the locality of Tana in northern Norway, but the item is the river.",
+  "type": "related",
+  "artist": "wd:Q130223556",
+  "reason": "Claude's stage check: database check: The sentences only state a duet recording with Kanak Das, not a family tie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q829866",
+ "matched_to": "Q130223556",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "Teno"
+    "কনক দাশ"
    ],
-   "matched_label": "Tana",
+   "matched_label": "Kanak Biswas",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "১৯৩৮"
+   ],
    "sentences": [
     {
-     "lang": "fi",
-     "url": "https://fi.wikipedia.org/w/index.php?oldid=24357731",
-     "n": 43,
-     "sentence": "Esityksiä annettiin myös saksalaisille joukoille Kuolan niemimaalla ja Pohjois-Norjassa, muun muassa kuukauden mittainen keikka Tenossa Eino Katajavuoren, Aune Roihan ja Bruno Nurmi-Johanssonin kanssa.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121544",
+     "n": 20,
+     "sentence": "১৯৩৮ সালে কনক দাশের সঙ্গে দ্বৈতকণ্ঠে প্রথম তার রবীন্দ্রসঙ্গীত রেকর্ড।",
+     "status": "settled"
+    },
+    {
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9121544",
+     "n": 20,
+     "sentence": "১৯৩৮ সালে কনক দাশের সঙ্গে দ্বৈতকণ্ঠে প্রথম তার রবীন্দ্রসঙ্গীত রেকর্ড।",
      "status": "settled"
     }
    ]

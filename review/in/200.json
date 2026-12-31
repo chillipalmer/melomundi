@@ -1,30 +1,32 @@
 {
- "key": "Q1644784|link|work_performed_by|wd:Q20804532",
- "musician": "Juan Lockward",
- "musician_qid": "Q1644784",
+ "key": "Q336272|link|collaborated|wd:Q2908015",
+ "musician": "George Clinton",
+ "musician_qid": "Q336272",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q20804532",
-  "reason": "Claude's stage check: database check: The searched item is a Colombian singer, while the sentence lists performers of a Dominican composer and nothing ties it to that namesake.",
+  "type": "collaborated",
+  "artist": "wd:Q2908015",
+  "reason": "Claude's stage check: database check: The sentence means the singer Bobby Taylor, not his group the Vancouvers.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q20804532",
+ "matched_to": "Q2908015",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Rafael Martínez"
+    "Bobby Taylor"
    ],
-   "matched_label": "Rafael Martínez",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Bobby Taylor & the Vancouvers",
+   "how": "link",
+   "dates": [
+    "2007"
+   ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=269097969",
-     "n": 8,
-     "sentence": "Sie wurden auch von Musikern wie Luis Vázquez, Eladio Peguero, Rafael Martínez, Guarionex Aquino, Rafael Colón, Fausto Rey, Niní Cáffaro und dem Trio Los Panchos interpretiert.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393960218",
+     "n": 138,
+     "sentence": "George Clinton & Bobby Taylor; A Soulful Tale of Two Cities)",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q1444676|link|has_member|wd:Q3198539",
- "musician": "Malicorne",
- "musician_qid": "Q1444676",
+ "key": "Q5979796|fact|formed|wd:Q48278|",
+ "musician": "Los Hispanos",
+ "musician_qid": "Q5979796",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q3198539",
-  "reason": "Claude's stage check: database check: The member is Olivier Zdrzalik-Kowalski, while the item is his former band Komintern.",
+  "role": "formed",
+  "place": "wd:Q48278",
+  "reason": "Claude's stage check: database check: The sentence names the San Joaquín neighbourhood, but the fact gives only Medellín.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3198539",
+ "matched_to": "Q48278",
  "facts": [
   {
-   "role": "has_member",
+   "role": "formed",
    "names_as_read": [
-    "Olivier Zdrzalik-Kowalski"
+    "Medellín"
    ],
-   "matched_label": "Komintern",
+   "matched_label": "Medellín",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1964"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242016214",
-     "n": 29,
-     "sentence": "Le quatuor aura donc réalisé seul les trois premiers albums studio du groupe avant d'être rejoint durablement en (principalement à la guitare basse et au chant) par Olivier Zdrzalik-Kowalski (présenté à Gabriel par Daniel Bornet qui le connaissait en tant que bassiste du groupe Komintern).",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=166427461",
+     "n": 0,
+     "sentence": "Los Hispanos es una orquesta colombiana de música tropical que fue fundada en el barrio San Joaquín de Medellín en el año 1964.",
      "status": "settled"
     }
    ]

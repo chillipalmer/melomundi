@@ -1,30 +1,32 @@
 {
- "key": "Q1155712|link|has_member|wd:Q55460286",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q457655|link|played_with|wd:Q3847586",
+ "musician": "Juanita Reina",
+ "musician_qid": "Q457655",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q55460286",
-  "reason": "Claude's stage check: database check: The item is an Argentine singer, not the vocalist who recorded with the band in Cuba.",
+  "type": "played_with",
+  "artist": "wd:Q3847586",
+  "reason": "Claude's stage check: database check: The item is an American singer, not the María Vidal of this Spanish concert in Seville.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q55460286",
+ "matched_to": "Q3847586",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Gloria Díaz"
+    "María Vidal"
    ],
-   "matched_label": "Gloria Díaz",
+   "matched_label": "Maria Vidal",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "7 de junio de 1992"
+   ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 67,
-     "sentence": "También ingresa el 25 de marzo Raúl del Castillo, grabando el bolero-mambo \"Luna de Miel\" de Julio Blanco Leonard el 5 de marzo; Gloria Díaz también con el bolero-mambo \"Ay, mi Vida\" de Gabriel Luna de la Fuente.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176779509",
+     "n": 36,
+     "sentence": "Tuvo la culminación de su carrera el 7 de junio de 1992 con el concierto Azabache de la Expo de Sevilla de 1992, junto a Rocío Jurado, Nati Mistral, María Vidal e Imperio Argentina y dirigido por Gerardo Vera.",
      "status": "settled"
     }
    ]

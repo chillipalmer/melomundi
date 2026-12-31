@@ -1,32 +1,52 @@
 {
- "key": "Q214959|link|collaborated|wd:Q26695",
- "musician": "Harry Belafonte",
- "musician_qid": "Q214959",
+ "key": "Q290167|link|played_with|wd:Q21585381",
+ "musician": "Étienne de Crécy",
+ "musician_qid": "Q290167",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q26695",
-  "reason": "Claude's stage check: database check: The sentence says only that he enlisted Richie, not that they shared credit on a work.",
+  "type": "played_with",
+  "artist": "wd:Q21585381",
+  "reason": "Claude's stage check: database check: The sentence names Delilah Holliday, but the item is her band Skinny Girl Diet.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q26695",
+ "matched_to": "Q21585381",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Lionel Richie"
+    "Delilah Holliday"
    ],
-   "matched_label": "Lionel Richie",
-   "how": "link",
+   "matched_label": "Skinny Girl Diet",
+   "how": "searched",
    "dates": [
-    "1984"
+    "2018"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
-     "n": 76,
-     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 23,
+     "sentence": "* B.E.D (2018, PIAS, collaboration with Baxter Dury and Delilah Holliday) - FR No. 153, BE (WA) No. 108",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Delilah Holliday"
+   ],
+   "matched_label": "Skinny Girl Diet",
+   "how": "searched",
+   "dates": [
+    "2018"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392038120",
+     "n": 23,
+     "sentence": "* B.E.D (2018, PIAS, collaboration with Baxter Dury and Delilah Holliday) - FR No. 153, BE (WA) No. 108",
      "status": "settled"
     }
    ]

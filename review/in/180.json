@@ -1,32 +1,30 @@
 {
- "key": "Q550541|fact|performed|wd:Q4681690|",
- "musician": "James P. Johnson",
- "musician_qid": "Q550541",
+ "key": "Q27916182|link|related|wd:Q25464435",
+ "musician": "Fejat Sejdić",
+ "musician_qid": "Q27916182",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4681690",
-  "reason": "Claude's stage check: database check: The item is a shopping centre in Adelaide, not the Central Plaza venue in New York.",
+  "type": "related",
+  "artist": "wd:Q25464435",
+  "reason": "Claude's stage check: database check: The sentence means the grandfather born in 1892, while the unlabelled item appears to be a later trumpeter of the same name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4681690",
+ "matched_to": "Q25464435",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "Central Plaza"
+    "Рустем Сејдић"
    ],
-   "matched_label": "Adelaide Central Plaza",
-   "how": "searched",
-   "dates": [
-    "late 1940s"
-   ],
+   "matched_label": "Q25464435",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390393965",
-     "n": 47,
-     "sentence": "In the late 1940s, Johnson had a variety of jobs, including jam sessions at Stuyvesant Casino and Central Plaza, as well as becoming a regular on Rudi Blesh's radio show.",
+     "lang": "sr",
+     "url": "https://sr.wikipedia.org/w/index.php?oldid=31831568",
+     "n": 5,
+     "sentence": "Његов отац Кадрија Сејдић († 1955) и деда Рустем Сејдић (рођен 1892) такође су били трубачи.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q559269|link|work_performed_by|wd:Q917308",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q705847|link|student_of|wd:Q1702401",
+ "musician": "Tito Rodríguez",
+ "musician_qid": "Q705847",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q917308",
-  "reason": "Claude's stage check: database check: The sentence only lists performers at an event and does not say Madredeus performed a work by Afonso.",
+  "type": "student_of",
+  "artist": "wd:Q1702401",
+  "reason": "Claude's stage check: database check: The item is another American singer of that name, not Tito's brother, the Puerto Rican singer and composer (Q66092180).",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q917308",
+ "matched_to": "Q1702401",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "student_of",
    "names_as_read": [
-    "Madredeus"
+    "Johnny Rodríguez"
    ],
-   "matched_label": "Madredeus",
-   "how": "link",
-   "dates": [
-    "1994"
-   ],
+   "matched_label": "Johnny Rodriguez",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 136,
-     "sentence": "Performers at this event included Brigada Victor Jara, Censurados, Delfins, Diva, Entre Aspas, Essa Entente, Frei Fado D'El Rei, GNR, Madredeus, Mão Morta, Opus Ensemble, Peste & Sida, Resistência, Ritual Tejo, Sérgio Godinho, Sétima Legião, Sitiados, Tubarões, UHF, Vozes da Rádio, and Xutos & Pontapés.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391194137",
+     "n": 1,
+     "sentence": "He started his career singing under the tutelage of his brother, Johnny Rodríguez.",
      "status": "settled"
     }
    ]

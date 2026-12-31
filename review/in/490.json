@@ -1,30 +1,32 @@
 {
- "key": "Q559269|link|influenced_by|wd:Q957869",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q705847|link|played_with|wd:Q683886",
+ "musician": "Tito Rodríguez",
+ "musician_qid": "Q705847",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q957869",
-  "reason": "Claude's stage check: database check: The sentence means António Portugal, not the classical composer Marcos Portugal.",
+  "type": "played_with",
+  "artist": "wd:Q683886",
+  "reason": "Claude's stage check: database check: Feliciano was offered a job as band boy, which is not playing music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q957869",
+ "matched_to": "Q683886",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "played_with",
    "names_as_read": [
-    "António Portugal"
+    "Cheo Feliciano"
    ],
-   "matched_label": "Marcos Portugal",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Cheo Feliciano",
+   "how": "link",
+   "dates": [
+    "1953"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73343030",
-     "n": 31,
-     "sentence": "Foi influenciado pelas correntes de mudança que se faziam sentir naquela localidade, e pelo convívio com figuras como António Portugal, Flávio Rodrigues da Silva, Manuel Alegre, Louzâ Henriques, e Adriano Correia de Oliveira, que marcou especialmente a sua obra Coimbra.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391194137",
+     "n": 26,
+     "sentence": "In 1953, Rodríguez heard a percussionist by the name of Cheo Feliciano. He was so impressed with Feliciano that he offered him a job in his band as a band boy.",
      "status": "settled"
     }
    ]

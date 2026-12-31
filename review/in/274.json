@@ -1,39 +1,32 @@
 {
- "key": "Q1744189|fact|formed|wd:Q781245|",
- "musician": "Los Mirlos",
- "musician_qid": "Q1744189",
+ "key": "Q108208363|link|collaborated|wd:Q21825183",
+ "musician": "Leenalchi",
+ "musician_qid": "Q108208363",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q781245",
-  "reason": "Claude's stage check: database check: The sentence means the department of San Martín in Peru, not General San Martín in Argentina.",
+  "type": "collaborated",
+  "artist": "wd:Q21825183",
+  "reason": "Claude's stage check: database check: The item is the singer Choi Yeon-Jae, but the sentence means the playwright Kim Yeon-jae.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q781245",
+ "matched_to": "Q21825183",
  "facts": [
   {
-   "role": "formed",
+   "role": "collaborated",
    "names_as_read": [
-    "San Martín"
+    "김연재"
    ],
-   "matched_label": "General San Martín",
+   "matched_label": "Choi Yeon-Jae",
    "how": "searched",
    "dates": [
-    "1973"
+    "2024년 11월"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175793097",
-     "n": 0,
-     "sentence": "Los Mirlos (inglés: The Blackbirds) es un grupo musical de la cumbia peruana, procedente de Moyobamba, departamento de San Martín, Perú fundada en el año 1973.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175793097",
-     "n": 4,
-     "sentence": "Es un grupo de larga trayectoria, originario de la ciudad de Moyobamba, en el departamento de San Martín.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42451476",
+     "n": 47,
+     "sentence": "특히 〈낮은 신과 잡종들〉은 사라진 우주를 다룬 공상과학적 콘셉트로 만들어졌으며 극작가 김연재가 참여했다.",
      "status": "settled"
     }
    ]

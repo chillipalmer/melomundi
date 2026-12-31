@@ -1,40 +1,30 @@
 {
- "key": "Q2029999|link|performed_work_by|wd:Q154519",
- "musician": "Danish String Quartet",
- "musician_qid": "Q2029999",
+ "key": "Q1029506|fact|performed|wd:Q1340365|",
+ "musician": "Camilo Sesto",
+ "musician_qid": "Q1029506",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q154519",
-  "reason": "Claude's stage check: database check: Nielsen of the string quartets is the composer Carl Nielsen, not Brigitte Nielsen.",
+  "role": "performed",
+  "place": "wd:Q1340365",
+  "reason": "Claude's stage check: database check: The sentence says only Casino Las Vegas, and nothing identifies it as the Westgate resort.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q154519",
+ "matched_to": "Q1340365",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Nielsen"
+    "Casino Las Vegas"
    ],
-   "matched_label": "Brigitte Nielsen",
+   "matched_label": "Westgate Las Vegas Resort & Casino",
    "how": "searched",
-   "dates": [
-    "2008",
-    "2007"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
-     "n": 41,
-     "sentence": "* Nielsen: String Quartets, Vol. 2 (Dacapo Records, 2008)",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1347575520",
-     "n": 42,
-     "sentence": "* Nielsen: String Quartets, Vol. 1 (Dacapo Records, 2007)",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
+     "n": 91,
+     "sentence": "Después de una gira, Camilo se presentó nuevamente en el Casino Las Vegas con nueva exhibición, producción y arreglos, entre el público se encuentran Priscilla Presley, Julio Iglesias, Miguel Bosé, José Luis Rodríguez y KC and the Sunshine Band, entre otros.",
      "status": "settled"
     }
    ]

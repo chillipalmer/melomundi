@@ -1,32 +1,30 @@
 {
- "key": "Q7235184|link|has_member|wd:Q6425946",
- "musician": "Potshot",
- "musician_qid": "Q7235184",
+ "key": "Q273233|fact|performed|wd:Q1276360|",
+ "musician": "Paul Robeson",
+ "musician_qid": "Q273233",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q6425946",
-  "reason": "Claude's stage check: database check: KOHEI is the ska band's trumpeter, not the rapper Kohei Japan.",
+  "role": "performed",
+  "place": "wd:Q1276360",
+  "reason": "Claude's stage check: database check: The sentence only says he met two emissaries at a concert there, not that he performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6425946",
+ "matched_to": "Q1276360",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "KOHEI"
+    "Polo Grounds"
    ],
-   "matched_label": "Kohei Japan",
-   "how": "searched",
-   "dates": [
-    "1996年"
-   ],
+   "matched_label": "Polo Grounds",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112333644",
-     "n": 91,
-     "sentence": "KOHEI（トランペット）1996年加入 - 1997年脱退 - 1997年再加入 - 1999年2月脱退",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391458293",
+     "n": 178,
+     "sentence": "At a concert at the Polo Grounds, he met two emissaries from the Jewish Anti-Fascist Committee, Solomon Mikhoels and Itzik Feffer.",
      "status": "settled"
     }
    ]

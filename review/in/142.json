@@ -1,30 +1,32 @@
 {
- "key": "Q711406|fact|lived|wd:Q138391|",
- "musician": "Frankie Ruiz",
- "musician_qid": "Q711406",
+ "key": "Q109953383|fact|performed|wd:Q828|",
+ "musician": "Eladio Carrión",
+ "musician_qid": "Q109953383",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q138391",
-  "reason": "Claude's stage check: database check: The sentence places his house at Grove Street in Paterson; the fact gives only the city.",
+  "role": "performed",
+  "place": "wd:Q828",
+  "reason": "Claude's stage check: database check: The sentence says Latin America, but the match is the whole of the Americas.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q138391",
+ "matched_to": "Q828",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Paterson"
+    "América Latina"
    ],
-   "matched_label": "Paterson",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Americas",
+   "how": "link",
+   "dates": [
+    "2022"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392475883",
-     "n": 129,
-     "sentence": "A large ribbon was placed on Ruiz's former house at Grove Street in Paterson.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176776010",
+     "n": 9,
+     "sentence": "En 2022, hizo su primera gira musical, Sauce Boyz World Tour, donde recorrió países de América Latina y Europa.",
      "status": "settled"
     }
    ]

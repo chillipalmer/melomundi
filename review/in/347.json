@@ -1,32 +1,32 @@
 {
- "key": "Q4028|link|collaborated|wd:Q7772139",
- "musician": "Paul Simon",
- "musician_qid": "Q4028",
+ "key": "Q1372387|fact|recorded|wd:Q2288|",
+ "musician": "Mikhail Krug",
+ "musician_qid": "Q1372387",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7772139",
-  "reason": "Claude's stage check: database check: The item is an American new wave group, not the vocal group recording for Amy Records in 1962.",
+  "role": "recorded",
+  "place": "wd:Q2288",
+  "reason": "Claude's stage check: database check: \"Tver\" here is the name of the studio, not a statement that he recorded in the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7772139",
+ "matched_to": "Q2288",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "the Vels"
+    "Тверь"
    ],
-   "matched_label": "The Vels",
+   "matched_label": "Tver",
    "how": "searched",
    "dates": [
-    "1962"
+    "1989"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392112206",
-     "n": 50,
-     "sentence": "By 1962, working as Jerry Landis, he was a frequent writer/producer for several Amy Records artists, overseeing material released by Dotty Daniels, the Vels and Ritchie Cordell.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156880042",
+     "n": 38,
+     "sentence": "Первый свой альбом «Тверские улицы» Воробьёв записал на студии «Тверь» в 1989 году, потом был записан второй альбом «Катя» и третий альбом без названия, все они так и не вышли официально, но были похищены пиратами и разошлись нелегальным способом.",
      "status": "settled"
     }
    ]

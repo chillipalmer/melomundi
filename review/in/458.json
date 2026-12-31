@@ -1,88 +1,41 @@
 {
- "key": "Q610696|link|has_member|wd:Q4803097",
- "musician": "Tokyo Ska Paradise Orchestra",
- "musician_qid": "Q610696",
+ "key": "Q7679102|fact|born|wd:Q157246|",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q4803097",
-  "reason": "Claude's stage check: database check: The member was the percussionist Asa-Chang himself, not his later band Asa-Chang & Junray.",
+  "role": "born",
+  "place": "wd:Q157246",
+  "reason": "Claude's stage check: database check: The sentences name the village of Brusnik near Bitola as his birthplace, not the city itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4803097",
+ "matched_to": "Q157246",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "Asa-Chang",
-    "ASA-CHANG"
+    "Bitola",
+    "Битола"
    ],
-   "matched_label": "Asa-Chang & Junray",
+   "matched_label": "Bitola",
    "how": "link",
    "dates": [
-    "1988",
-    "3/1993",
-    "3月21日"
+    "April 27, 1922",
+    "27 април 1922"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372341014",
+     "n": 13,
+     "sentence": "Ognenovski was born in Brusnik, Bitola, Kingdom of Yugoslavia.",
+     "status": "settled"
+    },
+    {
+     "lang": "mk",
+     "url": "https://mk.wikipedia.org/w/index.php?oldid=5558581",
      "n": 0,
-     "sentence": "commonly abbreviated by fans as Skapara or TSPO, is a Japanese ska, jazz and Latin band formed in 1988 by the percussionist Asa-Chang, and initially composed of over 10 veterans of Tokyo's underground scene.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 9,
-     "sentence": "At this time the 'classic' lineup of the band included: Asa-Chang (percussions), Tsuyoshi Kawakami (Bass), Tatsuyuki Aoki (drums), Yuichi Oki (keyboards), Marc Hayashi (guitar), Tatsuyuki Hiyamuta (alto sax/agitate man), Gamo (tenor sax), Atsushi Yanaka (baritone sax), Nargo (trumpet), Masahiko Kitahara (trombone) and Cleanhead Gimura (vocals).",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 14,
-     "sentence": "Their third album, Pioneers, marked the last recording of the band with founder Asa-Chang, who decided to pursue a solo career.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381821419",
-     "n": 68,
-     "sentence": "*Asa-Chang — percussion (left 3/1993)",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
-     "n": 69,
-     "sentence": "* 創立者でありバンマスのASA-CHANGが脱退。",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
-     "n": 245,
-     "sentence": "ASA-CHANG（アサチャン、 1963年7月4日 - ）：パーカッション",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "ASA-CHANG"
-   ],
-   "matched_label": "Asa-Chang & Junray",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111980268",
-     "n": 154,
-     "sentence": "ASA-CHANGがゲスト出演、スカパラと21年ぶりの共演を果たす。",
+     "sentence": "Тале Огненовски (27 април 1922, село Брусник (Битолско), Битола — 19 јуни 2012, Скопје) — македонски музичар и композитор, најпознат како кларинетист, но свирел и на гајда, зурла и тапан .",
      "status": "settled"
     }
    ]

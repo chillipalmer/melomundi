@@ -1,32 +1,44 @@
 {
- "key": "Q310763|fact|performed|wd:Q54145|",
- "musician": "Shaggy",
- "musician_qid": "Q310763",
+ "key": "Q7405392|fact|lived|wd:Q6920635|",
+ "musician": "Saloma",
+ "musician_qid": "Q7405392",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q54145",
-  "reason": "Claude's stage check: database check: The item is Medford, Massachusetts, while the sentence says Medford, New York.",
+  "role": "lived",
+  "place": "wd:Q6920635",
+  "reason": "Claude's stage check: database check: The home was in Mount Emily in Singapore, but the item is a mountain in Oregon.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q54145",
+ "matched_to": "Q6920635",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Medford"
+    "Mount Emily"
    ],
-   "matched_label": "Medford",
+   "matched_label": "Mount Emily",
    "how": "searched",
-   "dates": [
-    "July 17, 2010"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389929708",
-     "n": 61,
-     "sentence": "On July 17, 2010, he performed at the Party FM Meja Jam Concert in Country Fair Entertainment Park, Medford, New York.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379324037",
+     "n": 72,
+     "sentence": "According to her sister, Mariam, she was brought back to their house in Mount Emily to live with their mother.",
+     "status": "settled"
+    },
+    {
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=7018751",
+     "n": 39,
+     "sentence": "Di tengah-tengah jalan, dia terpaksa berjalan kaki ke rumah Saloma di Mount Emily.",
+     "status": "settled"
+    },
+    {
+     "lang": "ms",
+     "url": "https://ms.wikipedia.org/w/index.php?oldid=7018751",
+     "n": 52,
+     "sentence": "Menurut kakaknya, Mariam, Saloma telah dibawa balik ke rumah mereka di Mount Emily untuk tinggal dengan ibu mereka.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,53 @@
 {
- "key": "Q3179415|fact|born|wd:Q90|",
- "musician": "Jo Privat",
- "musician_qid": "Q3179415",
+ "key": "Q559529|fact|lived|wd:Q102725|",
+ "musician": "Francesco Guccini",
+ "musician_qid": "Q559529",
  "mark": {
-  "role": "born",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says he was born at Ménilmontant, Paris, so Paris alone is less specific than stated.",
+  "role": "lived",
+  "place": "wd:Q102725",
+  "reason": "Claude's stage check: database check: The sentences name the village of Pàvana, but the item is the wider municipality of Sambuca Pistoiese.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q90",
+ "matched_to": "Q102725",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Paris"
+    "Pàvana"
    ],
-   "matched_label": "Paris",
-   "how": "searched",
+   "matched_label": "Sambuca Pistoiese",
+   "how": "link",
    "dates": [
-    "15 April 1919"
+    "World War II"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1339378889",
-     "n": 1,
-     "sentence": "Privat was born at Ménilmontant, Paris.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393493017",
+     "n": 4,
+     "sentence": "Guccini moved to Pàvana during World War II, then returned to Modena where he spent his teenage years and established his musical career.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393493017",
+     "n": 18,
+     "sentence": "While his father served in the Italian military during World War II, Guccini lived with his grandparents in a small village in the Apennine Mountains in northern Tuscany called Pàvana, where he spent his childhood.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393493017",
+     "n": 141,
+     "sentence": "It describes past events of Pàvana, the town where he spent his childhood.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393493017",
+     "n": 156,
+     "sentence": "A self-described gattaro, he maintained a close bond with felines from his upbringing in Pàvana through his later years in the Apennines, frequently advocating for animal welfare.",
      "status": "settled"
     }
    ]

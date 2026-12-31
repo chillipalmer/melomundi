@@ -1,30 +1,30 @@
 {
- "key": "Q6073645|link|influenced|wd:Q754549",
- "musician": "Petrona Martínez",
- "musician_qid": "Q6073645",
+ "key": "Q3885016|fact|based|wd:Q1960|",
+ "musician": "Orchestra Maquis Original",
+ "musician_qid": "Q3885016",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q754549",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not state any influence.",
+  "role": "based",
+  "place": "wd:Q1960",
+  "reason": "Claude's stage check: database check: The sentence says they moved to Kinondoni, a district of Dar es Salaam, and the fact gives only the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q754549",
+ "matched_to": "Q1960",
  "facts": [
   {
-   "role": "influenced",
+   "role": "based",
    "names_as_read": [
-    "Aterciopelados"
+    "Dar es Salaam"
    ],
-   "matched_label": "Aterciopelados",
+   "matched_label": "Dar es Salaam",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175253858",
-     "n": 12,
-     "sentence": "Algunos de ellos son los Aterciopelados, el Checo Acosta, Carlos Vives, Bomba Estéreo, entre otros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1255189617",
+     "n": 4,
+     "sentence": "This experience triggered their decision to relocate to Kinondoni, a district of Dar es Salaam.",
      "status": "settled"
     }
    ]

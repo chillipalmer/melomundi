@@ -1,32 +1,30 @@
 {
- "key": "Q2157510|fact|performed|wd:Q9005|",
- "musician": "Cheikh Hamada",
- "musician_qid": "Q2157510",
+ "key": "Q4967141|fact|performed|wd:Q33946|",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
   "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the Brussels metropolitan area.",
+  "place": "wd:Q33946",
+  "reason": "Claude's stage check: database check: The sentence names Sokolov, and the fact gives only Czechoslovakia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q33946",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Bruxelles"
+    "Checoslováquia"
    ],
-   "matched_label": "Brussels metropolitan area",
+   "matched_label": "Czechoslovakia",
    "how": "searched",
-   "dates": [
-    "1936"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240320535",
-     "n": 18,
-     "sentence": "Ce qui l'emmènera à se produire à travers toute l’Algérie, au Maroc voisin, il participera également à un festival de la musique folklorique à Bruxelles en 1936 et se produira sur la scène de l’Olympia à Paris.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
+     "n": 9,
+     "sentence": "No ano seguinte actuam nos Festivais Internacionais de Sokolov (Checoslováquia) e de Berlim (RDA).",
      "status": "settled"
     }
    ]

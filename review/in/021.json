@@ -1,30 +1,37 @@
 {
- "key": "Q2857345|link|influenced|wd:Q312753",
- "musician": "Antonio Machín",
- "musician_qid": "Q2857345",
+ "key": "Q318452|link|influenced_by|wd:Q189080",
+ "musician": "Air",
+ "musician_qid": "Q318452",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q312753",
-  "reason": "Claude's stage check: database check: Serrat only comments on Machín's place in radio culture, with no influence on his music stated.",
+  "type": "influenced_by",
+  "artist": "wd:Q189080",
+  "reason": "Claude's stage check: database check: The sentences only say that Dunckel is a fan of and admires Lou Reed, with no influence on Air's music stated.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q312753",
+ "matched_to": "Q189080",
  "facts": [
   {
-   "role": "influenced",
+   "role": "influenced_by",
    "names_as_read": [
-    "Joan Manuel Serrat"
+    "Lou Reed"
    ],
-   "matched_label": "Joan Manuel Serrat",
+   "matched_label": "Lou Reed",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=170969418",
-     "n": 58,
-     "sentence": "Joan Manuel Serrat participó en el documental, en su intervención ante la cámara que se grabó en la popular Antena 3, en la calle Tallers esquina con Rambles, Serrat comentaba: \"La figura de Machín está ligada a la cultura sentimental de la radio, que suponía una pequeña ventana por donde penetraba la luz en unos tiempos muy sombríos.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
+     "n": 61,
+     "sentence": "Dunckel later took an interest in what he called the \"English dark rock\" of Siouxsie and the Banshees and Joy Division, while being a fan of David Bowie, Iggy Pop and Lou Reed.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
+     "n": 11,
+     "sentence": "Il admire aussi David Bowie, Iggy Pop et Lou Reed.",
      "status": "settled"
     }
    ]

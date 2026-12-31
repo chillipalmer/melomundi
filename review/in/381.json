@@ -1,32 +1,72 @@
 {
- "key": "Q984122|link|played_with|wd:Q5336399",
- "musician": "Rafael Cortijo",
- "musician_qid": "Q984122",
+ "key": "Q3377226|link|collaborated|wd:Q48778115",
+ "musician": "Petit Yodé",
+ "musician_qid": "Q3377226",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5336399",
-  "reason": "Claude's stage check: database check: The item is a country guitarist born in 1968, not the chorus singer of Cortijo's 1954 combo.",
+  "type": "collaborated",
+  "artist": "wd:Q48778115",
+  "reason": "Claude's stage check: database check: The name read is Siro, the partner, but the match is the duo Yodé & Siro, which includes S himself.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5336399",
+ "matched_to": "Q48778115",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Eddie Pérez"
+    "Siro"
    ],
-   "matched_label": "Eddie Perez",
-   "how": "searched",
+   "matched_label": "Yodé & Siro",
+   "how": "link",
    "dates": [
-    "1954"
+    "années 2000"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1351609713",
-     "n": 26,
-     "sentence": "In 1954, Cortijo y su Combo was composed of Rafael Ithier on piano, Cortijo on timbal, Roberto Roena on bongó, Martín Quiñones on congas, Miguel Cruz on bass, Kito Vélez and Mario Cora on trumpets, Eddie Pérez (the \"female\" voice of the coros, i.e., chorus) and as lead singer Ismael Rivera.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=232216610",
+     "n": 4,
+     "sentence": "Depuis la séparation des Poussins chocs à la suite du décès de l'un d'entre eux Fifi Django, Yodé & Siro forment un duo qui est devenu célèbre dans les années 2000 avec trois albums notamment Victoire qui a connu un grand succès dans les années 2000-2001 avec des chansons à textes comiques parlant de la situation économique et politique du pays ainsi que les problèmes du quotidien des ivoiriens.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Poussins chocs"
+   ],
+   "matched_label": "Yodé & Siro",
+   "how": "link",
+   "dates": [
+    "années 1990"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=232216610",
+     "n": 2,
+     "sentence": "Il a connu un grand succès dans le pays dans les années 1990 alors qu'il était membre du groupe Poussins chocs dont faisait également partie Siro.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Siro"
+   ],
+   "matched_label": "Yodé & Siro",
+   "how": "link",
+   "dates": [
+    "années 2000"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=232216610",
+     "n": 4,
+     "sentence": "Depuis la séparation des Poussins chocs à la suite du décès de l'un d'entre eux Fifi Django, Yodé & Siro forment un duo qui est devenu célèbre dans les années 2000 avec trois albums notamment Victoire qui a connu un grand succès dans les années 2000-2001 avec des chansons à textes comiques parlant de la situation économique et politique du pays ainsi que les problèmes du quotidien des ivoiriens.",
      "status": "settled"
     }
    ]

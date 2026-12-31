@@ -1,32 +1,30 @@
 {
- "key": "Q10329026|link|performed_work_by|wd:Q9657027",
- "musician": "Mestre Marçal",
- "musician_qid": "Q10329026",
+ "key": "Q118905876|fact|performed|wd:Q5611381|",
+ "musician": "Los Pleneros de la 21",
+ "musician_qid": "Q118905876",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q9657027",
-  "reason": "Claude's stage check: database check: Bide is the samba composer, not the rock band Bidê ou Balde.",
+  "role": "performed",
+  "place": "wd:Q5611381",
+  "reason": "Claude's stage check: database check: The sentence means City College in New York, home of Aaron Davis Hall, not Grove City College in Pennsylvania.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q9657027",
+ "matched_to": "Q5611381",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Bide"
+    "City College"
    ],
-   "matched_label": "Bidê ou Balde",
+   "matched_label": "Grove City College",
    "how": "searched",
-   "dates": [
-    "1978"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71859703",
-     "n": 6,
-     "sentence": "Em seu álbum de estreia, Marçal Interpreta Bide e Marçal, lançado em 1978, interpretou músicas compostas por seu pai e contou com a participação de diversos nomes da música brasileira, como Chico Buarque, Clara Nunes, Dona Ivone Lara, Gonzaguinha, João Nogueira, Martinho da Vila, Milton Nascimento, Paulinho da Viola, entre outros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1362217809",
+     "n": 10,
+     "sentence": "With the help of cultural workers René López and Marta Moreno Vega, and folklorists from the Caribbean Cultural Center African Diaspora Institute, City Lore, and the Ethnic Folk Arts Center (Center for Traditional Music and Dance), the group began playing for larger audiences at venues including Aaron Davis Hall (City College), Lincoln Center, Carnegie Hall, Central Park, the 92nd Street Y, and the Smithsonian Folklife Festival.",
      "status": "settled"
     }
    ]

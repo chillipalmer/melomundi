@@ -1,52 +1,30 @@
 {
- "key": "Q1053260|link|collaborated|wd:Q7116769",
- "musician": "Cem Karaca",
- "musician_qid": "Q1053260",
+ "key": "Q22837657|fact|active|wd:Q19702588|",
+ "musician": "Bhubaneswari Mishra",
+ "musician_qid": "Q22837657",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7116769",
-  "reason": "Claude's stage check: database check: The sentence names the Oğuz Abadan Orchestra, but the item is the person.",
+  "role": "active",
+  "place": "wd:Q19702588",
+  "reason": "Claude's stage check: database check: The sentence means the Kendriya Vidyalaya in Puri, not the one in Rayagada.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7116769",
+ "matched_to": "Q19702588",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "active",
    "names_as_read": [
-    "Oğuz Abadan Orchestra"
+    "କେନ୍ଦ୍ରୀୟ ବିଦ୍ୟାଳୟ"
    ],
-   "matched_label": "Oğuz Abadan",
-   "how": "link",
-   "dates": [
-    "1988"
-   ],
+   "matched_label": "Kendriya Vidyalaya, Rayagada",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374047441",
-     "n": 86,
-     "sentence": "* Töre (1988) (It was sold as CD) by Oğuz Abadan Orchestra",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Oğuz Abadan Orchestra"
-   ],
-   "matched_label": "Oğuz Abadan",
-   "how": "link",
-   "dates": [
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374047441",
-     "n": 86,
-     "sentence": "* Töre (1988) (It was sold as CD) by Oğuz Abadan Orchestra",
+     "lang": "or",
+     "url": "https://or.wikipedia.org/w/index.php?oldid=510174",
+     "n": 11,
+     "sentence": "ପୁରୀସ୍ଥିତ କେନ୍ଦ୍ରୀୟ ବିଦ୍ୟାଳୟରେ ସେ ବହୁ ବର୍ଷ ସଙ୍ଗୀତ ଶିକ୍ଷୟତ୍ରୀ ଭାବରେ କାର୍ଯ୍ୟ କରିଥିଲେ ।",
      "status": "settled"
     }
    ]

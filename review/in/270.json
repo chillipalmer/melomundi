@@ -1,30 +1,30 @@
 {
- "key": "Q6682540|link|has_member|wd:Q198939",
- "musician": "Los Bukis",
- "musician_qid": "Q6682540",
+ "key": "Q24341755|fact|performed|wd:Q109039360|",
+ "musician": "Lady Ponce",
+ "musician_qid": "Q24341755",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q198939",
-  "reason": "Claude's stage check: database check: The item is the Mexican bolero singer who died in 1966, not the Los Bukis percussionist.",
+  "role": "performed",
+  "place": "wd:Q109039360",
+  "reason": "Claude's stage check: database check: The sentence means a cabaret in Yaoundé, but the item is a building in Ixelles, Belgium.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q198939",
+ "matched_to": "Q109039360",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Javier Solís"
+    "La Cascade"
    ],
-   "matched_label": "Javier Solís",
+   "matched_label": "Immeuble La Cascade",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
-     "n": 23,
-     "sentence": "La salida de Javier Solís le abrió las puertas a José \"Pepe\" Guadarrama para incorporarse como integrante de Los Bukis en percusiones tomando su lugar, pero además agregando a la agrupación por primera vez unos segundos teclados.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=237143291",
+     "n": 12,
+     "sentence": "Dans ses débuts, elle intègre un groupe d'artistes congolais, avec qui elle effectue des animations dans plusieurs cabarets de la capitale camerounaise, notamment Le Camp Sonel et La Cascade.",
      "status": "settled"
     }
    ]

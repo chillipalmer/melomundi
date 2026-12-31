@@ -1,32 +1,30 @@
 {
- "key": "Q1155712|link|has_member|wd:Q6764837",
- "musician": "La Sonora Matancera",
- "musician_qid": "Q1155712",
+ "key": "Q44927|fact|born|wd:Q1741|",
+ "musician": "Joseph Lanner",
+ "musician_qid": "Q44927",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q6764837",
-  "reason": "Claude's stage check: database check: The item is a Colombian footballer, not the percussionist \"Papaíto\".",
+  "role": "born",
+  "place": "wd:Q1741",
+  "reason": "Claude's stage check: database check: The sentence gives St. Ulrich in Vienna, so Vienna alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6764837",
+ "matched_to": "Q1741",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "Mario Muñoz \"Papaíto\""
+    "Vienna"
    ],
-   "matched_label": "Mario Muñoz",
-   "how": "link",
-   "dates": [
-    "1961"
-   ],
+   "matched_label": "Vienna",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175640111",
-     "n": 118,
-     "sentence": "En 1961, se reincorpora Celio González y se une al grupo Emilio Domínguez \"El Jarocho\", grabando su primer tema el 10 de octubre, el porro-merengue de Lucho Bermúdez \"Nochebuena\". Ingresa a la agrupación como percusionista Mario Muñoz \"Papaíto\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370776053",
+     "n": 5,
+     "sentence": "Lanner was born in St. Ulrich in Vienna (today the district of Neubau).",
      "status": "settled"
     }
    ]

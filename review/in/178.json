@@ -1,50 +1,32 @@
 {
- "key": "Q939311|link|collaborated|wd:Q630385",
- "musician": "JAM Project",
- "musician_qid": "Q939311",
+ "key": "Q310476|link|played_with|wd:Q530846",
+ "musician": "Fats Waller",
+ "musician_qid": "Q310476",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q630385",
-  "reason": "Claude's stage check: database check: The sentence says only members of FLOW worked with them, not the group FLOW.",
+  "type": "played_with",
+  "artist": "wd:Q530846",
+  "reason": "Claude's stage check: database check: Waller failed to attend the session, so he did not accompany Sara Martin.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q630385",
+ "matched_to": "Q530846",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "FLOW"
+    "Sara Martin"
    ],
-   "matched_label": "Flow",
+   "matched_label": "Sara Martin",
    "how": "link",
    "dates": [
-    "2020"
+    "December"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362621825",
-     "n": 22,
-     "sentence": "In 2020, the group celebrated its 20th anniversary with the release of the album The Age of Dragon Knights. JAM Project worked with prominent peers, including Yuki Kajiura, GRANRODEO, ALI PROJECT, angela and members of FLOW.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "FLOW"
-   ],
-   "matched_label": "Flow",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=112193330",
-     "n": 200,
-     "sentence": "本アルバムでは、ALI PROJECT、angela、梶浦由記、GRANRODEO、寺田志保、畑亜貴、FLOW、宮崎誠、R・O・Nなど各アーティストから楽曲が提供されており、バラエティに富んだアルバムとなっている。",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389709211",
+     "n": 39,
+     "sentence": "He was originally slated to accompany Sara Martin on \"Sugar Blues\" but failed to attend the recording session; Williams played instead, which launched his own performing career.",
      "status": "settled"
     }
    ]

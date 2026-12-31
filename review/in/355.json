@@ -1,30 +1,30 @@
 {
- "key": "Q7161|link|arranged_work_by|wd:Q7317",
- "musician": "Pep Ventura",
- "musician_qid": "Q7161",
+ "key": "Q10333178|fact|formed|wd:Q1762379|",
+ "musician": "Mundo Livre S/A",
+ "musician_qid": "Q10333178",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q7317",
-  "reason": "Claude's stage check: database check: A sardana on motifs from La traviata is Ventura's own work on borrowed tunes, not an arrangement of Verdi's work.",
+  "role": "formed",
+  "place": "wd:Q1762379",
+  "reason": "Claude's stage check: database check: The sentence means the Candeias neighbourhood by Recife, but the item is a municipality in Bahia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7317",
+ "matched_to": "Q1762379",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "formed",
    "names_as_read": [
-    "Giuseppe Verdi"
+    "Candeias"
    ],
-   "matched_label": "Giuseppe Verdi",
-   "how": "link",
+   "matched_label": "Candeias",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ca",
-     "url": "https://ca.wikipedia.org/w/index.php?oldid=39399737",
-     "n": 73,
-     "sentence": "Entre les obres d'aquest tipus destaca la Sardana sobre motivos de la Traviatta, basada en l'òpera La traviata de Giuseppe Verdi, considerada una de les més antigues que es conserven d'aquest repertori.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73535861",
+     "n": 2,
+     "sentence": "Nasceu no bairro beira-mar de Candeias, mesmo lugar de Recife em que foi redigido o manifesto Caranguejos com Cérebro, marco do Movimento Mangue, que prega a universalização e a atualização da Música de Pernambuco.",
      "status": "settled"
     }
    ]

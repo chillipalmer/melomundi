@@ -1,48 +1,48 @@
 {
- "key": "Q4262957|link|collaborated|wd:Q12497093",
- "musician": "Fariz RM",
- "musician_qid": "Q4262957",
+ "key": "Q729101|fact|born|wd:Q17151|",
+ "musician": "Dionysis Savvopoulos",
+ "musician_qid": "Q729101",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q12497093",
-  "reason": "Claude's stage check: database check: Marissa Haque is an actress who sang one duet with him, not a musician.",
+  "role": "born",
+  "place": "wd:Q17151",
+  "reason": "Claude's stage check: database check: Two of the sentences give the Analipsi neighbourhood, and the fact says only Thessaloniki.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q12497093",
+ "matched_to": "Q17151",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Marissa Haque"
+    "Θεσσαλονίκη",
+    "Thessaloniki"
    ],
-   "matched_label": "Marissa Haque",
+   "matched_label": "Thessaloniki",
    "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
-     "n": 39,
-     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Marissa Haque"
+   "dates": [
+    "2 Δεκεμβρίου 1944",
+    "2 December 1944"
    ],
-   "matched_label": "Marissa Haque",
-   "how": "same name",
-   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30301216",
-     "n": 39,
-     "sentence": "Di antara lagu-lagu ciptaannya yang terkenal hingga sekarang adalah \"Barcelona\", \"Nada Kasih\" (duet dengan Neno Warisman), \"Susie Bhelel\", \"Menggapai Bintang\" (Symphony), \"Selamat Untukmu\" (Jakarta Rhythm Section), dan \"Renungan\" (Dibayang Dewasa) yang menampilkan duet Fariz RM dengan Marissa Haque.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11981484",
+     "n": 0,
+     "sentence": "Ο Διονύσης Σαββόπουλος (Θεσσαλονίκη, 2 Δεκεμβρίου 1944 – Μαρούσι, 21 Οκτωβρίου 2025) ήταν Έλληνας τραγουδοποιός, συνθέτης και στιχουργός.",
+     "status": "settled"
+    },
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11981484",
+     "n": 14,
+     "sentence": "Γεννήθηκε στις 2 Δεκεμβρίου 1944 στη περιοχή της Ανάληψης στη Θεσσαλονίκη, όπου και μεγάλωσε.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392570096",
+     "n": 2,
+     "sentence": "Savvopoulos was born on 2 December 1944 in the Analipsi neighbourhood of Thessaloniki, Greece, in a middle-class family.",
      "status": "settled"
     }
    ]

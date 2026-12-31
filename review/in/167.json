@@ -1,32 +1,30 @@
 {
- "key": "Q3141331|fact|studied|wd:Q90|",
- "musician": "Houria Aïchi",
- "musician_qid": "Q3141331",
+ "key": "Q3066919|link|student_of|wd:Q13057376",
+ "musician": "Farida Parveen",
+ "musician_qid": "Q3066919",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says she performed in Paris, not that she studied there.",
+  "type": "student_of",
+  "artist": "wd:Q13057376",
+  "reason": "Claude's stage check: database check: The item is a scientist and academic, not the music teacher Osman Gani of Kushtia.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q13057376",
  "facts": [
   {
-   "role": "studied",
+   "role": "student_of",
    "names_as_read": [
-    "Paris"
+    "ওসমান গণি"
    ],
-   "matched_label": "Paris",
+   "matched_label": "M Osman Ghani",
    "how": "searched",
-   "dates": [
-    "1970s"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389837778",
-     "n": 7,
-     "sentence": "She performed regularly in Paris from the 1990s.",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223029",
+     "n": 16,
+     "sentence": "পরবর্তীতে তিনি কুষ্টিয়ার তখনকার গানের ওস্তাদ রবীন্দ্রনাথ রায়, মোতালেব বিশ্বাস এবং ওসমান গণি'র কাছে ক্ল্যাসিক্যাল শেখেন।",
      "status": "settled"
     }
    ]

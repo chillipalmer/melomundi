@@ -1,32 +1,30 @@
 {
- "key": "Q745741|fact|performed|wd:Q202088|",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q252248|fact|performed|wd:Q72259|",
+ "musician": "Link Wray",
+ "musician_qid": "Q252248",
  "mark": {
   "role": "performed",
-  "place": "wd:Q202088",
-  "reason": "Claude's stage check: database check: The band members attended a stone unveiling in Camden; no performance there is stated.",
+  "place": "wd:Q72259",
+  "reason": "Claude's stage check: database check: The sentence means Portsmouth, Virginia, but the match is Portsmouth in England.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q202088",
+ "matched_to": "Q72259",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Camden"
+    "Portsmouth"
    ],
-   "matched_label": "London Borough of Camden",
+   "matched_label": "Portsmouth",
    "how": "searched",
-   "dates": [
-    "November"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 232,
-     "sentence": "In March 2020, Madness were honoured on the Camden 'Music Walk Of Fame' with a stone unveiling, which saw members Suggs, Mike Barson, Mark Bedford, Dan Woodgate, as well as former member Cathal Smyth, in attendance.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389880243",
+     "n": 11,
+     "sentence": "He and his brothers Ray and Doug drove cabs during the day while working at night clubs in the Portsmouth and Norfolk, Virginia, area.",
      "status": "settled"
     }
    ]

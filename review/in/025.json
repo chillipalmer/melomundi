@@ -1,32 +1,46 @@
 {
- "key": "Q727394|fact|formed|wd:Q84|",
- "musician": "Asian Dub Foundation",
- "musician_qid": "Q727394",
+ "key": "Q318452|link|played_with|wd:Q347986",
+ "musician": "Air",
+ "musician_qid": "Q318452",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q84",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Farringdon, London, but the fact says only London.",
+  "type": "played_with",
+  "artist": "wd:Q347986",
+  "reason": "Claude's stage check: database check: The item is the Sex Pistols guitarist, not the touring musician who played with Air in 2007.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q84",
+ "matched_to": "Q347986",
  "facts": [
   {
-   "role": "formed",
+   "role": "played_with",
    "names_as_read": [
-    "London"
+    "Steve Jones"
    ],
-   "matched_label": "London",
+   "matched_label": "Steve Jones",
    "how": "searched",
    "dates": [
-    "summer 1993"
+    "2007"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367696504",
-     "n": 3,
-     "sentence": "Asian Dub Foundation (ADF) was formed in summer 1993 from an education workshop in Farringdon, London, run by Aniruddha Das (bass, programming) and assisted by John Pandit (mixing) which was attended by rapper Deeder Zaman.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
+     "n": 76,
+     "sentence": "They also invited Dave Palmer on their 2004 tour and drummer Earl Harvin, Vincent Taurelle and Steve Jones on their 2007 tour.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
+     "n": 115,
+     "sentence": "* Pocket Symphony (JB Dunckel, Nicolas Godin, Steve Jones, Vincent Taurelle, Earl Harvin)",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
+     "n": 125,
+     "sentence": "* Pocket Symphony (JB Dunckel, Nicolas Godin, Steve Jones, Vincent Taurelle, Earl Harvin)",
      "status": "settled"
     }
    ]

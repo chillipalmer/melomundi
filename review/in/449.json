@@ -1,30 +1,30 @@
 {
- "key": "Q19057|link|played_with|wd:Q1546385",
- "musician": "The Specials",
- "musician_qid": "Q19057",
+ "key": "Q8276684|link|teacher_of|wd:Q716344",
+ "musician": "Sun Ma Sze Tsang",
+ "musician_qid": "Q8276684",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1546385",
-  "reason": "Claude's stage check: database check: The sentence means the drummer Charley Bembridge as a person, but the item is his band The Selecter.",
+  "type": "teacher_of",
+  "artist": "wd:Q716344",
+  "reason": "Claude's stage check: database check: Karl Maka is a film actor, director and producer, plainly not a musician.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1546385",
+ "matched_to": "Q716344",
  "facts": [
   {
-   "role": "played_with",
+   "role": "teacher_of",
    "names_as_read": [
-    "Charley 'Aitch' Bembridge"
+    "麥嘉"
    ],
-   "matched_label": "The Selecter",
-   "how": "searched",
+   "matched_label": "Karl Maka",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390136115",
-     "n": 99,
-     "sentence": "They were joined by The Selecter drummer Charley 'Aitch' Bembridge, who had played in the 1970s with soul singer Ray King, a mentor to Dammers, Staple, Golding, and Hutchinson in their days before the Specials.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=95791773",
+     "n": 30,
+     "sentence": "此外，新馬師曾亦曾收麥嘉、彭熾權（廣州老倌，並在長篇電視鬧劇「七十二家房客」中飾主角「太子炳」長達二十年聞名）、黎駿聲為徒。",
      "status": "settled"
     }
    ]

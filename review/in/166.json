@@ -1,47 +1,30 @@
 {
- "key": "Q5896813|link|performed_work_by|wd:Q5857457",
- "musician": "Hetty Koes Endang",
- "musician_qid": "Q5896813",
+ "key": "Q3066919|link|student_of|wd:Q3351614",
+ "musician": "Farida Parveen",
+ "musician_qid": "Q3066919",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q5857457",
-  "reason": "Claude's stage check: database check: The 1978 songwriter Baskoro cannot be Anindyo Baskoro, a singer of a much later generation.",
+  "type": "student_of",
+  "artist": "wd:Q3351614",
+  "reason": "Claude's stage check: database check: The item is the Bangladeshi swimmer Brojen Das, not the Lalon song teacher meant.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5857457",
+ "matched_to": "Q3351614",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "student_of",
    "names_as_read": [
-    "Baskoro"
+    "ব্রজেন দাস"
    ],
-   "matched_label": "Anindyo Baskoro",
-   "how": "searched",
-   "dates": [
-    "1978",
-    "1982"
-   ],
+   "matched_label": "Brojen Das",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
-     "n": 79,
-     "sentence": "# Waktu (Pras/Baskoro, 1978)",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
-     "n": 80,
-     "sentence": "# Bahana Perdamaian (Pras/Baskoro, 1978)",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30381115",
-     "n": 87,
-     "sentence": "# Tembang Cinta Menjelang Fajar (Pras/Baskoro, 1982)",
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223029",
+     "n": 26,
+     "sentence": "পরে মোকছেদ আলী সাঁইয়ের মৃত্যুর পর খোদা বক্স সাঁই, ব্রজেন দাস, বেহাল সাঁই, ইয়াছিন সাঁই ও করিম সাঁইয়ের কাছে লালন সঙ্গীতের শিক্ষা গ্রহণ করেন।",
      "status": "settled"
     }
    ]

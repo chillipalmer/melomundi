@@ -1,32 +1,30 @@
 {
- "key": "Q6905804|link|performed_work_by|wd:Q3823038",
- "musician": "Odilio González",
- "musician_qid": "Q6905804",
+ "key": "Q6713084|fact|studied|wd:Q7587057|",
+ "musician": "M. S. Fernando",
+ "musician_qid": "Q6713084",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q3823038",
-  "reason": "Claude's stage check: database check: The matched item is a Spanish footballer, not the composer of Celos Sin Motivo.",
+  "role": "studied",
+  "place": "wd:Q7587057",
+  "reason": "Claude's stage check: database check: The sentence means St. Anthony's College in Wattala, but the item is the school in Kandy.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3823038",
+ "matched_to": "Q7587057",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "studied",
    "names_as_read": [
-    "Ismael Santiago"
+    "St. Anthony's College"
    ],
-   "matched_label": "Ismael Santiago López",
-   "how": "link",
-   "dates": [
-    "1962"
-   ],
+   "matched_label": "St. Anthony's College, Kandy",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330323954",
-     "n": 9,
-     "sentence": "González crossed over into pop music in 1962, when he recorded Celos Sin Motivo, composed by Ismael Santiago.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1370132024",
+     "n": 3,
+     "sentence": "He attended St. Anthony's College, Wattala and Christ Church College, Dehiwela.",
      "status": "settled"
     }
    ]

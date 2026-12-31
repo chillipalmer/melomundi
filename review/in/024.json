@@ -1,30 +1,37 @@
 {
- "key": "Q26690130|link|collaborated|wd:Q205352",
- "musician": "Anuel AA",
- "musician_qid": "Q26690130",
+ "key": "Q318452|link|played_with|wd:Q7358582",
+ "musician": "Air",
+ "musician_qid": "Q318452",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q205352",
-  "reason": "Claude's stage check: database check: The sentence names the singer Zion alone, but the item is the duo Zion & Lennox.",
+  "type": "played_with",
+  "artist": "wd:Q7358582",
+  "reason": "Claude's stage check: database check: The sentence means Air's touring keyboardist, not the anti-folk singer Roger Manning.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q205352",
+ "matched_to": "Q7358582",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Zion"
+    "Roger Manning"
    ],
-   "matched_label": "Zion & Lennox",
-   "how": "link",
+   "matched_label": "Roger Manning",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393615962",
-     "n": 92,
-     "sentence": "The first announced single in the project was the collaboration \"Malo\" between Anuel and Puerto Rican singer Zion and Puerto Rican rapper Randy.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
+     "n": 38,
+     "sentence": "Pour la tournée de ', Air s'entoure de musiciens américains tels que Justin Meldal-Johnsen à la basse, Brian Kehew et Roger Manning aux claviers et Brian Reitzell à la batterie.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
+     "n": 109,
+     "sentence": "* Moon Safari (JB Dunckel, Nicolas Godin, Brian Reitzell, Roger Manning , Brian Kehew, Justin Meldal Johnsen)",
      "status": "settled"
     }
    ]

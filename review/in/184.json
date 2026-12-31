@@ -1,30 +1,30 @@
 {
- "key": "Q978147|fact|studied|wd:Q514165|",
- "musician": "Jesús Guridi",
- "musician_qid": "Q978147",
+ "key": "Q13018351|link|influenced_by|wd:Q109375061",
+ "musician": "Fong Nam",
+ "musician_qid": "Q13018351",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q514165",
-  "reason": "Claude's stage check: database check: The item is a town in Micronesia, but \"Kolonian\" is Basque for Cologne, Germany.",
+  "type": "influenced_by",
+  "artist": "wd:Q109375061",
+  "reason": "Claude's stage check: database check: The sentence means the composer Charles Ives, but the item is the South Korean girl group Ive.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q514165",
+ "matched_to": "Q109375061",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced_by",
    "names_as_read": [
-    "Kolonia"
+    "ชาร์ลส์ ไอฟ์"
    ],
-   "matched_label": "Kolonia",
-   "how": "searched",
+   "matched_label": "Ive",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "eu",
-     "url": "https://eu.wikipedia.org/w/index.php?oldid=12008204",
-     "n": 46,
-     "sentence": "Guridiren hurrengo pausoa Alemaniara izan zen, Kolonian instrumentazioa lantzeko Otto Neitzel irakaslearekin.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=11188174",
+     "n": 3,
+     "sentence": "ลักษณะดนตรีของวงฟองน้ำมีการผสมผสานที่หลากหลายรูปแบบ นอกเหนือจากแนวคิดทางดนตรีไทยและพุทธศาสนาแล้ว มีอิทธิพลทางความคิดของนักดนตรีหลัก ๆ ทางตะวันตกอยู่มากโดยเฉพาะแนวคิดของ ชาร์ลส์ ไอฟ์ (Charles Ives (1874-1954)) โอลิวิเยร์ เมสสิออง (Olivier Messiaen (1908-1992)) จอห์น เคจ (John Cage (1912-1992)) และ แฟรงค์ แซปปา (Frank Zappa) เป็นต้น ในราวปี ค.ศ.",
      "status": "settled"
     }
    ]

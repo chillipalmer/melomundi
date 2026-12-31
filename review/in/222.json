@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|collaborated|wd:Q5946501",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q452278|fact|performed|wd:Q102911|",
+ "musician": "Ivana",
+ "musician_qid": "Q452278",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5946501",
-  "reason": "Claude's stage check: database check: José el Francés performs with Niño Josele on a separate track of a tribute album, not with Valderrama.",
+  "role": "performed",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: In a list of countries Холандия means the Netherlands, but the item is the region of Holland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5946501",
+ "matched_to": "Q102911",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "José el Francés"
+    "Холандия"
    ],
-   "matched_label": "José el Francés",
+   "matched_label": "Holland",
    "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "José el Francés"
-   ],
-   "matched_label": "José el Francés",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "bg",
+     "url": "https://bg.wikipedia.org/w/index.php?oldid=13055595",
+     "n": 99,
+     "sentence": "Концерти зад граница: Великобритания, Северна Македония, Турция, Испания, Гърция, Франция, Кипър, Холандия, Белгия, Германия, САЩ и Канада",
      "status": "settled"
     }
    ]

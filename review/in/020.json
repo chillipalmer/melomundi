@@ -1,30 +1,30 @@
 {
- "key": "Q2857345|fact|performed|wd:Q8686|",
- "musician": "Antonio Machín",
- "musician_qid": "Q2857345",
+ "key": "Q318452|link|influenced_by|wd:Q1698",
+ "musician": "Air",
+ "musician_qid": "Q318452",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q8686",
-  "reason": "Claude's stage check: database check: \"Shanghái\" is a nightclub in Barcelona, not the Chinese city.",
+  "type": "influenced_by",
+  "artist": "wd:Q1698",
+  "reason": "Claude's stage check: database check: The sentence says only that Dunckel grew up listening to Gainsbourg, not that he influenced the music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8686",
+ "matched_to": "Q1698",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Shanghái"
+    "Serge Gainsbourg"
    ],
-   "matched_label": "Shanghai",
-   "how": "searched",
+   "matched_label": "Serge Gainsbourg",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=170969418",
-     "n": 36,
-     "sentence": "Actuó en algunas salas de fiestas de Barcelona como \"Shanghái\" (llamada, tras el cambio de nombres extranjeros por nombres castellanos, \"Sala Bolero\"), cobrando veinticinco pesetas diarias.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
+     "n": 59,
+     "sentence": "Dunckel grew up listening to both classical and electronic music, especially Kraftwerk, as well as the 1960s and 1970s music of Serge Gainsbourg.",
      "status": "settled"
     }
    ]

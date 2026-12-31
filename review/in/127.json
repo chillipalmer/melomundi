@@ -1,32 +1,70 @@
 {
- "key": "Q137212360|fact|born|wd:Q49244|",
- "musician": "Etelvina Maldonado",
- "musician_qid": "Q137212360",
+ "key": "Q3017545|link|work_performed_by|wd:Q6153427",
+ "musician": "Dennis Bovell",
+ "musician_qid": "Q3017545",
  "mark": {
-  "role": "born",
-  "place": "wd:Q49244",
-  "reason": "Claude's stage check: database check: The sentence means Santa Ana in Bolívar, Colombia, but the item is Santa Ana, California.",
+  "type": "work_performed_by",
+  "artist": "wd:Q6153427",
+  "reason": "Claude's stage check: database check: The sentence says he experimented with the sound of \"Silly Games\", not that he wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q49244",
+ "matched_to": "Q6153427",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Santa Ana"
+    "Janet Kay"
    ],
-   "matched_label": "Santa Ana",
-   "how": "searched",
+   "matched_label": "Janet Kay",
+   "how": "link",
    "dates": [
-    "25 April 1932"
+    "2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1329933512",
-     "n": 2,
-     "sentence": "Etelvina Maldonado de la Hoz was born on 25 April 1932 in Santa Ana, in the Colombian department of Bolívar.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382343780",
+     "n": 32,
+     "sentence": "*Dub Dem Silly Volume 2 (2006), Arawak – Dennis Bovell featuring Janet Kay",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Janet Kay"
+   ],
+   "matched_label": "Janet Kay",
+   "how": "link",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382343780",
+     "n": 32,
+     "sentence": "*Dub Dem Silly Volume 2 (2006), Arawak – Dennis Bovell featuring Janet Kay",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Janet Kay"
+   ],
+   "matched_label": "Janet Kay",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382343780",
+     "n": 9,
+     "sentence": "He experimented with combining disco rhythms and reggae, most notably on Janet Kay's hit single \"Silly Games\".",
      "status": "settled"
     }
    ]

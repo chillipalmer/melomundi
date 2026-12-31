@@ -1,30 +1,32 @@
 {
- "key": "Q6298712|fact|lived|wd:Q99|",
- "musician": "Jua Cali",
- "musician_qid": "Q6298712",
+ "key": "Q336272|link|collaborated|wd:Q1774166",
+ "musician": "George Clinton",
+ "musician_qid": "Q336272",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q99",
-  "reason": "Claude's stage check: database check: The sentence means the California neighbourhood of Nairobi, not the US state.",
+  "type": "collaborated",
+  "artist": "wd:Q1774166",
+  "reason": "Claude's stage check: database check: The sentence names Ralph Myerz himself, who has his own item, not the band with Jack Herren.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q99",
+ "matched_to": "Q1774166",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "California"
+    "Ralph Myerz"
    ],
-   "matched_label": "California",
+   "matched_label": "Ralph Myerz and the Jack Herren Band",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2013"
+   ],
    "sentences": [
     {
-     "lang": "sw",
-     "url": "https://sw.wikipedia.org/w/index.php?oldid=1600331",
-     "n": 5,
-     "sentence": "Jua Cali alilelewa katika maadili makali ya Kikatoliki mtaani California Mashariki ya jiji la Nairobi Alianza mtindo wa kufululiza maneno akiwa na umri wa miaka kumi, akitiwa moyo na kaka yake Christopher Sati.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393960218",
+     "n": 150,
+     "sentence": "* 2013: \"Do the Damn Thang\" (from the Ralph Myerz album Supersonic Pulse)",
      "status": "settled"
     }
    ]

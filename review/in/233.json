@@ -1,32 +1,30 @@
 {
- "key": "Q1738570|fact|performed|wd:Q681144|",
- "musician": "Kemuri",
- "musician_qid": "Q1738570",
+ "key": "Q84114|fact|lived|wd:Q5328165|",
+ "musician": "John Adams",
+ "musician_qid": "Q84114",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q681144",
-  "reason": "Claude's stage check: database check: The sentence means the Zepp hall in Tokyo, but the item is the whole chain and is placed in Sapporo.",
+  "role": "lived",
+  "place": "wd:Q5328165",
+  "reason": "Claude's stage check: database check: The sentence means East Concord, New Hampshire, but the item is in New York State.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q681144",
+ "matched_to": "Q5328165",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Zepp"
+    "East Concord"
    ],
-   "matched_label": "Zepp",
-   "how": "link",
-   "dates": [
-    "9 December 2007"
-   ],
+   "matched_label": "East Concord",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390994333",
-     "n": 6,
-     "sentence": "Their last show was on 9 December 2007, at the Zepp in Tokyo also their final show in Oxnard, California.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390561775",
+     "n": 20,
+     "sentence": "As an adolescent, he lived in Woodstock, Vermont, for five years before moving to East Concord, New Hampshire, and his family spent summers on the shores of Lake Winnipesaukee, where his grandfather ran a dance hall.",
      "status": "settled"
     }
    ]

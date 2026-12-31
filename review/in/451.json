@@ -1,30 +1,32 @@
 {
- "key": "Q131577832|link|collaborated|wd:Q713461",
- "musician": "Theodora",
- "musician_qid": "Q131577832",
+ "key": "Q7640342|fact|born|wd:Q6109487|",
+ "musician": "Sunil Santha",
+ "musician_qid": "Q7640342",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q713461",
-  "reason": "Claude's stage check: database check: The producer MEI on a French EP is not the Taiwanese singer A-Mei.",
+  "role": "born",
+  "place": "wd:Q6109487",
+  "reason": "Claude's stage check: database check: The sentence gives Dehiyagatha, Ja-Ela, so Ja-Ela alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q713461",
+ "matched_to": "Q6109487",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "MEI"
+    "Ja-Ela"
    ],
-   "matched_label": "A-Mei",
+   "matched_label": "Ja-Ela",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "14 April 1915"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392433252",
-     "n": 56,
-     "sentence": "The EP featured guest appearances from Implaccable and production contributions from Pedro Da Linha, Sutus, Koboi, MEI, Neophron, and Suave.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389706713",
+     "n": 4,
+     "sentence": "Sunil Santha was born on 14 April 1915 on the Sinhalese New Year's Day in Dehiyagatha, Ja-Ela, Sri Lanka.",
      "status": "settled"
     }
    ]

@@ -1,58 +1,32 @@
 {
- "key": "Q1969558|link|played_with|wd:Q11221631",
- "musician": "Otomo Yoshihide",
- "musician_qid": "Q1969558",
+ "key": "Q722618|link|played_with|wd:Q2744274",
+ "musician": "Mario Bauzá",
+ "musician_qid": "Q722618",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q11221631",
-  "reason": "Claude's stage check: database check: The sentence names the person Naoko Eto, but the item is the band Giulietta Machine.",
+  "artist": "wd:Q2744274",
+  "reason": "Claude's stage check: database check: The sentence lists the concert's performers without saying that Bauzá played with them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q11221631",
+ "matched_to": "Q2744274",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "江藤直子"
-   ],
-   "matched_label": "Giulietta Machine",
-   "how": "searched",
-   "dates": [
-    "2015年",
-    "2016年"
-   ],
-   "sentences": [
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
-     "n": 288,
-     "sentence": "* 岸辺の旅（2015年） - 江藤直子と共作",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
-     "n": 342,
-     "sentence": "* トットてれび（2016年4月 - 6月、NHK）Sachiko M、江藤直子と共作",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "江藤直子"
+    "Bobby Capó"
    ],
-   "matched_label": "Giulietta Machine",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Bobby Capó",
+   "how": "link",
+   "dates": [
+    "1979"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=111859447",
-     "n": 104,
-     "sentence": "メンバーはPhew(vo)、山本精一(g)（ex.BOREDOMS）、大友良英(tt,g)、江藤直子(key)、西村雄介(b)、植村昌弘(ds)。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384407421",
+     "n": 32,
+     "sentence": "The concert featured pianist Billy Taylor, singers Bobby Capó and Graciela, Machito, Jorge Dalto, Chocolate Armenteros and Mario Rivera and was a follow-up to CCCADI's 1979 tribute at Alice Tully Hall which revived Bauza's career.",
      "status": "settled"
     }
    ]

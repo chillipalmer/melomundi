@@ -1,30 +1,30 @@
 {
- "key": "Q6073645|link|influenced|wd:Q887911",
- "musician": "Petrona Martínez",
- "musician_qid": "Q6073645",
+ "key": "Q11034121|fact|performed|wd:Q970|",
+ "musician": "Nyota Ndogo",
+ "musician_qid": "Q11034121",
  "mark": {
-  "type": "influenced",
-  "artist": "wd:Q887911",
-  "reason": "Claude's stage check: database check: The sentence only lists names and does not state that she influenced them.",
+  "role": "performed",
+  "place": "wd:Q970",
+  "reason": "Claude's stage check: database check: Representing Kenya in Comoros does not say that she performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q887911",
+ "matched_to": "Q970",
  "facts": [
   {
-   "role": "influenced",
+   "role": "performed",
    "names_as_read": [
-    "Bomba Estéreo"
+    "Comoros"
    ],
-   "matched_label": "Bomba Estéreo",
-   "how": "link",
+   "matched_label": "Comoros",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175253858",
-     "n": 12,
-     "sentence": "Algunos de ellos son los Aterciopelados, el Checo Acosta, Carlos Vives, Bomba Estéreo, entre otros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1336560325",
+     "n": 20,
+     "sentence": "She also represented Kenya in Comoros.",
      "status": "settled"
     }
    ]

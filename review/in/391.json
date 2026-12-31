@@ -1,32 +1,30 @@
 {
- "key": "Q665979|link|has_member|wd:Q7632353",
- "musician": "Reel Big Fish",
- "musician_qid": "Q665979",
+ "key": "Q17107750|fact|lived|wd:Q3068390|",
+ "musician": "Ramilison Besigara",
+ "musician_qid": "Q17107750",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7632353",
-  "reason": "Claude's stage check: database check: The member is Brian Robertson, but the fact is matched to the person's other band, Suburban Legends.",
+  "role": "lived",
+  "place": "wd:Q3068390",
+  "reason": "Claude's stage check: database check: The sentence means Fenoarivo in the central highlands, not the one near Farafangana in the south-east.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7632353",
+ "matched_to": "Q3068390",
  "facts": [
   {
-   "role": "has_member",
+   "role": "lived",
    "names_as_read": [
-    "Brian Robertson"
+    "Fenoarivo"
    ],
-   "matched_label": "Suburban Legends",
-   "how": "link",
-   "dates": [
-    "June 2019"
-   ],
+   "matched_label": "Fenoarivo, Farafangana",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394081450",
-     "n": 66,
-     "sentence": "Brian Robertson of Suburban Legends played with the band from June 2019 until their touring hiatus starting in 2020.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1320194354",
+     "n": 0,
+     "sentence": "Ramilison Besigara (Ramilison \"Mr. Many-Cigarettes\"), also known as Dadamily Besigara, was a Malagasy hiragasy troupe leader from Fenoarivo in the central highlands of Madagascar.",
      "status": "settled"
     }
    ]

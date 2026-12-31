@@ -1,47 +1,30 @@
 {
- "key": "Q599296|fact|born|wd:Q594405|",
- "musician": "Luis Alberti",
- "musician_qid": "Q599296",
+ "key": "Q541493|fact|performed|wd:Q4354708|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
-  "role": "born",
-  "place": "wd:Q594405",
-  "reason": "Claude's stage check: database check: The sentences mean the town of La Vega, but the item is La Vega Province.",
+  "role": "performed",
+  "place": "wd:Q4354708",
+  "reason": "Claude's stage check: database check: The sentence means the Alexandrovsk near Yekaterinoslav, now Zaporizhzhia, but the item is a town in Murmansk Oblast.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q594405",
+ "matched_to": "Q4354708",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "La Vega"
+    "Александровск"
    ],
-   "matched_label": "La Vega Province",
-   "how": "link",
-   "dates": [
-    "6 April 1906",
-    "6 de abril de 1906"
-   ],
+   "matched_label": "Alexandrovsk",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376967336",
-     "n": 1,
-     "sentence": "Born Luis Felipe Alberti Mieses in La Vega, Dominican Republic, he is descended from a family full of musicians.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175497532",
-     "n": 0,
-     "sentence": "Luis Felipe Alberti Mieses (La Vega, República Dominicana, 6 de abril de 1906 – Santiago de los Caballeros, 26 de enero de 1976) fue un músico, arreglista, director y compositor dominicano.",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175497532",
-     "n": 2,
-     "sentence": "Luis Alberti nació en La Vega, descendiente de una familia donde el oficio de músico no era algo extraño .",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 22,
+     "sentence": "Розанова, до революции 1917 года играл в ряде театров миниатюр: Большой Ришельевский, Малый Ришельевский, «Интимный», Весёлый, передвижной театр миниатюр «Мозаика», Херсонский театр миниатюр; был артистом антрепризы Н. И. Собольщикова-Самарина в Киеве, Одессе, Херсоне, Феодосии, Александровске, Екатеринославе, Москве.",
      "status": "settled"
     }
    ]

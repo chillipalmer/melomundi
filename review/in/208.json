@@ -1,52 +1,30 @@
 {
- "key": "Q762682|link|collaborated|wd:Q5492371",
- "musician": "Juanito Valderrama",
- "musician_qid": "Q762682",
+ "key": "Q13567235|fact|studied|wd:Q7589481|",
+ "musician": "H. R. Jothipala",
+ "musician_qid": "Q13567235",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5492371",
-  "reason": "Claude's stage check: database check: Potito is a different flamenco singer from Nyno Vargas, and the list gives separate performances on a tribute album.",
+  "role": "studied",
+  "place": "wd:Q7589481",
+  "reason": "Claude's stage check: database check: The sentence means St Lawrence College in Maradana, Colombo, not the school in Ramsgate, England.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5492371",
+ "matched_to": "Q7589481",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "Potito"
+    "ශාන්ත ලෝරන්ස් විද්‍යාලය"
    ],
-   "matched_label": "Nyno Vargas",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "St Lawrence College",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Potito"
-   ],
-   "matched_label": "Nyno Vargas",
-   "how": "link",
-   "dates": [
-    "2003"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175804363",
-     "n": 34,
-     "sentence": "En 2003 se publica el álbum Tributo flamenco a don Juan Valderrama con las interpretaciones de Juanito Valderrama con Paco de Lucía, Potito, Vicente Amigo y El Pele, Miguel Poveda y Juan Carmona, Montse Cortés, Pepe de Lucía y El Paquete, Guadiana, Arcángel, Carmen Linares, Diego el Cigala y José el Francés con el Niño Josele.",
+     "lang": "si",
+     "url": "https://si.wikipedia.org/w/index.php?oldid=657781",
+     "n": 5,
+     "sentence": "ඔහු අධ්‍යාපනය ලැබුවේ මරදාන ශාන්ත ලෝරන්ස් විද්‍යාලය සහ දෙමටගොඩ ශාන්ත ජෝන් විද්‍යාලයෙනි.",
      "status": "settled"
     }
    ]

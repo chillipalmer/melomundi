@@ -1,32 +1,46 @@
 {
- "key": "Q1380105|link|collaborated|wd:Q6279381",
- "musician": "Manolo Sanlúcar",
- "musician_qid": "Q1380105",
+ "key": "Q6270848|link|has_member|wd:Q20016542",
+ "musician": "Los Huasos Quincheros",
+ "musician_qid": "Q6270848",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6279381",
-  "reason": "Claude's stage check: database check: The sentence means the choreographer José Granero, not the clarinetist José González Granero.",
+  "type": "has_member",
+  "artist": "wd:Q20016542",
+  "reason": "Claude's stage check: database check: The item is an Argentine footballer, not the Chilean singer and guitarist.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6279381",
+ "matched_to": "Q20016542",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "José Granero"
+    "Gerardo Ríos"
    ],
-   "matched_label": "José González Granero",
-   "how": "searched",
+   "matched_label": "Gerardo Ríos",
+   "how": "link",
    "dates": [
-    "13 July 1984"
+    "1956–1958"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362376635",
-     "n": 32,
-     "sentence": "The Ballet Nacional de España repertory page lists the absolute premiere of Medea on 13 July 1984 at the Teatro de la Zarzuela in Madrid and credits José Granero with choreography and Manolo Sanlúcar with the original music.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
+     "n": 9,
+     "sentence": "They invited Alfredo Sauvalle and Gerardo Ríos to join them.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
+     "n": 59,
+     "sentence": "*Gerardo Ríos, voice and guitar (1956–1958)",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175984323",
+     "n": 8,
+     "sentence": "Carlos Morgan y Jorge Montaldo decidieron continuar a toda costa con el conjunto, invitando a Alfredo Sauvalle y Gerardo Ríos.",
      "status": "settled"
     }
    ]

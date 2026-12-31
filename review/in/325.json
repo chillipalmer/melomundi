@@ -1,32 +1,48 @@
 {
- "key": "Q1969558|link|played_with|wd:Q56259927",
- "musician": "Otomo Yoshihide",
- "musician_qid": "Q1969558",
+ "key": "Q584239|link|performed_work_by|wd:Q1882870",
+ "musician": "Manhattan Brothers",
+ "musician_qid": "Q584239",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q56259927",
-  "reason": "Claude's stage check: database check: Mi Yeon on the 2003 album is a different musician, not the singer of the K-pop group i-dle.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1882870",
+  "reason": "Claude's stage check: database check: The sentence says Davashe led their backing band, not that they performed a work he wrote.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q56259927",
+ "matched_to": "Q1882870",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Mi Yeon"
+    "Mackay Davashe"
    ],
-   "matched_label": "Cho Mi-yeon",
-   "how": "searched",
-   "dates": [
-    "2003"
-   ],
+   "matched_label": "Mackay Davashe",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
-     "n": 88,
-     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388783142",
+     "n": 4,
+     "sentence": "In the 1950s, the Manhattan Brothers chose as their backing band a musical group led by Mackay Davashe. Band guitarist General Duze said that composer Davashe helped the Manhattan Brothers develop a unique, personal style by bringing in African influences.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Mackay Davashe"
+   ],
+   "matched_label": "Mackay Davashe",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388783142",
+     "n": 4,
+     "sentence": "In the 1950s, the Manhattan Brothers chose as their backing band a musical group led by Mackay Davashe.",
      "status": "settled"
     }
    ]
@@ -34,19 +50,19 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Mi Yeon"
+    "Mackay Davashe"
    ],
-   "matched_label": "Cho Mi-yeon",
-   "how": "searched",
+   "matched_label": "Mackay Davashe",
+   "how": "link",
    "dates": [
-    "2003"
+    "1950s"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388649413",
-     "n": 88,
-     "sentence": "* Loose Community (2003) with Park Je Chun and Mi Yeon",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388783142",
+     "n": 4,
+     "sentence": "In the 1950s, the Manhattan Brothers chose as their backing band a musical group led by Mackay Davashe.",
      "status": "settled"
     }
    ]

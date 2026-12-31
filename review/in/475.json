@@ -1,32 +1,30 @@
 {
- "key": "Q3510533|fact|born|wd:Q836657|",
- "musician": "Yusuf Olatunji",
- "musician_qid": "Q3510533",
+ "key": "Q656291|link|has_member|wd:Q6141435",
+ "musician": "The Stanley Brothers",
+ "musician_qid": "Q656291",
  "mark": {
-  "role": "born",
-  "place": "wd:Q836657",
-  "reason": "Claude's stage check: database check: The sentence names the village of Gbegbinlawo, and the fact says only Ogun State.",
+  "type": "has_member",
+  "artist": "wd:Q6141435",
+  "reason": "Claude's stage check: database check: The item is a Danish composer, not the bluegrass fiddler of the Stanley Brothers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q836657",
+ "matched_to": "Q6141435",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "Ogun State"
+    "James Price"
    ],
-   "matched_label": "Ogun State",
-   "how": "link",
-   "dates": [
-    "1905 or 1906"
-   ],
+   "matched_label": "James Price",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1376728914",
-     "n": 1,
-     "sentence": "Olatunji was purportedly born in 1905 or 1906 in Gbegbinlawo, a village in Ogun State, southwestern Nigeria, although some historical accounts suggest he hailed from Iseyin in Oyo State.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390280384",
+     "n": 54,
+     "sentence": "*James Price (fiddle)",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q1702125|link|collaborated|wd:Q5958187",
- "musician": "Pablo Lescano",
- "musician_qid": "Q1702125",
+ "key": "Q310582|fact|performed|wd:Q810961|",
+ "musician": "Matisyahu",
+ "musician_qid": "Q310582",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q5958187",
-  "reason": "Claude's stage check: database check: The sentence credits Karina and Pablo Granados and does not mention Lescano.",
+  "role": "performed",
+  "place": "wd:Q810961",
+  "reason": "Claude's stage check: database check: The sentence means Park City, Utah, not Battery Park City in New York.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5958187",
+ "matched_to": "Q810961",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Karina"
+    "Park City"
    ],
-   "matched_label": "Karina Jésica Tejeda",
-   "how": "link",
+   "matched_label": "Battery Park City",
+   "how": "searched",
    "dates": [
-    "2011"
+    "2007"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176705374",
-     "n": 36,
-     "sentence": "* 2011: Ámame - Karina / Pablo Granados",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392796139",
+     "n": 47,
+     "sentence": "While attending the festival, he performed in an impromptu concert at the Park City Film Music Festival in Park City, Utah.",
      "status": "settled"
     }
    ]

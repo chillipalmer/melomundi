@@ -1,32 +1,32 @@
 {
- "key": "Q559269|link|work_performed_by|wd:Q1356252",
- "musician": "Zeca Afonso",
- "musician_qid": "Q559269",
+ "key": "Q705847|fact|born|wd:Q1183|",
+ "musician": "Tito Rodríguez",
+ "musician_qid": "Q705847",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q1356252",
-  "reason": "Claude's stage check: database check: The sentence only lists performers at an event and does not say UHF performed a work by Afonso.",
+  "role": "born",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence gives Barrio Obrero, Santurce, and the fact says only Puerto Rico.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1356252",
+ "matched_to": "Q1183",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "born",
    "names_as_read": [
-    "UHF"
+    "Puerto Rico"
    ],
-   "matched_label": "UHF",
-   "how": "link",
+   "matched_label": "Puerto Rico",
+   "how": "searched",
    "dates": [
-    "1994"
+    "January 4, 1923"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383882231",
-     "n": 136,
-     "sentence": "Performers at this event included Brigada Victor Jara, Censurados, Delfins, Diva, Entre Aspas, Essa Entente, Frei Fado D'El Rei, GNR, Madredeus, Mão Morta, Opus Ensemble, Peste & Sida, Resistência, Ritual Tejo, Sérgio Godinho, Sétima Legião, Sitiados, Tubarões, UHF, Vozes da Rádio, and Xutos & Pontapés.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391194137",
+     "n": 6,
+     "sentence": "Tito Rodríguez was born in Barrio Obrero, Santurce, Puerto Rico, to José Rodríguez Fuentes, a construction worker from San Sebastián, Puerto Rico and Severina Lozada from Holguín, Cuba.",
      "status": "settled"
     }
    ]

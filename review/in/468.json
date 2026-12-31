@@ -1,32 +1,30 @@
 {
- "key": "Q334180|fact|lived|wd:Q3145654|",
- "musician": "Xavier Cugat",
- "musician_qid": "Q334180",
+ "key": "Q924993|link|collaborated|wd:Q1256129",
+ "musician": "The Orb",
+ "musician_qid": "Q924993",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3145654",
-  "reason": "Claude's stage check: database check: The sentence means the Ritz in Barcelona, not the Ritz in Madrid.",
+  "type": "collaborated",
+  "artist": "wd:Q1256129",
+  "reason": "Claude's stage check: database check: The sentence names Tim Bran himself, not his band Dreadzone.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3145654",
+ "matched_to": "Q1256129",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Ritz Barcelona hotel"
+    "Tim Bran"
    ],
-   "matched_label": "Mandarin Oriental Ritz, Madrid",
+   "matched_label": "Dreadzone",
    "how": "searched",
-   "dates": [
-    "1972"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1380896094",
-     "n": 76,
-     "sentence": "After a stroke left him partially paralyzed in 1969, in 1972 Cugat returned to Catalonia, living in a suite at the Ritz Barcelona hotel.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384883221",
+     "n": 129,
+     "sentence": "Fehlmann is absent on The Dream and Paterson was instead reunited with Youth and joined by Tim Bran of Dreadzone.",
      "status": "settled"
     }
    ]

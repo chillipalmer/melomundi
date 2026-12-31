@@ -1,41 +1,52 @@
 {
- "key": "Q13015875|fact|born|wd:Q380761|",
- "musician": "Noknoi",
- "musician_qid": "Q13015875",
+ "key": "Q3840416|link|played_with|wd:Q1708912",
+ "musician": "Luis Segura",
+ "musician_qid": "Q3840416",
  "mark": {
-  "role": "born",
-  "place": "wd:Q380761",
-  "reason": "Claude's stage check: database check: The Thai sentence names the village Ban Chom in Yang Chum Noi, but the fact gives only the province.",
+  "type": "played_with",
+  "artist": "wd:Q1708912",
+  "reason": "Claude's stage check: database check: The sentence is only a fragment with the name and does not state that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q380761",
+ "matched_to": "Q1708912",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Sisaket Province",
-    "จังหวัดศรีสะเกษ"
+    "José Alberto \"El Canario\""
    ],
-   "matched_label": "Si Sa Ket",
+   "matched_label": "José Alberto, el Canario",
    "how": "link",
    "dates": [
-    "11 October 1957",
-    "11 ตุลาคม พ.ศ. 2500"
+    "2020"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377962075",
-     "n": 3,
-     "sentence": "Noknoi was born as Urai Sihawong () on 11 October 1957 in Sisaket Province.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381091888",
+     "n": 362,
+     "sentence": "José Alberto \"El Canario\")",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "José Alberto \"El Canario\""
+   ],
+   "matched_label": "José Alberto, el Canario",
+   "how": "link",
+   "dates": [
+    "2020"
+   ],
+   "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13331128",
-     "n": 2,
-     "sentence": "2500 อยู่ที่บ้านจอม ตำบลยางชุมน้อย อำเภอยางชุมน้อย จังหวัดศรีสะเกษ เป็นบุตรสาวคนสุดท้องในจำนวนพี่น้อง 6 คน ของนายสม สีหะวงษ์ และ นางผัน สีหะวงษ์ เป็นศิลปินลูกทุ่งหมอลำ นกน้อยเริ่มต้นการเข้าสู่วงการบันเทิงโดยเข้าประกวดร้องเพลงที่สถานีวิทยุ เธอกวาดรางวัลชนะเลิศมาทุกเวที ด้วยคะแนนที่เป็นเอกฉันท์ปราศจากข้อกังขา โดยเธอมักจะใช้เพลงของ ผ่องศรี วรนุช และ เรียม ดาราน้อยไปประกวด และได้มาสมัครเข้าร่วมวงดนตรีเพชรพิณทองของนพดล ดวงพร ในตำแหน่งนักร้อง แต่เนื่องด้วยเธอยังเด็กมากจึงได้รับหน้าที่เลี้ยงลูกให้หัวหน้าวงและเป็นหางเครื่องในเวลาต่อมา ก่อนที่จะได้บันทึกเสียงเพลงแรกในชีวิตคือเพลง \"คอยรักจากเสียงพิณ\" และยังมีอีกหลายบทเพลงเช่น ดำขี่หลี่ สัจจาหญิง ภาพถ่ายวิญญาณรัก เหมือนดั่งนกขมิ้น คอยอ้ายบ่มา ซึ่งสร้างชื่อให้เธอเป็นที่รู้จักทั่วภาคอิสาน",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381091888",
+     "n": 362,
+     "sentence": "José Alberto \"El Canario\")",
      "status": "settled"
     }
    ]

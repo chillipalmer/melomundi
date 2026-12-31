@@ -1,32 +1,32 @@
 {
- "key": "Q5964783|fact|performed|wd:Q6170844|",
- "musician": "La Perla de Cádiz",
- "musician_qid": "Q5964783",
+ "key": "Q2608238|fact|performed|wd:Q1585008|",
+ "musician": "José José",
+ "musician_qid": "Q2608238",
  "mark": {
   "role": "performed",
-  "place": "wd:Q6170844",
-  "reason": "Claude's stage check: database check: The sentence means the Zambra tablao in Madrid, not the village in Córdoba province.",
+  "place": "wd:Q1585008",
+  "reason": "Claude's stage check: database check: The sentence puts the venue in Miami, but the matched item is the Hard Rock Hotel near Las Vegas.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6170844",
+ "matched_to": "Q1585008",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Zambra"
+    "Hard Rock Hotel & Casino"
    ],
-   "matched_label": "Zambra",
-   "how": "searched",
+   "matched_label": "Hard Rock Hotel and Casino",
+   "how": "link",
    "dates": [
-    "1960"
+    "2012"
    ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176727036",
-     "n": 3,
-     "sentence": "En el año 1960 debutó en el tablao Zambra de Madrid.",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176664664",
+     "n": 121,
+     "sentence": "Como celebración a sus cincuenta años carrera, en 2012 José dio un concierto en el Hard Rock Hotel & Casino, ubicado en Miami.",
      "status": "settled"
     }
    ]

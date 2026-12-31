@@ -1,32 +1,32 @@
 {
- "key": "Q6682540|link|performed_work_by|wd:Q3067901",
- "musician": "Los Bukis",
- "musician_qid": "Q6682540",
+ "key": "Q12494180|fact|studied|wd:Q5942027|",
+ "musician": "Lay Zhang",
+ "musician_qid": "Q12494180",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q3067901",
-  "reason": "Claude's stage check: database check: The sentence says the band appeared in a film with a theme by Curiel, not that they performed his work.",
+  "role": "studied",
+  "place": "wd:Q5942027",
+  "reason": "Claude's stage check: database check: He studied at the High School Attached to Hunan Normal University, not at the university matched.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3067901",
+ "matched_to": "Q5942027",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "studied",
    "names_as_read": [
-    "Federico Curiel"
+    "High School Attached to Hunan Normal University"
    ],
-   "matched_label": "Federico Curiel",
+   "matched_label": "Hunan Normal University",
    "how": "link",
    "dates": [
-    "1983"
+    "2008"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176659045",
-     "n": 16,
-     "sentence": "En 1983, junto a otras agrupaciones como Los Potros y Los Solitarios, incursionan en el cine con la película Las Musiqueras, tema del cantautor mexicano Federico Curiel.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394111824",
+     "n": 18,
+     "sentence": "At the time, he was 16 years old and studying at the High School Attached to Hunan Normal University.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q7720730|link|has_member|wd:Q7741602",
- "musician": "The Bushwackers",
- "musician_qid": "Q7720730",
+ "key": "Q45156896|fact|performed|wd:Q491511|",
+ "musician": "SsingSsing",
+ "musician_qid": "Q45156896",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7741602",
-  "reason": "Claude's stage check: database check: The sentence means the person Rory Phillips; the item is an American band.",
+  "role": "performed",
+  "place": "wd:Q491511",
+  "reason": "Claude's stage check: database check: The sentence means clubs in the Hongdae area, not Hongik University itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7741602",
+ "matched_to": "Q491511",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Rory Phillips"
+    "홍대"
    ],
-   "matched_label": "The Impossibles",
+   "matched_label": "Hongik University",
    "how": "searched",
    "dates": [
-    "2019–present"
+    "2014"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379499146",
-     "n": 110,
-     "sentence": "* Rory Phillips – Bass, Electric Guitar (2019–present)",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42678440",
+     "n": 1,
+     "sentence": "2014년에 결성되어 홍대 클럽 등지에서 활동하다 2017년 NPR의 타이니 데스크 콘서트와 웹스터 홀의 글로벌페스트에서 공연한 후 국제적인 주목을 받았다.",
      "status": "settled"
     }
    ]

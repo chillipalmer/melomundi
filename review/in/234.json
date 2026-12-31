@@ -1,32 +1,30 @@
 {
- "key": "Q35366991|fact|born|wd:Q1380487|",
- "musician": "Khalil Farah",
- "musician_qid": "Q35366991",
+ "key": "Q84114|link|student_of|wd:Q5039793",
+ "musician": "John Adams",
+ "musician_qid": "Q84114",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1380487",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific village of Dabrousa on Sai island.",
+  "type": "student_of",
+  "artist": "wd:Q5039793",
+  "reason": "Claude's stage check: database check: The matched item is a sport wrestler, not the composer's father Carl Adams.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1380487",
+ "matched_to": "Q5039793",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "جزيرة صاي"
+    "Carl Adams"
    ],
-   "matched_label": "Saï",
-   "how": "link",
-   "dates": [
-    "1894"
-   ],
+   "matched_label": "Carl Adams",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77481101",
-     "n": 2,
-     "sentence": "ولد خليل فرح في قرية دبروسة بجزيرة صاي بشمال السودان مركز وادي حلفا في عام 1894م",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390561775",
+     "n": 24,
+     "sentence": "In the third grade, Adams took up the clarinet, initially taking lessons from his father, Carl Adams, and later with Boston Symphony Orchestra bass clarinetist Felix Viscuglia.",
      "status": "settled"
     }
    ]

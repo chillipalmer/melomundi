@@ -1,30 +1,32 @@
 {
- "key": "Q1380105|link|student_of|wd:Q23907115",
- "musician": "Manolo Sanlúcar",
- "musician_qid": "Q1380105",
+ "key": "Q6270848|fact|performed|wd:Q10583424|",
+ "musician": "Los Huasos Quincheros",
+ "musician_qid": "Q6270848",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q23907115",
-  "reason": "Claude's stage check: database check: The father Isidro Muñoz is matched to a different person, Isidro Ortiz Muñoz.",
+  "role": "performed",
+  "place": "wd:Q10583424",
+  "reason": "Claude's stage check: database check: The sentence means the Metropolitan Opera House building, but the item is the opera company.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q23907115",
+ "matched_to": "Q10583424",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Isidro Muñoz"
+    "Metropolitan Opera House"
    ],
-   "matched_label": "Isidro Ortiz Muñoz",
+   "matched_label": "The Metropolitan Opera",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=172748702",
-     "n": 3,
-     "sentence": "Las enseñanzas recibidas por Isidro Muñoz,su padre,le habían obligado a desplazarse en bicicleta cada día de clase desde Sanlúcar a Jerez de la Frontera, ciudad donde residía el maestro Javier Molina. El joven Manolo Muñoz recibió de su padre toda la sabiduría guitarrística que éste había asimilado durante las clases recibidas en Jerez.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1310480988",
+     "n": 137,
+     "sentence": "*1980 – Performance at Metropolitan Opera House, New York.",
      "status": "settled"
     }
    ]

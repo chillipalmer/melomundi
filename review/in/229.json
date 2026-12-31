@@ -1,30 +1,32 @@
 {
- "key": "Q1712332|link|student_of|wd:Q5600785",
- "musician": "Julio Alberto Hernández",
- "musician_qid": "Q1712332",
+ "key": "Q366358|link|work_performed_by|wd:Q302400",
+ "musician": "Jimmie Rodgers",
+ "musician_qid": "Q366358",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q5600785",
-  "reason": "Claude's stage check: database check: The matched item is a dancer known as El Cachafaz, not the music teacher José Ovidio.",
+  "type": "work_performed_by",
+  "artist": "wd:Q302400",
+  "reason": "Claude's stage check: database check: The sentence only lists artists and does not say Neville performed a work by Rodgers.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5600785",
+ "matched_to": "Q302400",
  "facts": [
   {
-   "role": "student_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "José Ovidio"
+    "Aaron Neville"
    ],
-   "matched_label": "El Cachafaz",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Aaron Neville",
+   "how": "link",
+   "dates": [
+    "1997"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=156763040",
-     "n": 1,
-     "sentence": "A muy corta edad inició sus estudios de música.Sus primeros maestros fueron, Pedro Camejo, Ramón Emilio Peralta y José Ovidio, quienes le enseñaron solfeo, saxofón y piano, respectivamente.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393714905",
+     "n": 269,
+     "sentence": "The artists included Bono, Alison Krauss & Union Station, Jerry Garcia, Dickey Betts, Dwight Yoakam, Aaron Neville, John Mellencamp, Willie Nelson and others.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q505384|fact|performed|wd:Q7452231|",
- "musician": "Timbalada",
- "musician_qid": "Q505384",
+ "key": "Q2389434|fact|active|wd:Q34600|",
+ "musician": "Takemoto Gidayū",
+ "musician_qid": "Q2389434",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7452231",
-  "reason": "Claude's stage check: database check: The sentence only says where an event was held, at the Solar Cunha Guedes, and does not say the band performed.",
+  "role": "active",
+  "place": "wd:Q34600",
+  "reason": "Claude's stage check: database check: The sentence gives Shijō-gawara in Kyoto, and the fact says only Kyoto.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7452231",
+ "matched_to": "Q34600",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Corredor da Vitória"
+    "京都"
    ],
-   "matched_label": "Avenida Sete de Setembro",
+   "matched_label": "Kyoto",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "延宝5年12月"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73287136",
-     "n": 13,
-     "sentence": "O evento foi promovido pelo Núcleo de Decoração da Bahia e aconteceu no Solar Cunha Guedes, no Corredor da Vitória.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=109355455",
+     "n": 9,
+     "sentence": "延宝5年12月に京都の四条河原に芝居小屋を建てて独立した。",
      "status": "settled"
     }
    ]

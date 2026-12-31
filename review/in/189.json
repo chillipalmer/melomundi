@@ -1,30 +1,30 @@
 {
- "key": "Q710257|link|related|wd:Q8970492",
- "musician": "Jody Chiang",
- "musician_qid": "Q710257",
+ "key": "Q1022071|fact|lived|wd:Q200022|",
+ "musician": "Frank Nagai",
+ "musician_qid": "Q1022071",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q8970492",
-  "reason": "Claude's stage check: database check: He was only a former boyfriend from her youth, not a spouse, partner or relative.",
+  "role": "lived",
+  "place": "wd:Q200022",
+  "reason": "Claude's stage check: database check: The sentence means his home town Matsuyama in Miyagi, but the item is the city in Ehime.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q8970492",
+ "matched_to": "Q200022",
  "facts": [
   {
-   "role": "family",
+   "role": "lived",
    "names_as_read": [
-    "洪榮宏"
+    "松山"
    ],
-   "matched_label": "Chris Hung",
-   "how": "link",
+   "matched_label": "Matsuyama",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=96266556",
-     "n": 134,
-     "sentence": "江蕙唯一承認過的一段戀情，為其在夜總會駐唱時認識的比自己小2歲的初戀男友洪榮宏，二人苦戀3年最後因男友母親反對而分手。",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112299459",
+     "n": 74,
+     "sentence": "2008年3月には、出身地の松山で第1回フランク永井歌コンクールが開催された。",
      "status": "settled"
     }
    ]

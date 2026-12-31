@@ -1,32 +1,48 @@
 {
- "key": "Q214959|link|collaborated|wd:Q2831",
- "musician": "Harry Belafonte",
- "musician_qid": "Q214959",
+ "key": "Q290167|link|collaborated|wd:Q2612153",
+ "musician": "Étienne de Crécy",
+ "musician_qid": "Q290167",
  "mark": {
   "type": "collaborated",
-  "artist": "wd:Q2831",
-  "reason": "Claude's stage check: database check: The sentence only says Belafonte enlisted Jackson for a fundraising project, not that they shared credit on a work.",
+  "artist": "wd:Q2612153",
+  "reason": "Claude's stage check: database check: The featured singer is Madeline Follin, but the match is her group Cults.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2831",
+ "matched_to": "Q2612153",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Michael Jackson"
+    "Madeline Follin"
    ],
-   "matched_label": "Michael Jackson",
-   "how": "link",
-   "dates": [
-    "1984"
-   ],
+   "matched_label": "Cults",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392246635",
-     "n": 76,
-     "sentence": "With fundraiser Ken Kragen, he enlisted Lionel Richie, Kenny Rogers, Stevie Wonder, Quincy Jones and Michael Jackson.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242423007",
+     "n": 38,
+     "sentence": "L'album repose sur de nombreux featuring avec notamment Kilo Kish, Pos & Dave (De la Soul), la chanteuse Madeline Follin (Cults), Baxter Dury, ou encore Tom Burke du groupe anglais Citizens!.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Madeline Follin"
+   ],
+   "matched_label": "Cults",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242423007",
+     "n": 38,
+     "sentence": "L'album repose sur de nombreux featuring avec notamment Kilo Kish, Pos & Dave (De la Soul), la chanteuse Madeline Follin (Cults), Baxter Dury, ou encore Tom Burke du groupe anglais Citizens!.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q745741|link|played_with|wd:Q1546385",
- "musician": "Madness",
- "musician_qid": "Q745741",
+ "key": "Q252248|fact|born|wd:Q1454|",
+ "musician": "Link Wray",
+ "musician_qid": "Q252248",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1546385",
-  "reason": "Claude's stage check: database check: The sentence names the keyboardist James Mackie, not the band The Selecter.",
+  "role": "born",
+  "place": "wd:Q1454",
+  "reason": "Claude's stage check: database check: The birthplace is given as Dunn, North Carolina, but the fact says only North Carolina.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1546385",
+ "matched_to": "Q1454",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "James Mackie"
+    "North Carolina"
    ],
-   "matched_label": "The Selecter",
-   "how": "link",
+   "matched_label": "North Carolina",
+   "how": "searched",
    "dates": [
-    "1984"
+    "May 2, 1929"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393291944",
-     "n": 342,
-     "sentence": "* James Mackie&nbsp;– keyboards (1984) (live)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389880243",
+     "n": 4,
+     "sentence": "Wray was born on May 2, 1929, in Dunn, North Carolina, to Fred Lincoln Wray Sr. and Lillian Mae (née Coats), whom her son identified as being of Shawnee descent.",
      "status": "settled"
     }
    ]

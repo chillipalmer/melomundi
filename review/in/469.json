@@ -1,30 +1,32 @@
 {
- "key": "Q8047558|link|student_of|wd:Q4451367",
- "musician": "Yam Kim-fai",
- "musician_qid": "Q8047558",
+ "key": "Q924993|link|collaborated|wd:Q1413921",
+ "musician": "The Orb",
+ "musician_qid": "Q924993",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4451367",
-  "reason": "Claude's stage check: database check: The item is a Peking opera actor, but the sentence means her aunt, a Cantonese opera actress using the name.",
+  "type": "collaborated",
+  "artist": "wd:Q1413921",
+  "reason": "Claude's stage check: database check: The sentence names Violeta Vicci, but the item is the band Steeleye Span.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q4451367",
+ "matched_to": "Q1413921",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "小叫天"
+    "Violeta Vicci"
    ],
-   "matched_label": "Tan Xinpei",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Steeleye Span",
+   "how": "link",
+   "dates": [
+    "2025"
+   ],
    "sentences": [
     {
-     "lang": "zh",
-     "url": "https://zh.wikipedia.org/w/index.php?oldid=95658462",
-     "n": 4,
-     "sentence": "任劍輝於廣州出生，自小跟隨姨母小叫天（粵劇女小武）學習粵劇，畢業於已停辦的廣州市第三十九小學。",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384883221",
+     "n": 156,
+     "sentence": "On 10 October 2025 the Orb released their eighteenth studio album, Buddhist Hipsters, on Cooking Vinyl featuring collabarations with Roger Eno, Youth, Steve Hillage & Miquette Giraudy, Andy Falconer, Violeta Vicci, Paul Ferguson, Andy Cain, Rrome Alone and Eric Von Skywalker.",
      "status": "settled"
     }
    ]

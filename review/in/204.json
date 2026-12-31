@@ -1,30 +1,32 @@
 {
- "key": "Q581966|link|has_member|wd:Q1708979",
- "musician": "Juaneco y Su Combo",
- "musician_qid": "Q581966",
+ "key": "Q5016968|fact|performed|wd:Q738356|",
+ "musician": "Grammacks",
+ "musician_qid": "Q5016968",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q1708979",
-  "reason": "Claude's stage check: database check: The sentence means the band's Peruvian bassist, not the Mexican film director José Antonio Zorrilla.",
+  "role": "performed",
+  "place": "wd:Q738356",
+  "reason": "Claude's stage check: database check: The festival was local to the band in Dominica, but the item is Newtown, Connecticut.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1708979",
+ "matched_to": "Q738356",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Antonio Zorrilla"
+    "Newtown"
    ],
-   "matched_label": "José Antonio Zorrilla",
+   "matched_label": "Newtown",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "summer of 1972"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174560863",
-     "n": 23,
-     "sentence": "Para ese entonces Juan Wong Popolizio dirigía la agrupación y convocó a nuevos valores, entre ellos a los hermanos Tangoa, Hugo Tangoa, (primera guitarra) y discípulo del Brujo Noé, y Bruno Tangoa, (segunda guitarra), Antonio Zorrilla (bajo), Jiga (congas), Roger López (timbales), Juan Wong (teclados), Wilindoro Cacique (voz) y Hugo Vargas (presentador).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388283224",
+     "n": 7,
+     "sentence": "Locally, they had their first success in the summer of 1972, at the Harlem Festival in Newtown.",
      "status": "settled"
     }
    ]

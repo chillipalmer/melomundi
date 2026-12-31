@@ -1,32 +1,30 @@
 {
- "key": "Q5041158|link|collaborated|wd:Q1816034",
- "musician": "Carlene Davis",
- "musician_qid": "Q5041158",
+ "key": "Q436699|fact|lived|wd:Q2918297|",
+ "musician": "Banjo Paterson",
+ "musician_qid": "Q436699",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1816034",
-  "reason": "Claude's stage check: database check: The sentence names Steven \"Cat\" Coore, not his band Third World.",
+  "role": "lived",
+  "place": "wd:Q2918297",
+  "reason": "Claude's stage check: database check: The sentence gives the home as Queen Street, Woollahra, more specific than the suburb.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1816034",
+ "matched_to": "Q2918297",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Steven \"Cat\" Coore"
+    "Woollahra"
    ],
-   "matched_label": "Third World",
-   "how": "link",
-   "dates": [
-    "2018"
-   ],
+   "matched_label": "Woollahra",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1375262736",
-     "n": 24,
-     "sentence": "Her latest album, The Assignment, released in 2018, includes a duet with Marion Hall and features contributions from Tyrone Downie, Steven \"Cat\" Coore, Dean Fraser, and Lloyd Parks.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
+     "n": 40,
+     "sentence": "Their first home was in Queen Street, Woollahra.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q447989|fact|studied|wd:Q98501260|",
- "musician": "Carmen Linares",
- "musician_qid": "Q447989",
+ "key": "Q2397929|fact|lived|osm:way:554402298|",
+ "musician": "Bert Williams",
+ "musician_qid": "Q2397929",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q98501260",
-  "reason": "Claude's stage check: database check: Torres Bermejas here is a flamenco tablao in Madrid, not the castle in Granada.",
+  "role": "lived",
+  "place": "osm:way:554402298",
+  "reason": "Claude's stage check: database check: The point is in lower Manhattan near 14th Street, but 2309 Seventh Avenue is in Harlem.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q98501260",
+ "matched_to": "osm:way:554402298",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Torres Bermejas"
+    "2309 Seventh Avenue"
    ],
-   "matched_label": "Torres Bermejas Castle",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "2309 Seventh Avenue",
+   "how": "address",
+   "dates": [
+    "1922"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175149167",
-     "n": 7,
-     "sentence": "Se formó con artistas veteranos como Pepe Matrona, Fosforito y Juan Varea en los tablaos madrileños de café de Chinitas y Torres Bermejas.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393982785",
+     "n": 193,
+     "sentence": "He died at his home, 2309 Seventh Avenue in Manhattan, New York City, on March 4, 1922, at the age of 47.",
      "status": "settled"
     }
    ]

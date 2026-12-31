@@ -1,32 +1,48 @@
 {
- "key": "Q10681|fact|performed|wd:Q7088984|",
- "musician": "Alan Stivell",
- "musician_qid": "Q10681",
+ "key": "Q300430|link|collaborated|wd:Q7535347",
+ "musician": "A Guy Called Gerald",
+ "musician_qid": "Q300430",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7088984",
-  "reason": "Claude's stage check: database check: The concert was at the Olympia in Paris, but the item is the Olympia Theater in Miami.",
+  "type": "collaborated",
+  "artist": "wd:Q7535347",
+  "reason": "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7088984",
+ "matched_to": "Q7535347",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Olympia theater"
+    "Wendy Page"
    ],
-   "matched_label": "Olympia Theater",
-   "how": "searched",
-   "dates": [
-    "28 February 1972"
-   ],
+   "matched_label": "Skin Games",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1364123718",
-     "n": 25,
-     "sentence": "On 28 February 1972, Stivell performed a concert in the Olympia theater, a famous music hall in Paris, where Alan and his band played music combining traditional Celtic music with modern sounds (electric guitar, drums, etc.).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 37,
+     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Wendy Page"
+   ],
+   "matched_label": "Skin Games",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
+     "n": 37,
+     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q137212360|fact|lived|wd:Q1441140|",
- "musician": "Etelvina Maldonado",
- "musician_qid": "Q137212360",
+ "key": "Q1226921|fact|performed|wd:Q1099503|",
+ "musician": "Dion DiMucci",
+ "musician_qid": "Q1226921",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1441140",
-  "reason": "Claude's stage check: database check: The item is a municipality in Nariño, while the sentence means the Olaya Herrera area of Cartagena.",
+  "role": "performed",
+  "place": "wd:Q1099503",
+  "reason": "Claude's stage check: database check: The concert was in Clear Lake, Iowa, but the item is a lake in California.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1441140",
+ "matched_to": "Q1099503",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Olaya Herrera"
+    "Clear Lake"
    ],
-   "matched_label": "Olaya Herrera",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Clear Lake (California)",
+   "how": "searched",
+   "dates": [
+    "February 3, 1959"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1329933512",
-     "n": 4,
-     "sentence": "At the age of 15, Maldonado moved with her mother to Cartagena, and later they moved again to Olaya Herrera.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389016590",
+     "n": 44,
+     "sentence": "On February 3, 1959, after playing a concert in Clear Lake, Iowa, Holly decided to charter an overnight flight to the next venue rather than travel on the tour bus.",
      "status": "settled"
     }
    ]

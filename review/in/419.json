@@ -1,32 +1,30 @@
 {
- "key": "Q7639216|fact|born|wd:Q6900807|",
- "musician": "Sundar Popo",
- "musician_qid": "Q7639216",
+ "key": "Q193534|fact|lived|wd:Q406|",
+ "musician": "Sertab Erener",
+ "musician_qid": "Q193534",
  "mark": {
-  "role": "born",
-  "place": "wd:Q6900807",
-  "reason": "Claude's stage check: database check: Monkey Town in Barrackpore, Trinidad, is matched to Monkey River Town in Belize.",
+  "role": "lived",
+  "place": "wd:Q406",
+  "reason": "Claude's stage check: database check: The sentence gives Eyüp, Istanbul, and the fact says only Istanbul.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6900807",
+ "matched_to": "Q406",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Monkey Town"
+    "Istanbul"
    ],
-   "matched_label": "Monkey River Town",
+   "matched_label": "Istanbul",
    "how": "searched",
-   "dates": [
-    "4 November 1943"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387043264",
-     "n": 2,
-     "sentence": "Popo was born on 4 November 1943 in Monkey Town, Barrackpore, Trinidad and Tobago.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390423048",
+     "n": 26,
+     "sentence": "She spent her childhood in Eyüp, Istanbul.",
      "status": "settled"
     }
    ]

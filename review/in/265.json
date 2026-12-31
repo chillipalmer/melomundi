@@ -1,39 +1,30 @@
 {
- "key": "Q1786810|link|collaborated|wd:Q432889",
- "musician": "Lords of Acid",
- "musician_qid": "Q1786810",
+ "key": "Q3276543|fact|lived|wd:Q11511835|",
+ "musician": "Keiko Fuji",
+ "musician_qid": "Q3276543",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q432889",
-  "reason": "Claude's stage check: database check: Alana Evans is a pornographic actress guesting on one track, plainly not a musician.",
+  "role": "lived",
+  "place": "wd:Q11511835",
+  "reason": "Claude's stage check: database check: The sentence means Asahichō in Asahikawa, Hokkaido, but the item is in Hachiōji, Tokyo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q432889",
+ "matched_to": "Q11511835",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Alana Evans"
+    "旭町"
    ],
-   "matched_label": "Alana Evans",
-   "how": "link",
-   "dates": [
-    "2012"
-   ],
+   "matched_label": "Asahichō",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391728347",
-     "n": 9,
-     "sentence": "Tracks on the album included \"Children of Acid\", \"Paranormal Energy\" with Zak Bagans, and \"Pop That Tooshie\" with Alana Evans.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235847836",
-     "n": 17,
-     "sentence": "Les chansons sur l'album incluent ', ' avec Zak Bagans, et ' avec Alana Evans.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112113864",
+     "n": 21,
+     "sentence": "旭川市旭町にあった住まいは、畳もなく床が剥き出しで、裸電球一つぶら下がる部屋であった。",
      "status": "settled"
     }
    ]

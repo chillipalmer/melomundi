@@ -1,32 +1,32 @@
 {
- "key": "Q2719292|fact|performed|wd:Q984930|",
- "musician": "Viljo Vesterinen",
- "musician_qid": "Q2719292",
+ "key": "Q1092132|link|collaborated|wd:Q1254455",
+ "musician": "The Heptones",
+ "musician_qid": "Q1092132",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q984930",
-  "reason": "Claude's stage check: database check: The sentence only says he had a stroke in Ylitornio on a gig trip, not that he performed there.",
+  "type": "collaborated",
+  "artist": "wd:Q1254455",
+  "reason": "Claude's stage check: database check: The item is the American football coach, not the Jamaican record producer Joe Gibbs.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q984930",
+ "matched_to": "Q1254455",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Ylitornio"
+    "Joe Gibbs"
    ],
-   "matched_label": "Ylitornio",
+   "matched_label": "Joe Gibbs",
    "how": "link",
    "dates": [
-    "marraskuussa 1950"
+    "early 1970s"
    ],
    "sentences": [
     {
-     "lang": "fi",
-     "url": "https://fi.wikipedia.org/w/index.php?oldid=24339746",
-     "n": 35,
-     "sentence": "Hän sai halvauskohtauksen keikkamatkalla Ylitorniolla marraskuussa 1950.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392730799",
+     "n": 12,
+     "sentence": "The Heptones remained at Studio One well into the reggae era, where they cut tunes such as \"Message from a Black Man\", \"Love Won't Come Easy\", \"I Hold (Got) The Handle\", \"I Love You\", and a successful cover version of \"Suspicious Minds\", then went on to record with Joe Gibbs and Harry J in the early 1970s.",
      "status": "settled"
     }
    ]
