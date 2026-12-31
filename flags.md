@@ -1,15 +1,124 @@
 # Flag checks after the build
 
-468 facts no check has seen; 27 of them flagged, 26 new since the last build.
+2350 facts no check has seen; 133 of them flagged, 106 new since the last build.
 
 A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026, whose rules were looser, 8% of the far, 20% of the namesake, 13% of the musician and 21% of the date flags were wrong.
 
-- **far**: 23
-- **namesake**: 3
-- **musician**: 2
+- **far**: 119
+- **namesake**: 9
+- **musician**: 8
 - **date**: 0
 
 ## New since the last build
+
+- **Abana Ba Nasery** — formed — Western Province (Q38585): far: 5886 km from the musician's other places
+- **Abatte Barihun** — performed — Europe (Q46): far: 2826 km from the musician's other places
+- **Abatte Barihun** — performed — Melbourne (Q3141): far: 12041 km from the musician's other places
+- **Akli D** — performed — Africa (Q15): far: 1737 km from the musician's other places
+- **Akli D** — performed — North America (Q49): far: 7261 km from the musician's other places
+- **Alain Makaba** — studied — Europe (Q46): far: 5923 km from the musician's other places
+- **Amina Annabi** — performed — Amman (Q3805): far: 2021 km from the musician's other places
+- **Amina Annabi** — performed — New York City (Q60): far: 5570 km from the musician's other places
+- **Amina Annabi** — performed — Scandinavia (Q21195): far: 1705 km from the musician's other places
+- **Amina Annabi** — performed — Shanghai (Q8686): far: 7631 km from the musician's other places
+- **Arab Orchestra of Nazareth** — performed — Central Park (Q160409): far: 9079 km from the musician's other places
+- **Atongo Zimba** — performed — Accra (Q3761): far: 1902 km from the musician's other places
+- **Atongo Zimba** — performed — Africa (Q15): far: 1902 km from the musician's other places
+- **Atongo Zimba** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Atongo Zimba** — performed — South America (Q18): far: 7057 km from the musician's other places
+- **Ba Cissoko** — born — Koundara (Q985374): far: 1771 km from the musician's other places
+- **Ba Cissoko** — performed — North America (Q49): far: 7625 km from the musician's other places
+- **Ba Cissoko** — performed — West Africa (Q4412): far: 1771 km from the musician's other places
+- **Ballou Canta** — collaborated — René Mavoungou Pambou (Q83883131): musician: the other person is not a musician in Wikidata
+- **Bembeya Jazz National** — performed — Havana (Q1563): far: 3333 km from the musician's other places
+- **Bembeya Jazz National** — performed — North America (Q49): far: 3333 km from the musician's other places
+- **Bill Laswell** — collaborated — Gigi Perez (Q130235359): namesake: this name is matched to Q465211 in 2 other facts
+- **Bill Laswell** — collaborated — Umar Bin Hassan (Q7881111): musician: the other person is not a musician in Wikidata
+- **Bill Laswell** — performed — London (Q84): far: 5570 km from the musician's other places
+- **Cella Stella** — performed — Cotonou (Q43595): far: 4748 km from the musician's other places
+- **Cella Stella** — performed — Europe (Q46): far: 4748 km from the musician's other places
+- **Cella Stella** — performed — Louisiana (Q1588): far: 8215 km from the musician's other places
+- **Charlotte Mbango** — born — Douala (Q132830): far: 4964 km from the musician's other places
+- **Cheb Sahraoui** — performed — North America (Q49): far: 7268 km from the musician's other places
+- **Chico António** — performed — Africa (Q15): far: 3073 km from the musician's other places
+- **Choc Stars** — performed — Africa (Q15): far: 2954 km from the musician's other places
+- **Coco Mbassi** — studied — Yaoundé (Q3808): far: 5076 km from the musician's other places
+- **Dissidenten** — performed — Asia (Q48): far: 2349 km from the musician's other places
+- **Dissidenten** — performed — North America (Q49): far: 2424 km from the musician's other places
+- **Emahoy Tsegué-Maryam Guèbrou** — studied — Basel (Q78): far: 2805 km from the musician's other places
+- **Eric Wainaina** — performed — Amritapuri (Q477736): far: 4445 km from the musician's other places
+- **Eric Wainaina** — performed — Harare (Q3921): far: 1600 km from the musician's other places
+- **Farafina** — formed — Bobo-Dioulasso (Q223761): far: 4059 km from the musician's other places
+- **Farafina** — recorded — New York City (Q60): far: 5558 km from the musician's other places
+- **Francis Bebey** — active — Africa (Q15): far: 1914 km from the musician's other places
+- **Francis Bebey** — performed — San Francisco (Q62): far: 3316 km from the musician's other places
+- **Fundi Konde** — performed — South Asia (Q771405): far: 4867 km from the musician's other places
+- **Gabin Dabiré** — born — Bobo-Dioulasso (Q223761): far: 3885 km from the musician's other places
+- **Gino Sitson** — collaborated — Maria João Pires (Q235650): namesake: this name is matched to Q447738 in 7 other facts
+- **Gino Sitson** — played_with — Maria João Pires (Q235650): namesake: this name is matched to Q447738 in 7 other facts
+- **Guy Warren** — lived — Chicago (Q1297): far: 9180 km from the musician's other places
+- **Henri Dikongué** — performed — California (Q99): far: 4065 km from the musician's other places
+- **Henri Dikongué** — performed — Quebec (Q176): far: 4065 km from the musician's other places
+- **Jaz Coleman** — collaborated — Hirini Melbourne (Q5769838): musician: the other person is not a musician in Wikidata
+- **Jaz Coleman** — performed — Auckland (Q37100): far: 14202 km from the musician's other places
+- **Jaz Coleman** — performed — Dubai (Q612): far: 4281 km from the musician's other places
+- **Jonas Gwangwa** — performed — Carnegie Hall (Q200959): far: 5553 km from the musician's other places
+- **Kanté Manfila** — died — Paris (Q90): far: 4137 km from the musician's other places
+- **King Kester Emeneya** — performed — Los Angeles (Q65): far: 1818 km from the musician's other places
+- **King Kester Emeneya** — performed — North America (Q49): far: 1818 km from the musician's other places
+- **Kulna Sawa** — performed — Dubai (Q612): far: 2053 km from the musician's other places
+- **Kékélé** — performed — Canary Islands (Q5813): far: 2788 km from the musician's other places
+- **Kékélé** — performed — Guadeloupe (Q17012): far: 4860 km from the musician's other places
+- **Kékélé** — performed — Réunion (Q17070): far: 9021 km from the musician's other places
+- **Lama Sidibé** — performed — Americas (Q828): far: 2494 km from the musician's other places
+- **Lama Sidibé** — performed — Indianapolis (Q6346): far: 2494 km from the musician's other places
+- **Lambo Sandjo Pierre Roger** — born — Mbanga (Q3303483): far: 4165 km from the musician's other places
+- **Lambo Sandjo Pierre Roger** — died — Buffalo (Q40435): far: 5494 km from the musician's other places
+- **Les Espoirs de Coronthie** — performed — Africa (Q15): far: 2580 km from the musician's other places
+- **Les Espoirs de Coronthie** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Lokua Kanza** — performed — Africa (Q15): far: 1914 km from the musician's other places
+- **Lokua Kanza** — performed — Curitiba (Q4361): far: 5958 km from the musician's other places
+- **Lokua Kanza** — performed — Johannesburg (Q34647): far: 2485 km from the musician's other places
+- **Lokua Kanza** — performed — Los Angeles (Q65): far: 3935 km from the musician's other places
+- **Louis Mhlanga** — active — Royal Conservatory of The Hague (Q18245): far: 8192 km from the musician's other places
+- **M'Toro Chamou** — lived — Réunion (Q17070): far: 9202 km from the musician's other places
+- **Mama Diabaté** — performed — Africa (Q15): far: 2287 km from the musician's other places
+- **Mama Diabaté** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Maria de Barros** — performed — Europe (Q46): far: 4085 km from the musician's other places
+- **Maria de Barros** — performed — Princeton University (Q21578): far: 6084 km from the musician's other places; namesake: this name is matched to Q138518 in 3 other facts
+- **Mariana Ramos** — performed — Africa (Q15): far: 2697 km from the musician's other places
+- **Maurice El Mediouni** — died — Herzliya (Q152491): far: 2732 km from the musician's other places
+- **Maurice El Mediouni** — recorded — New York City (Q60): far: 5837 km from the musician's other places
+- **Mustapha Tettey Addy** — performed — Africa (Q15): far: 1892 km from the musician's other places
+- **Mário Lúcio Sousa** — performed — Sines (Q372922): far: 2915 km from the musician's other places
+- **Nancy Vieira** — born — Bissau (Q3739): far: 3052 km from the musician's other places
+- **Natacha Atlas** — performed — Ashdod (Q171639): far: 2189 km from the musician's other places
+- **Nino Galissa** — performed — Azores (Q25263): far: 1923 km from the musician's other places
+- **Orchestre Poly Rythmo de Cotonou** — collaborated — Florent Mazzoleni (Q65586269): musician: the other person is not a musician in Wikidata
+- **Orchestre Poly Rythmo de Cotonou** — performed — Europe (Q46): far: 4748 km from the musician's other places
+- **Pat'Jaune** — collaborated — Joëlle Écormier (Q3187524): musician: the other person is not a musician in Wikidata
+- **Pat'Jaune** — performed — Hong Kong (Q8646): far: 7980 km from the musician's other places
+- **Pat'Jaune** — performed — Lafayette (Q128891): far: 7581 km from the musician's other places
+- **Patience Dabany** — performed — California (Q99): far: 8901 km from the musician's other places
+- **Pierre-Claver Akendengué** — studied — Port-Gentil (Q501715): far: 5546 km from the musician's other places
+- **Sam Mangwana** — performed — Africa (Q15): far: 1678 km from the musician's other places
+- **Sam Mangwana** — performed — North America (Q49): far: 2404 km from the musician's other places
+- **Sam Mangwana** — performed_work_by — Luambo Makiadi (Q1378892): namesake: this name is matched to Q1442690 in 2 other facts
+- **Sam Mangwana** — recorded — Maputo (Q3889): far: 2198 km from the musician's other places
+- **Shoghaken Ensemble** — performed — Commonwealth of Independent States (Q7779): far: 4513 km from the musician's other places
+- **Siavash Ghomayshi** — collaborated — Mehdi Mousavi (Q5960484): musician: the other person is not a musician in Wikidata
+- **Siavash Ghomayshi** — lived — Los Angeles (Q65): far: 8755 km from the musician's other places
+- **Siavash Ghomayshi** — performed — Kuala Lumpur (Q1865): far: 6297 km from the musician's other places
+- **Sipho Mabuse** — performed — Africa (Q15): far: 3073 km from the musician's other places
+- **Sipho Mabuse** — performed — Europe (Q46): far: 3073 km from the musician's other places
+- **Tcheka** — performed — Zanzibar Islands (Q1774): far: 6719 km from the musician's other places
+- **Teapacks** — performed — Helsinki (Q1757): far: 3162 km from the musician's other places
+- **Tohon Stan** — died — Paris (Q90): far: 4633 km from the musician's other places
+- **Wenge Musica** — performed — Abidjan (Q1515): far: 2399 km from the musician's other places
+- **Wenge Musica** — performed — Boston (Q100): far: 4054 km from the musician's other places
+- **Wenge Musica** — performed — Olympia (Q42735): far: 4054 km from the musician's other places; namesake: this name is matched to Q915451 in 111 other facts
+
+## Flagged earlier
 
 - **Bantous de la Capitale** — formed — Poto-Poto (Q3400075): far: 1778 km from the musician's other places
 - **Bantous de la Capitale** — performed — Algiers (Q3561): far: 3186 km from the musician's other places
@@ -21,6 +130,7 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Djeli Moussa Diawara** — lived — Paris (Q90): far: 4412 km from the musician's other places
 - **Djeli Moussa Diawara** — recorded — Santa Cruz (Q159232): far: 9008 km from the musician's other places
 - **Dobet Gnahoré** — lived — Abidjan (Q1515): far: 4320 km from the musician's other places
+- **Hương Lan** — lived — 13th arrondissement of Paris (Q175129): far: 10131 km from the musician's other places
 - **JB Mpiana** — performed — Africa (Q15): far: 1716 km from the musician's other places
 - **JB Mpiana** — performed — Cotonou (Q43595): far: 1716 km from the musician's other places
 - **JB Mpiana** — performed — Spectrum (Q3492921): far: 5502 km from the musician's other places
@@ -32,12 +142,8 @@ A flag is a reason to look, not a verdict: in the database check of 26 Dec 2026,
 - **Ryco Jazz** — formed — Kinshasa (Q3838): far: 4181 km from the musician's other places
 - **Ryco Jazz** — performed — Martinique (Q17054): far: 4680 km from the musician's other places
 - **Ryco Jazz** — performed — Paris (Q90): far: 4208 km from the musician's other places
-- **Simentera** — formed — Santiago (Q108448): namesake: this name is matched to Q2887 in 45 other facts
+- **Simentera** — formed — Santiago (Q108448): namesake: this name is matched to Q2887 in 46 other facts
 - **The Jazz Epistles** — performed — Ann Arbor (Q485172): far: 1755 km from the musician's other places
 - **The Jazz Epistles** — performed — North America (Q49): far: 1755 km from the musician's other places
 - **Zap Mama** — collaborated — Bilal Hassani (Q60458248): namesake: this name is matched to Q860283 in 9 other facts
 - **Zap Mama** — performed — Africa (Q15): far: 2817 km from the musician's other places
-
-## Flagged earlier
-
-- **Hương Lan** — lived — 13th arrondissement of Paris (Q175129): far: 10131 km from the musician's other places
