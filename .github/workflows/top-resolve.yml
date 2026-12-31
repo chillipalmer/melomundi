@@ -1,0 +1,18 @@
+name: Leading musicians, Wikidata items
+on:
+  push:
+    branches: [tools/top-lists]
+    paths: [top/resolve.py, top/resolve.txt]
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - env: { WIKIMEDIA_TOKEN: "${{ secrets.WIKIMEDIA_TOKEN }}" }
+        run: |
+          python3 top/resolve.py
+          git config user.name chillipalmer; git config user.email chillipalmer@users.noreply.github.com
+          git add top/qid.json; git commit -qm "Leading musicians: Wikidata items"; for i in 1 2 3 4; do git pull -q --rebase origin tools/top-lists && git push -q origin HEAD:tools/top-lists && break; sleep 5; done
