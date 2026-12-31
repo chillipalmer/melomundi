@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The full text and the infobox of every article in the genre lists, to look origins up in and to check quotes
-against. Writes reports/genre_text2.json.gz."""
+against. Writes reports/genre_text3.json.gz."""
 import gzip
 import html
 import json
@@ -14,7 +14,7 @@ ts = []
 ts += json.load(open(os.path.join(G.ROOT, "pipeline", "genre_extra.json")))
 ts = [t for t in dict.fromkeys(ts) if t]
 out = {}
-for s_ in ("Pop Melayu musik genre", "carimbó origem século"):
+for s_ in ():
     lg = "id" if "Pop" in s_ else "pt"
     r = G.q(f"https://{lg}.wikipedia.org/w/api.php?", action="query", list="search", srsearch=s_, srlimit=8)
     print([x["title"] for x in r["query"]["search"]])
@@ -27,7 +27,7 @@ for i, t in enumerate(ts):
     out[t] = {"title": pg.get("title"), "rev": rv.get("revid"), "qid": pg.get("pageprops", {}).get("wikibase_item"), "text": pg.get("extract", ""), "head": rv.get("slots", {}).get("main", {}).get("content", "")[:6000]}
     if i % 50 == 0:
         print(i, t, flush=True)
-with gzip.open(os.path.join(G.ROOT, "reports", "genre_text2.json.gz"), "wt", encoding="utf-8") as f:
+with gzip.open(os.path.join(G.ROOT, "reports", "genre_text3.json.gz"), "wt", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False)
 print(len(out), sum(bool(x["text"]) for x in out.values()))
 # 1798423278

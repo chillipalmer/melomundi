@@ -61,7 +61,7 @@ for k in range(0, len(ROWS), 40):
             tx = " " + " ".join(text(l, w[l]) for l in ls) + " "; r["read"] = [ls, len(tx)]
             r["ev"] = {g: [sum(tx.count(f" {t} ") if re.search(r"[a-z]", t) else tx.count(t) for t in term[g]), int(D["gwd"].get(g) in r["p136"]), sum(gtext[g].count(f" {a} ") for a in nm if len(a) > 4)] for g in gs}
         out.append({"name": name, "given": given, "genres": gs, "cand": [r for r, _ in cs[:4]]})
-    json.dump(out, open(f"reports/topb_{P}.json", "w"), ensure_ascii=False); print(k, int(time.time() - t0), flush=True)
+    json.dump(out, open(f"reports/toprg_{P}.json", "w"), ensure_ascii=False); print(k, int(time.time() - t0), flush=True)
 
 # musicians that Wikidata itself puts under the genre
 tags = {}
@@ -77,4 +77,6 @@ for g in D["tags"][P::NP]:
         d = (e.get("descriptions", {}).get("en") or {}).get("value") or ""
         if w and (hum or re.search("band|group|ensemble|duo|orchestra|trio|musical act|choir", d, re.I)): tags[g].append([x, next((v["value"] for v in L.values()), None), d, len(w), w[:4]])
     tags[g].sort(key=lambda r: -r[3])
-json.dump(tags, open(f"reports/toptag_{P}.json", "w"), ensure_ascii=False)
+json.dump(tags, open(f"reports/toptagrg_{P}.json", "w"), ensure_ascii=False)
+
+
