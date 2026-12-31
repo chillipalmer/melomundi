@@ -524,7 +524,8 @@ const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ??
 
 // ---------------------------------------------------------------- listening
 // listen.json: id -> [player, player id, Spotify, Apple Music, YouTube channel]; player "a": a Deezer artist, "b": a
-// Deezer album, "l": all videos of a YouTube channel, "y": one YouTube video. Nothing is loaded from either service before
+// Deezer album, "l": all videos of a YouTube channel, "y": one YouTube video, "v": some
+// videos of the channel, played one after another (then the Deezer player, if there is one, is the alternative). Nothing is loaded from either service before
 // Listen is pressed. Spotify is only linked: its terms don't allow its player beside another service's.
 D.L = {};
 const LINKS = [["Spotify", "https://open.spotify.com/artist/"], ["Apple Music", "https://music.apple.com/artist/"], ["YouTube", "https://www.youtube.com/channel/"]];
@@ -533,19 +534,20 @@ function hear(id) {
   const links = LINKS.map(([n, u], i) => l[i + 2] ? `<a href="${u}${esc(l[i + 2])}" target="_blank" rel="noopener">${n}</a>` : "").join("");
   return l[0] || links ? `<div class="hear">${l[0] ? `<button class="chip strong" data-hear="${esc(id)}">▶ Listen</button>` : ""}${links}</div>` : "";
 }
-function listen(id) {
-  const [k, x] = D.L[id], yt = k === "l" || k === "y", e = encodeURIComponent(x);
-  const src = k === "y" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1` : k === "l" ? `https://www.youtube-nocookie.com/embed/videoseries?list=${e}&autoplay=1&playsinline=1`
+function listen(id, other) {
+  const l = D.L[id], [k, x] = other && l.alt || l, yt = "lyv".includes(k), e = encodeURIComponent(k === "v" ? x[0] : x);
+  const src = k === "v" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1${x.length > 1 ? "&playlist=" + x.slice(1).map(encodeURIComponent).join(",") : ""}` : k === "y" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1` : k === "l" ? `https://www.youtube-nocookie.com/embed/videoseries?list=${e}&autoplay=1&playsinline=1`
     : `https://widget.deezer.com/widget/dark/${k === "b" ? "album" : "artist"}/${e}${k === "b" ? "" : "/top_tracks"}?autoplay=true&radius=true&tracklist=true`;
   $("#listen").innerHTML = `<div class="now"><button class="link" data-back="${esc(id)}" title="Show ${esc(nameOf(id))}">♪ ${esc(nameOf(id))}</button><button id="hush" class="icon" aria-label="Stop" title="Stop">×</button></div>
     <iframe src="${src}" title="${yt ? "YouTube" : "Deezer"} player: ${esc(nameOf(id))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write" allowfullscreen></iframe>
     <p>${yt ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.` : "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."}
-      Nothing playing? <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(nameOf(id) + " music")}" target="_blank" rel="noopener">Search YouTube</a></p>`;
+      Nothing playing? ${l.alt ? `<button class="link" data-other="${esc(id)}" data-k="${other ? "" : 1}">${other ? "YouTube" : "Deezer"}</button> · ` : ""}<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(nameOf(id) + " music")}" target="_blank" rel="noopener">Search YouTube</a></p>`;
   $("#listen").hidden = false;
 }
 function hush() { $("#listen").hidden = true; $("#listen").innerHTML = ""; }
 $("#listen").addEventListener("click", e => {
   if (e.target.closest("#hush")) return hush();
+  const o = e.target.closest("[data-other]"); if (o) return listen(o.dataset.other, !!o.dataset.k);
   const b = e.target.closest("[data-back]"), v = hist[hist.length - 1];
   if (b) v && v.t === "artist" && v.id === b.dataset.back ? minimise(false) : open({ t: "artist", id: b.dataset.back });
 });
@@ -908,10 +910,12 @@ getJSON("data/core.json", (n, total) => {
 }).then(core => {
   status("Drawing the map…");
   index(core); firstYear(); $("#loading").remove();
-  // the map works without these; data/listen_yt.json: a video for musicians without a player (listen/youtube.py)
+  // the map works without these; data/listen_yt.json: a video for musicians without a player (listen/youtube.py),
+  // data/listen_ch.json: videos from the musicians' own channels, looked over (listen/channels.py)
   const quiet = u => getJSON(u).catch(() => ({}));
-  Promise.all([quiet("listen.json"), quiet("data/listen_yt.json")]).then(([l, y]) => {
+  Promise.all([quiet("listen.json"), quiet("data/listen_yt.json"), quiet("data/listen_ch.json")]).then(([l, y, c]) => {
     for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; if (x.v && !(l[id] || [])[0]) l[id] = ["y", x.v, ...(l[id] || []).slice(2)]; }
+    for (const [q, v] of Object.entries(c)) { const id = "wd:" + q, o = l[id] || []; l[id] = ["v", v, ...o.slice(2)]; if (o[0] && o[0] !== "l") l[id].alt = o.slice(0, 2); }
     D.L = l; redraw();
   });
   // saved edits the map now has: drop them (a build that started after the save includes it)

@@ -35,6 +35,7 @@ jobs:
           git archive FETCH_HEAD app-data | tar -x -C app/data --strip-components=1
           # the videos found for musicians Deezer doesn't have (never kept in the history: YouTube's terms)
           git fetch -q --depth 1 origin listen-data && git show FETCH_HEAD:listen_yt.json > app/data/listen_yt.json || rm -f app/data/listen_yt.json
+          git show FETCH_HEAD:channels.json > /tmp/channels.json && python3 listen/approved.py /tmp/channels.json app/data/listen_ch.json || rm -f app/data/listen_ch.json
           ls -la app/data
       - uses: cloudflare/wrangler-action@v3
         with:

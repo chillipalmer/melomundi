@@ -7,13 +7,14 @@ on:
   workflow_dispatch:
     inputs:
       searches: { description: "Searches at most", default: "90" }
+      requests: { description: "Other requests at most, for the channels (10,000 a day)", default: "7000" }
 permissions:
   contents: write
 concurrency: { group: listen-youtube }
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -21,12 +22,14 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SEARCHES: ${{ inputs.searches || '90' }}
+          REQUESTS: ${{ inputs.requests || '7000' }}
         run: |
           mkdir -p state
           git fetch -q --depth 1 origin listen-data && git archive FETCH_HEAD | tar -x -C state || echo "first run"
-          python3 listen/youtube.py "$SEARCHES"
+          [ "$SEARCHES" = 0 ] || python3 listen/youtube.py "$SEARCHES"
+          python3 listen/channels.py "$REQUESTS"
       - name: Keep the result, without its history
         run: |
           cd state && git init -q -b listen-data && git config user.name chillipalmer && git config user.email chillipalmer@users.noreply.github.com
-          git add listen_yt.json review.json && git commit -qm "YouTube videos, $(date -u +%F)"
+          git add *.json && git commit -qm "YouTube videos, $(date -u +%F)"
           git -c http.https://github.com/.extraheader="$(git -C .. config --get http.https://github.com/.extraheader)" push -q -f "https://github.com/$GITHUB_REPOSITORY" listen-data
