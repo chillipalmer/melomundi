@@ -50,7 +50,7 @@ def within(name, text):
 def score(v, names):
     """How surely the video is a piece of music by (or with) the musician; 0: not at all."""
     s = v["snippet"]; title, chan, desc = key(s["title"]), key(s["channelTitle"]), s.get("description", "")
-    n = seconds(v["contentDetails"]["duration"])
+    n = seconds(v.get("contentDetails", {}).get("duration"))   # missing for a stream to come
     if not 80 <= n <= 1500 or not playable(v) or BAD.search(s["title"]) or s.get("liveBroadcastContent", "none") != "none":
         return 0
     auto = "Provided to YouTube by" in desc
@@ -98,12 +98,14 @@ def main():
         r = yt("search", part="snippet", type="video", videoCategoryId=10, videoEmbeddable="true", maxResults=15, q=h["search"] if h else name)
         if r is None: print("the day's searches are used up"); break
         n += 1; ids = [x["id"]["videoId"] for x in r.get("items", []) if x.get("id", {}).get("videoId")]
-        vs = yt("videos", part="snippet,contentDetails,statistics,status", id=",".join(ids))["items"] if ids else []
+        d = yt("videos", part="snippet,contentDetails,statistics,status", id=",".join(ids)) if ids else {"items": []}
+        if d is None: print("the day's requests are used up"); break
+        vs = d["items"]
         names = [k for k in dict.fromkeys(key(x) for x in [name, *al]) if len(k) > 1]
         best = max(vs, key=lambda v: score(v, names), default=None); p = score(best, names) if best else 0
         S[q] = {"at": str(TODAY), **({"v": best["id"]} if p else {}), **({"hand": h} if h else {})}
         R[q] = {"at": str(TODAY), "name": name, "score": round(p, 1), "title": best["snippet"]["title"] if p else None, "channel": best["snippet"]["channelTitle"] if p else None,
-                "others": [[v["snippet"]["title"][:80], v["snippet"]["channelTitle"], v["contentDetails"]["duration"]] for v in vs[:4]] if not p else []}
+                "others": [[v["snippet"]["title"][:80], v["snippet"]["channelTitle"], v.get("contentDetails", {}).get("duration")] for v in vs[:4]] if not p else []}
     R = {q: x for q, x in R.items() if not old(x["at"], 25)}
     json.dump(S, open("state/listen_yt.json", "w"), separators=(",", ":")); json.dump(R, open("state/review.json", "w"), ensure_ascii=False, indent=0)
     print(f"{n} searches; {sum('v' in x for x in S.values())} videos, {sum('v' not in x for x in S.values())} without, {len(want) - len(S)} still to look for")
