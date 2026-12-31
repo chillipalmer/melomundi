@@ -12,9 +12,3 @@ role = "born"
 place = "wd:Q171689"   # 12th arrondissement of Paris
 reason = "Claude's stage check: database check: The sentence gives the exact address, 85 bis rue de Charenton, and the fact only the arrondissement."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q28223765"   # rue de Charenton
-reason = "Claude's stage check: database check: The sentence gives the address 85 bis rue de Charenton, but the fact has only the long street."
-review = true

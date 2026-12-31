@@ -405,6 +405,34 @@
   "verdict": "wrong_reading",
   "why": "The sentence only says Cohen heard of the French prisoners held in Spandau Prison. It does not say he worked there."
  },
+ "Q10356440|fact|performed|wd:Q2820360|": {
+  "date": "2026-12-31",
+  "musician": "Quinteto Violado",
+  "right_item": "Q10300967",
+  "verdict": "wrong_match",
+  "why": "The sentence says the forecourt of the Mosteiro de São Bento in Olinda, Pernambuco; the matched item is the monastery of the same name in Rio de Janeiro."
+ },
+ "Q10356440|fact|performed|wd:Q41428|": {
+  "date": "2026-12-31",
+  "musician": "Quinteto Violado",
+  "right_item": "Q8678",
+  "verdict": "wrong_match",
+  "why": "The sentence means the city of Rio de Janeiro, where the nightclub and restaurant were, listed alongside the cities of Salvador and Recife. The matched item is the state."
+ },
+ "Q10356440|fact|performed|wd:Q5428830|": {
+  "date": "2026-12-31",
+  "musician": "Quinteto Violado",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence names the Faculty of Philosophy of the Federal University of Pernambuco, but the match is the Recife law school. No Wikidata item for that faculty was found, only the university as a whole (Q2322256)."
+ },
+ "Q10356440|fact|performed|wd:Q986512|": {
+  "date": "2026-12-31",
+  "musician": "Quinteto Violado",
+  "right_item": "Q14227618",
+  "verdict": "wrong_match",
+  "why": "The sentence says they performed at the Teatro da Nova Jerusalém in Fazenda Nova, Pernambuco (PE), but Q986512 is a municipality in Goiás. Q14227618 is that theatre, in Brejo da Madre de Deus; the district Fazenda Nova around it is Q10280415."
+ },
  "Q103651|fact|performed|wd:Q5567832|": {
   "date": "2026-12-26",
   "musician": "Glenn Miller",
@@ -565,6 +593,13 @@
   "right_item": "Q11523886",
   "verdict": "wrong_match",
   "why": "The sentence speaks of his apartment in Higashi-Nakano, from which he walked to Fuji TV in Kawadacho: the neighbourhood in Nakano-ku, Tokyo, not the railway station it was matched to."
+ },
+ "Q1040688|fact|formed|wd:Q1454|": {
+  "date": "2026-12-31",
+  "musician": "Flatt and Scruggs",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The infobox gives origins for each man separately: Tennessee for Flatt and North Carolina for Scruggs. It does not say the duo was formed in North Carolina."
  },
  "Q1040688|fact|formed|wd:Q1509|": {
   "date": "2026-12-31",
@@ -1623,6 +1658,34 @@
   "verdict": "wrong_match",
   "why": "The sentence lists Kozi with Escobar Macson, Poison Mobutu and Despo Rutti on a French rap track, not the Japanese musician Közi. Q124070048 is a rapper named Kozi with a French description; the item is sparse and gives no country, so the match rests on name and occupation."
  },
+ "Q10748727|fact|studied|wd:Q10743634|": {
+  "date": "2026-12-31",
+  "musician": "Chế Linh",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means a school named Bồ Đề, not the ward of Hanoi. Unsure of the right item: the search finds only Q10771813, which the lookup shows without label, description or coordinates, and the sentence does not say which town the school was in."
+ },
+ "Q10748727|fact|studied|wd:Q4931071|": {
+  "date": "2026-12-31",
+  "musician": "Chế Linh",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means a school called Bo De, not the river. The sentence does not say which town it is in. A search for the Vietnamese name finds Q10771813, in Vietnam, but the lookup shows no label, description or coordinates for it, so I could not confirm it is this school."
+ },
+ "Q10748727|link|collaborated|wd:Q6480679": {
+  "date": "2026-12-31",
+  "musician": "Chế Linh",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence names Phương Lam, Chế Linh's partner on the 1994 album, but the matched item is the songwriter Lam Phương, a different name. The search found no Wikidata item for a singer called Phương Lam."
+ },
+ "Q10748727|link|played_with|wd:Q6480679": {
+  "date": "2026-12-31",
+  "musician": "Chế Linh",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence names Phương Lam on a 1994 release, but the matched item is the songwriter Lam Phương, a different name. I found no Wikidata item for a performer called Phương Lam; the sentence alone does not rule out that the name is a slip for Lam Phương, so this is unsure."
+ },
  "Q10758365|fact|born|wd:Q36866|": {
   "date": "2026-12-28",
   "musician": "Elvis Phương",
@@ -1678,6 +1741,76 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence credits a Kim Anh on a 1988 album beside Lệ Thu and Duy Quang, not Nhật Kim Anh, who was a small child then. Wikidata has a Kim Anh (Q55935760) described only as \"Free singer\", too little to be sure it is this person."
+ },
+ "Q10771464|fact|lived|wd:Q90|": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": "Q175129",
+  "verdict": "wrong_match",
+  "why": "The sentence says the family moved to 'quận 13 ở Paris', the 13th arrondissement, so Paris is wider than stated. Q175129 is the 13th arrondissement of Paris."
+ },
+ "Q10771464|link|collaborated|wd:Q10824744": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentences do list a Thanh Huyền beside Hương Lan on releases of 1993 and 1994, but nothing ties that performer to the matched item, which the lookup describes only as 'Vietnamese singer' and which the mark's note takes to be a Hanoi folk singer of the same name. I found no other fitting Wikidata item, and whether they are two people is unsure."
+ },
+ "Q10771464|link|collaborated|wd:Q10834328": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "Wanbi Tuấn Anh was born in 1987, so he cannot be the Tuấn Anh on these 1987 and 1988 recordings. Two other singers of the name exist, Q138748733 (Vietnamese-American singer) and Q11321014 (Vietnamese singer); the lookup gives nothing to decide between them, so unsure."
+ },
+ "Q10771464|link|collaborated|wd:Q1923822": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence credits a Phương Thanh on a 1989 album, but the matched singer was born in 1973 and would have been about 16, so it is probably someone else of that name. Unsure: the only other person found is an actress (Q10806320, 1956–2009), and nothing in the sentence points to her."
+ },
+ "Q10771464|link|collaborated|wd:Q6480679": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The album lines credit a performer called Phương Lam, not the songwriter Lam Phương; the search found no item for Phương Lam. This applies to collaborated and played_with only: the performed_work_by fact, from lines naming Lam Phương's songs, is matched correctly to Q6480679."
+ },
+ "Q10771464|link|collaborated|wd:Q7710379": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence lists Thanh Thảo as a performer on an album of cải lương excerpts, while the matched item appears to be the pop singer of the same name. No item for a cải lương performer named Thanh Thảo was found, and the sentence alone does not settle who is meant."
+ },
+ "Q10771464|link|played_with|wd:Q10824744": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentences list Thanh Huyền on 1993-1994 albums from the Phượng Hoàng and Sao Đêm labels, while the matched item appears to be the Hanoi folk singer of the same name. No other singer named Thanh Huyền was found; this is likely, not certain, as the lookup says only \"Vietnamese singer\"."
+ },
+ "Q10771464|link|played_with|wd:Q10834328": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": "Q138748733",
+  "verdict": "wrong_match",
+  "why": "Wanbi Tuấn Anh was born in 1987, so he cannot be the Tuấn Anh singing on these 1987 and 1988 albums. The Vietnamese-American singer Tuấn Anh fits the period and the other singers best, though the sentences give only the name; Q11321014, a Vietnamese singer Tuan Anh with no dates, may be the same person."
+ },
+ "Q10771464|link|played_with|wd:Q1923822": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence credits a Phương Thanh on a 1989 recording with Hữu Phước and Chí Tâm, and the matched singer, born in 1973, would have been about 16, so she is very probably a namesake. The only other person found is an actress (Q10806320, 1956-2009) with nothing to tie her to this recording, so unsure."
+ },
+ "Q10771464|link|played_with|wd:Q6480679": {
+  "date": "2026-12-31",
+  "musician": "Hương Lan",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The played_with and collaborated sentences name Phương Lam, who appears with Hương Lan on three albums, but the matched item is the songwriter Lam Phương. No item for a singer Phương Lam was found. The separate performed_work_by fact does mean Lam Phương and is matched correctly."
  },
  "Q1078152|fact|active|wd:Q1134652|": {
   "date": "2026-12-25",
@@ -1888,6 +2021,34 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The sentence describes a liaison with Michèle Torr from which a son was born. It does not call her a spouse or partner, so it is not a family link."
+ },
+ "Q108757845|link|has_member|wd:Q107014885": {
+  "date": "2026-12-31",
+  "musician": "The Evening Birds",
+  "right_item": "Q775883",
+  "verdict": "wrong_match",
+  "why": "Linda in the sentence is the South African musician Solomon Linda, who started the new group under the Evening Birds name, not the American punk band The Linda Lindas."
+ },
+ "Q109053|fact|lived|osm:way:1069087084|": {
+  "date": "2026-12-31",
+  "musician": "Art Tatum",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence puts the childhood home at 1123 City Park Avenue in Toledo (Ohio), while the mark's note says the matched address is in Los Angeles; I could not check that OSM item with the lookup script. I found no Wikidata item for the house or the street; the city is Toledo, Q49239."
+ },
+ "Q109053|fact|studied|wd:Q7791284|": {
+  "date": "2026-12-31",
+  "musician": "Art Tatum",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means Jefferson School in Toledo (Ohio, Q49239), not the private Thomas Jefferson School in St. Louis, Missouri. The searches found no Wikidata item for the Toledo school."
+ },
+ "Q109053|link|teacher_of|wd:Q431656": {
+  "date": "2026-12-31",
+  "musician": "Art Tatum",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence only says Tatum encountered the 13-year-old Hazel Scott, a piano student at Juilliard; it does not say he taught her. The person is matched correctly, and the separate 'influenced' fact is supported by its own sentence."
  },
  "Q1092132|link|collaborated|wd:Q1254455": {
   "date": "2026-12-31",
@@ -2119,6 +2280,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The sentence says Umm Kulthum sang his setting of a poem by Ahmed Rami; it does not say he and the poet worked together."
+ },
+ "Q10991541|fact|lived|wd:Q3870|": {
+  "date": "2026-12-31",
+  "musician": "Redsan",
+  "right_item": "Q6737655",
+  "verdict": "wrong_match",
+  "why": "The sentence says he was raised in Majengo in Nairobi, which is narrower than the matched city of Nairobi; Q6737655 is the Nairobi suburb Majengo."
  },
  "Q109953383|fact|born|wd:Q1558|": {
   "date": "2026-12-31",
@@ -2714,6 +2882,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The sentence is only a list entry with two names, Geoff Muldaur and Amos Garrett. It does not say that Sato played with either of them."
+ },
+ "Q113948|fact|born|wd:Q786|": {
+  "date": "2026-12-31",
+  "musician": "Eduardo Brito",
+  "right_item": "Q988413",
+  "verdict": "wrong_match",
+  "why": "The sentence says Brito was born in Puerto Plata, Dominican Republic; the fact gives only the country. Q988413 is the city of Puerto Plata."
  },
  "Q113948|fact|born|wd:Q988413|": {
   "date": "2026-12-31",
@@ -4108,6 +4283,20 @@
   "verdict": "wrong_match",
   "why": "The sentence names the group the Fisher Family, but the item is Archie Fisher alone. Searches found no Wikidata item for the folk group."
  },
+ "Q119257442|fact|performed|wd:Q128323|": {
+  "date": "2026-12-31",
+  "musician": "Raymond Ramnarine",
+  "right_item": "Q1023712",
+  "verdict": "wrong_match",
+  "why": "The sentence says the competition was in San Fernando, Trinidad; the fact names only the wider island. Q1023712 is San Fernando, the city in Trinidad and Tobago."
+ },
+ "Q119257442|fact|performed|wd:Q816843|": {
+  "date": "2026-12-31",
+  "musician": "Raymond Ramnarine",
+  "right_item": "Q1023712",
+  "verdict": "wrong_match",
+  "why": "The sentence says San Fernando, Trinidad, which is the city in Trinidad and Tobago, not the San Fernando Valley in California."
+ },
  "Q1193064|fact|performed|wd:Q681144|": {
   "date": "2026-12-31",
   "musician": "Isao Sasaki",
@@ -5389,6 +5578,13 @@
   "verdict": "wrong_match",
   "why": "The sentence says Wang Su-bok, a North Korean singer, became a vocalist of the 국립교향악단 (National Symphony Orchestra) in 1955; that is North Korea's state symphony orchestra, not the one in Washington, DC."
  },
+ "Q12611691|link|student_of|wd:Q117133844": {
+  "date": "2026-12-31",
+  "musician": "Lee Saeng-kang",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means a master who taught traditional wind instruments from 1942 on, not the South Korean actor Oh Jin-seok. The only other item found with the name is a film director, so none fits."
+ },
  "Q1261885|link|has_member|wd:Q94831": {
   "date": "2026-12-28",
   "musician": "GusGus",
@@ -6515,6 +6711,20 @@
   "right_item": "Q61736696",
   "verdict": "wrong_match",
   "why": "The Thai sentence gives a narrower place than the province: Ban Chom, Yang Chum Noi subdistrict, Yang Chum Noi district, Si Sa Ket. No item was found for the village, so this is the subdistrict; it has no coordinates, so the town given is the district."
+ },
+ "Q13015875|fact|born|wd:Q61736696|": {
+  "date": "2026-12-31",
+  "musician": "Noknoi",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The Thai sentence gives the village Ban Chom (บ้านจอม) in Yang Chum Noi subdistrict, Yang Chum Noi district, Sisaket, which is narrower than the matched subdistrict. No Wikidata item for the village was found (the Ban Chom found, Q4853586, is in Laos); the matched subdistrict has no coordinates, while its district, Q477110, does."
+ },
+ "Q13016417|fact|born|wd:Q13014111|": {
+  "date": "2026-12-31",
+  "musician": "Boonyong Ketkhong",
+  "right_item": "Q806447",
+  "verdict": "wrong_match",
+  "why": "The sentence gives a narrower place than the province: tambon Wan Sing (probably a misspelling of Wat Sing), Bang Khun Thian district, Phra Nakhon Province. No item was found for that subdistrict, so this is the district, the narrowest stated place that has one."
  },
  "Q13018351|link|influenced_by|wd:Q109375061": {
   "date": "2026-12-31",
@@ -8126,6 +8336,13 @@
   "verdict": "wrong_match",
   "why": "The sentence lists the Melody Makers beside Agu Norris and the Heatwaves and the Nigerian Messengers, so it most plausibly means a Nigerian band, not Ziggy Marley's Jamaican family group. No Wikidata item for that band was found."
  },
+ "Q137212360|fact|born|wd:Q230597|": {
+  "date": "2026-12-31",
+  "musician": "Etelvina Maldonado",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The infobox gives the narrower place Santa Ana, in Bolívar, not just the department. No item for a Santa Ana in Bolívar was found; the Colombian municipality Santa Ana (Q1441044) is in Magdalena, so it does not fit."
+ },
  "Q137212360|fact|born|wd:Q49244|": {
   "date": "2026-12-31",
   "musician": "Etelvina Maldonado",
@@ -8546,6 +8763,27 @@
   "verdict": "wrong_match",
   "why": "The sentence lists \"دياب\" with Ahmed Sheba and Mostafa Hagag on the song 100 Wesh. That is the Egyptian popular singer and actor Diab (born 1979, Arabic Wikipedia \"دياب (ممثل)\"), not Amr Diab."
  },
+ "Q1391295|fact|performed|wd:Q3503|": {
+  "date": "2026-12-31",
+  "musician": "Kailash Kher",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence lists Congo among countries and cities where Kher performed, so it means a country, not the Congo River. It does not say which one: the Democratic Republic of the Congo (Q974) or the Republic of the Congo (Q971)."
+ },
+ "Q1391295|fact|performed|wd:Q5448849|": {
+  "date": "2026-12-31",
+  "musician": "Kailash Kher",
+  "right_item": "Q1348537",
+  "verdict": "wrong_match",
+  "why": "The sentence says \"Fillmore Center (San Francisco)\" in a list of concert venues, which fits The Fillmore in San Francisco; the matched item is the Fillmore Auditorium in Denver."
+ },
+ "Q1391295|link|played_with|wd:Q6347882": {
+  "date": "2026-12-31",
+  "musician": "Kailash Kher",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The played_with fact names the brothers Paresh Kamath and Naresh Kamath, but Q6347882 is the band Kailasa they formed with Kher. No Wikidata item was found for either brother; the separate member_of link to Kailasa is supported by the sentences."
+ },
  "Q1391669|link|related|wd:Q12228220": {
   "date": "2026-12-28",
   "musician": "Q1391669",
@@ -8832,6 +9070,13 @@
   "right_item": "Q85627174",
   "verdict": "wrong_match",
   "why": "The sentence names the musician Muhiddin Maalim as a founder of the orchestra, but the item is the band Msondo Ngoma. The qid is the Tanzanian musician, whose item lists him as a member of this orchestra."
+ },
+ "Q1405092|fact|formed|wd:Q414|": {
+  "date": "2026-12-31",
+  "musician": "Flor de Piedra",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence calls the group Argentine (\"agrupación musical argentina\") and says when it was formed, August 1999, but not where. A nationality was read as the place of formation."
  },
  "Q140619|fact|active|wd:Q4743519|": {
   "date": "2026-12-25",
@@ -11801,6 +12046,13 @@
   "verdict": "wrong_reading",
   "why": "The sentence says Queen covered \"Please Don't Tease\" as a song of Cliff Richard and the Shadows, naming them as the act known for it; it does not say Cliff Richard wrote it, which this link requires."
  },
+ "Q1586825|link|set_text_by|wd:Q5487895": {
+  "date": "2026-12-31",
+  "musician": "Harry Burleigh",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence is only a fragment, \"Frank Lebby Stanton (1894) m.\": it gives a name and a year and does not say that Burleigh set his text."
+ },
  "Q15869|fact|lived|wd:Q16974235|": {
   "date": "2026-12-30",
   "musician": "Freddie Mercury",
@@ -12676,6 +12928,13 @@
   "verdict": "wrong_match",
   "why": "The infobox gives Saselemani, Limpopo, which is narrower than the province. No Wikidata item for Saselemani was found, also under the spellings Saselamani and Saselamane."
  },
+ "Q16247519|fact|born|wd:Q258|": {
+  "date": "2026-12-31",
+  "musician": "Thomas Chauke",
+  "right_item": "Q134907",
+  "verdict": "wrong_match",
+  "why": "The infobox gives the birthplace as Saselemani, Limpopo, South Africa; the fact names only the country. No Wikidata item for Saselemani was found, so Q134907 is Limpopo, the province, the narrowest place in the sentence that has an item."
+ },
  "Q16257968|fact|born|wd:Q6647|": {
   "date": "2026-12-31",
   "musician": "Nati Kaji",
@@ -13319,6 +13578,20 @@
   "right_item": "Q20653609",
   "verdict": "wrong_match",
   "why": "The sentence says he grew up in Darkuman, a suburb of Accra; the match is Accra, which is wider than the place stated."
+ },
+ "Q16733383|fact|performed|wd:Q867213|": {
+  "date": "2026-12-31",
+  "musician": "Nihal Nelson",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says only that Nelson was popular in Moratuwa as a singer; popularity in a place is not a performance there."
+ },
+ "Q16733383|link|student_of|wd:Q7273430": {
+  "date": "2026-12-31",
+  "musician": "Nihal Nelson",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says only that Nelson's first recording was released under the guidance of Chandrasena; it does not say Nelson was his student."
  },
  "Q16733616|link|played_with|wd:Q3052881": {
   "date": "2026-12-25",
@@ -14292,6 +14565,13 @@
   "right_item": "Q812532",
   "verdict": "wrong_match",
   "why": "The sentence lists Bayete among Gabriel's collaborators. The matched item is one person, Jabu Khanyile; Q812532 is the South African musical group Bayete."
+ },
+ "Q175195|link|collaborated|wd:Q812532": {
+  "date": "2026-12-31",
+  "musician": "Peter Gabriel",
+  "right_item": "Q2438419",
+  "verdict": "wrong_match",
+  "why": "The sentence lists Bayete among the individual musicians who worked with Gabriel; this is the American keyboardist Todd Cochran, known as Bayeté, not the South African group Bayete."
  },
  "Q175195|link|related|wd:Q193982": {
   "date": "2026-12-31",
@@ -17478,6 +17758,13 @@
   "verdict": "wrong_match",
   "why": "The sentence means a drummer named Paul Moran who backed Clannad. Wikidata describes the matched item only as 'musical artist', and the mark takes it to be a keyboard player; no item described as the drummer was found, so the right one is unsure."
  },
+ "Q1928449|link|member_of|wd:Q7601611": {
+  "date": "2026-12-31",
+  "musician": "Slim Whitman",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence says he had a stint with a group called The Stardusters, but the matched item is an American jazz vocal group and nothing in the sentence points to it. The lookup found no other group of that name, so the right item is unsure."
+ },
  "Q192861|link|has_member|wd:Q1146031": {
   "date": "2026-12-31",
   "musician": "Venom",
@@ -18268,6 +18555,41 @@
   "right_item": "Q4417712",
   "verdict": "wrong_match",
   "why": "The sentence lists modern pop performers Nikolayev worked with as an author, among them A. Serov. That is the Russian singer Aleksandr Serov, not the composer who lived 1820–1871."
+ },
+ "Q1976763|fact|lived|wd:Q1899|": {
+  "date": "2026-12-31",
+  "musician": "Nadezhda Plevitskaya",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence only says Plevitskaya set off for Kyiv to try the stage after leaving the convent; it does not say they lived there. The match to Kyiv is the right city."
+ },
+ "Q1976763|fact|lived|wd:Q4111588|": {
+  "date": "2026-12-31",
+  "musician": "Nadezhda Plevitskaya",
+  "right_item": "Q18764257",
+  "verdict": "wrong_match",
+  "why": "The matched Vinnikovo is in Vologda Oblast, but the village of Plevitskaya's childhood is the one near Kursk. Wikidata splits that into 1st Vinnikovo (Q18764257) and 2nd Vinnikovo (Q18764358), about 1 km apart; the sentence does not say which, and I chose the 1st from my own knowledge that it is the one associated with Plevitskaya."
+ },
+ "Q1976763|fact|performed|wd:Q15298888|": {
+  "date": "2026-12-31",
+  "musician": "Nadezhda Plevitskaya",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence says the building of the Catherine girls' gymnasium in Yaroslavl, but Q15298888 is a school in Rostov-on-Don. No Wikidata item was found for the Yaroslavl gymnasium; the city is Yaroslavl (Q2423)."
+ },
+ "Q1976763|fact|performed|wd:Q4111588|": {
+  "date": "2026-12-31",
+  "musician": "Nadezhda Plevitskaya",
+  "right_item": "Q18764257",
+  "verdict": "wrong_match",
+  "why": "The sentence means her native village Vinnikovo, named together with Kursk, but the matched item is a Vinnikovo in Vologda Oblast. 1st Vinnikovo in Kursky District, officially named Vinnikovo, is also the birthplace on her Wikidata item."
+ },
+ "Q1976763|link|played_with|wd:Q20088651": {
+  "date": "2026-12-31",
+  "musician": "Nadezhda Plevitskaya",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means the Great Russian Orchestra (Andreyev's) that played with her at the Mariinsky Theatre in 1913, while the matched item is labelled only as a Russian folk-instrument orchestra. Searches in Russian and English found no item for Andreyev's orchestra, and I could not confirm that the matched item is not meant for it."
  },
  "Q1980296|fact|active|wd:Q2177054|": {
   "date": "2026-12-25",
@@ -19647,6 +19969,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "Three singers and three songs are listed in matching order, which pairs Red Foley with \"Peace in the Valley\", not a Hank Williams song. The sentence does not say Foley performed a work by Williams."
+ },
+ "Q2062208|link|influenced_by|wd:Q611466": {
+  "date": "2026-12-31",
+  "musician": "Residente",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says Residente chose the label White Lion because he admired Tego Calderón, who was on it. It explains the choice of label and does not say Calderón influenced his music."
  },
  "Q206244|link|collaborated|wd:Q592440": {
   "date": "2026-12-26",
@@ -25878,6 +26207,13 @@
   "verdict": "wrong_match",
   "why": "The sentence says he was born in Putalibazar Municipality, Ward 3, in Syangja District, so the district alone is wider than what is stated. Q1748919 is the municipality of Putalibazar; no item for the ward was found."
  },
+ "Q25621041|fact|born|wd:Q837|": {
+  "date": "2026-12-31",
+  "musician": "Pashupati Sharma",
+  "right_item": "Q1748919",
+  "verdict": "wrong_match",
+  "why": "The sentence says he was born in Putalibazar Municipality (Ward 3), Syangja District, Nepal, so the country alone is wider than stated. Q1748919 is Putalibazar, the municipality in Syangja District."
+ },
  "Q25679|fact|born|wd:Q1009|": {
   "date": "2026-12-27",
   "musician": "Richard Bona",
@@ -27354,6 +27690,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The infobox gives the village of Hulas, Bihar, not the whole Supaul district. Q15698134 (a village in Bihar, found under the Hindi name) may be it, but its district could not be confirmed, so it is left open; the Hulas item Q5935531 lies outside Bihar."
+ },
+ "Q2723290|fact|born|wd:Q1165|": {
+  "date": "2026-12-31",
+  "musician": "Sharda Sinha",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The infobox gives Hulas in Bihar, but the match is the whole state of Bihar. The only settlement called Hulas found on Wikidata (Q5935531) has coordinates 29.690, 77.360, far to the west of Bihar, so no right item was found."
  },
  "Q2723854|fact|born|wd:Q1061|": {
   "date": "2026-12-28",
@@ -28888,6 +29231,20 @@
   "verdict": "wrong_reading",
   "why": "The sentence says Common's trio C.D.R. opened for Big Daddy Kane. An opening act plays its own set, and no music made together is stated."
  },
+ "Q286616|fact|died|wd:Q90|": {
+  "date": "2026-12-31",
+  "musician": "Émile Waldteufel",
+  "right_item": "Q275118",
+  "verdict": "wrong_match",
+  "why": "The sentence says he died at his home in the 9th arrondissement of Paris, which is narrower than Paris."
+ },
+ "Q286616|link|student_of|wd:Q941939": {
+  "date": "2026-12-31",
+  "musician": "Émile Waldteufel",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says Lazare Levy was his father and led an orchestra; it does not say he taught him. The matched item is also a different person, the pianist Lazare Lévy (1882–1964)."
+ },
  "Q287170|link|played_with|wd:Q182223": {
   "date": "2026-12-28",
   "musician": "Ira Losco",
@@ -28978,6 +29335,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence lists Arabic songs under a performer called only سلمى (Salma), not the Mexican-American actress Salma Hayek. No Wikidata item for a singer of that name turned up, and the sentence gives no surname to identify the singer."
+ },
+ "Q28843759|fact|lived|wd:Q20106003|": {
+  "date": "2026-12-31",
+  "musician": "Rosalía",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says only that they bought La Morera, a house on the outskirts of Manresa, in 2022. It does not say that she lived there."
  },
  "Q28843759|fact|lived|wd:Q662761|": {
   "date": "2026-12-31",
@@ -29581,6 +29945,13 @@
   "verdict": "wrong_match",
   "why": "Both sentences name the settlement of Conceição on Príncipe as the birthplace, so the island is wider than what they state. The searches found places called Conceição only in Portugal and Brazil, none on Príncipe; the island is the nearest item found."
  },
+ "Q293773|fact|born|wd:Q82142|": {
+  "date": "2026-12-31",
+  "musician": "Estrella Morente",
+  "right_item": "Q574340",
+  "verdict": "wrong_match",
+  "why": "The sentence says she was born in Las Gabias, Granada, so the province is wider than stated. Q574340 is the municipality of Las Gabias in Spain, and its coordinates lie in the Granada area."
+ },
  "Q293985|fact|lived|wd:Q3361167|": {
   "date": "2026-12-25",
   "musician": "Georges Moustaki",
@@ -30141,6 +30512,13 @@
   "verdict": "wrong_match",
   "why": "Will is Dewey Balfa's brother Will Balfa, not the actor Will Smith. The item has no English label, but a search for 'Will Balfa' returns only it, described as an American musician."
  },
+ "Q3026925|fact|studied|wd:Q123469425|": {
+  "date": "2026-12-31",
+  "musician": "Didier Bilé",
+  "right_item": "Q1583390",
+  "verdict": "wrong_match",
+  "why": "The sentence means the university of Abidjan-Cocody, now Félix Houphouët-Boigny University, but the matched item is a different, private university, the Université française d'Abidjan."
+ },
  "Q3028098|fact|died|wd:Q1028|": {
   "date": "2026-12-28",
   "musician": "Q3028098",
@@ -30462,6 +30840,13 @@
   "right_item": "Q7259868",
   "verdict": "wrong_match",
   "why": "The sentences say the Government African School in Pumwani, Nairobi, so Nairobi is wider than what is stated. No item for the school was found; Pumwani is the narrowest place with one."
+ },
+ "Q3066919|fact|born|wd:Q13150172|": {
+  "date": "2026-12-31",
+  "musician": "Farida Parveen",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The Bengali sentence names the narrower village of শাঔঁল in Kalam Union, Singra, Natore, but the fact gives only the union. The searches found no Wikidata item for the village."
  },
  "Q3066919|fact|born|wd:Q2093361|": {
   "date": "2026-12-31",
@@ -32325,6 +32710,13 @@
   "verdict": "wrong_match",
   "why": "The second sentence says Majhi was born in Ratnapur VDC of Syangja District; the fact gives only the district. Q7295866 is the Ratnapur in Gandaki Zone, and Wikidata places it in Syangja District (Q28448)."
  },
+ "Q31766865|fact|born|wd:Q837|": {
+  "date": "2026-12-31",
+  "musician": "Bishnu Majhi",
+  "right_item": "Q7295866",
+  "verdict": "wrong_match",
+  "why": "The sentence says Ratnapur VDC of Syangja District, so Nepal is wider than stated. Q7295866 is the Ratnapur in Gandaki Zone, whose coordinates (27.900, 83.850) fit Syangja District; the other Nepalese Ratnapurs are in the Seti and Lumbini zones."
+ },
  "Q317677|link|played_with|wd:Q4030": {
   "date": "2026-12-27",
   "musician": "Abdullah Ibrahim",
@@ -32352,6 +32744,13 @@
   "right_item": "Q28223765",
   "verdict": "wrong_match",
   "why": "The sentence says he was born at 85 bis rue de Charenton in the 12th arrondissement of Paris. The fact gives only the arrondissement; the street is the narrower place."
+ },
+ "Q3179415|fact|born|wd:Q28223765|": {
+  "date": "2026-12-31",
+  "musician": "Jo Privat",
+  "right_item": "Q28223765",
+  "verdict": "right",
+  "why": "The sentence says he was born at 85 bis rue de Charenton in the 12th arrondissement of Paris, and the item is that street. The search found no item for the house itself, so the street is the narrowest match, though its coordinates mark the street and not number 85 bis."
  },
  "Q3179415|fact|born|wd:Q90|": {
   "date": "2026-12-31",
@@ -33305,6 +33704,20 @@
   "verdict": "wrong_reading",
   "why": "The sentence says Rigo Star composed and arranged Désolé!!! himself, so it is not a work written by M'bilia Bel that he arranged."
  },
+ "Q3306026|fact|born|wd:Q3908|": {
+  "date": "2026-12-31",
+  "musician": "Avelino Cachafeiro",
+  "right_item": "Q12400681",
+  "verdict": "wrong_match",
+  "why": "The sentence says he was born in Soutelo de Montes in Galicia, and the fact names only the wider Galicia. Q12400681 is Soutelo de Montes in Forcarei, Tabeirós - Terra de Montes, which fits the sentence."
+ },
+ "Q3308117|fact|born|wd:Q179325|": {
+  "date": "2026-12-31",
+  "musician": "Michael Coleman",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The infobox names the narrower Knockgrania, near Ballymote, not just County Sligo. Unsure which one: Wikidata has two townlands of that name within about 8 km of Ballymote, Q104341718 (Kilturra) and Q104342196 (Drumrat), and the sentence does not say which."
+ },
  "Q3308117|fact|born|wd:Q1899651|": {
   "date": "2026-12-31",
   "musician": "Michael Coleman",
@@ -34103,6 +34516,13 @@
   "verdict": "wrong_match",
   "why": "The Anastácia who wrote 'Eu Só Quero um Xodó' with Dominguinhos is the Brazilian singer and songwriter, not the American singer Anastacia."
  },
+ "Q340559|link|student_of|wd:Q4257638": {
+  "date": "2026-12-31",
+  "musician": "Akhmet Zhubanov",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence says he learned from his father Quan (\"әкесі Қуаннан\"), but the matched item is the Soviet actor Kuan Lekerov. No Wikidata item for the father was found."
+ },
  "Q34086|fact|born|wd:Q1904|": {
   "date": "2026-12-30",
   "musician": "Justin Bieber",
@@ -34403,6 +34823,34 @@
   "right_item": "Q16895796",
   "verdict": "wrong_match",
   "why": "New Hope is short for New Hope Baptist Church in Newark, named earlier in the same sentence, where Houston learned piano. The matched item is New Hope, Virginia."
+ },
+ "Q3440096|link|played_with|wd:Q727621": {
+  "date": "2026-12-31",
+  "musician": "Roland Hayes",
+  "right_item": "Q19561168",
+  "verdict": "wrong_match",
+  "why": "The sentence means the pianist Lawrence Brown who accompanied Hayes in London in May 1920, but Q727621 is the jazz trombonist born in 1907. Q19561168 is Lawrence Benjamin Brown (1893-1972), American composer, arranger and pianist."
+ },
+ "Q3440096|link|student_of|wd:Q15430275": {
+  "date": "2026-12-31",
+  "musician": "Roland Hayes",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means Arthur Calhoun, an organist and choir director in Chattanooga, but the match is Arthur W. Calhoun, an American academic. No Wikidata item for the organist was found."
+ },
+ "Q3440096|link|student_of|wd:Q4799140": {
+  "date": "2026-12-31",
+  "musician": "Roland Hayes",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means the Arthur Hubbard who gave Hayes lessons in Boston; the matched item is a footballer (1911-1972). No Wikidata item for the Boston teacher was found."
+ },
+ "Q3440096|link|student_of|wd:Q863134": {
+  "date": "2026-12-31",
+  "musician": "Roland Hayes",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says Hayes was born to William Hayes, so William is his father; it says nothing about studying with him. The matched item, the American writer and actor Billy Hayes, is also a different person."
  },
  "Q34424|link|influenced|wd:Q1374560": {
   "date": "2026-12-26",
@@ -34824,6 +35272,20 @@
   "verdict": "wrong_reading",
   "why": "The sentence is a bare release listing for Piri Thomas ('Every Child Is Born a Poet', 2006). It does not say that Hanrahan worked with him."
  },
+ "Q3491728|link|collaborated|wd:Q237602": {
+  "date": "2026-12-31",
+  "musician": "Soum Bill",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The line gives only the name Price@ and what looks like a song title; nothing in it points to the British television personality Katie Price. No Wikidata item for an artist called Price@ was found, and the line alone does not make clear who it is or that it was a collaboration, so this is unsure."
+ },
+ "Q3491728|link|collaborated|wd:Q2956322": {
+  "date": "2026-12-31",
+  "musician": "Soum Bill",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence is only a list entry with Chantal Taiba's name and a title, 'Le sang a coulé'; it does not say that she and Soum Bill worked together."
+ },
  "Q349357|link|performed_work_by|wd:Q49575": {
   "date": "2026-12-25",
   "musician": "Woody Herman",
@@ -35146,6 +35608,34 @@
   "verdict": "wrong_match",
   "why": "The sentence is a list of names including V. R. Krishnan, in an article on a Carnatic musician; the matched item is V. R. Krishnan Ezhuthachan, an author and journalist with a longer name. No Wikidata item for a musician called V. R. Krishnan was found. The fragment itself does not state that those listed were students."
  },
+ "Q3525389|link|collaborated|wd:Q7562666": {
+  "date": "2026-12-31",
+  "musician": "Anuradha Sriram",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says the voice heard with Soolamangalam Rajalakshmi in the 'Kandan Karunai' song is \"that person's\" (அவருடையது), meaning someone else the article is speaking of: the film is from 1967, too early for Anuradha Sriram. The name is also Rajalakshmi alone (Q124249089), not the sisters' duo."
+ },
+ "Q3525389|link|performed_work_by|wd:Q5646399": {
+  "date": "2026-12-31",
+  "musician": "Anuradha Sriram",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says she collaborated frequently with Hamsalekha, not that she performed a work written by him. The person is matched correctly (Q5646399); the role is wrong."
+ },
+ "Q3525389|link|played_with|wd:Q7562666": {
+  "date": "2026-12-31",
+  "musician": "Anuradha Sriram",
+  "right_item": "Q124249089",
+  "verdict": "wrong_match",
+  "why": "The sentence names only Soolamangalam Rajalakshmi, who has an item of their own, not the duo Soolamangalam Sisters. The sentence says only \"that voice is theirs\", so whether it means Anuradha Sriram or someone named just before could not be checked from this sentence alone."
+ },
+ "Q3525389|link|student_of|wd:Q3347967": {
+  "date": "2026-12-31",
+  "musician": "Anuradha Sriram",
+  "right_item": "Q7668166",
+  "verdict": "wrong_match",
+  "why": "The sentence says she learned music from Brinda, a music teacher, while Q3347967 is the politician Brinda Karat. T. Brinda, an Indian singer, is the only musician of that name the searches found."
+ },
  "Q352999|fact|lived|wd:Q2201335|": {
   "date": "2026-12-26",
   "musician": "Son House",
@@ -35369,6 +35859,13 @@
   "right_item": "Q11551576",
   "verdict": "wrong_match",
   "why": "The infobox names the narrower place Ikejiri, a neighbourhood in Setagaya, Tokyo, not just Setagaya."
+ },
+ "Q3543976|fact|lived|wd:Q1461|": {
+  "date": "2026-12-31",
+  "musician": "Rico J. Puno",
+  "right_item": "Q3545565",
+  "verdict": "wrong_match",
+  "why": "The sentence says he was raised in Balic-balic, Sampaloc, Manila, so Manila alone is wider than stated. No Wikidata item was found for Balic-balic, so Q3545565, the Sampaloc district of Manila, is the narrowest match."
  },
  "Q3544620|link|student_of|wd:Q337455": {
   "date": "2026-12-25",
@@ -36350,6 +36847,20 @@
   "verdict": "wrong_match",
   "why": "The sentence says he was born on his father's estate near Kharkov, not in the city it was matched to. The estate is not named and a search for it found no Wikidata item."
  },
+ "Q366540|fact|performed|wd:Q15679|": {
+  "date": "2026-12-31",
+  "musician": "Antonio Chacón",
+  "right_item": "Q81803",
+  "verdict": "wrong_match",
+  "why": "The sentence speaks of fairs 'de la provincia de Cádiz, Sevilla, Badajoz y Huelva', a list of provinces, but the matched item is the city of Badajoz. Q81803 is the Province of Badajoz."
+ },
+ "Q366540|fact|performed|wd:Q15682|": {
+  "date": "2026-12-31",
+  "musician": "Antonio Chacón",
+  "right_item": "Q81978",
+  "verdict": "wrong_match",
+  "why": "The sentence says he toured the fairs \"de la provincia de Cádiz\", so the place is the province of Cádiz, not the city it was matched to."
+ },
  "Q366584|fact|lived|wd:Q2016119|": {
   "date": "2026-12-26",
   "musician": "George Strait",
@@ -36503,6 +37014,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "Both sentences say only that Tchaikovsky recommended Kalinnikov for the conductor's post at the Maly Theatre in 1892. Neither says he took the post or worked there."
+ },
+ "Q368436|fact|active|wd:Q27955398|": {
+  "date": "2026-12-31",
+  "musician": "Silverio Franconetti",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence puts the Café de Silverio in calle Rosario in Seville, but Q27955398 is a street in Madrid. No Wikidata item was found for the café or for calle Rosario in Seville (Q119397206 there is Calle Cuesta del Rosario, a different name, so it is not given); the town is Seville, Q8717."
  },
  "Q36844|fact|born|wd:Q244|": {
   "date": "2026-12-28",
@@ -37379,6 +37897,13 @@
   "verdict": "wrong_match",
   "why": "The sentence means the Kim Yeon-ji who was a member of the girl group SWAN in 2007; the matched item is the SeeYa singer of the same name. The only other Kim Yeon-ji found on Wikidata is a taekwondo athlete, so no item for the SWAN member was found."
  },
+ "Q3918487|fact|born|wd:Q993859|": {
+  "date": "2026-12-31",
+  "musician": "Sardar Ali Takkar",
+  "right_item": "Q7678426",
+  "verdict": "wrong_match",
+  "why": "The sentences say he was born in Takkar village (Takht Bhai) in Mardan, which is narrower than the matched city of Mardan; Q7678426 is the village Takkar in Khyber Pakhtunkhwa."
+ },
  "Q3929644|fact|lived|wd:Q727|": {
   "date": "2026-12-28",
   "musician": "Lieve Hugo",
@@ -37616,6 +38141,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence lists Jon Carter among foreign visitors such as Duke Ellington, Oscar Peterson and Earl Hines who sat in at the São Paulo club, not the later British DJ. The search found no fitting Jon Carter; the name may be a slip for the jazz bassist Ron Carter (Q434593), but the sentence does not settle that."
+ },
+ "Q40032609|link|work_arranged_by|wd:Q857641": {
+  "date": "2026-12-31",
+  "musician": "Tomoka Nagasu",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentences credit the arranger 石田順三, a person; the matched item is the band SunSet Swish. No separate Wikidata item for the arranger was found."
  },
  "Q4006836|link|influenced_by|wd:Q313868": {
   "date": "2026-12-27",
@@ -38737,6 +39269,27 @@
   "verdict": "wrong_reading",
   "why": "The person is right, but the sentence says Narayan Gopal composed the music for Sherchan's words and sang them, and does not say the poet worked on the songs with him. That is set_text_by, not collaborated."
  },
+ "Q4261556|link|collaborated|wd:Q23823778": {
+  "date": "2026-12-31",
+  "musician": "ST12",
+  "right_item": "Q20426505",
+  "verdict": "wrong_match",
+  "why": "The sentences credit Hazama as featured artist on two songs, but the match is a Japanese footballer. Hazama Azmi, a Malaysian singer, is the only musician of that name found that fits; the sentences give only the name Hazama, so this rests on name and profession."
+ },
+ "Q4261556|link|has_member|wd:Q447101": {
+  "date": "2026-12-31",
+  "musician": "ST12",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence lists Kiki, keyboardist of the Indonesian band ST12 in 2005-2009; the matched item is the British singer Kiki Dee. No Wikidata item for the keyboardist was found."
+ },
+ "Q4261556|link|has_member|wd:Q5252640": {
+  "date": "2026-12-31",
+  "musician": "ST12",
+  "right_item": "Q12499297",
+  "verdict": "wrong_match",
+  "why": "The sentence lists the guitarist Diat of Yovie & Nuno, not the band Q5252640. Q12499297 is Muchamad Ahadiyat, alias Diat, whom the source page links under that name; the page lists him among the additional musicians (Musisi Tambahan), not the full members."
+ },
  "Q4262321|fact|lived|wd:Q6816|": {
   "date": "2026-12-29",
   "musician": "Lhasaran Linkhovoin",
@@ -39436,6 +39989,13 @@
   "right_item": "Q1108503",
   "verdict": "wrong_match",
   "why": "The sentence names Colin Jacobsen of The Knights as arranger, not the Australian entertainer Col Joye. Q1108503 is Colin Jacobsen, the American violinist."
+ },
+ "Q436699|fact|born|wd:Q408|": {
+  "date": "2026-12-31",
+  "musician": "Banjo Paterson",
+  "right_item": "Q580973",
+  "verdict": "wrong_match",
+  "why": "The infobox gives \"Narrambla\", near Orange, New South Wales, not just Australia. No item was found for Narrambla itself, so this is Orange, the nearest place the sentence names."
  },
  "Q436699|fact|born|wd:Q580973|": {
   "date": "2026-12-31",
@@ -42468,6 +43028,13 @@
   "verdict": "wrong_match",
   "why": "The sentence names María Vidal in the copla show Azabache at Expo 92 in Seville; the matched item is an American singer. The right one is the Spanish copla singer María Vidal (born in Seville in 1963), whose German Wikipedia article mentions her part in Azabache."
  },
+ "Q4689805|fact|performed|wd:Q34647|": {
+  "date": "2026-12-31",
+  "musician": "African Jazz Pioneers",
+  "right_item": "Q2307316",
+  "verdict": "wrong_match",
+  "why": "The sentence places the first performance at a church in Alexandra, Johannesburg, so the fact names a wider place than stated. Q2307316 is the township of Alexandra in Gauteng."
+ },
  "Q469033|fact|born|wd:Q2653130|": {
   "date": "2026-12-26",
   "musician": "Valya Balkanska",
@@ -43329,6 +43896,13 @@
   "verdict": "wrong_match",
   "why": "The matched item is a British musician who lived 1958-1987, which does not fit this list of mostly jazz and reggae artists. Unsure which Pete King is meant: Q2073269 (British jazz musician, 1929-2009) and Q2076274 (Peter King, British musician, 1940-2020) are both possible, and the sentence does not decide between them."
  },
+ "Q4801952|fact|born|wd:Q12604934|": {
+  "date": "2026-12-31",
+  "musician": "Park Yeon",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The infobox gives the village of Godang-ri in Simcheon, Yeongdong, but the match is the wider township Simcheon-myeon. Searches in English and Korean found no Wikidata item for this Godang-ri, only a disambiguation page."
+ },
  "Q4801952|fact|born|wd:Q50261|": {
   "date": "2026-12-31",
   "musician": "Park Yeon",
@@ -44148,6 +44722,13 @@
   "verdict": "wrong_match",
   "why": "The sentence says he was born in Kutubpur (Qutubpur diyara), a village of Chhapra, which is narrower than Chhapra. Wikidata has many villages of this name, including two in Bihar (Q12419984, Q12419987), but the lookup shows no district or coordinates for them, so I could not tell which, if either, is this one."
  },
+ "Q4901706|fact|born|wd:Q7461412|": {
+  "date": "2026-12-31",
+  "musician": "Bhikhari Thakur",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The infobox names the narrower Qutubpur, now in Saran District (Q100146), not just Shahabad. Several Indian villages have this name, two of them in Bihar (Q12419984, Q12419987), but the lookup gives no district or coordinates for them, so none could be confirmed."
+ },
  "Q490192|fact|lived|wd:Q492606|": {
   "date": "2026-12-28",
   "musician": "Joo Hyun-mi",
@@ -44546,6 +45127,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "Both sentences say the founding members were young people from Coimbra. Neither says the group was formed there; the English one has them taking part in a literacy campaign at the time, without naming the place."
+ },
+ "Q4967141|fact|formed|wd:Q45|": {
+  "date": "2026-12-31",
+  "musician": "Brigada Victor Jara",
+  "right_item": "Q45412",
+  "verdict": "wrong_match",
+  "why": "The infobox gives the origin as Coimbra, Portugal, and the fact names only the country. Q45412 is Coimbra in Portugal."
  },
  "Q4967141|fact|performed|wd:Q12804|": {
   "date": "2026-12-31",
@@ -47200,6 +47788,13 @@
   "verdict": "wrong_match",
   "why": "The sentence gives a narrower place, house No. 5/10 on Karetny Ryad, where he lived from 1970 to 1982. No Wikidata item for that house was found; the matched street is the right street in Moscow, only wider than what the sentence says."
  },
+ "Q541493|fact|lived|wd:Q4473142|": {
+  "date": "2026-12-31",
+  "musician": "Leonid Utyosov",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence names the house at 21 Mayakovsky Street in St Petersburg, the former apartment house of the Rossiya insurance company, so the street alone is wider than stated. I found no Wikidata item that is clearly this house; the matched street, Q4473142, is the right street."
+ },
  "Q541493|fact|performed|wd:Q12836435|": {
   "date": "2026-12-31",
   "musician": "Leonid Utyosov",
@@ -47759,6 +48354,13 @@
   "right_item": "Q1181637",
   "verdict": "wrong_match",
   "why": "The infobox gives the birthplace as Debre Birhan, Ethiopia; the fact gives only the country. Debre Berhan is the city in Ethiopia it names."
+ },
+ "Q5475043|fact|active|wd:Q160642|": {
+  "date": "2026-12-31",
+  "musician": "Four Brothers",
+  "right_item": "Q3921",
+  "verdict": "wrong_match",
+  "why": "The sentence says \"Salisbury (now Harare)\", the capital of Zimbabwe, not Salisbury in England."
  },
  "Q5475043|fact|performed|wd:Q160642|": {
   "date": "2026-12-31",
@@ -48397,6 +48999,20 @@
   "verdict": "wrong_match",
   "why": "The sentence names Alberto Arias, a pupil and computer programmer who helped develop the instrument; the matched item is a Dominican baseball player. The search found no Wikidata item that fits him."
  },
+ "Q559894|link|collaborated|wd:Q185820": {
+  "date": "2026-12-31",
+  "musician": "Roberto De Simone",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence is a discography entry for a 1972 double album with Nuova Compagnia di Canto Popolare. It does not mention Bruno Tommaso or 2004."
+ },
+ "Q559894|link|collaborated|wd:Q540936": {
+  "date": "2026-12-31",
+  "musician": "Roberto De Simone",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence is a discography entry for a 1972 double album with Nuova Compagnia di Canto Popolare; it does not mention Maria Pia De Vito or 2004."
+ },
  "Q560153|link|has_member|wd:Q6788581": {
   "date": "2026-12-31",
   "musician": "UB40",
@@ -48739,6 +49355,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence does say he trained under an Ustad Abdul Wahid Khan, but the matched item is an Indian singer who, according to the mark, died in 1949 and is probably a namesake. The lookup could not confirm that date, and no item for another musician of this name was found, so this is unsure."
+ },
+ "Q5641367|link|student_of|wd:Q58145270": {
+  "date": "2026-12-31",
+  "musician": "Juan Habichuela",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence is about his sons Juan José and Antonio Carmona and his nephew José Miguel Carmona, who formed Ketama; it names no teacher of his. The matched item is also a Colombian boxer."
  },
  "Q56486715|fact|born|wd:Q1165|": {
   "date": "2026-12-30",
@@ -49348,6 +49971,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The sentence says the song's melody is accompanied by a chorale tune written by Philipp Nicolai. That is a quotation of the tune inside Cornelius's own song, not a statement that he arranged a work by Nicolai."
+ },
+ "Q5726566|fact|performed|wd:Q6170844|": {
+  "date": "2026-12-31",
+  "musician": "Bernarda de Utrera",
+  "right_item": "Q48781983",
+  "verdict": "wrong_match",
+  "why": "The sentence means the tablao Zambra in Madrid, not the village of Zambra in Córdoba province. The tablao's item has no coordinates, so Madrid is given as the town."
  },
  "Q57286|fact|lived|wd:Q584274|": {
   "date": "2026-12-30",
@@ -50476,6 +51106,13 @@
   "verdict": "wrong_match",
   "why": "The sentence lists Rodolfo Garcia as a vocalist of Los Ángeles Azules, but the matched item is an Argentine drummer. None of the people of this name found in Wikidata is described as a singer or a member of the group."
  },
+ "Q5982203|fact|performed|wd:Q3753|": {
+  "date": "2026-12-31",
+  "musician": "Lucila Campos",
+  "right_item": "Q1853969",
+  "verdict": "wrong_match",
+  "why": "The Festival de Arte Negro (Q5861141) is in Peru, so Cañete is the Peruvian one, not the city in Chile. Q1853969 is the city San Vicente de Cañete; the sentence says only \"Cañete\", which could also mean the province around it (Q1431156)."
+ },
  "Q5984781|fact|lived|wd:Q180921|": {
   "date": "2026-12-31",
   "musician": "Ibrahim al-Kashif",
@@ -50804,6 +51441,13 @@
   "right_item": "Q2750897",
   "verdict": "wrong_match",
   "why": "The new protégé Hittman, listed among the album's collaborators, is the American rapper Hittman, not the film director Eliza Hittman."
+ },
+ "Q6082931|fact|lived|wd:Q2868|": {
+  "date": "2026-12-31",
+  "musician": "Porfirio Vásquez",
+  "right_item": "Q3303790",
+  "verdict": "wrong_match",
+  "why": "The sentence says he settled in Lima, in the barrio of Breña; the fact names only the wider city. Q3303790 is Breña, the district of Lima, Peru."
  },
  "Q60835628|fact|born|wd:Q657|": {
   "date": "2026-12-28",
@@ -51399,6 +52043,27 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The sentence says Shenandoah was invited to Rome to participate in the canonization celebration. It does not say they performed there."
+ },
+ "Q620990|fact|based|wd:Q4191032|": {
+  "date": "2026-12-31",
+  "musician": "Alexandrov Ensemble",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence gives the Ensemble's building at Zemledelchesky Lane 20, building 1, and Q4191032 is only the street (the right one, in Khamovniki, Moscow). Searches found no Wikidata item identifiable as No. 20; two unlabelled historic buildings on or near the lane (Q116795842, Q116795844) could not be checked for their house numbers."
+ },
+ "Q620990|link|has_member|wd:Q16274708": {
+  "date": "2026-12-31",
+  "musician": "Alexandrov Ensemble",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentences name five different soloists, but the item is a Wikimedia list article, not a person, so no single item can replace it. Victor Nikitin is Q4319726 (Russian singer, 1911-1994); searches found no item for Gavva, Andryushchenko or Sanin, and none that fits Gvozdetsky."
+ },
+ "Q620990|link|performed_work_by|wd:Q319708": {
+  "date": "2026-12-31",
+  "musician": "Alexandrov Ensemble",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence only says Alexandrov wrote \"Svyaschennaya Voyna\" in 1941; it does not say the ensemble performed it. The person matched is the right Alexandrov."
  },
  "Q621855|fact|active|wd:Q60686|": {
   "date": "2026-12-31",
@@ -52323,6 +52988,27 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence lists Stanisław Kopf among the teachers of his musical training, while the matched item is a draughtsman and Warsaw Uprising insurgent. Another item of the same name, Q115738027, has no description, so it could not be confirmed as the music teacher."
+ },
+ "Q652294|link|has_member|wd:Q712586": {
+  "date": "2026-12-31",
+  "musician": "Golden Gate Quartet",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means the quartet's original baritone Willie Johnson, not the blues musician Blind Willie Johnson (1897-1945). The search found no item that is clearly him; Q2581459 (American musician, 1923-1995) has the same name, but nothing in its description ties it to the quartet."
+ },
+ "Q6525874|link|played_with|wd:Q112232463": {
+  "date": "2026-12-31",
+  "musician": "Leonard Zhakata",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence only lists John Chibadura among people who were part of the Sungura Boys, as Zhakata was; it does not say they were members at the same time or played together. The person is matched correctly."
+ },
+ "Q6525874|link|played_with|wd:Q6525230": {
+  "date": "2026-12-31",
+  "musician": "Leonard Zhakata",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence only lists Leonard Dembo among people who were part of the Sungura Boys; it does not say he and Zhakata were in the band at the same time or played together."
  },
  "Q6526054|fact|born|wd:Q594405|": {
   "date": "2026-12-28",
@@ -54977,6 +55663,13 @@
   "verdict": "wrong_reading",
   "why": "The sentences describe collaborations and two 1987 duets between Wonder and Michael Jackson, not a family relationship. The matched item is the right Michael Jackson."
  },
+ "Q7152267|fact|born|wd:Q15260492|": {
+  "date": "2026-12-31",
+  "musician": "Paul Matavire",
+  "right_item": "Q15246438",
+  "verdict": "wrong_match",
+  "why": "The sentence says he was born in Maranda, Mwenezi District; the fact names only the wider district. Q15246438 is the settlement of Maranda in Zimbabwe."
+ },
  "Q7152672|fact|died|wd:Q883362|": {
   "date": "2026-12-28",
   "musician": "Paul Nabor",
@@ -55306,6 +55999,20 @@
   "verdict": "wrong_match",
   "why": "The sentences list two people as members, Rev (Paul Mayers) and Snell (Neal Eldridge), but the match is the band Towers of London. Searches for both people found no Wikidata item for either."
  },
+ "Q725945|link|collaborated|wd:Q15524906": {
+  "date": "2026-12-31",
+  "musician": "Luckey Roberts",
+  "right_item": "Q5920006",
+  "verdict": "wrong_match",
+  "why": "The sentence credits Howard E. Johnson with lyrics for a song published by Leo Feist, which fits the American songwriter Howard Johnson (1887-1941), not the musician born in 1908."
+ },
+ "Q725945|link|work_performed_by|wd:Q16212264": {
+  "date": "2026-12-31",
+  "musician": "Luckey Roberts",
+  "right_item": "Q61891135",
+  "verdict": "wrong_match",
+  "why": "The sentence means a show performer named beside Nora Bayes and Sophie Tucker, not the firefighter Molly Williams. Mollie Williams, American burlesque artist and producer, fits, though the spelling differs and the article was not checked for a link to Roberts."
+ },
  "Q7261330|fact|performed|wd:Q981112|": {
   "date": "2026-12-28",
   "musician": "Purna Das Baul",
@@ -55606,6 +56313,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "Two of the sentences say he was born in the Analipsi neighbourhood of Thessaloniki, which is narrower than the matched city. The searches found villages named Analipsi and the metro station, but no item for the neighbourhood."
+ },
+ "Q729101|fact|born|wd:Q209065|": {
+  "date": "2026-12-31",
+  "musician": "Dionysis Savvopoulos",
+  "right_item": "Q17151",
+  "verdict": "wrong_match",
+  "why": "The infobox gives Analipsi, Thessaloniki, and the fact names only the Kingdom of Greece. No item was found for the Analipsi quarter of the city (Q12271751 is a village in Lagkadas, Q56280018 a metro station), so the qid is the city of Thessaloniki, the narrowest stated place with an item."
  },
  "Q729101|fact|performed|wd:Q21560145|": {
   "date": "2026-12-31",
@@ -56832,6 +57546,20 @@
   "verdict": "wrong_reading",
   "why": "The sentences say Saloma was asked to perform 'Seven Lonely Days', a song sung by Georgia Gibbs. They do not say Gibbs wrote it, which performed_work_by requires."
  },
+ "Q7405395|fact|active|wd:Q49210|": {
+  "date": "2026-12-31",
+  "musician": "Salman Ahmad",
+  "right_item": "Q762266",
+  "verdict": "wrong_match",
+  "why": "The Urdu sentence says he is a professor at the City University of New York (CUNY), a different institution from New York University."
+ },
+ "Q7405395|fact|performed|wd:Q7698483|": {
+  "date": "2026-12-31",
+  "musician": "Salman Ahmad",
+  "right_item": "Q140934712",
+  "verdict": "wrong_match",
+  "why": "The sentence puts the concert at Temple Beth Sholom in Roslyn Heights, but the matched item is in Miami Beach, Florida. Q140934712 is the synagogue of that name in East Hills, Nassau County, New York, with coordinates right beside those of Roslyn Heights."
+ },
  "Q7408959|link|played_with|wd:Q13123138": {
   "date": "2026-12-27",
   "musician": "Samba Mapangala",
@@ -58022,6 +58750,13 @@
   "verdict": "wrong_match",
   "why": "The sentence says \"the village of Brusnik near Bitola\", which is the one in North Macedonia, not the village in eastern Serbia. It says he began to play the clarinet there, which implies rather than states that he lived there."
  },
+ "Q7679102|fact|lived|wd:Q850337|": {
+  "date": "2026-12-31",
+  "musician": "Tale Ognenovski",
+  "right_item": null,
+  "verdict": "wrong_reading",
+  "why": "The sentence says only that he began to play the clarinet in the village of Brusnik near Bitola. It does not say that he lived there."
+ },
  "Q7679102|fact|performed|wd:Q15223406|": {
   "date": "2026-12-31",
   "musician": "Tale Ognenovski",
@@ -58336,6 +59071,13 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence gives the narrower birthplace Isale Eko, Lagos State, not just the state. The lookup found no Wikidata item for the Isale Eko area itself, only schools and a market named after it."
+ },
+ "Q7821003|fact|died|wd:Q17536420|": {
+  "date": "2026-12-31",
+  "musician": "Tongai Moyo",
+  "right_item": "Q108084132",
+  "verdict": "wrong_match",
+  "why": "The sentence means St Anne's Hospital in Harare, but the match is a ruined hospital in Ripon, England. The Harare hospital's item has no coordinates, so the town is given as Harare."
  },
  "Q7821391|fact|lived|wd:Q106545028|": {
   "date": "2026-12-25",
@@ -59106,6 +59848,13 @@
   "right_item": null,
   "verdict": "wrong_reading",
   "why": "The list is garbled: after \"Chris Chaney on Bass\" come acts the guest players had worked with (Alanis Morissette, Jane's Addiction), and the Arabic version puts Fairouz right after a qanun player in the same way. Fairouz reads as one of those credits, not as a guest on the CD."
+ },
+ "Q8066918|fact|born|wd:Q2578608|": {
+  "date": "2026-12-31",
+  "musician": "Zarsanga",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The English sentence says she was born in the small village of Zafar Mamakhel in Lakki Marwat; the fact names only the wider place. The lookup found no Wikidata item for the village under several spellings."
  },
  "Q8069993|fact|performed|wd:Q175|": {
   "date": "2026-12-25",
@@ -60549,6 +61298,13 @@
   "verdict": "wrong_match",
   "why": "The sentence puts his property in Dog Hill, on the outskirts of Lake Charles, so Lake Charles is wider than what it states. No Wikidata item was found for the Dog Hill in Louisiana; the ones found are elsewhere."
  },
+ "Q8961801|fact|lived|wd:Q2482813|": {
+  "date": "2026-12-31",
+  "musician": "Flor Pucarina",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence says she settled in La Parada, a neighbourhood in the district of La Victoria, Lima, and the fact names only the district. The La Parada items found are all in Mexico or Spain, none in Lima; La Victoria (Q2482813) is the correct district around it."
+ },
  "Q8961801|fact|lived|wd:Q2868|": {
   "date": "2026-12-31",
   "musician": "Flor Pucarina",
@@ -60702,6 +61458,13 @@
   "right_item": "Q14475340",
   "verdict": "wrong_match",
   "why": "The sentence gives Shigang village (石岗村) in Shigang town, Xinjian; the match is the town. Q14475340 is the village of that name located in that town; it has no coordinates, so the town is given too."
+ },
+ "Q90811030|link|has_member|wd:Q16944973": {
+  "date": "2026-12-31",
+  "musician": "Loketo",
+  "right_item": "Q116751517",
+  "verdict": "wrong_match",
+  "why": "The sentences mean Jean Baron, co-founder of Loketo and a member from 1986 to 1995. That is the Congolese singer, whose item lists him as a member of Loketo, not the French musician of the same name."
  },
  "Q908848|fact|performed|wd:Q223000|": {
   "date": "2026-12-25",
@@ -60926,6 +61689,27 @@
   "right_item": null,
   "verdict": "wrong_match",
   "why": "The sentence says Garnier started playing with a DJ Nelson, but nothing in it points to the matched Puerto Rican producer. The sentence breaks off at 'a.k.a.' and the search found no other DJ Nelson on Wikidata, so the right person could not be identified."
+ },
+ "Q919632|fact|performed|wd:Q930361|": {
+  "date": "2026-12-31",
+  "musician": "Eubie Blake",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "\"The Goldfield\" is a venue where Blake played in the winters, not the town of Goldfield, Nevada. The sentence does not say where the venue was, and the only Goldfield Hotel found (Q5580134) is in that Nevada town with nothing in the sentence to support it, so no item is given."
+ },
+ "Q919632|link|member_of|wd:Q7747682": {
+  "date": "2026-12-31",
+  "musician": "Eubie Blake",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means James Reese Europe's Society Orchestra, not The Little Orchestra Society, a US non-profit organisation. No item was found for Europe's orchestra; its leader is Q1280917."
+ },
+ "Q919632|link|student_of|wd:Q6759475": {
+  "date": "2026-12-31",
+  "musician": "Eubie Blake",
+  "right_item": null,
+  "verdict": "wrong_match",
+  "why": "The sentence means a neighbour of Blake's who was organist for the Methodist church, not the American judge Margaret H. Marshall. None of the Margaret Marshalls the search returned is described as an organist or otherwise fits."
  },
  "Q919666|fact|performed|wd:Q11974|": {
   "date": "2026-12-31",
@@ -62739,6 +63523,13 @@
   "right_item": "Q4384780",
   "verdict": "wrong_match",
   "why": "The matched street is in Izhevsk. The sentence gives a dated address without naming the city; Pushkinskaya Street in Saint Petersburg, where Andreyev was based, is the one that fits."
+ },
+ "Q982300|fact|lived|wd:Q4384780|": {
+  "date": "2026-12-31",
+  "musician": "Vasily Andreyev",
+  "right_item": "Q124258820",
+  "verdict": "wrong_match",
+  "why": "The sentence gives the house at Pushkinskaya Street 1, listed under his St Petersburg addresses, so the street alone (Q4384780) is wider than stated. Q124258820 is the corner house labelled Nevsky Prospect 77, whose Wikidata location reads Пушкинская улица, 1 / Невский проспект, 77."
  },
  "Q982314|fact|lived|wd:Q2064727|": {
   "date": "2026-12-25",

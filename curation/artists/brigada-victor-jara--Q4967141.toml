@@ -44,12 +44,6 @@ reason = "Claude's stage check: database check: The sentence means the city of V
 review = true
 
 [[reject]]
-role = "formed"
-place = "wd:Q45412"   # Coimbra
-reason = "Claude's stage check: database check: The sentences say the members came from Coimbra, not that the group was formed there."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q287359"   # Estádio José Alvalade
 reason = "Claude's stage check: database check: The concert was around 1994, in the former stadium (Q3059094), but the item is the present stadium that replaced it."

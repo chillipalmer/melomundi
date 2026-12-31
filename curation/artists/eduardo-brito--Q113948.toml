@@ -2,12 +2,6 @@
 artist = "wd:Q113948"
 
 [[reject]]
-role = "born"
-place = "wd:Q988413"   # Puerto Plata
-reason = "Claude's stage check: database check: The Spanish sentence names El Higo in Luperón, Puerto Plata, but the fact gives only the city of Puerto Plata."
-review = true
-
-[[reject]]
 role = "performed"
 place = "wd:Q1683459"   # jardins du Trocadéro
 reason = "Claude's stage check: database check: The sentence means a venue in the Dominican capital, not the gardens in Paris."

@@ -2,12 +2,6 @@
 artist = "wd:Q729101"
 
 [[reject]]
-role = "born"
-place = "wd:Q17151"   # Thessaloniki
-reason = "Claude's stage check: database check: Two of the sentences give the Analipsi neighbourhood, and the fact says only Thessaloniki."
-review = true
-
-[[reject]]
 role = "studied"
 place = "wd:Q20747611"   # French School of Thessaloniki
 reason = "Claude's stage check: database check: The sentence means the Law School of Thessaloniki, not the French School."

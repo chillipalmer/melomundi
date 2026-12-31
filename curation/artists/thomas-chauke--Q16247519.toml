@@ -3,12 +3,6 @@ artist = "wd:Q16247519"
 
 [[reject]]
 role = "born"
-place = "wd:Q134907"   # Limpopo
-reason = "Claude's stage check: database check: The birthplace is given as Saselemani, Limpopo, but the fact says only Limpopo."
-review = true
-
-[[reject]]
-role = "born"
 place = "wd:Q258"   # South Africa
 reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Saselemani, Limpopo, and the fact says only South Africa."
 review = true
