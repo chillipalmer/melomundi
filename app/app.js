@@ -527,7 +527,7 @@ const byDate = (a, b) => (order[a.role] ?? 6) - (order[b.role] ?? 6) || (a.lo ??
 // Deezer album, "l": all videos of a YouTube channel, "y": one YouTube video, "v": some
 // videos of the channel, played one after another (then the Deezer player, if there is one, is the alternative). Nothing is loaded from either service before
 // Listen is pressed. Spotify is only linked: its terms don't allow its player beside another service's.
-D.L = {}; D.TOP = {};                                    // top_artists.json: the leading musicians of a genre, from published lists
+D.L = {}; D.TOP = {};                                    // top_artists.json: the notable musicians of a genre, in order, from published lists
 const LINKS = [["Spotify", "https://open.spotify.com/artist/"], ["Apple Music", "https://music.apple.com/artist/"], ["YouTube", "https://www.youtube.com/channel/"]];
 function hear(id) {
   const l = D.L[id]; if (!l) return "";
@@ -609,9 +609,8 @@ function viewNear(ids) {
 function viewGenre(gid) {
   const g = D.G.get(gid); if (!g) return `<p class="empty">Unknown genre.</p>`;
   const fs = (D.bySubj.get(gid) || []);
-  const { top = [], composers = [], performers = [], lists = 0 } = D.TOP[gid.slice(3)] || {}, lead = [...top, ...composers, ...performers], first = new Set(lead.map(x => "wd:" + x.wikidata));
-  const leading = (title, xs, note) => !xs.length ? "" : `<div class="sect"><h3>${title}</h3>${xs.map((x, i) => `<div class="item"><div class="l"><span class="nth">${i + 1}</span>${D.A.has("wd:" + x.wikidata) ? go("artist", "wd:" + x.wikidata).replace(">" + esc(nameOf("wd:" + x.wikidata)) + "<", ">" + esc(x.name) + "<") : `<span class="dim" title="Not in Melomundi yet">${esc(x.name)}</span>`}<span class="date" title="Named in ${x.lists} of the ${lists} lists compared">${x.lists}/${lists}</span></div></div>`).join("")}
-      <p class="empty">${note}</p></div>`;
+  const { top = [], composers = [], performers = [] } = D.TOP[gid.slice(3)] || {}, lead = [...top, ...composers, ...performers], first = new Set(lead.map(x => "wd:" + x.wikidata));
+  const notable = (title, xs) => !xs.length ? "" : `<div class="sect"><h3>${title}</h3>${xs.map(x => `<div class="item"><div class="l">${D.A.has("wd:" + x.wikidata) ? go("artist", "wd:" + x.wikidata).replace(">" + esc(nameOf("wd:" + x.wikidata)) + "<", ">" + esc(x.name) + "<") : `<span class="dim" title="Not in Melomundi yet">${esc(x.name)}</span>`}</div></div>`).join("")}</div>`;
   const people = [...D.A.values()].filter(a => a.genres.includes(gid) && !first.has(a.id));
   highlightFacts(fs);
   return `<h2 class="title">${esc(g.name)}</h2><div class="kicker">${esc(g.region || "")}${wd("")}</div>
@@ -620,9 +619,9 @@ function viewGenre(gid) {
     <div class="sect"><h3>Originated in <span class="dev-only"><button class="mini" data-dev="add" data-id="${esc(gid)}" data-g="1">Add place</button></span></h3>
       ${pendingAdds(gid).map(e => `<div class="item pending"><div class="l"><span class="role">${esc(e.add.role)}</span>${esc(e.add.pname || "")}<span class="date">${esc(fmt(e.add.edtf))}</span></div><div class="src">added: ${esc(e.st)}</div></div>`).join("")}
       ${fs.length ? fs.map(f => factRow(f)).join("") : pendingAdds(gid).length ? "" : `<p class="empty">Not known yet.</p>`}</div>
-    ${leading("Leading musicians", top, `All time, from ${lists} published lists: how many name each musician.`)}
-    ${leading("Leading composers", composers, `All time, from ${lists} published lists: how many name each musician. Many of them performed too.`)}
-    ${leading("Leading performers", performers, "Known in this genre mainly for singing or playing.")}
+    ${notable("Notable musicians", top)}
+    ${notable("Notable composers", composers)}
+    ${notable("Notable performers", performers)}
     <div class="sect"><h3>${lead.length ? "More musicians" : "Musicians"} <span class="dim">${people.length}</span></h3>${people.sort((a, b) => a.name.localeCompare(b.name)).slice(0, 300)
       .map(a => `<div class="item"><div class="l">${go("artist", a.id)}<span class="date">${esc(lifespan(a.id))}</span></div></div>`).join("")}</div>`;
 }
