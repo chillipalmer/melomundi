@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name chillipalmer; git config user.email chillipalmer@users.noreply.github.com
           npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
-          for f in $(ls top/in/*.json | awk -v k=$K 'NR % 4 == k'); do
+          for f in $(awk -v k=$K 'NR % 4 == k {print "top/in/" $1 ".json"}' top/order.txt); do
             g=$(basename $f .json); [ -f top/out/$g.json ] && continue
             [ -f top/stop ] && break
             t0=$(date +%s)
