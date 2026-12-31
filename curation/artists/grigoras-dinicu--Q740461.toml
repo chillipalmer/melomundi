@@ -1,12 +1,6 @@
 # Grigoraș Dinicu
 artist = "wd:Q740461"
 
-[[reject]]
-role = "born"
-place = "wd:Q19660"   # Bucharest
-reason = "Claude's stage check: database check: The sentences name the Scaune neighbourhood of Bucharest, so Bucharest alone is less specific."
-review = true
-
 [[reject_connection]]
 type = "member_of"
 artist = "wd:Q12738577"   # Pro Musica

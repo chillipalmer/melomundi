@@ -6,9 +6,3 @@ role = "studied"
 place = "wd:Q2199759"   # Inwa
 reason = "Claude's stage check: database check: The sentence places the monastery in Mehti village of Inwa, but the fact says only Inwa."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q7398942"   # Sagaing District
-reason = "Claude's stage check: database check: The sentence gives a more specific birth place, Migyaungtet Chaung, and the fact has only the district."
-review = true

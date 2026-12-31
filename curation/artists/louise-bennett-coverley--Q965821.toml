@@ -24,9 +24,3 @@ role = "studied"
 place = "wd:Q4572396"   # Excelsior College
 reason = "Claude's stage check: database check: The item is an online university in the United States, while the sentence means the school in Kingston, Jamaica."
 review = true
-
-[[reject]]
-role = "born"
-place = "wd:Q34692"   # Kingston
-reason = "Claude's stage check: database check: The sentence gives North Street in Kingston, so Kingston alone is less specific than stated."
-review = true

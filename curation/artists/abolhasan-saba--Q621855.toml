@@ -31,12 +31,6 @@ artist = "wd:Q5957804"   # Sasan Sepanta
 reason = "Claude's stage check: database check: The sentence is only a list of names under 'violin' and does not state that Saba taught them."
 review = true
 
-[[reject_connection]]
-type = "teacher_of"
-artist = "wd:Q109551676"   # Q109551676
-reason = "Claude's stage check: database check: The sentence only lists names under vocals and does not say Saba taught them."
-review = true
-
 [[reject]]
 role = "active"
 place = "wd:Q60686"   # China Conservatory of Music

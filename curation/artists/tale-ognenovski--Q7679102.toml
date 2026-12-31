@@ -14,12 +14,6 @@ reason = "Claude's stage check: database check: The sentence means Brusnik near 
 review = true
 
 [[reject]]
-role = "performed"
-place = "wd:Q15223406"   # Hazard's Pavilion
-reason = "Claude's stage check: database check: The 1956 concerts were in the Philharmonic Auditorium, not Hazard's Pavilion, the earlier hall on that site."
-review = true
-
-[[reject]]
 role = "born"
 place = "wd:Q157246"   # Bitola
 reason = "Claude's stage check: database check: The sentences name the village of Brusnik near Bitola as his birthplace, not the city itself."

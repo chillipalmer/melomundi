@@ -2,12 +2,6 @@
 artist = "wd:Q3349745"
 
 [[reject]]
-role = "born"
-place = "wd:Q1165"   # Bihar
-reason = "Claude's stage check: database check: The birth place is given as Gujhandi, Bihar, so Bihar alone is less specific than stated."
-review = true
-
-[[reject]]
 role = "lived"
 place = "wd:Q13060244"   # Hatibagan
 reason = "Claude's stage check: database check: It was the family's ancestral home, and the sentence does not say she lived there."
