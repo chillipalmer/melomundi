@@ -28,7 +28,7 @@ for i in range(0, len(new), 50):
     for q, e in d.get("entities", {}).items():
         I[q] = {v: [c["mainsnak"]["datavalue"]["value"] for c in e.get("claims", {}).get(p, []) if c["mainsnak"].get("datavalue") and c.get("rank") != "deprecated"] for p, v in PR.items() if e.get("claims", {}).get(p)}
     time.sleep(1)
-json.dump({q: I[q] for q, _ in ALL if q in I}, open(f"reports/listen_ids_s13_{P}.json", "w")); print("new", len(new), flush=True)
+json.dump({q: I[q] for q, _ in ALL if q in I}, open(f"reports/listen_ids_s14_{P}.json", "w")); print("new", len(new), flush=True)
 def more(q, name):
     o = {"name": name, "aliases": []}; mb = (I.get(q, {}).get("musicbrainz") or [None])[0]
     if mb:
@@ -72,8 +72,8 @@ for i, (q, name) in enumerate(ALL):
                 d = get(f"https://musicbrainz.org/ws/2/release-group?artist={mb}&limit=100&fmt=json", "mb"); time.sleep(1.05)
                 o["mb_titles"] = [x["title"] for x in d.get("release-groups", [])]
     out[q] = o
-    if i % 100 == 0: print(i, int(time.time() - t0), bad, flush=True); json.dump(out, open(f"reports/listen_dz_s13_{P}.json", "w"), ensure_ascii=False)
-json.dump(out, open(f"reports/listen_dz_s13_{P}.json", "w"), ensure_ascii=False, indent=0); json.dump({q: M[q] for q, _ in ALL if q in M}, open(f"reports/listen_more_s13_{P}.json", "w"), ensure_ascii=False, indent=0)
+    if i % 100 == 0: print(i, int(time.time() - t0), bad, flush=True); json.dump(out, open(f"reports/listen_dz_s14_{P}.json", "w"), ensure_ascii=False)
+json.dump(out, open(f"reports/listen_dz_s14_{P}.json", "w"), ensure_ascii=False, indent=0); json.dump({q: M[q] for q, _ in ALL if q in M}, open(f"reports/listen_more_s14_{P}.json", "w"), ensure_ascii=False, indent=0)
 def ok(r): return any(x[3] for x in r["top"]) or "album" in r
 print("done", bad, "sure", sum("sure" in o for o in out.values()), "that play", sum(any(map(ok, o.get("sure", []))) for o in out.values()), "maybe", sum("maybe" in o for o in out.values()), "that play", sum(any(map(ok, o.get("maybe", []))) for o in out.values()))
 # 801 leading artists, 31 Dec 2026
