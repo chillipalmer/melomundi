@@ -1,30 +1,32 @@
 {
- "key": "Q1040688|fact|formed|wd:Q1454|",
- "musician": "Flatt and Scruggs",
- "musician_qid": "Q1040688",
+ "key": "Q2878315|fact|performed|wd:Q102911|",
+ "musician": "Bachir Attar",
+ "musician_qid": "Q2878315",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q1454",
-  "reason": "Claude's stage check: database check: North Carolina is given as Scruggs's own origin, not as the place where the duo was formed.",
+  "role": "performed",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: The sentence says Rotterdam, Holland, so Holland alone is less specific, and the item is the historical region, not the Netherlands.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1454",
+ "matched_to": "Q102911",
  "facts": [
   {
-   "role": "formed",
+   "role": "performed",
    "names_as_read": [
-    "North Carolina"
+    "Holland"
    ],
-   "matched_label": "North Carolina",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Holland",
+   "how": "searched",
+   "dates": [
+    "July 2010"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378810421",
-     "n": -1,
-     "sentence": "Infobox of the article. Origin: Tennessee (Flatt), North Carolina (Scruggs)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390342827",
+     "n": 23,
+     "sentence": "In July 2010 Bachir and his master musicians group performed again with Ornette Coleman at The North Sea Jazz Festival in Rotterdam, Holland.",
      "status": "settled"
     }
    ]

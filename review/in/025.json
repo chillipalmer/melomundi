@@ -1,32 +1,30 @@
 {
- "key": "Q3026925|fact|studied|wd:Q123469425|",
- "musician": "Didier Bilé",
- "musician_qid": "Q3026925",
+ "key": "Q273502|link|played_with|wd:Q218091",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q123469425",
-  "reason": "Claude's stage check: database check: The Cocody university is the public one now named Félix Houphouët-Boigny, but the item is a private French-language university.",
+  "type": "played_with",
+  "artist": "wd:Q218091",
+  "reason": "Claude's stage check: database check: The sentence only says she worked with Seal, not that they performed music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q123469425",
+ "matched_to": "Q218091",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "université d'Abidjan-Cocody"
+    "Seal"
    ],
-   "matched_label": "Université française d'Abidjan",
-   "how": "searched",
-   "dates": [
-    "1990"
-   ],
+   "matched_label": "Seal",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241958725",
-     "n": 2,
-     "sentence": "Il fait ses études universitaires à l’université d'Abidjan-Cocody, en 1990 et s’installe sur le campus de Yopougonoù les racines d’un nouveau genre musical voient le jour : le zouglou.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 26,
+     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
      "status": "settled"
     }
    ]

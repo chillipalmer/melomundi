@@ -1,0 +1,33 @@
+{
+ "key": "Q1361323|fact|studied|wd:Q467269|",
+ "musician": "Jaz Coleman",
+ "musician_qid": "Q1361323",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q467269",
+  "reason": "Claude's stage check: database check: He took lessons from the College's head of music, but the sentence does not say he studied at the College.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q467269",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Cheltenham College"
+   ],
+   "matched_label": "Cheltenham College",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390976529",
+     "n": 12,
+     "sentence": "He studied piano and violin under Eric Coleridge, head of music for Cheltenham College, until the age of 17, and was a member of several cathedral choirs in England.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

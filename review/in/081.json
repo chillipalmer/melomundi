@@ -1,32 +1,32 @@
 {
- "key": "Q10356440|fact|performed|wd:Q986512|",
- "musician": "Quinteto Violado",
- "musician_qid": "Q10356440",
+ "key": "Q286616|fact|died|osm:node:841916795|",
+ "musician": "Émile Waldteufel",
+ "musician_qid": "Q286616",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q986512",
-  "reason": "Claude's stage check: database check: The sentence means Fazenda Nova in Pernambuco (Nova Jerusalém theatre), but the item is a municipality in Goiás.",
+  "role": "died",
+  "place": "osm:node:841916795",
+  "reason": "Claude's stage check: database check: The matched point lies well west of rue Saint-Georges in the 9th arrondissement, so it is a different spot.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q986512",
+ "matched_to": "osm:node:841916795",
  "facts": [
   {
-   "role": "performed",
+   "role": "died",
    "names_as_read": [
-    "Fazenda Nova"
+    "37 rue Saint-Georges"
    ],
-   "matched_label": "Fazenda Nova",
-   "how": "searched",
+   "matched_label": "37 rue Saint-Georges",
+   "how": "address",
    "dates": [
-    "outubro de 1971"
+    "12 February 1915"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
-     "n": 3,
-     "sentence": "Em outubro de 1971, quando se apresentou no Teatro da Nova Jerusalém (Fazenda Nova PE), seus integrantes foram chamados de \"os violados\", nascendo dai o Quinteto Violado.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
+     "n": 31,
+     "sentence": "Waldteufel died at his home, 37 rue Saint-Georges in Paris, at the age of 77.",
      "status": "settled"
     }
    ]

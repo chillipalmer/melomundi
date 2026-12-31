@@ -1,30 +1,48 @@
 {
- "key": "Q10771464|fact|lived|wd:Q90|",
- "musician": "Hương Lan",
- "musician_qid": "Q10771464",
+ "key": "Q854935|link|collaborated|wd:Q357179",
+ "musician": "Bheki Mseleku",
+ "musician_qid": "Q854935",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says the 13th arrondissement of Paris, and the fact gives only Paris.",
+  "type": "collaborated",
+  "artist": "wd:Q357179",
+  "reason": "Claude's stage check: database check: Elvin Jones is only named among the players on Mseleku's album, which is played_with, not a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q357179",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris"
+    "Elvin Jones"
    ],
-   "matched_label": "Paris",
-   "how": "searched",
+   "matched_label": "Elvin Jones",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 28,
-     "sentence": "Gia đình bà sau đó dọn về quận 13 ở Paris.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337763428",
+     "n": 11,
+     "sentence": "The first of these featured a number of American players, including Joe Henderson, Abbey Lincoln and Elvin Jones.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Elvin Jones"
+   ],
+   "matched_label": "Elvin Jones",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337763428",
+     "n": 11,
+     "sentence": "The first of these featured a number of American players, including Joe Henderson, Abbey Lincoln and Elvin Jones.",
      "status": "settled"
     }
    ]

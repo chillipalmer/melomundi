@@ -1,32 +1,32 @@
 {
- "key": "Q1391295|fact|performed|wd:Q3503|",
- "musician": "Kailash Kher",
- "musician_qid": "Q1391295",
+ "key": "Q13016417|fact|born|wd:Q806447|",
+ "musician": "Boonyong Ketkhong",
+ "musician_qid": "Q13016417",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3503",
-  "reason": "Claude's stage check: database check: The sentence means the country Congo, not the Congo River.",
+  "role": "born",
+  "place": "wd:Q806447",
+  "reason": "Claude's stage check: database check: The sentence names the subdistrict (tambon Wan Sing) within Bang Khun Thian, so the district is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3503",
+ "matched_to": "Q806447",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Congo"
+    "จังหวัดพระนคร"
    ],
-   "matched_label": "Congo River",
-   "how": "searched",
+   "matched_label": "Bang Khun Thian",
+   "how": "correction",
    "dates": [
-    "2012"
+    "28 มีนาคม พ.ศ. 2463"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
-     "n": 39,
-     "sentence": "In 2012, as part of Kailasa's third Nepal tour, Kher performed in Dhaka (Bangladesh), Nairobi (Kenya), Zimbabwe, Congo, Karachi (Pakistan), and Muscat (Oman).",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13142120",
+     "n": 4,
+     "sentence": "2463 ที่ตำบลวันสิงห์ อำเภอบางขุนเทียน จังหวัดพระนคร เป็นบุตรชายคนโตของนายเที่ยง และนางเขียน เกตุคง บิดามารดามีอาชีพเป็นนักแสดง ซึ่งต้องย้ายสถานที่ประกอบอาชีพบ่อย ๆ เมื่อยังเยาว์จึงอาศัยอยู่กับตาและยายที่จังหวัดสมุทรสาคร ได้รับการศึกษาชั้นต้นที่วัดช่องลม และเริ่มหัดเรียนดนตรีไทยกับละม้าย (หรือทองหล่อ) ซึ่งเป็นครูสอนดนตรี อยู่บ้านข้างวัดหัวแหลม จังหวัดสมุทรสาคร",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q4967141|fact|formed|wd:Q45|",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q455974|fact|formed|wd:Q2964401|",
+ "musician": "Amayenge",
+ "musician_qid": "Q455974",
  "mark": {
   "role": "formed",
-  "place": "wd:Q45",
-  "reason": "Claude's stage check: database check: The sentence gives the origin as Coimbra, Portugal, and the fact says only Portugal.",
+  "place": "wd:Q2964401",
+  "reason": "Claude's stage check: database check: The item is a Byzantine fort in Turkey, not Choma in Zambia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q45",
+ "matched_to": "Q2964401",
  "facts": [
   {
    "role": "formed",
    "names_as_read": [
-    "Portugal"
+    "Choma"
    ],
-   "matched_label": "Portugal",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Choma",
+   "how": "searched",
+   "dates": [
+    "1978"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344613903",
-     "n": -1,
-     "sentence": "Infobox of the article. Origin: Coimbra, Portugal",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1301042259",
+     "n": 1,
+     "sentence": "Started by Chris Chali in 1978 in Choma, the band was originally called Crossbones, one of many Zambian acts that had sprung up to do gigs based on rock.",
      "status": "settled"
     }
    ]

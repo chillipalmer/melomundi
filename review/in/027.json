@@ -1,30 +1,30 @@
 {
- "key": "Q113948|fact|born|wd:Q786|",
- "musician": "Eduardo Brito",
- "musician_qid": "Q113948",
+ "key": "Q273502|link|work_performed_by|wd:Q5395293",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
-  "role": "born",
-  "place": "wd:Q786",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Puerto Plata, and the fact says only Dominican Republic.",
+  "type": "work_performed_by",
+  "artist": "wd:Q5395293",
+  "reason": "Claude's stage check: database check: The trio recorded Dudley's arrangement of Bach's Chaconne, a work written by Bach and not by Dudley.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q786",
+ "matched_to": "Q5395293",
  "facts": [
   {
-   "role": "born",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Dominican Republic"
+    "Eroica Trio"
    ],
-   "matched_label": "Dominican Republic",
+   "matched_label": "Eroica Trio",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348896908",
-     "n": 3,
-     "sentence": "Brito was born Eleuterio Brito in Puerto Plata, Dominican Republic.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 37,
+     "sentence": "Dudley arranged Bach's Chaconne from Partita in D minor for piano trio, and a recording by the Eroica Trio appears on their Baroque album.",
      "status": "settled"
     }
    ]

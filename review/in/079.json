@@ -1,32 +1,30 @@
 {
- "key": "Q10356440|fact|performed|wd:Q2820360|",
- "musician": "Quinteto Violado",
- "musician_qid": "Q10356440",
+ "key": "Q20684056|link|played_with|wd:Q2130454",
+ "musician": "El Tanbura",
+ "musician_qid": "Q20684056",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2820360",
-  "reason": "Claude's stage check: database check: The sentence means the monastery in Olinda, Pernambuco, but the item is the one in Rio de Janeiro.",
+  "type": "played_with",
+  "artist": "wd:Q2130454",
+  "reason": "Claude's stage check: database check: The sentence only puts them in the same curated show, which is sharing a bill, not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2820360",
+ "matched_to": "Q2130454",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Mosteiro de São Bento"
+    "Ramy Essam"
    ],
-   "matched_label": "Mosteiro de São Bento",
-   "how": "searched",
-   "dates": [
-    "1975"
-   ],
+   "matched_label": "Ramy Essam",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
-     "n": 18,
-     "sentence": "Em 1975 montou o espetáculo Folguedo (lançado em disco pela Philips), apresentado no adro do Mosteiro de São Bento, de Olinda - PE.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1273524094",
+     "n": 10,
+     "sentence": "Following the Revolution El Tanbura performed at WOMAD Abu Dhabi and returned to London in a show curated for the Barbican featuring the band alongside fellow musical revolutionaries Azza Balba, Mustafa Said and Ramy Essam.",
      "status": "settled"
     }
    ]

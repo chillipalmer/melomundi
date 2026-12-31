@@ -1,0 +1,33 @@
+{
+ "key": "Q3216566|fact|performed|wd:Q90|",
+ "musician": "Lama Sidibé",
+ "musician_qid": "Q3216566",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The concert was in Aubervilliers, a separate town that the sentence names, not in Paris itself.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q90",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Paris"
+   ],
+   "matched_label": "Paris",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235302736",
+     "n": 7,
+     "sentence": "Il est ensuite invité à se produire en Europe et donne son premier concert à Aubervilliers (Paris) le , puis à Hambourg, Bruxelles, Amsterdam et Saint-Denis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

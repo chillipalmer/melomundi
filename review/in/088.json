@@ -1,32 +1,32 @@
 {
- "key": "Q559894|link|collaborated|wd:Q185820",
- "musician": "Roberto De Simone",
- "musician_qid": "Q559894",
+ "key": "Q5274683|fact|performed|wd:Q2615945|",
+ "musician": "Flory Jagoda",
+ "musician_qid": "Q5274683",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q185820",
-  "reason": "Claude's stage check: database check: The sentence lists a Nuova Compagnia di Canto Popolare album and does not mention Bruno Tommaso.",
+  "role": "performed",
+  "place": "wd:Q2615945",
+  "reason": "Claude's stage check: database check: The sentence says a concert honouring her was held there, not that she performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q185820",
+ "matched_to": "Q2615945",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Bruno Tommaso"
+    "Coolidge Auditorium"
    ],
-   "matched_label": "Bruno Tommaso",
+   "matched_label": "Thomas Jefferson Building",
    "how": "searched",
    "dates": [
-    "2004"
+    "fall of 2013"
    ],
    "sentences": [
     {
-     "lang": "it",
-     "url": "https://it.wikipedia.org/w/index.php?oldid=153017990",
-     "n": 73,
-     "sentence": "* Nuova Compagnia di Canto Popolare, disco doppio, con Nuova Compagnia di Canto Popolare [Rare 1972]",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389588600",
+     "n": 28,
+     "sentence": "In the fall of 2013, a gala celebration concert honoring Flory's 90th birthday was held in Coolidge Auditorium at the Library of Congress.",
      "status": "settled"
     }
    ]

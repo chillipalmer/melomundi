@@ -1,30 +1,52 @@
 {
- "key": "Q366540|fact|performed|wd:Q15679|",
- "musician": "Antonio Chacón",
- "musician_qid": "Q366540",
+ "key": "Q176707|link|played_with|wd:Q4572636",
+ "musician": "Africando",
+ "musician_qid": "Q176707",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15679",
-  "reason": "Claude's stage check: database check: The sentence lists fairs of the provinces of Cádiz, Sevilla, Badajoz and Huelva, but the item is the city of Badajoz.",
+  "type": "played_with",
+  "artist": "wd:Q4572636",
+  "reason": "Claude's stage check: database check: The sentence means a singer of Latin music, and the item is an American rock guitarist of the same name.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15679",
+ "matched_to": "Q4572636",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Badajoz"
+    "Joe King"
    ],
-   "matched_label": "Badajoz",
+   "matched_label": "Joe King",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=168653527",
-     "n": 5,
-     "sentence": "Con los hermanos Molina, Javier, insigne tocaor, y Antonio, bailaor, hace su primera gira profesional por ferias de la provincia de Cádiz, Sevilla, Badajoz y Huelva.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372951167",
+     "n": 15,
+     "sentence": "With the emphasis on the links between Cuba and Africa, Ketukuba includes a Latinized version of Franco's \"Mario\", sung by Madilu System, and Joe King singing \"Nina Nina\", previously made famous by the Fania All Stars.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Joe King"
+   ],
+   "matched_label": "Joe King",
+   "how": "searched",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372951167",
+     "n": 15,
+     "sentence": "With the emphasis on the links between Cuba and Africa, Ketukuba includes a Latinized version of Franco's \"Mario\", sung by Madilu System, and Joe King singing \"Nina Nina\", previously made famous by the Fania All Stars.",
      "status": "settled"
     }
    ]

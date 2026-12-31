@@ -1,32 +1,32 @@
 {
- "key": "Q3440096|link|played_with|wd:Q727621",
- "musician": "Roland Hayes",
- "musician_qid": "Q3440096",
+ "key": "Q5509012|fact|born|wd:Q56316111|",
+ "musician": "Fundi Konde",
+ "musician_qid": "Q5509012",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q727621",
-  "reason": "Claude's stage check: database check: The item is the jazz trombonist Lawrence Brown (1907-1988), not the pianist who accompanied Hayes in 1920.",
+  "role": "born",
+  "place": "wd:Q56316111",
+  "reason": "Claude's stage check: database check: The sentence names Mwabayanyundo village, so Kilifi District alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q727621",
+ "matched_to": "Q56316111",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Lawrence Brown"
+    "Kilifi District"
    ],
-   "matched_label": "Lawrence Brown",
-   "how": "searched",
+   "matched_label": "Kilifi District",
+   "how": "link",
    "dates": [
-    "May 1920"
+    "1924"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371002034",
-     "n": 35,
-     "sentence": "He began lessons with Sir George Henschel, who was the first conductor of the Boston Symphony Orchestra, and gave his first recital in London's Aeolian Hall in May 1920, with pianist Lawrence Brown as his accompanist.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391159577",
+     "n": 6,
+     "sentence": "He was born in 1924 in Mwabayanyundo village, Kilifi District.",
      "status": "settled"
     }
    ]

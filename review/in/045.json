@@ -1,52 +1,30 @@
 {
- "key": "Q10771464|link|collaborated|wd:Q7710379",
- "musician": "Hương Lan",
- "musician_qid": "Q10771464",
+ "key": "Q552511|link|member_of|wd:Q3504788",
+ "musician": "Bill Laswell",
+ "musician_qid": "Q552511",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7710379",
-  "reason": "Claude's stage check: database check: The item is a pop singer, a searched namesake who does not fit the performer on this cải lương excerpts album.",
+  "type": "member_of",
+  "artist": "wd:Q3504788",
+  "reason": "Claude's stage check: database check: The sentence only says albums by Tabla Beat Science were released under Palm's umbrella, not that Laswell was a member.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7710379",
+ "matched_to": "Q3504788",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "Thanh Thảo"
+    "Tabla Beat Science"
    ],
-   "matched_label": "Thanh Thảo",
-   "how": "searched",
-   "dates": [
-    "2000"
-   ],
+   "matched_label": "Tabla Beat Science",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 145,
-     "sentence": "* Làng Văn 323 (2000): Trích Đoạn Cải Lương, với Phượng Mai, Thanh Thảo",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Thanh Thảo"
-   ],
-   "matched_label": "Thanh Thảo",
-   "how": "searched",
-   "dates": [
-    "2000"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 145,
-     "sentence": "* Làng Văn 323 (2000): Trích Đoạn Cải Lương, với Phượng Mai, Thanh Thảo",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
+     "n": 67,
+     "sentence": "Under Palm's umbrella, though, four albums and a DVD set were released, including a studio album and a live 2-disc set from Tabla Beat Science centered on tabla virtuoso Zakir Hussain, son of Alla Rakha.",
      "status": "settled"
     }
    ]

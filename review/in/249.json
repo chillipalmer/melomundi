@@ -1,0 +1,33 @@
+{
+ "key": "Q3576542|fact|studied|wd:Q3268995|",
+ "musician": "Zêdess",
+ "musician_qid": "Q3576542",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q3268995",
+  "reason": "Claude's stage check: database check: The sentence says the lycée technique d'Abidjan, while the item is the lycée classique, a different school.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3268995",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "lycée technique d'Abidjan"
+   ],
+   "matched_label": "Lycée classique d'Abidjan",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241570828",
+     "n": 5,
+     "sentence": "Scolarisé au lycée technique d'Abidjan (LTA), il est percussionniste et choriste au sein du groupe LTA Vibrations.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

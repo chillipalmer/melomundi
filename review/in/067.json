@@ -1,30 +1,30 @@
 {
- "key": "Q1976763|fact|performed|wd:Q4111588|",
- "musician": "Nadezhda Plevitskaya",
- "musician_qid": "Q1976763",
+ "key": "Q555162|fact|lived|wd:Q668|",
+ "musician": "Dissidenten",
+ "musician_qid": "Q555162",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4111588",
-  "reason": "Claude's stage check: database check: The item is a Vinnikovo in Vologda Oblast, but the sentence means her native village near Kursk.",
+  "role": "lived",
+  "place": "wd:Q668",
+  "reason": "Claude's stage check: database check: They stayed on to produce an album after a tour; no home or stay of months is stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4111588",
+ "matched_to": "Q668",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Винниково"
+    "India"
    ],
-   "matched_label": "Vinnikovo",
+   "matched_label": "India",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
-     "n": 31,
-     "sentence": "Она часто выступала в Курске и своём родном селе Винниково, где помимо концертов проводила благотворительные выступления и пела в церкви.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392480202",
+     "n": 9,
+     "sentence": "Following a one-year tour of Asia, the group decided to stay in India to produce their first album Germanistan, with the help of the Karnataka College of Percussion, female singer R.A. Ramamani and percussionist Ramesh Shotham.",
      "status": "settled"
     }
    ]

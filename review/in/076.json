@@ -1,30 +1,52 @@
 {
- "key": "Q7152267|fact|born|wd:Q15260492|",
- "musician": "Paul Matavire",
- "musician_qid": "Q7152267",
+ "key": "Q1811215|link|collaborated|wd:Q3374109",
+ "musician": "El Lebrijano",
+ "musician_qid": "Q1811215",
  "mark": {
-  "role": "born",
-  "place": "wd:Q15260492",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Maranda, in Mwenezi District.",
+  "type": "collaborated",
+  "artist": "wd:Q3374109",
+  "reason": "Claude's stage check: database check: The sentence means the flamenco guitarist Pedro Peña, and the item is a Spanish actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q15260492",
+ "matched_to": "Q3374109",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Mwenezi District"
+    "Pedro Peña"
    ],
-   "matched_label": "Mwenezi District",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Pedro Peña",
+   "how": "searched",
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1333243092",
-     "n": 0,
-     "sentence": "Paul Matavire was a blind Zimbabwean musician and songwriter born in Maranda, Mwenezi District.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Pedro Peña"
+   ],
+   "matched_label": "Pedro Peña",
+   "how": "searched",
+   "dates": [
+    "1973"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
      "status": "settled"
     }
    ]

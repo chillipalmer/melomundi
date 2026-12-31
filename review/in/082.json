@@ -1,32 +1,30 @@
 {
- "key": "Q10356440|fact|performed|wd:Q41428|",
- "musician": "Quinteto Violado",
- "musician_qid": "Q10356440",
+ "key": "Q286616|fact|lived|osm:node:841916795|",
+ "musician": "Émile Waldteufel",
+ "musician_qid": "Q286616",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q41428",
-  "reason": "Claude's stage check: database check: The item is the state of Rio de Janeiro, but the sentence means the city where the nightclub was.",
+  "role": "lived",
+  "place": "osm:node:841916795",
+  "reason": "Claude's stage check: database check: The coordinates are about 800 m west of rue Saint-Georges in Paris, so the address is placed on the wrong spot.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q41428",
+ "matched_to": "osm:node:841916795",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Rio de Janeiro"
+    "37 rue Saint-Georges"
    ],
-   "matched_label": "Rio de Janeiro",
-   "how": "link",
-   "dates": [
-    "1972"
-   ],
+   "matched_label": "37 rue Saint-Georges",
+   "how": "address",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
-     "n": 13,
-     "sentence": "Ainda em 1972 fez temporada na boate Monsieur Pujol e no restaurante Di Monaco, no Rio de Janeiro, e no Teatro Vila Velha, de Salvador - BA, seguindo-se atuação no show O Anjo Guerreiro contra as baronesas, em Recife.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
+     "n": 31,
+     "sentence": "Waldteufel died at his home, 37 rue Saint-Georges in Paris, at the age of 77.",
      "status": "settled"
     }
    ]

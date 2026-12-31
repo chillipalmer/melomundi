@@ -1,68 +1,32 @@
 {
- "key": "Q10771464|link|played_with|wd:Q10834328",
- "musician": "Hương Lan",
- "musician_qid": "Q10771464",
+ "key": "Q552511|fact|born|wd:Q1204|",
+ "musician": "Bill Laswell",
+ "musician_qid": "Q552511",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q10834328",
-  "reason": "Claude's stage check: database check: The item is Wanbi Tuấn Anh, born in 1987, who cannot be the Tuấn Anh singing on 1987-88 albums.",
+  "role": "born",
+  "place": "wd:Q1204",
+  "reason": "Claude's stage check: database check: The sentence gives Salem, Illinois, and the fact keeps only the state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q10834328",
+ "matched_to": "Q1204",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Tuấn Anh"
+    "Illinois"
    ],
-   "matched_label": "Wanbi Tuấn Anh",
+   "matched_label": "Illinois",
    "how": "searched",
    "dates": [
-    "1987",
-    "1988"
+    "February 12, 1955"
    ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 89,
-     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
-     "status": "settled"
-    },
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 107,
-     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Tuấn Anh"
-   ],
-   "matched_label": "Wanbi Tuấn Anh",
-   "how": "searched",
-   "dates": [
-    "1987",
-    "1988"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 89,
-     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
-     "status": "settled"
-    },
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 107,
-     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
+     "n": 6,
+     "sentence": "Bill Laswell was born on February 12, 1955, in Salem, Illinois.",
      "status": "settled"
     }
    ]

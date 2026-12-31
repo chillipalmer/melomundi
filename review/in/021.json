@@ -1,30 +1,32 @@
 {
- "key": "Q10748727|fact|studied|wd:Q10743634|",
- "musician": "Chế Linh",
- "musician_qid": "Q10748727",
+ "key": "Q272113|fact|performed|wd:Q2983443|",
+ "musician": "Amina Annabi",
+ "musician_qid": "Q272113",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q10743634",
-  "reason": "Claude's stage check: database check: The sentence means a school named Bồ Đề, but the item is a ward of Hanoi.",
+  "role": "performed",
+  "place": "wd:Q2983443",
+  "reason": "Claude's stage check: database check: She sang at the theatre of Carthage, which has its own item (Q18008299); this item is the Odeon hill archaeological park.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10743634",
+ "matched_to": "Q2983443",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "trường Bồ Đề"
+    "théâtre de Carthage"
    ],
-   "matched_label": "Bồ Đề",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Odeon hill and park of the Roman villas of Carthage",
+   "how": "link",
+   "dates": [
+    "2011"
+   ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
-     "n": 9,
-     "sentence": "Sau chín tháng làm việc, ông dành dụm được một số tiền và quyết định quay lại việc học tại trường Bồ Đề rồi sau đó là trường Nguyễn Công Trứ và trường Chu Văn An - nơi ông học chung và kết thân với 2 người về sau cũng là những nghệ sĩ nổi tiếng là ca sĩ Giang Tử và nhà văn Nguyễn Ngọc Ngạn.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241885491",
+     "n": 60,
+     "sentence": "Fière et émue, Amina chante ce titre pour la première fois sur la scène du théâtre de Carthage.",
      "status": "settled"
     }
    ]

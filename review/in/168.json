@@ -1,0 +1,33 @@
+{
+ "key": "Q3293004|fact|born|wd:Q689837|",
+ "musician": "Mariem Hassan",
+ "musician_qid": "Q3293004",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q689837",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Uad Tazua, but the fact says only Spanish Sahara.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q689837",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Spanish Sahara"
+   ],
+   "matched_label": "Spanish Sahara",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389837807",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Uad Tazua, Spanish Sahara",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

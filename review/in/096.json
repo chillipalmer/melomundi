@@ -1,41 +1,50 @@
 {
- "key": "Q7405395|fact|performed|wd:Q7698483|",
- "musician": "Salman Ahmad",
- "musician_qid": "Q7405395",
+ "key": "Q739740|link|collaborated|wd:Q3807777",
+ "musician": "Gabin Dabiré",
+ "musician_qid": "Q739740",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7698483",
-  "reason": "Claude's stage check: database check: The concert was at the temple in Roslyn Heights, New York, but the item is a synagogue in Miami Beach, Florida.",
+  "type": "collaborated",
+  "artist": "wd:Q3807777",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names and does not state any shared work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7698483",
+ "matched_to": "Q3807777",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Temple Beth Sholom",
-    "ٹیمپل بیت شولم"
+    "Jeff Coffin"
    ],
-   "matched_label": "Temple Beth Sholom",
+   "matched_label": "Jeff Coffin",
    "how": "searched",
    "dates": [
-    "1 March 2008",
-    "1 مارچ 2008"
+    "2023"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369019653",
-     "n": 18,
-     "sentence": "On 1 March 2008, Ahmad performed with Yale Strom (a world leading Klezmer artist) at Temple Beth Sholom in Roslyn Heights as part of another \"Common Chords II\" concert celebrating Muslim and Jewish Music.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 36,
+     "sentence": "Luca Nobis, Giovanni Amighetti, Jeff Coffin, Combass",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Jeff Coffin"
+   ],
+   "matched_label": "Jeff Coffin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "ur",
-     "url": "https://ur.wikipedia.org/w/index.php?oldid=9395675",
-     "n": 5,
-     "sentence": "وہ کوئنز کالج میں بطور مہمان فیکلٹی \"اسلامک میوزک اینڈ کلچر آف ساؤتھ ایشیا\" کے عنوان سے موسیقی پر ایک کلاس پڑھاتے رہے ہیں۔ اس سال اس نے اپنا دوسرا سمسٹر بطور مہمان فیکلٹی شروع کیا۔ 1 مارچ 2008 کو، احمد نے ییل سٹروم (ایک دنیا کے معروف کلیزمر آرٹسٹ) کے ساتھ روزلین ہائٹس میں ٹیمپل بیت شولم میں ایک اور \"کامن کورڈز II\" کنسرٹ کے حصے کے طور پر مسلم اور یہودی موسیقی کا جشن منایا۔ سٹروم کے ساتھ مل کر، احمد کثیر العقیدہ کامن کورڈز کی قیادت کرتا ہے، جس کے اراکین میں چٹرجی، ڈھول بجانے والے سنی جین، باسسٹ مارک ڈریسر، گلوکار الزبتھ شوارٹز اور دیگر شامل ہیں۔ 2016 میں، عدیل چوہدری کی اداکاری والی بالی ووڈ فلم \"ریدھم\" کے ان کے نئے گانے \"کیسے بولوں\" کو سوشل میڈیا پر ان کے مداحوں کی جانب سے گانے کے میوزک اور ویڈیو پر اپنی بے چینی کا اظہار کرتے ہوئے زبردست منفی رد عمل ملا ہے۔ لوگوں کے مطابق انھیں لیجنڈ سلمان احمد سے اس قسم کی موسیقی کی توقع نہیں تھی۔",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 25,
+     "sentence": "Gabin has played among others with Cecilia Chailly, Manu Katché, Walter Maioli, Dominic Miller, Pino Palladino, Giovanni Amighetti, Omar Hakim, Lokua Kanza, Jeff Coffin, Wu Fei, David Rhodes (guitarist), Antonio Breschi and Matteo Silva.",
      "status": "settled"
     }
    ]

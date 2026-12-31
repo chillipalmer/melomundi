@@ -1,32 +1,32 @@
 {
- "key": "Q5982203|fact|performed|wd:Q3753|",
- "musician": "Lucila Campos",
- "musician_qid": "Q5982203",
+ "key": "Q241496|fact|studied|wd:Q5634612|",
+ "musician": "Chris McGregor",
+ "musician_qid": "Q241496",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3753",
-  "reason": "Claude's stage check: database check: The Festival de Arte Negro is in Cañete, Peru, but the item is Cañete in Chile.",
+  "role": "studied",
+  "place": "wd:Q5634612",
+  "reason": "Claude's stage check: database check: The sentence means the training academy at Gordon's Bay, but the item is a cruiser, HMS Thames.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3753",
+ "matched_to": "Q5634612",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Cañete"
+    "The General Botha"
    ],
-   "matched_label": "Cañete",
-   "how": "searched",
+   "matched_label": "HMS Thames",
+   "how": "link",
    "dates": [
-    "1975"
+    "1952–53"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174579650",
-     "n": 16,
-     "sentence": "Para 1975 es invitada al Festival de Arte Negro de Cañete, donde se hace merecedora del máximo premio junto a Pepe Villalobos por la canción \"Negrito Chinchiví\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1344422355",
+     "n": 7,
+     "sentence": "After school and a stint in the merchant navy training academy The General Botha at Gordon's Bay in the Western Cape in 1952–53, McGregor enrolled at the South African College of Music, then headed by Professor Eric Chisholm.",
      "status": "settled"
     }
    ]

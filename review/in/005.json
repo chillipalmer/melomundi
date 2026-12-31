@@ -1,30 +1,32 @@
 {
- "key": "Q366540|fact|performed|wd:Q15682|",
- "musician": "Antonio Chacón",
- "musician_qid": "Q366540",
+ "key": "Q83887562|fact|studied|wd:Q16123483|",
+ "musician": "Adel Salameh",
+ "musician_qid": "Q83887562",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q15682",
-  "reason": "Claude's stage check: database check: The sentence means fairs across the province of Cádiz, but the item is the city.",
+  "role": "studied",
+  "place": "wd:Q16123483",
+  "reason": "Claude's stage check: database check: The sentence means the Institute of Fine Arts in Baghdad (Q12244320), not the University of Baghdad's College of Fine Arts.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15682",
+ "matched_to": "Q16123483",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Cádiz"
+    "معهد الفنون الجميلة"
    ],
-   "matched_label": "Cádiz",
+   "matched_label": "University of Baghdad College of Fine Arts",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1990"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=168653527",
-     "n": 5,
-     "sentence": "Con los hermanos Molina, Javier, insigne tocaor, y Antonio, bailaor, hace su primera gira profesional por ferias de la provincia de Cádiz, Sevilla, Badajoz y Huelva.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=73764683",
+     "n": 2,
+     "sentence": "درس في جامعة اليرموك في المملكة الأردنية، وتعلم الموسيقى وعزف العود في معهد الفنون الجميلة ببغداد حتى عام 1990 حيث غادر العراق قبل عدة أيام من الغزو العراقي للكويت.",
      "status": "settled"
     }
    ]

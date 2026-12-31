@@ -1,30 +1,30 @@
 {
- "key": "Q109053|fact|studied|wd:Q7791284|",
- "musician": "Art Tatum",
- "musician_qid": "Q109053",
+ "key": "Q2876536|link|has_member|wd:Q175535",
+ "musician": "Aïwa",
+ "musician_qid": "Q2876536",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q7791284",
-  "reason": "Claude's stage check: database check: He attended Jefferson School in Toledo, but the item is a private school in St. Louis, Missouri.",
+  "type": "has_member",
+  "artist": "wd:Q175535",
+  "reason": "Claude's stage check: database check: Matt is the drummer of the Rennes group, not the actor Matt Damon.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7791284",
+ "matched_to": "Q175535",
  "facts": [
   {
-   "role": "studied",
+   "role": "has_member",
    "names_as_read": [
-    "Jefferson School"
+    "Matt"
    ],
-   "matched_label": "Thomas Jefferson School",
+   "matched_label": "Matt Damon",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
-     "n": 29,
-     "sentence": "Tatum first attended Jefferson School in Toledo, then moved to the School for the Blind in Columbus, Ohio, late in 1924.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=221511448",
+     "n": 5,
+     "sentence": "L’idée de groupe et de collectif prend forme grâce au concours de plusieurs musiciens rennais : Séverine (chant et composition) Gaël (saxophone et flûte) et actuellement DJ Sambal (platines), Damien (guitare) et Matt (batterie).",
      "status": "settled"
     }
    ]

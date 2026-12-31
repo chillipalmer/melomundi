@@ -1,30 +1,52 @@
 {
- "key": "Q3491728|link|collaborated|wd:Q2956322",
- "musician": "Soum Bill",
- "musician_qid": "Q3491728",
+ "key": "Q3106820|link|played_with|wd:Q235650",
+ "musician": "Gino Sitson",
+ "musician_qid": "Q3106820",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2956322",
-  "reason": "Claude's stage check: database check: The sentence is only a name and a song title and does not state that they worked together.",
+  "type": "played_with",
+  "artist": "wd:Q235650",
+  "reason": "Claude's stage check: database check: The guest is a vocalist, the singer Maria João (Q447738), not the pianist Maria João Pires.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2956322",
+ "matched_to": "Q235650",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Chantal Taiba"
+    "Maria João"
    ],
-   "matched_label": "Chantal Taïba",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Maria João Pires",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235691166",
-     "n": 36,
-     "sentence": "* Chantal Taiba : Le sang a coulé",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242185342",
+     "n": 42,
+     "sentence": "* 2019 : Echo Chamber, accompagné de Jody Redhage au violoncelle, Mike McGinnis à la clarinette et Lev ‘Ljova’ Zhurbin à l'alto ; avec en invitée Maria João à la voix, Manu Dibango au marimba, Sara Caswell au violon et René Geoffroy à la voix (bouladjel)",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Maria João"
+   ],
+   "matched_label": "Maria João Pires",
+   "how": "searched",
+   "dates": [
+    "2019"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242185342",
+     "n": 42,
+     "sentence": "* 2019 : Echo Chamber, accompagné de Jody Redhage au violoncelle, Mike McGinnis à la clarinette et Lev ‘Ljova’ Zhurbin à l'alto ; avec en invitée Maria João à la voix, Manu Dibango au marimba, Sara Caswell au violon et René Geoffroy à la voix (bouladjel)",
      "status": "settled"
     }
    ]

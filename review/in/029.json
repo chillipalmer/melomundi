@@ -1,30 +1,30 @@
 {
- "key": "Q286616|link|student_of|wd:Q941939",
- "musician": "Émile Waldteufel",
- "musician_qid": "Q286616",
+ "key": "Q273502|link|played_with|wd:Q73597",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q941939",
-  "reason": "Claude's stage check: database check: The sentence means his father, an orchestra leader, not the pianist Lazare Lévy (1882-1964), and states no teaching.",
+  "type": "played_with",
+  "artist": "wd:Q73597",
+  "reason": "Claude's stage check: database check: The sentence only says she worked with them through Trevor Horn's circle, not that they played together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q941939",
+ "matched_to": "Q73597",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "Lazare Levy"
+    "Frankie Goes to Hollywood"
    ],
-   "matched_label": "Lazare Lévy",
-   "how": "searched",
+   "matched_label": "Frankie Goes to Hollywood",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
-     "n": 4,
-     "sentence": "His father, Lazare Levy, led a respected orchestra, and his brother Léon was a successful performer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 26,
+     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
      "status": "settled"
     }
    ]

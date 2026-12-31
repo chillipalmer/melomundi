@@ -1,49 +1,30 @@
 {
- "key": "Q3918487|fact|born|wd:Q993859|",
- "musician": "Sardar Ali Takkar",
- "musician_qid": "Q3918487",
+ "key": "Q739740|link|influenced_by|wd:Q334947",
+ "musician": "Gabin Dabiré",
+ "musician_qid": "Q739740",
  "mark": {
-  "role": "born",
-  "place": "wd:Q993859",
-  "reason": "Claude's stage check: database check: The sentences give Takkar village as the birth place, but the fact says only Mardan.",
+  "type": "influenced_by",
+  "artist": "wd:Q334947",
+  "reason": "Claude's stage check: database check: The sentence only says his style reflects traditions associated with such musicians, not that Touré influenced him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q993859",
+ "matched_to": "Q334947",
  "facts": [
   {
-   "role": "born",
+   "role": "influenced_by",
    "names_as_read": [
-    "Mardan",
-    "مردان"
+    "Ali Farka Toure"
    ],
-   "matched_label": "Mardan",
-   "how": "link",
-   "dates": [
-    "15 July 1956",
-    "1956",
-    "1956ء"
-   ],
+   "matched_label": "Ali Farka Touré",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352894559",
-     "n": 0,
-     "sentence": "Sardar Ali Takkar (, born 15 July 1956) in Takkar village (Takht Bai) Mardan is a Pakistani Pashto singer.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1352894559",
-     "n": 6,
-     "sentence": "He was born in 1956 at Takkar village (Takht Bhai) in Mardan, Khyber Pakhtunkhwa, Pakistan.",
-     "status": "settled"
-    },
-    {
-     "lang": "ur",
-     "url": "https://ur.wikipedia.org/w/index.php?oldid=5474968",
-     "n": 0,
-     "sentence": "سردار علی ٹکر (پیدائش: 15 جولائی 1956ء) پشتو زبان کے گلوکار ہیں اور غنی خان کو ایک نئی جہت میں پیش کرنے کے لیے مشہور ہیں۔ سردار علی ٹکر پیشے کے لحاظ سے مہندس ہیں مگر وجہ شہرت پشتو گائیکی ہے۔ آپ نے پشاور سے اپنی تعلیم مکمل کی اور آپ کو موسیقی میں گراں قدر خدمات کے صلے میں صدر پاکستان کی جانب سے ایوارڈ برائے حسن کارکردگی سے نوازا گیا۔ سردار علی ٹکر 1956ء میں ٹکر گاؤں جو تخت بائی ضلع مردان میں واقع ہے پیدا ہوئے۔ دسویں کا امتحان مقامی سرکاری اسکول سے پاس کیا اور مردان بورڈ میں اول پوزیشن حاصل کی۔ بارہویں کا امتحان امتیازی نمبروں سے گورنمنٹ کالج مردان سے پاس کیا اور پشاور میں انجنئیرنگ کے شعبہ میں داخل ہوئے۔ تعلیم مکمل کرنے کے بعد طویل عرصہ تک کینیڈا اور برطانیہ میں مقیم رہے۔",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 22,
+     "sentence": "His acoustic guitar style reflects traditions associated prominent African musicians such as Jean Bosco Mwenda, S.E. Rogie and Ali Farka Toure.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,48 @@
 {
- "key": "Q5726566|fact|performed|wd:Q6170844|",
- "musician": "Bernarda de Utrera",
- "musician_qid": "Q5726566",
+ "key": "Q2836205|fact|born|wd:Q136217|",
+ "musician": "Ali Ekber Çiçek",
+ "musician_qid": "Q2836205",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6170844",
-  "reason": "Claude's stage check: database check: The sentence means the tablao Zambra in Madrid, not the village of Zambra in Córdoba province.",
+  "role": "born",
+  "place": "wd:Q136217",
+  "reason": "Claude's stage check: database check: The sentences name Ulalar, Erzincan, so Erzincan alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6170844",
+ "matched_to": "Q136217",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Zambra"
+    "Erzincan",
+    "Ulalar"
    ],
-   "matched_label": "Zambra",
-   "how": "searched",
+   "matched_label": "Erzincan",
+   "how": "link",
    "dates": [
-    "1957"
+    "1935",
+    "5 Haziran 1935"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175798966",
-     "n": 6,
-     "sentence": "En ese año, ambas debutaron en el tablao Zambra de Madrid.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348599715",
+     "n": 1,
+     "sentence": "Çiçek was born in 1935, in Erzincan, Turkey.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=37824883",
+     "n": 0,
+     "sentence": "Ali Ekber Çiçek (5 Haziran 1935, Ulalar, Erzincan – 26 Nisan 2006, İstanbul), Türk halk müziği sanatçısı.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=37824883",
+     "n": 2,
+     "sentence": "1935 yılında Ulalar, Erzincan'da doğan Çiçek, babasını 1939 Erzincan depreminde yitirdi ve küçük yaşlarda rençberlik yapmaya başladı.",
      "status": "settled"
     }
    ]

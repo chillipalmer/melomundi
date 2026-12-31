@@ -1,32 +1,30 @@
 {
- "key": "Q3306026|fact|born|wd:Q3908|",
- "musician": "Avelino Cachafeiro",
- "musician_qid": "Q3306026",
+ "key": "Q25695055|link|played_with|wd:Q28497874",
+ "musician": "Alain Makaba",
+ "musician_qid": "Q25695055",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3908",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Soutelo de Montes, and the fact says only Galicia.",
+  "type": "played_with",
+  "artist": "wd:Q28497874",
+  "reason": "Claude's stage check: database check: The sentence only says Watanabe later joined a group as a reserve musician, not that Makaba played with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3908",
+ "matched_to": "Q28497874",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Galicia"
+    "Héritier Watanabe"
    ],
-   "matched_label": "Galicia",
+   "matched_label": "Héritier Watanabe",
    "how": "link",
-   "dates": [
-    "May 26, 1899"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1343165614",
-     "n": 3,
-     "sentence": "Cachafeiro was born in Soutelo de Montes in Galicia, Spain, into a family of musicians from Terra de Montes, and he learned to play the bagpipes with his grandfather Xan.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234297509",
+     "n": 24,
+     "sentence": "Par la suite, de nouveaux musiciens de réserve sont intégrés au groupe comme Jules Kibens, Rio Kazadi, Héritier Watanabe, Chai Ngenge, Alba Accompagnero et Sunda Bass.",
      "status": "settled"
     }
    ]

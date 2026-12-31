@@ -1,41 +1,52 @@
 {
- "key": "Q13015875|fact|born|wd:Q61736696|",
- "musician": "Noknoi",
- "musician_qid": "Q13015875",
+ "key": "Q1263803|link|played_with|wd:Q6259097",
+ "musician": "Dudu Pukwana",
+ "musician_qid": "Q1263803",
  "mark": {
-  "role": "born",
-  "place": "wd:Q61736696",
-  "reason": "Claude's stage check: database check: The Thai sentence gives the village of Ban Chom, but the fact says only the subdistrict of Yang Chum Noi.",
+  "type": "played_with",
+  "artist": "wd:Q6259097",
+  "reason": "Claude's stage check: database check: The sentence means the free jazz drummer, not the American pop singer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q61736696",
+ "matched_to": "Q6259097",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Sisaket Province",
-    "จังหวัดศรีสะเกษ"
+    "John Stevens"
    ],
-   "matched_label": "Yang Chum Noi",
-   "how": "correction",
+   "matched_label": "John Stevens",
+   "how": "searched",
    "dates": [
-    "11 October 1957",
-    "11 ตุลาคม พ.ศ. 2500"
+    "1987"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377962075",
-     "n": 3,
-     "sentence": "Noknoi was born as Urai Sihawong () on 11 October 1957 in Sisaket Province.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
+     "n": 27,
+     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John Stevens"
+   ],
+   "matched_label": "John Stevens",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13331128",
-     "n": 2,
-     "sentence": "2500 อยู่ที่บ้านจอม ตำบลยางชุมน้อย อำเภอยางชุมน้อย จังหวัดศรีสะเกษ เป็นบุตรสาวคนสุดท้องในจำนวนพี่น้อง 6 คน ของนายสม สีหะวงษ์ และ นางผัน สีหะวงษ์ เป็นศิลปินลูกทุ่งหมอลำ นกน้อยเริ่มต้นการเข้าสู่วงการบันเทิงโดยเข้าประกวดร้องเพลงที่สถานีวิทยุ เธอกวาดรางวัลชนะเลิศมาทุกเวที ด้วยคะแนนที่เป็นเอกฉันท์ปราศจากข้อกังขา โดยเธอมักจะใช้เพลงของ ผ่องศรี วรนุช และ เรียม ดาราน้อยไปประกวด และได้มาสมัครเข้าร่วมวงดนตรีเพชรพิณทองของนพดล ดวงพร ในตำแหน่งนักร้อง แต่เนื่องด้วยเธอยังเด็กมากจึงได้รับหน้าที่เลี้ยงลูกให้หัวหน้าวงและเป็นหางเครื่องในเวลาต่อมา ก่อนที่จะได้บันทึกเสียงเพลงแรกในชีวิตคือเพลง \"คอยรักจากเสียงพิณ\" และยังมีอีกหลายบทเพลงเช่น ดำขี่หลี่ สัจจาหญิง ภาพถ่ายวิญญาณรัก เหมือนดั่งนกขมิ้น คอยอ้ายบ่มา ซึ่งสร้างชื่อให้เธอเป็นที่รู้จักทั่วภาคอิสาน",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
+     "n": 27,
+     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
      "status": "settled"
     }
    ]

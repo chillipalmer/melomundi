@@ -1,30 +1,30 @@
 {
- "key": "Q340559|link|student_of|wd:Q4257638",
- "musician": "Akhmet Zhubanov",
- "musician_qid": "Q340559",
+ "key": "Q307767|fact|recorded|wd:Q867052|",
+ "musician": "Abd El Gadir Salim",
+ "musician_qid": "Q307767",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4257638",
-  "reason": "Claude's stage check: database check: The sentence means his father Quan, but the item is the Soviet actor Kuan Lekerov.",
+  "role": "recorded",
+  "place": "wd:Q867052",
+  "reason": "Claude's stage check: database check: Video clips were filmed in Kordofan; the songs were recorded at Sudanese radio.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4257638",
+ "matched_to": "Q867052",
  "facts": [
   {
-   "role": "student_of",
+   "role": "recorded",
    "names_as_read": [
-    "Қуан"
+    "كردفان"
    ],
-   "matched_label": "Kuan Lekerov",
-   "how": "searched",
+   "matched_label": "Kordofan",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "kk",
-     "url": "https://kk.wikipedia.org/w/index.php?oldid=3582756",
-     "n": 27,
-     "sentence": "Ашғалиевтен, әкесі Қуаннан, ағасы Құдайбергеннен тәлім алып, музыка өнеріне ден қояды.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78190493",
+     "n": 2,
+     "sentence": "عُرف واشتَهَر على مستوى السودان وخارج السودان منذ عام 1971، و له من الإنتاج الفني ما يزيد على أربعين أغنيَّة مسجَّلة بالإذاعة السودانية، وعشر أغنيات مسجلة على طريقة (فيديو كليب)، صوِّرت بمنطقة كردفان وغيرها محفوظة بالتلفزيون القومي.",
      "status": "settled"
     }
    ]

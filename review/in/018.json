@@ -1,32 +1,30 @@
 {
- "key": "Q31766865|fact|born|wd:Q837|",
- "musician": "Bishnu Majhi",
- "musician_qid": "Q31766865",
+ "key": "Q124565080|fact|formed|wd:Q804607|",
+ "musician": "Alleluya Band",
+ "musician_qid": "Q124565080",
  "mark": {
-  "role": "born",
-  "place": "wd:Q837",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Ratnapur in Syangja District, not only Nepal.",
+  "role": "formed",
+  "place": "wd:Q804607",
+  "reason": "Claude's stage check: database check: The sentence says the group or its founders are from Balaka, not that the group was founded there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q837",
+ "matched_to": "Q804607",
  "facts": [
   {
-   "role": "born",
+   "role": "formed",
    "names_as_read": [
-    "Nepal"
+    "Balaka"
    ],
-   "matched_label": "Nepal",
-   "how": "searched",
-   "dates": [
-    "26 June 1986"
-   ],
+   "matched_label": "Balaka Township",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
-     "n": 7,
-     "sentence": "Majhi was born to father, Tara Bahadur Majhi, and mother, Dharma Kumari, on 26 June 1986 (12 Ashad 2043 BS) in Ratnapur VDC of Syangja District in Nepal.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1321298305",
+     "n": 0,
+     "sentence": "Alleluya Band is a Malawian music group founded by Paul Banda and his brother Lucius Banda from Balaka.",
      "status": "settled"
     }
    ]

@@ -1,90 +1,59 @@
 {
- "key": "Q620990|link|performed_work_by|wd:Q319708",
- "musician": "Alexandrov Ensemble",
- "musician_qid": "Q620990",
+ "key": "Q2821365|link|collaborated|wd:Q13633882",
+ "musician": "Abdoulaye Diabaté",
+ "musician_qid": "Q2821365",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q319708",
-  "reason": "Claude's stage check: database check: The sentence says Alexandrov wrote the song but not that the ensemble performed it.",
+  "type": "collaborated",
+  "artist": "wd:Q13633882",
+  "reason": "Claude's stage check: database check: Source here is the African jazz band that recorded with Diabaté, not the Norwegian jazz band The Source.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q319708",
+ "matched_to": "Q13633882",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Alexander Vasilyevich Alexandrov",
-    "Александр Васильевич Александров",
-    "А. В. Александров"
+    "Source"
    ],
-   "matched_label": "Alexander Alexandrov",
+   "matched_label": "The Source",
    "how": "link",
    "dates": [
-    "1928–1946",
-    "1928—1946"
+    "2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 4,
-     "sentence": "It is named for its first director, Alexander Vasilyevich Alexandrov (1883–1946).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 14,
+     "sentence": "He has since taken part in many cultural events as leader of the re-formed Super Mande group and with many collaborations with artists such as jazzman Don Byron, Peter Apfelbaum, Sean Noonan, and the groups Source and Fula Flute Ensemble.",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 16,
-     "sentence": "Born into a peasant family, Alexander Vasilyevich Alexandrov became the first artistic director of the ensemble, choirmaster, conductor, teacher and the public figure who wrote the music to the State Anthem of the Soviet Union.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 116,
-     "sentence": "* 1928–1946 – Major General Alexander Vasilyevich Alexandrov, People's Artist of the Soviet Union, founding artistic director and conductor of the Ensemble, awarded the Stalin Prize, composed the State Anthem of the Soviet Union and various other songs for the ensemble",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 10,
-     "sentence": "Основным организатором и первым музыкальным руководителем ансамбля стал профессор Московской консерватории имени П. И. Чайковского, впоследствии — народный артист СССР, композитор Александр Васильевич Александров (1883—1946); он возглавлял ансамбль на протяжении Александров на момент создания коллектива был гражданским человеком, возглавить армейский коллектив песни и пляски его убедил Народный комиссар по военным и морским делам СССР Климент Ефремович Ворошилов.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 22,
-     "sentence": "Одновременно тем же орденом был награждён руководитель ансамбля А. В. Александров, а 10 участников, начальник П.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 99,
-     "sentence": "* 1928—1946 — Александр Васильевич Александров, народный артист СССР, лауреат Сталинских премий, доктор искусствоведения, профессор Московской консерватории, генерал-майор.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 25,
+     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Alexander Vasilyevich Alexandrov"
+    "Source"
    ],
-   "matched_label": "Alexander Alexandrov",
-   "how": "link",
+   "matched_label": "The Source",
+   "how": "same name",
    "dates": [
-    "1941"
+    "2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 145,
-     "sentence": "It is interesting that \"Svyaschennaya Voyna\", written by Alexander Vasilyevich Alexandrov in 1941, helped Soviet soldiers to protect their Motherland and is still popular in Slovakia, Poland and Bulgaria.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 25,
+     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
      "status": "settled"
     }
    ]

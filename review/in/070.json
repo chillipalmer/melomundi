@@ -1,32 +1,30 @@
 {
- "key": "Q1976763|link|played_with|wd:Q20088651",
- "musician": "Nadezhda Plevitskaya",
- "musician_qid": "Q1976763",
+ "key": "Q3032872|link|member_of|wd:Q686537",
+ "musician": "Djelimady Tounkara",
+ "musician_qid": "Q3032872",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q20088651",
-  "reason": "Claude's stage check: database check: The sentence means Andreyev's Great Russian Orchestra, but the item is labelled only as a Russian folk-instrument orchestra in general.",
+  "type": "member_of",
+  "artist": "wd:Q686537",
+  "reason": "Claude's stage check: database check: The guitarist joined a Malian national dance orchestra, not the French symphony orchestra.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q20088651",
+ "matched_to": "Q686537",
  "facts": [
   {
-   "role": "played_with",
+   "role": "member_of",
    "names_as_read": [
-    "Великорусский оркестр"
+    "Orchestre National"
    ],
-   "matched_label": "ロシア民族楽器オーケストラ",
+   "matched_label": "Orchestre National de France",
    "how": "searched",
-   "dates": [
-    "1913"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
-     "n": 51,
-     "sentence": "В 1913 году певица Плевицкая дала концерт в Мариинском театре Санкт-Петербурга, выступив вместе с Великорусским оркестром.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378778416",
+     "n": 6,
+     "sentence": "Voted the best guitarist in the band, Djelimady was selected to join the Orchestre National as rhythm guitarist, a great honor for the young player.",
      "status": "settled"
     }
    ]

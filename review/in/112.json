@@ -1,41 +1,40 @@
 {
- "key": "Q8066918|fact|born|wd:Q2578608|",
- "musician": "Zarsanga",
- "musician_qid": "Q8066918",
+ "key": "Q5908962|link|arranged_work_by|wd:Q128799",
+ "musician": "Hossam Ramzy",
+ "musician_qid": "Q5908962",
  "mark": {
-  "role": "born",
-  "place": "wd:Q2578608",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Zafar Mamakhel, but the fact says only Lakki Marwat.",
+  "type": "arranged_work_by",
+  "artist": "wd:Q128799",
+  "reason": "Claude's stage check: database check: He arranged songs for Ricky Martin's album; the sentences do not say Martin wrote them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2578608",
+ "matched_to": "Q128799",
  "facts": [
   {
-   "role": "born",
+   "role": "arranged_work_by",
    "names_as_read": [
-    "Lakki Marwat",
-    "لکی مروت"
+    "ريكي مارتن",
+    "Ricky Martin"
    ],
-   "matched_label": "Lakki Marwat",
+   "matched_label": "Ricky Martin",
    "how": "link",
    "dates": [
-    "1946",
-    "1946ء"
+    "2005"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394095794",
-     "n": 4,
-     "sentence": "Zarsanga was born in 1946 in a small village of Zafar Mamakhel in Lakki Marwat, North-West Frontier Province, British India (now Pakistan).",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=78071432",
+     "n": 12,
+     "sentence": "وركز رمزي بعد عام 2000 بشكل متزايد على توزيع الموسيقى لنجوم البوب العالمي؛ فوزع في عام 2005 بعض أغاني ألبوم لايف للفنان ريكي مارتن، وتكامل عمله مع شاكيرا في ألبومها شي وولف.",
      "status": "settled"
     },
     {
-     "lang": "ur",
-     "url": "https://ur.wikipedia.org/w/index.php?oldid=8694036",
-     "n": 1,
-     "sentence": "زرسانگہ کی پیدائش 1946ء میں برطانوی ہند (موجودہ پاکستان)کے شمال مغربی سرحدی صوبہ کے بنوں، لکی مروت میں ایک چھوٹے سے گاؤں میں ہوئیں۔ زرسانگہ خانہ بدوش قبیلے کوتنری (کوتن) میں پیدا ہوئی تھیں، جو زیادہ تر پنجاب اور سندھ سے پشتو علاقوں کا سفر کرتے ہیں، جو ڈیرہ اسماعیل خان، کوہاٹ اور پشاور سے بنوں روڈ کے علاقوں میں اپنی زندگی گزارتے ہیں۔ ان میں سے کچھ افغانستان کا سفر کرتے ہیں اور موسم گرما میں وہاں قیام کرتے ہیں اور موسم سرما میں خیبر پختونخوا کے جنوبی اضلاع میں واپس آجاتے ہیں۔ گانا قبیلے کے لوگوں کے لیے ایک بہت بڑا پیشہ ہے اور زرسانگہ نے اسے کم عمری میں ہی حاصل کر لیا تھا۔ ابتدائی میں زرسانگہ اکثر شادی بیاہ کی تقریبات میں گانے گایا کرتی تھیں جہاں سے ان کی شہرت ریڈیو پاکستان تک پہنچی۔",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
+     "n": 16,
+     "sentence": "In 2005 he arranged some songs for Ricky Martin's album Life and he worked with Shakira on her album She Wolf.",
      "status": "settled"
     }
    ]

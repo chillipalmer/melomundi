@@ -1,30 +1,32 @@
 {
- "key": "Q3440096|link|student_of|wd:Q4799140",
- "musician": "Roland Hayes",
- "musician_qid": "Q3440096",
+ "key": "Q1157673|fact|performed|wd:Q377066|",
+ "musician": "Françoise Atlan",
+ "musician_qid": "Q1157673",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q4799140",
-  "reason": "Claude's stage check: database check: The item is a footballer born in 1911, not the Boston singing teacher.",
+  "role": "performed",
+  "place": "wd:Q377066",
+  "reason": "Claude's stage check: database check: The sentence means the French Institute in Marrakesh, not the Institut de France in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4799140",
+ "matched_to": "Q377066",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Arthur Hubbard"
+    "French Institute"
    ],
-   "matched_label": "Arthur Hubbard",
+   "matched_label": "Institut de France",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "October 2007"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371002034",
-     "n": 22,
-     "sentence": "He furthered his studies in Boston with Arthur Hubbard, who agreed to give him lessons only if Hayes came to his house instead of his studio.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390249902",
+     "n": 37,
+     "sentence": "In October 2007, she introduced at the French Institute in Marrakesh the show \"Andalussyiat, l'esprit de Grenade\" (Andalusia, the spirit of Granada) where accompanying by Youssef Kassimi Jamal to the oud and Abdelmounaïm Jairi to the drums, she conveyed listeners in subtle poetic and musical travel through the three monotheist Andalusia: Jew, Christian and Muslim.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q368436|fact|active|wd:Q27955398|",
- "musician": "Silverio Franconetti",
- "musician_qid": "Q368436",
+ "key": "Q1523129|fact|studied|wd:Q1013|",
+ "musician": "Gideon Nxumalo",
+ "musician_qid": "Q1523129",
  "mark": {
-  "role": "active",
-  "place": "wd:Q27955398",
-  "reason": "Claude's stage check: database check: The sentence means calle Rosario in Seville, but the item is a street in Madrid.",
+  "role": "studied",
+  "place": "wd:Q1013",
+  "reason": "Claude's stage check: database check: The sentence names the University of Roma in Lesotho, and the fact keeps only the country.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q27955398",
+ "matched_to": "Q1013",
  "facts": [
   {
-   "role": "active",
+   "role": "studied",
    "names_as_read": [
-    "calle Rosario"
+    "Lesotho"
    ],
-   "matched_label": "calle del Rosario",
+   "matched_label": "Lesotho",
    "how": "searched",
-   "dates": [
-    "1881"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176633495",
-     "n": 18,
-     "sentence": "Tras la ruptura con sus socios, fundó en 1881 el Café de Silverio, en la calle Rosario de Sevilla, que pronto se convirtió en punto de referencia del flamenco y lugar de reunión de lo más grande de este arte a finales del : D. Antonio Chacón, La Serneta, Francisco Lema \"Fosforito\", Miguel Macaca, Dolores «La Parrala», La Mejorana, etcétera.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353279265",
+     "n": 5,
+     "sentence": "He received formal training in classical music at the University of Roma in Lesotho.",
      "status": "settled"
     }
    ]

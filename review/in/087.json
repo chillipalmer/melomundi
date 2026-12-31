@@ -1,30 +1,32 @@
 {
- "key": "Q3543976|fact|lived|wd:Q1461|",
- "musician": "Rico J. Puno",
- "musician_qid": "Q3543976",
+ "key": "Q6825905|fact|born|wd:Q1530|",
+ "musician": "Filfel Gourgy",
+ "musician_qid": "Q6825905",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1461",
-  "reason": "Claude's stage check: database check: The sentence says he was raised in Balic-balic, Sampaloc, but the fact gives only Manila.",
+  "role": "born",
+  "place": "wd:Q1530",
+  "reason": "Claude's stage check: database check: The sentence names the Souq Hannoun area in central Baghdad, but the fact gives only Baghdad.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1461",
+ "matched_to": "Q1530",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Manila"
+    "بغداد"
    ],
-   "matched_label": "Manila",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Baghdad",
+   "how": "link",
+   "dates": [
+    "1935"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390860226",
-     "n": 9,
-     "sentence": "He was the eldest of six siblings raised in Balic-balic, Sampaloc, Manila.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=77359520",
+     "n": 0,
+     "sentence": "ولد قاريء المقام العراقي فلفل كرجي عام 1935 م في منطقة سوق حنون الشعبي وسط بغداد، واسمه الحقيقي «إلياس جورجي».",
      "status": "settled"
     }
    ]

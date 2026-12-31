@@ -1,30 +1,30 @@
 {
- "key": "Q10991541|fact|lived|wd:Q3870|",
- "musician": "Redsan",
- "musician_qid": "Q10991541",
+ "key": "Q3056675|fact|performed|wd:Q39|",
+ "musician": "Erkan Oğur",
+ "musician_qid": "Q3056675",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3870",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Majengo in Nairobi, but the fact says only Nairobi.",
+  "role": "performed",
+  "place": "wd:Q39",
+  "reason": "Claude's stage check: database check: The sentence places the performance at the Montreux Jazz Festival, so Switzerland alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3870",
+ "matched_to": "Q39",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Nairobi"
+    "İsviçre"
    ],
-   "matched_label": "Nairobi",
+   "matched_label": "Switzerland",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391107017",
-     "n": 4,
-     "sentence": "He was raised in the informal housing sector in Majengo in Nairobi, Kenya.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38702708",
+     "n": 180,
+     "sentence": "Zamanla Avrupa'dan Amerika'ya pek çok ülkede konserler veren sanatçı, Lotus Dünya Müzik Festivali (ABD), Montreux Caz Festivali (İsviçre) gibi etkinliklerde sahne alarak farklı coğrafyalardaki dinleyicilere ulaşmıştır.",
      "status": "settled"
     }
    ]

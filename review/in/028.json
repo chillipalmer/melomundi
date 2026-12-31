@@ -1,32 +1,30 @@
 {
- "key": "Q286616|fact|died|wd:Q90|",
- "musician": "Émile Waldteufel",
- "musician_qid": "Q286616",
+ "key": "Q273502|link|played_with|wd:Q47875",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
-  "role": "died",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: The sentence says he died at home in the 9th arrondissement, and the fact gives only Paris.",
+  "type": "played_with",
+  "artist": "wd:Q47875",
+  "reason": "Claude's stage check: database check: The sentence only says Dudley worked with Robbie Williams, not that they performed music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q90",
+ "matched_to": "Q47875",
  "facts": [
   {
-   "role": "died",
+   "role": "played_with",
    "names_as_read": [
-    "Paris"
+    "Robbie Williams"
    ],
-   "matched_label": "Paris",
+   "matched_label": "Robbie Williams",
    "how": "link",
-   "dates": [
-    "12 February 1915"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242759394",
-     "n": 0,
-     "sentence": "vignette|Plaque commémorative d'Émile Waldteufel Grand'Rue à Strasbourg [[Fichier:PL Waldteufel.jpg|vignette|Tombe d'Émile Waldteufel au cimetière du Père-Lachaise à Paris]] Charles Émile Lévy Waldteufel, connu sous le nom d'Émile Waldteufel, né à Strasbourg le et mort le à Paris, à son domicile du 9e arrondissement de Paris, est un compositeur français.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 26,
+     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
      "status": "settled"
     }
    ]

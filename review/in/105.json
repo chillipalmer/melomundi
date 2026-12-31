@@ -1,32 +1,30 @@
 {
- "key": "Q4261556|link|has_member|wd:Q5252640",
- "musician": "ST12",
- "musician_qid": "Q4261556",
+ "key": "Q5639818|link|student_of|wd:Q951081",
+ "musician": "Haj Qorban Soleimani",
+ "musician_qid": "Q5639818",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q5252640",
-  "reason": "Claude's stage check: database check: The member is the guitarist Diat, formerly of Yovie & Nuno, not the band Yovie & Nuno.",
+  "type": "student_of",
+  "artist": "wd:Q951081",
+  "reason": "Claude's stage check: database check: The teacher is a bakhshi named Gholamhossein, but the item is the politician Gholamhossein Karbaschi.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5252640",
+ "matched_to": "Q951081",
  "facts": [
   {
-   "role": "has_member",
+   "role": "student_of",
    "names_as_read": [
-    "Nuno"
+    "غلامحسین"
    ],
-   "matched_label": "Yovie & Nuno",
-   "how": "link",
-   "dates": [
-    "2005–2009"
-   ],
+   "matched_label": "Gholamhossein Karbaschi",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
-     "n": 66,
-     "sentence": "* Diat Yovie & Nuno – gitaris (2005–2009)",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44780655",
+     "n": 3,
+     "sentence": "پس از مرگ پدرش از بخشی‌های شمال خراسان همچون خان‌محمد، عِوَض (عیوض) و غلامحسین تعلیم گرفت.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,50 @@
 {
- "key": "Q7405395|fact|active|wd:Q49210|",
- "musician": "Salman Ahmad",
- "musician_qid": "Q7405395",
+ "key": "Q739740|link|collaborated|wd:Q5563652",
+ "musician": "Gabin Dabiré",
+ "musician_qid": "Q739740",
  "mark": {
-  "role": "active",
-  "place": "wd:Q49210",
-  "reason": "Claude's stage check: database check: The sentence names the City University of New York, not New York University.",
+  "type": "collaborated",
+  "artist": "wd:Q5563652",
+  "reason": "Claude's stage check: database check: The sentence is a bare list of names that states no collaboration with Dabiré.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q49210",
+ "matched_to": "Q5563652",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "سٹی یونیورسٹی آف نیویارک"
+    "Giovanni Amighetti"
    ],
-   "matched_label": "New York University",
+   "matched_label": "Giovanni Amighetti",
    "how": "searched",
+   "dates": [
+    "2023"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 36,
+     "sentence": "Luca Nobis, Giovanni Amighetti, Jeff Coffin, Combass",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Giovanni Amighetti"
+   ],
+   "matched_label": "Giovanni Amighetti",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ur",
-     "url": "https://ur.wikipedia.org/w/index.php?oldid=9395675",
-     "n": 0,
-     "sentence": "سلمان احمد ( پیدائش 12 دسمبر 1963) ایک پاکستانی نژاد امریکی موسیقار، راک گٹارسٹ ، فزیشن ، ایکٹوسٹ اور سٹی یونیورسٹی آف نیویارک میں پروفیسر ہیں۔",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 25,
+     "sentence": "Gabin has played among others with Cecilia Chailly, Manu Katché, Walter Maioli, Dominic Miller, Pino Palladino, Giovanni Amighetti, Omar Hakim, Lokua Kanza, Jeff Coffin, Wu Fei, David Rhodes (guitarist), Antonio Breschi and Matteo Silva.",
      "status": "settled"
     }
    ]

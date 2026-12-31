@@ -1,30 +1,30 @@
 {
- "key": "Q3491728|link|collaborated|wd:Q237602",
- "musician": "Soum Bill",
- "musician_qid": "Q3491728",
+ "key": "Q1431797|fact|performed|wd:Q182059|",
+ "musician": "Guy Warren",
+ "musician_qid": "Q1431797",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q237602",
-  "reason": "Claude's stage check: database check: \"Price@\" is not the British television personality Katie Price.",
+  "role": "performed",
+  "place": "wd:Q182059",
+  "reason": "Claude's stage check: database check: The touring production was performed in Kumasi, and nothing says Warren performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q237602",
+ "matched_to": "Q182059",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Price@"
+    "Kumasi"
    ],
-   "matched_label": "Katie Price",
-   "how": "searched",
+   "matched_label": "Kumasi",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235691166",
-     "n": 39,
-     "sentence": "* Price@ : ça fait pitié",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1381922816",
+     "n": 91,
+     "sentence": "It was produced by Adzido Pan-African Dance Ensemble, the African and Caribbean Music Circuit, Black Voices, the Pan-African Orchestra and West Yorkshire Playhouse, which toured the UK between April 2001 and March 2002 and was performed in Accra and Kumasi.",
      "status": "settled"
     }
    ]

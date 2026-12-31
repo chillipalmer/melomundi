@@ -1,32 +1,37 @@
 {
- "key": "Q10771464|link|collaborated|wd:Q1923822",
- "musician": "Hương Lan",
- "musician_qid": "Q10771464",
+ "key": "Q552511|link|played_with|wd:Q3298452",
+ "musician": "Bill Laswell",
+ "musician_qid": "Q552511",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1923822",
-  "reason": "Claude's stage check: database check: The item is a singer born in 1973, implausible for this 1989 overseas album with Hữu Phước and Chí Tâm.",
+  "type": "played_with",
+  "artist": "wd:Q3298452",
+  "reason": "Claude's stage check: database check: The name read is New York Gong, a different group from the matched Material, which is Laswell's own band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1923822",
+ "matched_to": "Q3298452",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "Phương Thanh"
+    "Material"
    ],
-   "matched_label": "Phương Thanh",
-   "how": "searched",
-   "dates": [
-    "1989"
-   ],
+   "matched_label": "Material",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 121,
-     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
+     "n": 16,
+     "sentence": "He moved into producer Giorgio Gomelsky's loft and became part of a group of musicians that would become the first version of Material.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
+     "n": 84,
+     "sentence": "Along with live dates around the world with Massacre, Material, Method of Defiance, and Painkiller, Laswell travels to Japan every year for recordings and live dates, including with Tokyo Rotation.",
      "status": "settled"
     }
    ]
@@ -34,19 +39,17 @@
   {
    "role": "played_with",
    "names_as_read": [
-    "Phương Thanh"
+    "New York Gong"
    ],
-   "matched_label": "Phương Thanh",
+   "matched_label": "Material",
    "how": "searched",
-   "dates": [
-    "1989"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 121,
-     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
+     "n": 17,
+     "sentence": "Material became the backing band for Daevid Allen and New York Gong.",
      "status": "settled"
     }
    ]

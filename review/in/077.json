@@ -1,30 +1,52 @@
 {
- "key": "Q175195|link|collaborated|wd:Q812532",
- "musician": "Peter Gabriel",
- "musician_qid": "Q175195",
+ "key": "Q1811215|link|played_with|wd:Q3374109",
+ "musician": "El Lebrijano",
+ "musician_qid": "Q1811215",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q812532",
-  "reason": "Claude's stage check: database check: Bayete in this list of musicians is the keyboardist Todd Cochran (Bayeté), not the South African group.",
+  "type": "played_with",
+  "artist": "wd:Q3374109",
+  "reason": "Claude's stage check: database check: The item is a Spanish actor (1925-2014), not the flamenco guitarist who recorded with El Lebrijano.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q812532",
+ "matched_to": "Q3374109",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Bayete"
+    "Pedro Peña"
    ],
-   "matched_label": "Bayete",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Pedro Peña",
+   "how": "searched",
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
-     "n": 283,
-     "sentence": "Gabriel is known for choosing top-flight collaborators, from co-producers such as Ezrin, Fripp, Lillywhite and Lanois to musicians such as Natalie Merchant, Elizabeth Fraser, L. Shankar, Trent Reznor, Youssou N'Dour, Larry Fast, Nusrat Fateh Ali Khan, Sinéad O'Connor, Kate Bush, Ane Brun, Paula Cole, John Giblin, Dave Gregory, Peter Hammill, Papa Wemba, Manu Katché, Bayete, Milton Nascimento, Phil Collins, Stewart Copeland and OneRepublic.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Pedro Peña"
+   ],
+   "matched_label": "Pedro Peña",
+   "how": "searched",
+   "dates": [
+    "1973"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
      "status": "settled"
     }
    ]

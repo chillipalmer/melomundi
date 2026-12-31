@@ -1,32 +1,32 @@
 {
- "key": "Q541493|fact|lived|wd:Q4473142|",
- "musician": "Leonid Utyosov",
- "musician_qid": "Q541493",
+ "key": "Q2109963|link|collaborated|wd:Q2821889",
+ "musician": "Cheikh Sidi Bémol",
+ "musician_qid": "Q2109963",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4473142",
-  "reason": "Claude's stage check: database check: The sentence gives the house at number 21, but the fact has only the street.",
+  "type": "collaborated",
+  "artist": "wd:Q2821889",
+  "reason": "Claude's stage check: database check: The duet was with the singer Karim Abranis, but the match is the band Abranis.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4473142",
+ "matched_to": "Q2821889",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Улица Маяковского"
+    "Karim Abranis"
    ],
-   "matched_label": "Mayakovskogo Street",
-   "how": "correction",
+   "matched_label": "Abranis",
+   "how": "link",
    "dates": [
-    "1929—1936"
+    "2010"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
-     "n": 839,
-     "sentence": "* В 1996 году на доме по улице Маяковского (бывшая Надеждинская), 21 в Санкт-Петербурге (бывший доходный дом страхового общества «Россия»), в кв.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236715429",
+     "n": 8,
+     "sentence": "En 2010 sort Paris Alger Bouzeguène, un mélange de musiques de styles berbères et celtes dont le titre Boudjeghlellou, en duo avec Karim Abranis, reste deux mois premier au top 50 Kabyle.",
      "status": "settled"
     }
    ]

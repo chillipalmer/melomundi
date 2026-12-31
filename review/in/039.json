@@ -1,30 +1,52 @@
 {
- "key": "Q5475043|fact|active|wd:Q160642|",
- "musician": "Four Brothers",
- "musician_qid": "Q5475043",
+ "key": "Q83884466|link|collaborated|wd:Q469473",
+ "musician": "Ballou Canta",
+ "musician_qid": "Q83884466",
  "mark": {
-  "role": "active",
-  "place": "wd:Q160642",
-  "reason": "Claude's stage check: database check: The sentence means Salisbury in Rhodesia (now Harare), not Salisbury in England.",
+  "type": "collaborated",
+  "artist": "wd:Q469473",
+  "reason": "Claude's stage check: database check: Luciana is the Congolese singer Luciana Demingongo, not the Italian soprano.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q160642",
+ "matched_to": "Q469473",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Salisbury"
+    "Luciana"
    ],
-   "matched_label": "Salisbury",
+   "matched_label": "Luciana Serra",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2004"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1311439742",
-     "n": 9,
-     "sentence": "They took up a residency position at the Saratoga bar in Salisbury (now Harare).",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=222674048",
+     "n": 25,
+     "sentence": "* 2004 : Ballou Canta et Luciana - Rumba Lolango",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Luciana"
+   ],
+   "matched_label": "Luciana Serra",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=222674048",
+     "n": 25,
+     "sentence": "* 2004 : Ballou Canta et Luciana - Rumba Lolango",
      "status": "settled"
     }
    ]

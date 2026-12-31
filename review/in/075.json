@@ -1,32 +1,30 @@
 {
- "key": "Q25621041|fact|born|wd:Q837|",
- "musician": "Pashupati Sharma",
- "musician_qid": "Q25621041",
+ "key": "Q1264998|link|related|wd:Q3481131",
+ "musician": "Dumisani Maraire",
+ "musician_qid": "Q1264998",
  "mark": {
-  "role": "born",
-  "place": "wd:Q837",
-  "reason": "Claude's stage check: database check: The sentence gives Putalibazar in Syangja District, but the fact says only Nepal.",
+  "type": "related",
+  "artist": "wd:Q3481131",
+  "reason": "Claude's stage check: database check: The relative is Tendai Maraire, but the item is his duo Shabazz Palaces.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q837",
+ "matched_to": "Q3481131",
  "facts": [
   {
-   "role": "born",
+   "role": "family",
    "names_as_read": [
-    "Nepal"
+    "Tendai Maraire"
    ],
-   "matched_label": "Nepal",
-   "how": "searched",
-   "dates": [
-    "31 October 1982"
-   ],
+   "matched_label": "Shabazz Palaces",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391414404",
-     "n": 0,
-     "sentence": "Pashupati Sharma is a Nepalese folk singer born on 31 October 1982 in Putalibazar Municipality Ward Number 3 of Syangja District, Nepal.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383834901",
+     "n": 17,
+     "sentence": "Dumisani Maraire, Jr. performs under the stage name Draze; Tendai Maraire is part of hip hop duos Shabazz Palaces and Chimurenga Renaissance; and Zhiyanai Maraire performs as ZNi International.",
      "status": "settled"
     }
    ]

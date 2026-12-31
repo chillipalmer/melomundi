@@ -1,66 +1,59 @@
 {
- "key": "Q620990|link|has_member|wd:Q16274708",
- "musician": "Alexandrov Ensemble",
- "musician_qid": "Q620990",
+ "key": "Q2821365|link|played_with|wd:Q13633882",
+ "musician": "Abdoulaye Diabaté",
+ "musician_qid": "Q2821365",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16274708",
-  "reason": "Claude's stage check: database check: The item is a Wikimedia list article about soloists, not any of the persons named.",
+  "type": "played_with",
+  "artist": "wd:Q13633882",
+  "reason": "Claude's stage check: database check: The item is a Norwegian jazz band, not the group Source that recorded this African jazz album with Diabaté.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16274708",
+ "matched_to": "Q13633882",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Victor Nikitin",
-    "AA Gvozdetsky",
-    "Valery Gavva",
-    "Георгий Андрющенко",
-    "Виктор Санин"
+    "Source"
    ],
-   "matched_label": "Alexandrov Ensemble soloists",
+   "matched_label": "The Source",
    "how": "link",
    "dates": [
-    "1948",
-    "2019",
-    "2016"
+    "2006"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 58,
-     "sentence": "The 1948 peace concert was to consist of German opera extracts and Russian folk songs (Nightingales, Zemlyanka and Roads); and after an intervention by the tenor Victor Nikitin, some German folk songs were also included.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 14,
+     "sentence": "He has since taken part in many cultural events as leader of the re-formed Super Mande group and with many collaborations with artists such as jazzman Don Byron, Peter Apfelbaum, Sean Noonan, and the groups Source and Fula Flute Ensemble.",
      "status": "settled"
     },
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 108,
-     "sentence": "The chief choreographer is People's Artist of Russia L. Kulikov; the chief administrator is Honoured Artist of Russia VG Kadin, the choreographer and coach is the Honoured Artist of Russia V. Ermolin; head dresser is Honoured Worker of Culture A. Kormilitsyn; soloists are VI Shtefutsa and EM Labkovsky; with SV Ivanov, PD Bogachev, VP Maystruk, AA Gvozdetsky, BM Mizyuk: all Honoured Artist of Russia.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 25,
+     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Source"
+   ],
+   "matched_label": "The Source",
+   "how": "same name",
+   "dates": [
+    "2006"
+   ],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
-     "n": 114,
-     "sentence": "In 2019, the Ensemble touring all over the world with famous soloist as Valery Gavva or Vadim Ananeev but also young soloists such as Alexander Kruze or Maxim Maklakov, former soloit of Kraznodar Opera or very young talent such as Sergey Kuznetsov.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 70,
-     "sentence": "В разные годы солистами прославленного коллектива были вокалисты: народные артисты СССР Артур Эйзен, Евгений Беляев и Алексей Сергеев; народные артисты РСФСР Иван Букреев, Георгий Андрющенко, Вадим Русланов, Константин Герасимов, Константин Лисовский, Борис Жайворонок, Эдуард Лабковский, Леонид Харитонов; заслуженные артисты РСФСР Георгий Бабаев, Ойзер Лаут, Олег Разумовский, Виктор Никитин, Валентин Анисимов, Пётр Богачёв, Георгий Виноградов, Николай Гресь, Сергей Иванов; народные артисты Российской Федерации Александр Сибирцев, Леонид Пшеничный, Алексей Мартынов, Василий Штефуца и ряд других.",
-     "status": "settled"
-    },
-    {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 112,
-     "sentence": "На борту находилось восемь членов экипажа и 84 пассажира, среди которых 64 человека — артисты ансамбля имени Александрова (в их числе балетмейстер-постановщик народный артист Российской Федерации Вячеслав Ермолин, главный хормейстер и заслуженный артист РФ Константин Майоров, солисты и заслуженные артисты РФ Виктор Санин и Григорий Осипов).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 25,
+     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
      "status": "settled"
     }
    ]

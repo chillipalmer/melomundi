@@ -1,32 +1,30 @@
 {
- "key": "Q1405092|fact|formed|wd:Q414|",
- "musician": "Flor de Piedra",
- "musician_qid": "Q1405092",
+ "key": "Q3509611|link|has_member|wd:Q315826",
+ "musician": "Baka Beyond",
+ "musician_qid": "Q3509611",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q414",
-  "reason": "Claude's stage check: database check: The sentence only calls the group Argentine, a nationality, and does not say where it was formed.",
+  "type": "has_member",
+  "artist": "wd:Q315826",
+  "reason": "Claude's stage check: database check: The member is a keyboardist formerly of the Orb, but the item is the Canadian comedian Tom Green.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q414",
+ "matched_to": "Q315826",
  "facts": [
   {
-   "role": "formed",
+   "role": "has_member",
    "names_as_read": [
-    "Argentina"
+    "Tom Green"
    ],
-   "matched_label": "Argentina",
+   "matched_label": "Tom Green",
    "how": "searched",
-   "dates": [
-    "agosto de 1999"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=174084035",
-     "n": 0,
-     "sentence": "Flor de Piedra fue una agrupación musical argentina, formada en agosto de 1999.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389588770",
+     "n": 8,
+     "sentence": "The group continued to evolve into a touring ensemble with the addition of Senegalese percussionist Sagar N'Gom, an ex-member of Outback; keyboardist Tom Green, formerly of the Orb; drummer Sam Pope; bassist Marcus Pinto; and vocalist Kate (Budd) Hardy.",
      "status": "settled"
     }
    ]

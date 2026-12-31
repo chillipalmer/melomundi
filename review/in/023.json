@@ -1,52 +1,30 @@
 {
- "key": "Q10748727|link|collaborated|wd:Q6480679",
- "musician": "Chế Linh",
- "musician_qid": "Q10748727",
+ "key": "Q2847091|link|work_performed_by|wd:Q5950",
+ "musician": "André-Marie Tala",
+ "musician_qid": "Q2847091",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6480679",
-  "reason": "Claude's stage check: database check: The sentence names Phương Lam, a partner on the album, but the item is the songwriter Lam Phương, a different name.",
+  "type": "work_performed_by",
+  "artist": "wd:Q5950",
+  "reason": "Claude's stage check: database check: The sentence says James Brown plagiarised the song under another title, not that he performed Tala's work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6480679",
+ "matched_to": "Q5950",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Phương Lam"
+    "James Brown"
    ],
-   "matched_label": "Lam Phương",
-   "how": "searched",
-   "dates": [
-    "1994"
-   ],
+   "matched_label": "James Brown",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
-     "n": 91,
-     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Phương Lam"
-   ],
-   "matched_label": "Lam Phương",
-   "how": "searched",
-   "dates": [
-    "1994"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
-     "n": 91,
-     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234331658",
+     "n": 30,
+     "sentence": "Tala va définitivement asseoir sa notoriété en 1975 avec l'album Hot Koki, succès international qui va lui valoir d'être plagié par James Brown au sommet de son art sous le titre «The Hustle».",
      "status": "settled"
     }
    ]

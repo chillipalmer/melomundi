@@ -1,32 +1,30 @@
 {
- "key": "Q119257442|fact|performed|wd:Q816843|",
- "musician": "Raymond Ramnarine",
- "musician_qid": "Q119257442",
+ "key": "Q1351730|fact|studied|wd:Q3967641|",
+ "musician": "Eric Wainaina",
+ "musician_qid": "Q1351730",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q816843",
-  "reason": "Claude's stage check: database check: The sentence means San Fernando, Trinidad, not the San Fernando Valley in California.",
+  "role": "studied",
+  "place": "wd:Q3967641",
+  "reason": "Claude's stage check: database check: The item is a girls' school in Ascot, England, not St. Mary's School in Nairobi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q816843",
+ "matched_to": "Q3967641",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "San Fernando"
+    "St. Mary's School"
    ],
-   "matched_label": "San Fernando Valley",
+   "matched_label": "St Mary's School",
    "how": "searched",
-   "dates": [
-    "January 26, 2013"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367855476",
-     "n": 2,
-     "sentence": "On January 26, 2013, Ramnarine participated in a singing performance competition in San Fernando, Trinidad.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391159795",
+     "n": 6,
+     "sentence": "He actively participated in the choir throughout elementary and high school at St. Mary's School, Nairobi, save for a short stint in basketball.",
      "status": "settled"
     }
    ]

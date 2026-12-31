@@ -1,30 +1,30 @@
 {
- "key": "Q16247519|fact|born|wd:Q258|",
- "musician": "Thomas Chauke",
- "musician_qid": "Q16247519",
+ "key": "Q1573580|fact|lived|wd:Q1049525|",
+ "musician": "Hamiyet Yüceses",
+ "musician_qid": "Q1573580",
  "mark": {
-  "role": "born",
-  "place": "wd:Q258",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Saselemani, Limpopo, and the fact says only South Africa.",
+  "role": "lived",
+  "place": "wd:Q1049525",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Datça district of Muğla, not just the Turkish Riviera.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q258",
+ "matched_to": "Q1049525",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "South Africa"
+    "Turkish Riviera"
    ],
-   "matched_label": "South Africa",
+   "matched_label": "Turkish Riviera",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392863710",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Saselemani, Limpopo, South Africa",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369614630",
+     "n": 43,
+     "sentence": "She spent her last years in Datça district of Muğla Province at the Turkish Riviera.",
      "status": "settled"
     }
    ]

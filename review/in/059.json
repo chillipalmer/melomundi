@@ -1,30 +1,32 @@
 {
- "key": "Q6525874|link|played_with|wd:Q6525230",
- "musician": "Leonard Zhakata",
- "musician_qid": "Q6525874",
+ "key": "Q2109963|fact|recorded|wd:Q22889|",
+ "musician": "Cheikh Sidi Bémol",
+ "musician_qid": "Q2109963",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6525230",
-  "reason": "Claude's stage check: database check: The sentence only lists Dembo among people who were part of the Sungura Boys, not as playing with Zhakata.",
+  "role": "recorded",
+  "place": "wd:Q22889",
+  "reason": "Claude's stage check: database check: The album was recorded near Bath, at Real World Studios, not in Bath itself.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6525230",
+ "matched_to": "Q22889",
  "facts": [
   {
-   "role": "played_with",
+   "role": "recorded",
    "names_as_read": [
-    "Leonard Dembo"
+    "Bath"
    ],
-   "matched_label": "Leonard Dembo",
+   "matched_label": "Bath",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "automne 2019"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348147102",
-     "n": 5,
-     "sentence": "He started writing his first song in 1986 and was a member of SUNGURA BOYS; Simon Chimbetu, Nicholas Zakariah, John Chibadura, Daiton Somanje, and Leonard Dembo were all part of the SUNGURA BOYS.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236715429",
+     "n": 13,
+     "sentence": "L'album est enregistré à l'automne 2019 en live du côté de Bath en Angleterre, aux Studios Real World, sous la direction artistique de Justin Adams et Tim Oliver, directeur technique au son, mixage et mastering.",
      "status": "settled"
     }
    ]

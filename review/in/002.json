@@ -1,32 +1,30 @@
 {
- "key": "Q620990|fact|based|wd:Q4191032|",
- "musician": "Alexandrov Ensemble",
- "musician_qid": "Q620990",
+ "key": "Q2821365|fact|lived|wd:Q3703|",
+ "musician": "Abdoulaye Diabaté",
+ "musician_qid": "Q2821365",
  "mark": {
-  "role": "based",
-  "place": "wd:Q4191032",
-  "reason": "Claude's stage check: database check: The sentence gives the building at No. 20, building 1, and the item is only the street.",
+  "role": "lived",
+  "place": "wd:Q3703",
+  "reason": "Claude's stage check: database check: The sentence only says he joined a band in Bamako, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4191032",
+ "matched_to": "Q3703",
  "facts": [
   {
-   "role": "based",
+   "role": "lived",
    "names_as_read": [
-    "Земледельческий переулок, дом 20, строение 1"
+    "Bamako"
    ],
-   "matched_label": "Zemledelchesky Lane",
+   "matched_label": "Bamako",
    "how": "searched",
-   "dates": [
-    "2013"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
-     "n": 57,
-     "sentence": "Александрова, перед зданием Ансамбля по адресу Земледельческий переулок, дом 20, строение 1 был торжественно открыт памятник А.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
+     "n": 6,
+     "sentence": "He joined Tenetemba Jazz in Bamako, the capital of Mali.",
      "status": "settled"
     }
    ]

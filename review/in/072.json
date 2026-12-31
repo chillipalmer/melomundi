@@ -1,32 +1,52 @@
 {
- "key": "Q16733383|link|student_of|wd:Q7273430",
- "musician": "Nihal Nelson",
- "musician_qid": "Q16733383",
+ "key": "Q1263803|link|collaborated|wd:Q6259097",
+ "musician": "Dudu Pukwana",
+ "musician_qid": "Q1263803",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q7273430",
-  "reason": "Claude's stage check: database check: The sentence says only that a record was released under Chandrasena's guidance, not that Nelson studied with him.",
+  "type": "collaborated",
+  "artist": "wd:Q6259097",
+  "reason": "Claude's stage check: database check: The item is an American pop singer, not the British free-jazz drummer John Stevens.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7273430",
+ "matched_to": "Q6259097",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "R. A. Chandrasena"
+    "John Stevens"
    ],
-   "matched_label": "R. A. Chandrasena",
+   "matched_label": "John Stevens",
    "how": "searched",
    "dates": [
-    "1963"
+    "1987"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371454121",
-     "n": 14,
-     "sentence": "Nelson's first recording Lassanata Pipunu Wanamal, written by Munasinghe, was released in SLBC as an EP on 31 March 1963 under the guidance of Chandrasena.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
+     "n": 27,
+     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "John Stevens"
+   ],
+   "matched_label": "John Stevens",
+   "how": "searched",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
+     "n": 27,
+     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
      "status": "settled"
     }
    ]

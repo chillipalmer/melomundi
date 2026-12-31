@@ -1,32 +1,40 @@
 {
- "key": "Q1586825|link|set_text_by|wd:Q5487895",
- "musician": "Harry Burleigh",
- "musician_qid": "Q1586825",
+ "key": "Q463818|fact|born|wd:Q406|",
+ "musician": "Belkıs Akkale",
+ "musician_qid": "Q463818",
  "mark": {
-  "type": "set_text_by",
-  "artist": "wd:Q5487895",
-  "reason": "Claude's stage check: database check: The sentence is a fragment with only a name and a year and does not state that Burleigh set his text.",
+  "role": "born",
+  "place": "wd:Q406",
+  "reason": "Claude's stage check: database check: The sentence gives Edirnekapı, Istanbul, as her birthplace, so Istanbul alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5487895",
+ "matched_to": "Q406",
  "facts": [
   {
-   "role": "set_text_by",
+   "role": "born",
    "names_as_read": [
-    "Frank Lebby Stanton"
+    "İstanbul"
    ],
-   "matched_label": "Frank Lebby Stanton",
+   "matched_label": "Istanbul",
    "how": "link",
    "dates": [
-    "1894"
+    "17 Mayıs 1954",
+    "1954"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393345463",
-     "n": 96,
-     "sentence": "Frank Lebby Stanton (1894) m.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38043415",
+     "n": 1,
+     "sentence": "17 Mayıs 1954, Edirnekapı, İstanbul), Türk halk müziği sanatçısı.",
+     "status": "settled"
+    },
+    {
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38043415",
+     "n": 2,
+     "sentence": "Aslen Malatyalı olan Belkıs Akkale, İstanbul'da 1954 yılında 4 kardeşli ailede bir gecekondu'da doğmuştur.",
      "status": "settled"
     }
    ]

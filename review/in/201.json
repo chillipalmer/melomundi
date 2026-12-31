@@ -1,0 +1,33 @@
+{
+ "key": "Q3481001|fact|lived|wd:Q3718|",
+ "musician": "Seydina Insa Wade",
+ "musician_qid": "Q3481001",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q3718",
+  "reason": "Claude's stage check: database check: The sentence says he grew up in the Médina quarter, and the fact gives only Dakar.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3718",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Dakar"
+   ],
+   "matched_label": "Dakar",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=230321366",
+     "n": 1,
+     "sentence": "Seydina Insa Wade est né et a grandi dans le quartier populaire de la Médina, à Dakar.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

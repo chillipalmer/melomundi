@@ -1,30 +1,48 @@
 {
- "key": "Q725945|link|collaborated|wd:Q15524906",
- "musician": "Luckey Roberts",
- "musician_qid": "Q725945",
+ "key": "Q3054837|link|played_with|wd:Q1646724",
+ "musician": "Dastan Ensemble",
+ "musician_qid": "Q3054837",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q15524906",
-  "reason": "Claude's stage check: database check: The item is a musician born in 1908, but the sentence means the lyricist Howard Johnson (1887-1941).",
+  "type": "played_with",
+  "artist": "wd:Q1646724",
+  "reason": "Claude's stage check: database check: The sentence names Bijan Kamkar, the individual singer, but the match is the group The Kamkars.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q15524906",
+ "matched_to": "Q1646724",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Howard E. Johnson"
+    "Bijan Kamkar"
    ],
-   "matched_label": "Howard E. Johnson",
+   "matched_label": "The Kamkars",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389855818",
-     "n": 172,
-     "sentence": "by Luckey Roberts (composer) with Alex Rogers and Howard E. Johnson (lyrics) Published by Leo Feist, New York.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
+     "n": 4,
+     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bijan Kamkar"
+   ],
+   "matched_label": "The Kamkars",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
+     "n": 4,
+     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
      "status": "settled"
     }
    ]

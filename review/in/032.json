@@ -1,32 +1,48 @@
 {
- "key": "Q919632|fact|performed|wd:Q930361|",
- "musician": "Eubie Blake",
- "musician_qid": "Q919632",
+ "key": "Q2736741|link|student_of|wd:Q1646724",
+ "musician": "Ardavan Kamkar",
+ "musician_qid": "Q2736741",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q930361",
-  "reason": "Claude's stage check: database check: \"The Goldfield\" is a venue where he played winters, not the town of Goldfield, Nevada.",
+  "type": "student_of",
+  "artist": "wd:Q1646724",
+  "reason": "Claude's stage check: database check: The sentence means his brother Hooshang Kamkar, not the family group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q930361",
+ "matched_to": "Q1646724",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Goldfield"
+    "The Kamkars"
    ],
-   "matched_label": "Goldfield",
+   "matched_label": "The Kamkars",
    "how": "searched",
-   "dates": [
-    "1907 to 1914"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392683550",
-     "n": 17,
-     "sentence": "Blake played at the Goldfield during the winters from 1907 to 1914, and spent his summers playing clubs in Atlantic City.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390061916",
+     "n": 0,
+     "sentence": "The Kamkars (, ) is a Kurdish musical family group of seven brothers and a sister, all from the city of Sanandaj, the capital of the Kurdistan Province of Iran.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "student_of",
+   "names_as_read": [
+    "هوشنگ"
+   ],
+   "matched_label": "The Kamkars",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44782451",
+     "n": 4,
+     "sentence": "او در سال ۱۳۵۹ به تهران آمد و فعالیت خود را به‌طور جدی در عرصه موسیقی آغاز کرد و با کمک برادرانش، هوشنگ و ارسلان، درس‌های هارمونی، کنترپوان و اصول آهنگسازی را فرا گرفت.",
      "status": "settled"
     }
    ]

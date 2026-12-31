@@ -1,32 +1,30 @@
 {
- "key": "Q919632|link|member_of|wd:Q7747682",
- "musician": "Eubie Blake",
- "musician_qid": "Q919632",
+ "key": "Q4790205|fact|performed|wd:Q612|",
+ "musician": "Arian",
+ "musician_qid": "Q4790205",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q7747682",
-  "reason": "Claude's stage check: database check: The item is a different organisation, not James Reese Europe's Society Orchestra.",
+  "role": "performed",
+  "place": "wd:Q612",
+  "reason": "Claude's stage check: database check: The line only puts Dubai beside a band member's name and does not say the band performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7747682",
+ "matched_to": "Q612",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Society Orchestra"
+    "Dubai"
    ],
-   "matched_label": "The Little Orchestra Society",
+   "matched_label": "Dubai",
    "how": "searched",
-   "dates": [
-    "1912"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392683550",
-     "n": 24,
-     "sentence": "In 1912, Blake began playing in vaudeville with James Reese Europe's Society Orchestra, which accompanied Vernon and Irene Castle's ballroom dance act.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1360304163",
+     "n": 32,
+     "sentence": "* Milad Zendeh Naam (Electric Guitar) - Dubai",
      "status": "settled"
     }
    ]

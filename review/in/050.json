@@ -1,52 +1,39 @@
 {
- "key": "Q10771464|link|played_with|wd:Q1923822",
- "musician": "Hương Lan",
- "musician_qid": "Q10771464",
+ "key": "Q866698|link|has_member|wd:Q60603733",
+ "musician": "Bisso Na Bisso",
+ "musician_qid": "Q866698",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1923822",
-  "reason": "Claude's stage check: database check: The item is a singer born in 1973, a searched namesake who does not fit this 1989 cải lương recording.",
+  "type": "has_member",
+  "artist": "wd:Q60603733",
+  "reason": "Claude's stage check: database check: Ben-J is the rapper Fabien Loubayi of Neg' Marrons, not the American actress Miss Benny.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1923822",
+ "matched_to": "Q60603733",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Phương Thanh"
+    "Ben-J"
    ],
-   "matched_label": "Phương Thanh",
+   "matched_label": "Miss Benny",
    "how": "searched",
    "dates": [
-    "1989"
+    "1999"
    ],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 121,
-     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1344426005",
+     "n": 1,
+     "sentence": "The group was formed in 1999 and consists of rappers and singers, including Ben-J, a member of Les Neg'Marrons; the duo Lino and Calbo from Ärsenik; Doc and G Kill, renowned members of 2Bal; Mystik; and the only female rapper, M'Passi.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Phương Thanh"
-   ],
-   "matched_label": "Phương Thanh",
-   "how": "searched",
-   "dates": [
-    "1989"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
-     "n": 121,
-     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1344426005",
+     "n": 28,
+     "sentence": "* Ben-J (Fabien Loubayi), Neg' Marrons",
      "status": "settled"
     }
    ]

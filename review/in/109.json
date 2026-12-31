@@ -1,37 +1,32 @@
 {
- "key": "Q40032609|link|work_arranged_by|wd:Q857641",
- "musician": "Tomoka Nagasu",
- "musician_qid": "Q40032609",
+ "key": "Q1573580|fact|performed|wd:Q199723|",
+ "musician": "Hamiyet Yüceses",
+ "musician_qid": "Q1573580",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q857641",
-  "reason": "Claude's stage check: database check: The arranger is Junzo Ishida, a person, but the item is the band SunSet Swish.",
+  "role": "performed",
+  "place": "wd:Q199723",
+  "reason": "Claude's stage check: database check: The sentence says Burhaniye, Balıkesir, so the fact is less specific than the town named.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q857641",
+ "matched_to": "Q199723",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "performed",
    "names_as_read": [
-    "石田順三"
+    "Balıkesir"
    ],
-   "matched_label": "SunSet Swish",
+   "matched_label": "Balıkesir",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1927"
+   ],
    "sentences": [
     {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=110878473",
-     "n": 91,
-     "sentence": "# 風、薫る 作曲：長須与佳、編曲：石田順三",
-     "status": "settled"
-    },
-    {
-     "lang": "ja",
-     "url": "https://ja.wikipedia.org/w/index.php?oldid=110878473",
-     "n": 93,
-     "sentence": "# 若葉色に吹かれて 作曲：長須与佳、編曲：隆勇人・石田順三",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369614630",
+     "n": 10,
+     "sentence": "Encouraged by people around her, she took the stage in Burhaniye Balıkesir in 1927, at the age of eleven.",
      "status": "settled"
     }
    ]

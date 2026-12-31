@@ -1,30 +1,30 @@
 {
- "key": "Q4801952|fact|born|wd:Q12604934|",
- "musician": "Park Yeon",
- "musician_qid": "Q4801952",
+ "key": "Q1264998|link|related|wd:Q525842",
+ "musician": "Dumisani Maraire",
+ "musician_qid": "Q1264998",
  "mark": {
-  "role": "born",
-  "place": "wd:Q12604934",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Godang-ri, but the fact says only Simcheon.",
+  "type": "related",
+  "artist": "wd:Q525842",
+  "reason": "Claude's stage check: database check: The sentence only describes Chiwoniso Maraire and states no family tie to Dumisani.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q12604934",
+ "matched_to": "Q525842",
  "facts": [
   {
-   "role": "born",
+   "role": "family",
    "names_as_read": [
-    "Godang-ri, Simcheon, Yeongdong"
+    "Chiwoniso Maraire"
    ],
-   "matched_label": "Simcheon-myeon",
-   "how": "correction",
+   "matched_label": "Chiwoniso Maraire",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369850699",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Godang-ri, Simcheon, Yeongdong, Yanggwang Province, Goryeo",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383834901",
+     "n": 16,
+     "sentence": "The late Chiwoniso Maraire was described as the \"Zimbabwe mbira queen\" and \"a true ambassador of the Zimbabwean culture\".",
      "status": "settled"
     }
    ]

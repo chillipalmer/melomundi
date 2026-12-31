@@ -1,32 +1,57 @@
 {
- "key": "Q1976763|fact|performed|wd:Q15298888|",
- "musician": "Nadezhda Plevitskaya",
- "musician_qid": "Q1976763",
+ "key": "Q555162|fact|performed|wd:Q176|",
+ "musician": "Dissidenten",
+ "musician_qid": "Q555162",
  "mark": {
   "role": "performed",
-  "place": "wd:Q15298888",
-  "reason": "Claude's stage check: database check: The sentence means a girls' gymnasium in Yaroslavl, but the item is a school in Rostov-on-Don.",
+  "place": "wd:Q176",
+  "reason": "Claude's stage check: database check: The sentences mean the city of Quebec, but the item is the province.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q15298888",
+ "matched_to": "Q176",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Екатерининская женская гимназия"
+    "Quebec",
+    "Québec"
    ],
-   "matched_label": "Lyceum № 13",
+   "matched_label": "Quebec",
    "how": "searched",
    "dates": [
-    "1913"
+    "1982 bis 1988",
+    "6. Mai 1988",
+    "1982 to 1988",
+    "6 May 1988"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
-     "n": 47,
-     "sentence": "В 1913 году, в рамках торжеств, посвящённых 300-летию династии Романовых, Плевицкая пела на приёме для императорской семьи в здании Екатерининской женской гимназии Ярославля.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273201282",
+     "n": 61,
+     "sentence": "Diese umfasst bislang (Stand 2026) Mitschnitte legendärer Konzerte von 1982 bis 1988 aus Städten wie Zürich, Berlin, Amsterdam, Rom, Göttingen, Bari, Barcelona, New York und Quebec sowie vom Festival San Pedro de Alcantara und weiteren Stationen ihrer Karriere.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273201282",
+     "n": 66,
+     "sentence": "Im Februar 2026 folgte Live Series – Québec, Salle Albert-Rousseau (05/1988), eine Aufnahme vom 6. Mai 1988.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392480202",
+     "n": 38,
+     "sentence": "The series documents legendary concerts from 1982 to 1988, recorded in cities including Zürich, Berlin, Amsterdam, Rome, Göttingen, Bari, Barcelona, New York and Québec, as well as at various festivals.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392480202",
+     "n": 43,
+     "sentence": "In February 2026, Live Series – Québec, Salle Albert-Rousseau (05/1988) followed, documenting a concert recorded on 6 May 1988.",
      "status": "settled"
     }
    ]

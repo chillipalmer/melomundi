@@ -1,0 +1,33 @@
+{
+ "key": "Q3986030|fact|performed|wd:Q17532800|",
+ "musician": "The Blue Notes",
+ "musician_qid": "Q3986030",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q17532800",
+  "reason": "Claude's stage check: database check: The sentence means the club in Gerrard Street, London, not a house in Pulborough.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q17532800",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "The Old Place"
+   ],
+   "matched_label": "Old Place",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373528050",
+     "n": 21,
+     "sentence": "They returned to London and were subsequently to be found playing almost exclusively at The Old Place in Gerrard Street, the former home of Ronnie Scott's Jazz Club which had recently been transformed into a virtual laboratory for the emerging British avant garde jazz scene.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

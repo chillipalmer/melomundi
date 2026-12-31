@@ -1,47 +1,60 @@
 {
- "key": "Q90811030|link|has_member|wd:Q16944973",
- "musician": "Loketo",
- "musician_qid": "Q90811030",
+ "key": "Q1604035|link|played_with|wd:Q3217172",
+ "musician": "Choc Stars",
+ "musician_qid": "Q1604035",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q16944973",
-  "reason": "Claude's stage check: database check: The sentence means Loketo's co-founder, a Congolese singer (Q116751517), but the item is a French musician of the same name.",
+  "type": "played_with",
+  "artist": "wd:Q3217172",
+  "reason": "Claude's stage check: database check: A shared album with each band's own songs does not show the two bands playing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q16944973",
+ "matched_to": "Q3217172",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Jean Baron"
+    "Langa Langa Stars",
+    "Langa-Langa Stars"
    ],
-   "matched_label": "Jean Baron",
-   "how": "link",
+   "matched_label": "Langa Langa Stars",
+   "how": "searched",
    "dates": [
-    "années 1990",
-    "1986-1995"
+    "1983"
    ],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
-     "n": 18,
-     "sentence": "Dans les années 1990, les seniors, si on peut les appeler ainsi, ont sorti des albums solo, comme Jean Baron, Lucien Bokilo et Diblo Dibala.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
+     "n": 37,
+     "sentence": "Elles paraissent vers la fin de l'année 1983 sur co-album avec Langa Langa Stars pour leurs chansons Moyeke (Evoloko Jocker) et Nzembo elengui (Dindo Yogo).",
      "status": "settled"
     },
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
-     "n": 23,
-     "sentence": "Le troisième fondateur de Loketo, Jean Baron, a également quitté le groupe.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
+     "n": 150,
+     "sentence": "* 1983 : Moyeke / Tshala (avec Langa-Langa Stars)",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Langa Langa Stars"
+   ],
+   "matched_label": "Langa Langa Stars",
+   "how": "searched",
+   "dates": [
+    "1983"
+   ],
+   "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
-     "n": 47,
-     "sentence": "* Jean Baron : 1986-1995",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
+     "n": 37,
+     "sentence": "Elles paraissent vers la fin de l'année 1983 sur co-album avec Langa Langa Stars pour leurs chansons Moyeke (Evoloko Jocker) et Nzembo elengui (Dindo Yogo).",
      "status": "settled"
     }
    ]

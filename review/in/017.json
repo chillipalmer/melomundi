@@ -1,30 +1,37 @@
 {
- "key": "Q4901706|fact|born|wd:Q7461412|",
- "musician": "Bhikhari Thakur",
- "musician_qid": "Q4901706",
+ "key": "Q4726804|link|played_with|wd:Q2876207",
+ "musician": "Alioune Mbaye Nder",
+ "musician_qid": "Q4726804",
  "mark": {
-  "role": "born",
-  "place": "wd:Q7461412",
-  "reason": "Claude's stage check: database check: The infobox states the more specific Qutubpur, but the fact gives only the Shahabad district.",
+  "type": "played_with",
+  "artist": "wd:Q2876207",
+  "reason": "Claude's stage check: database check: The sentence means a backing vocalist on his record, but the item, matched by name alone, is the Ivorian star singer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7461412",
+ "matched_to": "Q2876207",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Shahabad"
+    "Aïcha Koné"
    ],
-   "matched_label": "Shahabad District",
-   "how": "link",
+   "matched_label": "Aïcha Koné",
+   "how": "same name",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387770984",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Qutubpur, Shahabad, Bengal Presidency, British India (now Saran District, Bihar, India)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368544746",
+     "n": 16,
+     "sentence": "*Aïcha Koné, Mbene Seck - backing vocals",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240698111",
+     "n": 19,
+     "sentence": "* Aïcha Koné, Mbene Seck - chœurs",
      "status": "settled"
     }
    ]

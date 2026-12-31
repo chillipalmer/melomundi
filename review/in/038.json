@@ -1,32 +1,52 @@
 {
- "key": "Q8961801|fact|lived|wd:Q2482813|",
- "musician": "Flor Pucarina",
- "musician_qid": "Q8961801",
+ "key": "Q83884466|link|played_with|wd:Q469473",
+ "musician": "Ballou Canta",
+ "musician_qid": "Q83884466",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2482813",
-  "reason": "Claude's stage check: database check: The sentence says she settled in La Parada, a neighbourhood, and the fact gives only the wider district of La Victoria.",
+  "type": "played_with",
+  "artist": "wd:Q469473",
+  "reason": "Claude's stage check: database check: The sentence means a rumba singer called Luciana, and the item is an Italian operatic soprano.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2482813",
+ "matched_to": "Q469473",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Lima"
+    "Luciana"
    ],
-   "matched_label": "La Victoria",
-   "how": "correction",
+   "matched_label": "Luciana Serra",
+   "how": "searched",
    "dates": [
-    "1944"
+    "2004"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
-     "n": 3,
-     "sentence": "Fue hija de Félix Chávez Tello y Alejandra Rojas Iparraguirre, con quien Leonor llegara a Lima en 1944, radicándose en La Parada, un barrio comercial y dinámico asentamiento de los provincianos marginados de ese entonces en el distrito de La Victoria, la recibió como a una de sus hijas predilectas.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=222674048",
+     "n": 25,
+     "sentence": "* 2004 : Ballou Canta et Luciana - Rumba Lolango",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Luciana"
+   ],
+   "matched_label": "Luciana Serra",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=222674048",
+     "n": 25,
+     "sentence": "* 2004 : Ballou Canta et Luciana - Rumba Lolango",
      "status": "settled"
     }
    ]

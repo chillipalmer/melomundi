@@ -1,30 +1,32 @@
 {
- "key": "Q6525874|link|played_with|wd:Q112232463",
- "musician": "Leonard Zhakata",
- "musician_qid": "Q6525874",
+ "key": "Q1068717|fact|born|wd:Q262|",
+ "musician": "Cheb Sahraoui",
+ "musician_qid": "Q1068717",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q112232463",
-  "reason": "Claude's stage check: database check: The sentence only lists Chibadura among people who were part of the Sungura Boys, not as playing with Zhakata.",
+  "role": "born",
+  "place": "wd:Q262",
+  "reason": "Claude's stage check: database check: The sentence says Oran, Algeria, so Algeria alone is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q112232463",
+ "matched_to": "Q262",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "John Chibadura"
+    "Algeria"
    ],
-   "matched_label": "John Chibadura",
+   "matched_label": "Algeria",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1 April 1961"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348147102",
-     "n": 5,
-     "sentence": "He started writing his first song in 1986 and was a member of SUNGURA BOYS; Simon Chimbetu, Nicholas Zakariah, John Chibadura, Daiton Somanje, and Leonard Dembo were all part of the SUNGURA BOYS.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393315175",
+     "n": 0,
+     "sentence": "Cheb Sahraoui (born Mohamed Sahraoui, Oran, Algeria, 1 April 1961) is an Algerian raï musician, the first raï singer to tour North America and the first to incorporate electronic synthesizers into his arrangements.",
      "status": "settled"
     }
    ]

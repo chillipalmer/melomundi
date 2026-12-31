@@ -1,30 +1,30 @@
 {
- "key": "Q436699|fact|born|wd:Q408|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q982423|fact|performed|wd:Q794|",
+ "musician": "Ali Akbar Moradi",
+ "musician_qid": "Q982423",
  "mark": {
-  "role": "born",
-  "place": "wd:Q408",
-  "reason": "Claude's stage check: database check: The sentence gives Narrambla, near Orange, New South Wales, but the fact says only Australia.",
+  "role": "performed",
+  "place": "wd:Q794",
+  "reason": "Claude's stage check: database check: The sentence only says they went to other cities of Iran, not that he performed.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q408",
+ "matched_to": "Q794",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Australia"
+    "ایران"
    ],
-   "matched_label": "Australia",
+   "matched_label": "Iran",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: \"Narrambla\", near Orange, New South Wales, Australia",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44834273",
+     "n": 21,
+     "sentence": "بعد هم به بعضی از شهرهای دیگر ایران رفتیم.",
      "status": "settled"
     }
    ]

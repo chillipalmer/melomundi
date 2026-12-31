@@ -1,0 +1,35 @@
+{
+ "key": "Q3291250|fact|performed|wd:Q49262|",
+ "musician": "Mariana Ramos",
+ "musician_qid": "Q3291250",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q49262",
+  "reason": "Claude's stage check: database check: The sentence means the Alhambra in Paris, not the London theatre.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q49262",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "théâtre Alhambra"
+   ],
+   "matched_label": "Alhambra Theatre",
+   "how": "searched",
+   "dates": [
+    "2009"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236296270",
+     "n": 14,
+     "sentence": "Le public grandissant la plébiscite davantage. Début 2009 elle entame une série de concerts en France (le premier ayant eu lieu le à Paris, au théâtre Alhambra).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

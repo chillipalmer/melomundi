@@ -1,32 +1,32 @@
 {
- "key": "Q4261556|link|has_member|wd:Q447101",
- "musician": "ST12",
- "musician_qid": "Q4261556",
+ "key": "Q93644847|fact|born|wd:Q731232|",
+ "musician": "Hadja Kadé Diawara",
+ "musician_qid": "Q93644847",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q447101",
-  "reason": "Claude's stage check: database check: Kiki is the Indonesian band's keyboardist, not the British singer Kiki Dee.",
+  "role": "born",
+  "place": "wd:Q731232",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Sangbarala, with Kouroussa only as its area.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q447101",
+ "matched_to": "Q731232",
  "facts": [
   {
-   "role": "has_member",
+   "role": "born",
    "names_as_read": [
-    "Kiki"
+    "Kouroussa"
    ],
-   "matched_label": "Kiki Dee",
-   "how": "searched",
+   "matched_label": "Kouroussa",
+   "how": "link",
    "dates": [
-    "2005–2009"
+    "1940"
    ],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
-     "n": 67,
-     "sentence": "* Kiki – keyboard (2005–2009)",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=235258303",
+     "n": 0,
+     "sentence": "Hadja Kadé Diawara de son vrai nom Kadé Diawara née en 1940 à Sangbarala (Kouroussa) et morte le à Conakry, est une chanteuse guinéenne de la première génération musicale de l'Afrique des indépendances.",
      "status": "settled"
     }
    ]

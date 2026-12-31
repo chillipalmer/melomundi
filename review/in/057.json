@@ -1,32 +1,52 @@
 {
- "key": "Q12611691|link|student_of|wd:Q117133844",
- "musician": "Lee Saeng-kang",
- "musician_qid": "Q12611691",
+ "key": "Q266555|link|performed_work_by|wd:Q7036271",
+ "musician": "Chava Alberstein",
+ "musician_qid": "Q266555",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q117133844",
-  "reason": "Claude's stage check: database check: The sentence means a master of traditional wind instruments, but the item is a South Korean actor.",
+  "type": "performed_work_by",
+  "artist": "wd:Q7036271",
+  "reason": "Claude's stage check: database check: The sentence says Lebovich arranged most of the album, not that he wrote the works she performed.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q117133844",
+ "matched_to": "Q7036271",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "오진석"
+    "אבי ליבוביץ'"
    ],
-   "matched_label": "Oh Jin-seok",
+   "matched_label": "Avi Lebovich",
    "how": "link",
    "dates": [
-    "1942년"
+    "2008"
    ],
    "sentences": [
     {
-     "lang": "ko",
-     "url": "https://ko.wikipedia.org/w/index.php?oldid=42542740",
-     "n": 5,
-     "sentence": "1942년부터 이수덕, 지영희, 김문일, 전용선, 오진석, 방태진, 이충선, 한일섭, 임동선, 한주환, 강백천 등 여러 명인에게 단소, 소금, 퉁소, 대금, 피리, 태평소, 쌍피리 등의 여러 관악기들을 사사했다.",
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=44419886",
+     "n": 113,
+     "sentence": "באפריל 2008 יצא אלבומה \"טבע האדם\", שנוצר בשיתוף פעולה עם מוזיקאי הג'אז אבי ליבוביץ', אותו פגשה תוך כדי עבודתה עם סטריט.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "אבי ליבוביץ'"
+   ],
+   "matched_label": "Avi Lebovich",
+   "how": "searched",
+   "dates": [
+    "2008"
+   ],
+   "sentences": [
+    {
+     "lang": "he",
+     "url": "https://he.wikipedia.org/w/index.php?oldid=44419886",
+     "n": 114,
+     "sentence": "האלבום הולחן ברובו בידי ליבוביץ' והחזיר את אלברשטיין לעמדת \"הזמרת המבצעת\" לראשונה מאז שנות השמונים.",
      "status": "settled"
     }
    ]

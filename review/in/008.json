@@ -1,30 +1,32 @@
 {
- "key": "Q3525389|link|student_of|wd:Q3347967",
- "musician": "Anuradha Sriram",
- "musician_qid": "Q3525389",
+ "key": "Q401893|fact|lived|wd:Q1969289|",
+ "musician": "Ahmet Kaya",
+ "musician_qid": "Q401893",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q3347967",
-  "reason": "Claude's stage check: database check: The item is an Indian politician, not the music teacher Brinda.",
+  "role": "lived",
+  "place": "wd:Q1969289",
+  "reason": "Claude's stage check: database check: His home was in the Porte de Versailles quarter, but the item is the Paris Métro station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3347967",
+ "matched_to": "Q1969289",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "பிருந்தா"
+    "Porte de Versailles"
    ],
-   "matched_label": "Brinda Karat",
+   "matched_label": "Porte de Versailles",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2000"
+   ],
    "sentences": [
     {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4692918",
-     "n": 10,
-     "sentence": "பிருந்தா, பண்டிட் மணிக்பா தாகூர்தாஸ் ஆகியோரிடம் இசை கற்றவர் இவர்.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38745680",
+     "n": 114,
+     "sentence": "Hoşçakalın Gözüm isimli albümünün kayıtlarını yaparken, 16 Kasım 2000 gününün gecesi, Paris'in Porte de Versailles semtindeki evinde kalp krizi geçirmesi sonucu öldü.",
      "status": "settled"
     }
    ]

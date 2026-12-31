@@ -1,0 +1,35 @@
+{
+ "key": "Q13123138|fact|performed|wd:Q278978|",
+ "musician": "Jean Bosco Mwenda",
+ "musician_qid": "Q13123138",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q278978",
+  "reason": "Claude's stage check: database check: The concert was at the museum in Berlin, not the one in Dresden.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q278978",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Museum für Völkerkunde"
+   ],
+   "matched_label": "Dresden Museum of Ethnology",
+   "how": "searched",
+   "dates": [
+    "June 30, 1982"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391775894",
+     "n": 13,
+     "sentence": "The recordings include the complete concert Bosco gave at June 30, 1982, at the Museum für Völkerkunde, Berlin.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

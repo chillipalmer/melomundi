@@ -1,40 +1,30 @@
 {
- "key": "Q4261556|link|collaborated|wd:Q23823778",
- "musician": "ST12",
- "musician_qid": "Q4261556",
+ "key": "Q5639818|fact|born|wd:Q765793|",
+ "musician": "Haj Qorban Soleimani",
+ "musician_qid": "Q5639818",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q23823778",
-  "reason": "Claude's stage check: database check: The item is a Japanese footballer, not the featured artist Hazama.",
+  "role": "born",
+  "place": "wd:Q765793",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace, the village of Aliabad near Quchan.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q23823778",
+ "matched_to": "Q765793",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Hazama"
+    "قوچان"
    ],
-   "matched_label": "Takashi Hazama",
+   "matched_label": "Quchan",
    "how": "link",
-   "dates": [
-    "2023",
-    "2024"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
-     "n": 140,
-     "sentence": "* \"Harapan Tak Kunjung Usai\" (feat Hazama) (2023)",
-     "status": "settled"
-    },
-    {
-     "lang": "id",
-     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
-     "n": 141,
-     "sentence": "* \"Cinta Tak Biasa\" (feat Hazama) (2024)",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44780655",
+     "n": 1,
+     "sentence": "حاج قربان در قوچان و در روستای علی‌آباد قوچان زاده شد.",
      "status": "settled"
     }
    ]

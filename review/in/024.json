@@ -1,52 +1,30 @@
 {
- "key": "Q10748727|link|played_with|wd:Q6480679",
- "musician": "Chế Linh",
- "musician_qid": "Q10748727",
+ "key": "Q273502|link|played_with|wd:Q983500",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q6480679",
-  "reason": "Claude's stage check: database check: The sentence names Phương Lam, but the item is the songwriter Lam Phương.",
+  "artist": "wd:Q983500",
+  "reason": "Claude's stage check: database check: The sentence only says Dudley worked with Siphiwo, not that they performed music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6480679",
+ "matched_to": "Q983500",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Phương Lam"
-   ],
-   "matched_label": "Lam Phương",
-   "how": "searched",
-   "dates": [
-    "1994"
-   ],
-   "sentences": [
-    {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
-     "n": 91,
-     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Phương Lam"
+    "Siphiwo"
    ],
-   "matched_label": "Lam Phương",
-   "how": "searched",
-   "dates": [
-    "1994"
-   ],
+   "matched_label": "Siphiwo Ntshebe",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "vi",
-     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
-     "n": 91,
-     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 26,
+     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
      "status": "settled"
     }
    ]

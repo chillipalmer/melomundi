@@ -1,32 +1,40 @@
 {
- "key": "Q982300|fact|lived|wd:Q4384780|",
- "musician": "Vasily Andreyev",
- "musician_qid": "Q982300",
+ "key": "Q5908962|link|performed_work_by|wd:Q307786",
+ "musician": "Hossam Ramzy",
+ "musician_qid": "Q5908962",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q4384780",
-  "reason": "Claude's stage check: database check: The sentence gives the address Pushkinskaya 1, but the fact has only the street.",
+  "type": "performed_work_by",
+  "artist": "wd:Q307786",
+  "reason": "Claude's stage check: database check: Hafez is known as the singer of the song, and the sentences do not say he wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4384780",
+ "matched_to": "Q307786",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Пушкинская улица, 1"
+    "Abdel Halim Hafez",
+    "Abdul Halim Hafiz"
    ],
-   "matched_label": "Pushkinskaya Street, Saint Petersburg",
-   "how": "correction",
+   "matched_label": "Abdelhalim Hafez",
+   "how": "link",
    "dates": [
-    "1894"
+    "1994"
    ],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=153918148",
-     "n": 43,
-     "sentence": "* 1894 год — Пушкинская улица, 1.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
+     "n": 14,
+     "sentence": "In 2000, Timbaland sampled his version of \"Khosara\", an Egyptian song by Abdel Halim Hafez, for the Jay-Z song \"Big Pimpin'\".",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
+     "n": 27,
+     "sentence": "*1994 - Best of Abdul Halim Hafiz (ARC Music)",
      "status": "settled"
     }
    ]

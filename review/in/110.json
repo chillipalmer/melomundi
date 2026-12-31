@@ -1,32 +1,30 @@
 {
- "key": "Q7821003|fact|died|wd:Q17536420|",
- "musician": "Tongai Moyo",
- "musician_qid": "Q7821003",
+ "key": "Q1573580|link|influenced_by|wd:Q6067116",
+ "musician": "Hamiyet Yüceses",
+ "musician_qid": "Q1573580",
  "mark": {
-  "role": "died",
-  "place": "wd:Q17536420",
-  "reason": "Claude's stage check: database check: The item is a ruined hospital in Ripon, England, but the sentence means St Anne's Hospital in Harare.",
+  "type": "influenced_by",
+  "artist": "wd:Q6067116",
+  "reason": "Claude's stage check: database check: The sentence only says she was an admirer of Hâfız Burhan, not that he influenced her music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q17536420",
+ "matched_to": "Q6067116",
  "facts": [
   {
-   "role": "died",
+   "role": "influenced_by",
    "names_as_read": [
-    "St Anne's Hospital"
+    "Hâfız Burhan"
    ],
-   "matched_label": "St Anne's Hospital",
-   "how": "searched",
-   "dates": [
-    "15 October 2011"
-   ],
+   "matched_label": "Hâfız Burhan",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393236466",
-     "n": 84,
-     "sentence": "Tongai Moyo succumbed to non-Hodgkin's lymphoma at St Anne's Hospital on the evening of Saturday 15 October 2011 in Harare.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=37669805",
+     "n": 3,
+     "sentence": "Hâfız Burhan hayranı idi.",
      "status": "settled"
     }
    ]

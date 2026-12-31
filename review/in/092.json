@@ -1,30 +1,32 @@
 {
- "key": "Q3440096|link|student_of|wd:Q15430275",
- "musician": "Roland Hayes",
- "musician_qid": "Q3440096",
+ "key": "Q1157673|fact|active|wd:Q1407107|",
+ "musician": "Françoise Atlan",
+ "musician_qid": "Q1157673",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q15430275",
-  "reason": "Claude's stage check: database check: The item is an American academic, not the Chattanooga organist and choir director.",
+  "role": "active",
+  "place": "wd:Q1407107",
+  "reason": "Claude's stage check: database check: The sentence means the Schola Cantorum in Basel, and the item is the one in Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q15430275",
+ "matched_to": "Q1407107",
  "facts": [
   {
-   "role": "student_of",
+   "role": "active",
    "names_as_read": [
-    "Arthur Calhoun"
+    "Schola Cantorum"
    ],
-   "matched_label": "Arthur W. Calhoun",
+   "matched_label": "Schola Cantorum de Paris",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "Since 1998"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371002034",
-     "n": 18,
-     "sentence": "Hayes trained with Arthur Calhoun, an organist and choir director, in Chattanooga.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390249902",
+     "n": 40,
+     "sentence": "Since 1998, she has been giving master classes in France (Centre de musique médiévale de Paris), in Switzerland: Geneva (Ateliers d'Ethnomusicologie) and Basel (Schola Cantorum) and in Morocco (Académie de Rabat) on a regular basis.",
      "status": "settled"
     }
    ]

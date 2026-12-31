@@ -1,0 +1,33 @@
+{
+ "key": "Q4801952|fact|born|wd:Q41066|",
+ "musician": "Park Yeon",
+ "musician_qid": "Q4801952",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q41066",
+  "reason": "Claude's stage check: database check: The sentence names the village of Godang-ri in Yeongdong, but the match is only a province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q41066",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Yanggwang Province"
+   ],
+   "matched_label": "North Chungcheong",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369850699",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Godang-ri, Simcheon, Yeongdong, Yanggwang Province, Goryeo",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

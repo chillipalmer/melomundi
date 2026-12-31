@@ -1,50 +1,30 @@
 {
- "key": "Q109053|link|teacher_of|wd:Q431656",
- "musician": "Art Tatum",
- "musician_qid": "Q109053",
+ "key": "Q25695055|fact|studied|wd:Q1043494|",
+ "musician": "Alain Makaba",
+ "musician_qid": "Q25695055",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q431656",
-  "reason": "Claude's stage check: database check: The sentence only says Tatum encountered Hazel Scott, not that he taught her.",
+  "role": "studied",
+  "place": "wd:Q1043494",
+  "reason": "Claude's stage check: database check: The sentence names the school at Mbanza-Boma, and the fact gives only the region.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q431656",
+ "matched_to": "Q1043494",
  "facts": [
   {
-   "role": "influenced",
+   "role": "studied",
    "names_as_read": [
-    "Hazel Scott"
+    "Bas-Congo"
    ],
-   "matched_label": "Hazel Scott",
+   "matched_label": "Kongo Central",
    "how": "searched",
-   "dates": [
-    "1939"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
-     "n": 80,
-     "sentence": "Consequently, biographer Karen Chilton noted that Scott's subsequent recordings beginning in 1939 clearly reflect a distinctive, Tatum-inspired swing style.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "Hazel Scott"
-   ],
-   "matched_label": "Hazel Scott",
-   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
-     "n": 75,
-     "sentence": "In New York, Tatum encountered a 13-year-old Hazel Scott, who was a musical child prodigy and classical piano student at Juilliard.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=234297509",
+     "n": 3,
+     "sentence": "Il fait ses classes à l'internat catholique de Notre-Dame de Mbanza-Boma dans la région du Bas-Congo où il apprend la guitare auprès de ses amis de Wenge Musica, à savoir Didier Masela, Zing Zong, Aime Bwanga, Dédé Masolo, et Werrason.",
      "status": "settled"
     }
    ]

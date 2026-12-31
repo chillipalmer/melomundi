@@ -1,32 +1,30 @@
 {
- "key": "Q28843759|fact|lived|wd:Q20106003|",
- "musician": "Rosalía",
- "musician_qid": "Q28843759",
+ "key": "Q739740|link|influenced_by|wd:Q7387465",
+ "musician": "Gabin Dabiré",
+ "musician_qid": "Q739740",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q20106003",
-  "reason": "Claude's stage check: database check: The sentence says only that they bought the house, not that she lived there.",
+  "type": "influenced_by",
+  "artist": "wd:Q7387465",
+  "reason": "Claude's stage check: database check: The sentence says his style reflects traditions associated with such musicians, not that Rogie influenced him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q20106003",
+ "matched_to": "Q7387465",
  "facts": [
   {
-   "role": "lived",
+   "role": "influenced_by",
    "names_as_read": [
-    "La Morera"
+    "S.E. Rogie"
    ],
-   "matched_label": "La Morera",
-   "how": "correction",
-   "dates": [
-    "2022"
-   ],
+   "matched_label": "S. E. Rogie",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176949895",
-     "n": 308,
-     "sentence": "En 2022, compraron La Morera, una casa modernista construida en 1905 en las afueras de Manresa por 2,2 millones de euros, declarada bien cultural de interés local.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
+     "n": 22,
+     "sentence": "His acoustic guitar style reflects traditions associated prominent African musicians such as Jean Bosco Mwenda, S.E. Rogie and Ali Farka Toure.",
      "status": "settled"
     }
    ]

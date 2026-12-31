@@ -1,30 +1,30 @@
 {
- "key": "Q729101|fact|born|wd:Q209065|",
- "musician": "Dionysis Savvopoulos",
- "musician_qid": "Q729101",
+ "key": "Q273502|link|played_with|wd:Q452166",
+ "musician": "Anne Dudley",
+ "musician_qid": "Q273502",
  "mark": {
-  "role": "born",
-  "place": "wd:Q209065",
-  "reason": "Claude's stage check: database check: The infobox gives the more specific Analipsi, Thessaloniki, not only the Kingdom of Greece.",
+  "type": "played_with",
+  "artist": "wd:Q452166",
+  "reason": "Claude's stage check: database check: The sentence only says Dudley worked with Almond, not that they performed music together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q209065",
+ "matched_to": "Q452166",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Kingdom of Greece"
+    "Marc Almond"
    ],
-   "matched_label": "Kingdom of Greece",
+   "matched_label": "Marc Almond",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392570096",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Analipsi, Thessaloniki, Kingdom of Greece",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
+     "n": 26,
+     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,32 @@
 {
- "key": "Q3525389|link|played_with|wd:Q7562666",
- "musician": "Anuradha Sriram",
- "musician_qid": "Q3525389",
+ "key": "Q401893|fact|died|wd:Q1969289|",
+ "musician": "Ahmet Kaya",
+ "musician_qid": "Q401893",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7562666",
-  "reason": "Claude's stage check: database check: The sentence names only Soolamangalam Rajalakshmi, but the item is the duo of sisters.",
+  "role": "died",
+  "place": "wd:Q1969289",
+  "reason": "Claude's stage check: database check: The sentence means the Porte de Versailles neighbourhood where his home was, but the item is the Paris Métro station.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7562666",
+ "matched_to": "Q1969289",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "சூலமங்கலம் இராஜலட்சுமி"
+    "Porte de Versailles"
    ],
-   "matched_label": "Soolamangalam Sisters",
+   "matched_label": "Porte de Versailles",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "16 Kasım 2000"
+   ],
    "sentences": [
     {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4692918",
-     "n": 4,
-     "sentence": "‘கந்தன் கருணை’யில் ‘ஆறுமுகமான பொருள்...’ பாடலில் சூலமங்கலம் இராஜலட்சுமியுடன் இணைந்து ஒலிக்கும் குரல் அவருடையதுதான்.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "சூலமங்கலம் இராஜலட்சுமி"
-   ],
-   "matched_label": "Soolamangalam Sisters",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ta",
-     "url": "https://ta.wikipedia.org/w/index.php?oldid=4692918",
-     "n": 4,
-     "sentence": "‘கந்தன் கருணை’யில் ‘ஆறுமுகமான பொருள்...’ பாடலில் சூலமங்கலம் இராஜலட்சுமியுடன் இணைந்து ஒலிக்கும் குரல் அவருடையதுதான்.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38745680",
+     "n": 114,
+     "sentence": "Hoşçakalın Gözüm isimli albümünün kayıtlarını yaparken, 16 Kasım 2000 gününün gecesi, Paris'in Porte de Versailles semtindeki evinde kalp krizi geçirmesi sonucu öldü.",
      "status": "settled"
     }
    ]

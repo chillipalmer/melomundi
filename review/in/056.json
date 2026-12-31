@@ -1,68 +1,30 @@
 {
- "key": "Q1391295|link|played_with|wd:Q6347882",
- "musician": "Kailash Kher",
- "musician_qid": "Q1391295",
+ "key": "Q117067946|fact|performed|wd:Q43595|",
+ "musician": "Cella Stella",
+ "musician_qid": "Q117067946",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q6347882",
-  "reason": "Claude's stage check: database check: The names read are the brothers Paresh and Naresh Kamath, but the match is the band Kailasa.",
+  "role": "performed",
+  "place": "wd:Q43595",
+  "reason": "Claude's stage check: database check: The sentence says S befriended Makeba during a show in Cotonou, not that S performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6347882",
+ "matched_to": "Q43595",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Kailasa"
+    "Cotonou"
    ],
-   "matched_label": "Kailasa",
+   "matched_label": "Cotonou",
    "how": "link",
-   "dates": [
-    "2006",
-    "2004"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
-     "n": 19,
-     "sentence": "In 2006, Kailash Kher released Teri Deewani on his debut album Kailasa, performed by his Sufi fusion band Kailasa.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
-     "n": 26,
-     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Paresh Kamath",
-    "Naresh Kamath"
-   ],
-   "matched_label": "Kailasa",
-   "how": "searched",
-   "dates": [
-    "2004"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
-     "n": 26,
-     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
-     "n": 26,
-     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=232342526",
+     "n": 4,
+     "sentence": "L'année suivante, elle commence sa carrière solo avec un album intitulé \"Jale\" composé par le poète camérounais Eboa Lotin; liée d'amitié avec la chanteuse Myriam Makeba lors d'un spectacle à Cotonou, elles décident de faire une tournée commune sur le Libéria et le Togo.",
      "status": "settled"
     }
    ]

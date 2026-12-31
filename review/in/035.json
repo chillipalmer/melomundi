@@ -1,41 +1,32 @@
 {
- "key": "Q3066919|fact|born|wd:Q13150172|",
- "musician": "Farida Parveen",
- "musician_qid": "Q3066919",
+ "key": "Q660599|link|played_with|wd:Q174961",
+ "musician": "Arif Sağ",
+ "musician_qid": "Q660599",
  "mark": {
-  "role": "born",
-  "place": "wd:Q13150172",
-  "reason": "Claude's stage check: database check: The sentence names the village in Kalam Union where she was born, but the fact gives only the union.",
+  "type": "played_with",
+  "artist": "wd:Q174961",
+  "reason": "Claude's stage check: database check: He only arranged a track on her album; arranging is not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q13150172",
+ "matched_to": "Q174961",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "নাটোর জেলা",
-    "Natore"
+    "Şevval Sam"
    ],
-   "matched_label": "Kalam Union",
-   "how": "correction",
+   "matched_label": "Şevval Sam",
+   "how": "link",
    "dates": [
-    "১৯৫৪ খ্রিষ্টাব্দের ৩১ ডিসেম্বর",
-    "31 December 1954"
+    "2015"
    ],
    "sentences": [
     {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223029",
-     "n": 5,
-     "sentence": "ফরিদা পারভীন ১৯৫৪ খ্রিষ্টাব্দের ৩১ ডিসেম্বর নাটোর জেলার সিংড়া উপজেলার কলম ইউনিয়নের শাঔঁল গ্রামে জন্মগ্রহণ করেন।",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371232491",
-     "n": 2,
-     "sentence": "Parveen was born on 31 December 1954 in Natore, and was brought up in Kushtia.",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=38570412",
+     "n": 187,
+     "sentence": "2015 yılında Şevval Sam'ın Toprak Kokusu adlı yedinci albümünde \"O Yar Gelir\" adlı parçanın düzenlemelerini yaptı.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,40 @@
+{
+ "key": "Q6305532|fact|performed|wd:Q1481002|",
+ "musician": "Maria Alice",
+ "musician_qid": "Q6305532",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1481002",
+  "reason": "Claude's stage check: database check: The sentences mean the Ritz Club in Lisbon, not the London hotel.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1481002",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Ritz Club"
+   ],
+   "matched_label": "The Ritz London",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1311711683",
+     "n": 6,
+     "sentence": "She first sang at several Lisbon clubs including Ritz Club and B.Leza.",
+     "status": "settled"
+    },
+    {
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=71456704",
+     "n": 1,
+     "sentence": "Mudou-se para cidade de Lisboa, em 1981, apresentando-se em espectáculos com outros músicos da Diáspora, sendo desde logo presença habitual nos programas das salas lisboetas Ritz Club e B.Leza, entre outros.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

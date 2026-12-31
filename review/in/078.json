@@ -1,30 +1,30 @@
 {
- "key": "Q6082931|fact|lived|wd:Q2868|",
- "musician": "Porfirio Vásquez",
- "musician_qid": "Q6082931",
+ "key": "Q20684056|link|played_with|wd:Q6943322",
+ "musician": "El Tanbura",
+ "musician_qid": "Q20684056",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q2868",
-  "reason": "Claude's stage check: database check: The sentence states the more specific Breña district of Lima, but the fact gives only Lima.",
+  "type": "played_with",
+  "artist": "wd:Q6943322",
+  "reason": "Claude's stage check: database check: They only appeared in the same show, with no statement that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2868",
+ "matched_to": "Q6943322",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Lima"
+    "Mustafa Said"
    ],
-   "matched_label": "Lima",
-   "how": "searched",
+   "matched_label": "Mustafa Said",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176403368",
-     "n": 2,
-     "sentence": "Posteriormente dejó su ciudad natal y asentó en Lima, en el barrio de Breña.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1273524094",
+     "n": 10,
+     "sentence": "Following the Revolution El Tanbura performed at WOMAD Abu Dhabi and returned to London in a show curated for the Barbican featuring the band alongside fellow musical revolutionaries Azza Balba, Mustafa Said and Ramy Essam.",
      "status": "settled"
     }
    ]

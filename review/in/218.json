@@ -1,0 +1,35 @@
+{
+ "key": "Q7705984|fact|died|wd:Q142|",
+ "musician": "Teta Lando",
+ "musician_qid": "Q7705984",
+ "mark": {
+  "role": "died",
+  "place": "wd:Q142",
+  "reason": "Claude's stage check: database check: The sentence says he died in Paris, but the fact gives only France.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q142",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "France"
+   ],
+   "matched_label": "France",
+   "how": "link",
+   "dates": [
+    "July 14, 2008"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1285669930",
+     "n": 7,
+     "sentence": "He died in Paris, France, after battling cancer.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

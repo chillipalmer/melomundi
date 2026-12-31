@@ -1,32 +1,30 @@
 {
- "key": "Q1976763|fact|lived|wd:Q4111588|",
- "musician": "Nadezhda Plevitskaya",
- "musician_qid": "Q1976763",
+ "key": "Q3021177|fact|lived|wd:Q3229301|",
+ "musician": "Defao",
+ "musician_qid": "Q3021177",
  "mark": {
   "role": "lived",
-  "place": "wd:Q4111588",
-  "reason": "Claude's stage check: database check: The item is a Vinnikovo in Vologda Oblast, not her childhood village in the Kursk region.",
+  "place": "wd:Q3229301",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific place, the quartier of Foire within Lemba.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q4111588",
+ "matched_to": "Q3229301",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Винниково"
+    "Lemba"
    ],
-   "matched_label": "Vinnikovo",
-   "how": "searched",
-   "dates": [
-    "1911"
-   ],
+   "matched_label": "Lemba",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ru",
-     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
-     "n": 49,
-     "sentence": "В 1911 году артистка приобрела владение в Мороскином лесу рядом с селом Винниково, где провела значительную часть своего детства.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389383778",
+     "n": 11,
+     "sentence": "Défao was raised in the Kinshasa quartier of Lemba, specifically in the quartier of Foire.",
      "status": "settled"
     }
    ]
