@@ -1,0 +1,38 @@
+name: Leading musicians of the genres
+# For each genre in top/in, Claude looks for published lists of its greatest musicians, native language first
+# (top/TOP.md), four jobs side by side. Starts when top/usage_cap changes, and stops at that share of the 7-day window.
+on:
+  push:
+    branches: [tools/top-lists]
+    paths: [top/usage_cap]
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy: { fail-fast: false, matrix: { k: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: tools/top-lists }
+      - name: Claude looks for the lists
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          K: ${{ matrix.k }}
+        run: |
+          git config user.name chillipalmer; git config user.email chillipalmer@users.noreply.github.com
+          npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+          for f in $(ls top/in/*.json | awk -v k=$K 'NR % 4 == k'); do
+            g=$(basename $f .json); [ -f top/out/$g.json ] && continue
+            [ -f top/stop ] && break
+            t0=$(date +%s)
+            timeout 1800 claude -p "Read top/TOP.md and follow it exactly for top/in/$g.json. Write top/out/$g.json, run python3 top/check.py $g, correct it if needed, and stop." \
+              --model opus --max-turns 120 --output-format stream-json --verbose \
+              --allowedTools "Read,Write,Edit,WebSearch,WebFetch,Bash(python3 top/check.py:*)" > run.jsonl || true
+            use=$(python3 .github/usage.py run.jsonl); set -- $use
+            echo "$(date -u +%H:%M) $g: $(python3 top/check.py $g 2>&1 | tail -1); $(( $(date +%s) - t0 )) s; $use"
+            echo "$(date -u +%FT%TZ) $g $(( $(date +%s) - t0 )) s $use" >> top/usage-$K.log
+            if python3 -c "import sys; sys.exit(0 if float('$1') >= float('$(cat top/usage_cap)') or '$3' == 'rejected' else 1)"; then echo "$g: $use" > top/stop; fi
+            git add top; git commit -qm "Leading musicians: $g" || true
+            for i in 1 2 3 4 5 6; do git pull -q --rebase origin tools/top-lists && git push -q origin HEAD:tools/top-lists && break; sleep $((RANDOM % 10 + 3)); done
+          done
