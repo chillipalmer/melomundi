@@ -39,3 +39,13 @@ for n, nat in names.items():
     out["name:" + n] = ids[:6]
 json.dump(out, open("top/qid.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(len(out), sum(1 for v in out.values() if v))
+# languages of the articles, kind and occupation of every item: top/links.json
+links = json.load(open("top/links.json", encoding="utf-8")) if os.path.exists("top/links.json") else {}
+todo = sorted({v for v in out.values() if isinstance(v, str)} - set(links))
+for i in range(0, len(todo), 50):
+    for q, e in get("www.wikidata.org", action="wbgetentities", ids="|".join(todo[i:i + 50]), props="sitelinks|claims|labels|descriptions", languages="en").get("entities", {}).items():
+        val = lambda p: [c["mainsnak"]["datavalue"]["value"]["id"] for c in e.get("claims", {}).get(p, []) if c["mainsnak"].get("datavalue")]
+        links[q] = {"label": e.get("labels", {}).get("en", {}).get("value"), "desc": e.get("descriptions", {}).get("en", {}).get("value"),
+                    "wikis": [k[:-4] for k in e.get("sitelinks", {}) if k.endswith("wiki") and k not in ("commonswiki", "specieswiki", "simplewiki")], "p31": val("P31"), "p106": val("P106"), "p27": val("P27")}
+json.dump(links, open("top/links.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+print(len(links), "items with their languages")
