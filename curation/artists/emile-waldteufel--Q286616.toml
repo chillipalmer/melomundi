@@ -1,0 +1,14 @@
+# Émile Waldteufel
+artist = "wd:Q286616"
+
+[[reject]]
+role = "died"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says he died at home in the 9th arrondissement, and the fact gives only Paris."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q941939"   # Lazare Lévy
+reason = "Claude's stage check: database check: The sentence means his father, an orchestra leader, not the pianist Lazare Lévy (1882-1964), and states no teaching."
+review = true

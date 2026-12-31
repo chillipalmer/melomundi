@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q16398"   # sherry
 reason = "Claude's stage check: database check: The item is sherry, the wine, not the city of Jerez de la Frontera."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q20106003"   # La Morera
+reason = "Claude's stage check: database check: The sentence says only that they bought the house, not that she lived there."
+review = true

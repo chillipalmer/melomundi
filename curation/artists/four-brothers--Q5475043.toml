@@ -6,3 +6,9 @@ role = "performed"
 place = "wd:Q160642"   # Salisbury
 reason = "Claude's stage check: database check: The sentence means Salisbury, now Harare, but the item is Salisbury in England."
 review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q160642"   # Salisbury
+reason = "Claude's stage check: database check: The sentence means Salisbury in Rhodesia (now Harare), not Salisbury in England."
+review = true

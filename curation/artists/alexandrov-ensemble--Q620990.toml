@@ -1,0 +1,20 @@
+# Alexandrov Ensemble
+artist = "wd:Q620990"
+
+[[reject]]
+role = "based"
+place = "wd:Q4191032"   # Zemledelchesky Lane
+reason = "Claude's stage check: database check: The sentence gives the building at No. 20, building 1, and the item is only the street."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q319708"   # Alexander Alexandrov
+reason = "Claude's stage check: database check: The sentence says Alexandrov wrote the song but not that the ensemble performed it."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16274708"   # Alexandrov Ensemble soloists
+reason = "Claude's stage check: database check: The item is a Wikimedia list article about soloists, not any of the persons named."
+review = true

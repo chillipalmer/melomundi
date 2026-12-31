@@ -1,0 +1,26 @@
+# Roland Hayes
+artist = "wd:Q3440096"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q863134"   # Billy Hayes
+reason = "Claude's stage check: database check: William Hayes is his father, not a teacher, and the item is an unrelated American writer and actor."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4799140"   # Arthur Hubbard
+reason = "Claude's stage check: database check: The item is a footballer born in 1911, not the Boston singing teacher."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q15430275"   # Arthur W. Calhoun
+reason = "Claude's stage check: database check: The item is an American academic, not the Chattanooga organist and choir director."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q727621"   # Lawrence Brown
+reason = "Claude's stage check: database check: The item is the jazz trombonist Lawrence Brown (1907-1988), not the pianist who accompanied Hayes in 1920."
+review = true

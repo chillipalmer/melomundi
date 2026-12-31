@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q100139"   # Supaul district
 reason = "Claude's stage check: database check: The birthplace stated is Hulas, a village, not the whole Supaul district."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1165"   # Bihar
+reason = "Claude's stage check: database check: The infobox gives Hulas, Bihar, but the fact says only Bihar."
+review = true

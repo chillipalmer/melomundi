@@ -1,0 +1,26 @@
+# Anuradha Sriram
+artist = "wd:Q3525389"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The name is Soolamangalam Rajalakshmi alone, not the sisters' duo, and the voice paired with hers in that 1967 film song is not Anuradha's."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3347967"   # Brinda Karat
+reason = "Claude's stage check: database check: The item is an Indian politician, not the music teacher Brinda."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7562666"   # Soolamangalam Sisters
+reason = "Claude's stage check: database check: The sentence names only Soolamangalam Rajalakshmi, but the item is the duo of sisters."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5646399"   # Hamsalekha
+reason = "Claude's stage check: database check: The sentence says she collaborated with Hamsalekha, not that she performed a work written by him without working together."
+review = true

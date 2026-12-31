@@ -1,0 +1,8 @@
+# The Evening Birds
+artist = "wd:Q108757845"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q107014885"   # The Linda Lindas
+reason = "Claude's stage check: database check: Linda is the singer Solomon Linda, not the American band The Linda Lindas."
+review = true

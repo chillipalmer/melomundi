@@ -42,3 +42,9 @@ role = "lived"
 place = "wd:Q28651362"   # Mayakovsky Street
 reason = "Claude's stage check: database check: The sentence means Mayakovsky Street in Saint Petersburg, but the item is a street in Ryazan."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q4473142"   # Mayakovskogo Street
+reason = "Claude's stage check: database check: The sentence gives the house at number 21, but the fact has only the street."
+review = true

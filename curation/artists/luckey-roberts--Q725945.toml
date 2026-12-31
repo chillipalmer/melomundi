@@ -1,0 +1,14 @@
+# Luckey Roberts
+artist = "wd:Q725945"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q16212264"   # Molly Williams
+reason = "Claude's stage check: database check: The sentence means a show performer, but the item is Molly Williams the firefighter."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q15524906"   # Howard E. Johnson
+reason = "Claude's stage check: database check: The item is a musician born in 1908, but the sentence means the lyricist Howard Johnson (1887-1941)."
+review = true

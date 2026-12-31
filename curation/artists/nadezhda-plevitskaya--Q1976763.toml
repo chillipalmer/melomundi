@@ -1,0 +1,32 @@
+# Nadezhda Plevitskaya
+artist = "wd:Q1976763"
+
+[[reject]]
+role = "lived"
+place = "wd:Q4111588"   # Vinnikovo
+reason = "Claude's stage check: database check: The item is a Vinnikovo in Vologda Oblast, not her childhood village in the Kursk region."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q20088651"   # ロシア民族楽器オーケストラ
+reason = "Claude's stage check: database check: The sentence means Andreyev's Great Russian Orchestra, but the item is labelled only as a Russian folk-instrument orchestra in general."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4111588"   # Vinnikovo
+reason = "Claude's stage check: database check: The item is a Vinnikovo in Vologda Oblast, but the sentence means her native village near Kursk."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15298888"   # Lyceum № 13
+reason = "Claude's stage check: database check: The sentence means a girls' gymnasium in Yaroslavl, but the item is a school in Rostov-on-Don."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1899"   # Kyiv
+reason = "Claude's stage check: database check: The sentence only says she set off for Kyiv to try the stage, not that she made a home or stayed for months there."
+review = true

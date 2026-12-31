@@ -1,0 +1,8 @@
+# Slim Whitman
+artist = "wd:Q1928449"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q7601611"   # Stardusters
+reason = "Claude's stage check: database check: The item is an American jazz vocal group, not the band Whitman had a brief stint with."
+review = true

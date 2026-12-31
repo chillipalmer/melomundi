@@ -30,3 +30,9 @@ type = "student_of"
 artist = "wd:Q103758769"   # Mohammad Yasin Shah
 reason = "Claude's stage check: database check: The item is a Kashmiri politician, not the Lalon singer who taught her."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q13150172"   # Kalam Union
+reason = "Claude's stage check: database check: The sentence names the village in Kalam Union where she was born, but the fact gives only the union."
+review = true

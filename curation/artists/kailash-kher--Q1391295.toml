@@ -1,0 +1,20 @@
+# Kailash Kher
+artist = "wd:Q1391295"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6347882"   # Kailasa
+reason = "Claude's stage check: database check: The names read are the brothers Paresh and Naresh Kamath, but the match is the band Kailasa."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3503"   # Congo River
+reason = "Claude's stage check: database check: The sentence means the country Congo, not the Congo River."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5448849"   # Fillmore Auditorium
+reason = "Claude's stage check: database check: The sentence means the Fillmore in San Francisco, but the item is the auditorium in Denver."
+review = true

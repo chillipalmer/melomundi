@@ -1,0 +1,26 @@
+# Quinteto Violado
+artist = "wd:Q10356440"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2820360"   # Mosteiro de São Bento
+reason = "Claude's stage check: database check: The sentence means the monastery in Olinda, Pernambuco, but the item is the one in Rio de Janeiro."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5428830"   # Faculdade de Direito do Recife
+reason = "Claude's stage check: database check: The sentence means the Faculty of Philosophy of UFPE, but the item is the Recife law school."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q986512"   # Fazenda Nova
+reason = "Claude's stage check: database check: The sentence means Fazenda Nova in Pernambuco (Nova Jerusalém theatre), but the item is a municipality in Goiás."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The item is the state of Rio de Janeiro, but the sentence means the city where the nightclub was."
+review = true

@@ -1,0 +1,20 @@
+# ST12
+artist = "wd:Q4261556"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q447101"   # Kiki Dee
+reason = "Claude's stage check: database check: Kiki is the Indonesian band's keyboardist, not the British singer Kiki Dee."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q23823778"   # Takashi Hazama
+reason = "Claude's stage check: database check: The item is a Japanese footballer, not the featured artist Hazama."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5252640"   # Yovie & Nuno
+reason = "Claude's stage check: database check: The member is the guitarist Diat, formerly of Yovie & Nuno, not the band Yovie & Nuno."
+review = true

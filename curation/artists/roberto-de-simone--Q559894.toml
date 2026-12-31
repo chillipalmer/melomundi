@@ -1,0 +1,14 @@
+# Roberto De Simone
+artist = "wd:Q559894"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q185820"   # Bruno Tommaso
+reason = "Claude's stage check: database check: The sentence lists a Nuova Compagnia di Canto Popolare album and does not mention Bruno Tommaso."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q540936"   # Maria Pia De Vito
+reason = "Claude's stage check: database check: The sentence does not mention Maria Pia De Vito."
+review = true

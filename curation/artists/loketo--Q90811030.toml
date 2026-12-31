@@ -1,0 +1,8 @@
+# Loketo
+artist = "wd:Q90811030"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16944973"   # Jean Baron
+reason = "Claude's stage check: database check: The sentence means Loketo's co-founder, a Congolese singer (Q116751517), but the item is a French musician of the same name."
+review = true

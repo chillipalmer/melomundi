@@ -12,3 +12,9 @@ role = "lived"
 place = "wd:Q1441140"   # Olaya Herrera
 reason = "Claude's stage check: database check: The item is a municipality in Nariño, while the sentence means the Olaya Herrera area of Cartagena."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q230597"   # Bolívar Department
+reason = "Claude's stage check: database check: The birth place stated is Santa Ana, Bolívar, and the fact gives only the department."
+review = true

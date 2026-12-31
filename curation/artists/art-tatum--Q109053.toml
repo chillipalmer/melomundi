@@ -1,0 +1,20 @@
+# Art Tatum
+artist = "wd:Q109053"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q431656"   # Hazel Scott
+reason = "Claude's stage check: database check: The sentence only says Tatum encountered Hazel Scott, not that he taught her."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7791284"   # Thomas Jefferson School
+reason = "Claude's stage check: database check: He attended Jefferson School in Toledo, but the item is a private school in St. Louis, Missouri."
+review = true
+
+[[reject]]
+role = "lived"
+place = "osm:way:1069087084"   # 1123 City Park Avenue
+reason = "Claude's stage check: database check: The house is in Toledo, Ohio, but the matched street and coordinates are in Los Angeles."
+review = true

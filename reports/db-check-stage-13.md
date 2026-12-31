@@ -1,0 +1,129 @@
+# Database-wide check (25 Dec 2026)
+
+1714 of 1714 facts checked; 113 wrong; 113 Wrong marks written for Claude's review (the rest have no Wikidata item to mark or were marked already).
+
+**Random sample (the database's error rate):** 1000 facts, 55 wrong — 5.5% (±1.4%).
+- searched matches: 448 facts, 36 wrong — 8.0% (±2.5%)
+- linked matches: 552 facts, 19 wrong — 3.4% (±1.5%)
+
+- flagged **far**: 54 checked, 7 wrong (13%)
+- flagged **namesake**: 14 checked, 5 wrong (36%)
+- flagged **musician**: 9 checked, 1 wrong (11%)
+- flagged **date**: 0 checked, 0 wrong (0%)
+- the rest, checked as time allowed: 639, 47 wrong (7.4%)
+
+## Wrong
+
+- **African Jazz Pioneers** — performed — Johannesburg: The sentence says Alexandra, Johannesburg, and the fact gives only Johannesburg.
+- **Akhmet Zhubanov** — student_of — Kuan Lekerov: The sentence means his father Quan, but the item is the Soviet actor Kuan Lekerov.
+- **Alexandrov Ensemble** — based — Zemledelchesky Lane: The sentence gives the building at No. 20, building 1, and the item is only the street.
+- **Alexandrov Ensemble** — has_member — Alexandrov Ensemble soloists: The item is a Wikimedia list article about soloists, not any of the persons named.
+- **Alexandrov Ensemble** — performed_work_by — Alexander Alexandrov: The sentence says Alexandrov wrote the song but not that the ensemble performed it.
+- **Antonio Chacón** — performed — Cádiz: The sentence means fairs across the province of Cádiz, but the item is the city.
+- **Antonio Chacón** — performed — Badajoz: The sentence lists fairs of the provinces of Cádiz, Sevilla, Badajoz and Huelva, but the item is the city of Badajoz.
+- **Anuradha Sriram** — collaborated — Soolamangalam Sisters: The name is Soolamangalam Rajalakshmi alone, not the sisters' duo, and the voice paired with hers in that 1967 film song is not Anuradha's.
+- **Anuradha Sriram** — performed_work_by — Hamsalekha: The sentence says she collaborated with Hamsalekha, not that she performed a work written by him without working together.
+- **Anuradha Sriram** — played_with — Soolamangalam Sisters: The sentence names only Soolamangalam Rajalakshmi, but the item is the duo of sisters.
+- **Anuradha Sriram** — student_of — Brinda Karat: The item is an Indian politician, not the music teacher Brinda.
+- **Art Tatum** — lived — 1123 City Park Avenue: The house is in Toledo, Ohio, but the matched street and coordinates are in Los Angeles.
+- **Art Tatum** — studied — Thomas Jefferson School: He attended Jefferson School in Toledo, but the item is a private school in St. Louis, Missouri.
+- **Art Tatum** — teacher_of — Hazel Scott: The sentence only says Tatum encountered Hazel Scott, not that he taught her.
+- **Avelino Cachafeiro** — born — Galicia: The sentence gives the more specific birthplace Soutelo de Montes, and the fact says only Galicia.
+- **Banjo Paterson** — born — Australia: The sentence gives Narrambla, near Orange, New South Wales, but the fact says only Australia.
+- **Bernarda de Utrera** — performed — Zambra (flag: namesake: this name is matched to Q48781983 in 3 other facts): The sentence means the tablao Zambra in Madrid, not the village of Zambra in Córdoba province.
+- **Bhikhari Thakur** — born — Shahabad District: The infobox states the more specific Qutubpur, but the fact gives only the Shahabad district.
+- **Bishnu Majhi** — born — Nepal: The sentence gives the more specific Ratnapur in Syangja District, not only Nepal.
+- **Boonyong Ketkhong** — born — Phra Nakhon Province: The sentence states the more specific Wang Sing subdistrict in Bang Khun Thian, but the fact gives only the province.
+- **Brigada Victor Jara** — formed — Portugal: The sentence gives the origin as Coimbra, Portugal, and the fact says only Portugal.
+- **Chế Linh** — collaborated — Lam Phương: The sentence names Phương Lam, a partner on the album, but the item is the songwriter Lam Phương, a different name.
+- **Chế Linh** — played_with — Lam Phương: The sentence names Phương Lam, but the item is the songwriter Lam Phương.
+- **Chế Linh** — studied — Bồ Đề: The sentence means a school named Bồ Đề, but the item is a ward of Hanoi.
+- **Chế Linh** — studied — Bo De River: Bo De is a school he attended, but the item is a river.
+- **Didier Bilé** — studied — Université française d'Abidjan: The Cocody university is the public one now named Félix Houphouët-Boigny, but the item is a private French-language university.
+- **Dionysis Savvopoulos** — born — Kingdom of Greece: The infobox gives the more specific Analipsi, Thessaloniki, not only the Kingdom of Greece.
+- **Eduardo Brito** — born — Dominican Republic: The sentence gives the more specific birthplace Puerto Plata, and the fact says only Dominican Republic.
+- **Estrella Morente** — born — Province of Granada: The sentence says she was born in Las Gabias, so the province alone is less specific than stated.
+- **Etelvina Maldonado** — born — Bolívar Department: The birth place stated is Santa Ana, Bolívar, and the fact gives only the department.
+- **Eubie Blake** — member_of — The Little Orchestra Society: The item is a different organisation, not James Reese Europe's Society Orchestra.
+- **Eubie Blake** — performed — Goldfield (flag: far: 3509 km from the musician's other places): "The Goldfield" is a venue where he played winters, not the town of Goldfield, Nevada.
+- **Eubie Blake** — student_of — Margaret H. Marshall: The item is an American judge, not the church organist who was Blake's neighbour.
+- **Farida Parveen** — born — Kalam Union: The sentence names the village in Kalam Union where she was born, but the fact gives only the union.
+- **Flatt and Scruggs** — formed — North Carolina: North Carolina is given as Scruggs's own origin, not as the place where the duo was formed.
+- **Flor Pucarina** — lived — La Victoria: The sentence says she settled in La Parada, a neighbourhood, and the fact gives only the wider district of La Victoria.
+- **Flor de Piedra** — formed — Argentina: The sentence only calls the group Argentine, a nationality, and does not say where it was formed.
+- **Four Brothers** — active — Salisbury (flag: far: 8303 km from the musician's other places): The sentence means Salisbury in Rhodesia (now Harare), not Salisbury in England.
+- **Golden Gate Quartet** — has_member — Blind Willie Johnson: The member is the quartet's baritone Willie Johnson, not the blues musician Blind Willie Johnson.
+- **Harry Burleigh** — set_text_by — Frank Lebby Stanton: The sentence is a fragment with only a name and a year and does not state that Burleigh set his text.
+- **Hương Lan** — collaborated — Wanbi Tuấn Anh: Wanbi Tuấn Anh was born in 1987, so he cannot be the Tuấn Anh on 1987 and 1988 recordings.
+- **Hương Lan** — collaborated — Thanh Thảo: The item is a pop singer, a searched namesake who does not fit the performer on this cải lương excerpts album.
+- **Hương Lan** — collaborated — Lam Phương: The item is the songwriter Lam Phương, but the sentences name a performer called Phương Lam.
+- **Hương Lan** — collaborated — Phương Thanh: The item is a singer born in 1973, implausible for this 1989 overseas album with Hữu Phước and Chí Tâm.
+- **Hương Lan** — collaborated — Thanh Huyen: The searched item appears to be a namesake, the Hanoi folk singer, not the overseas cải lương performer on these 1990s releases.
+- **Hương Lan** — lived — Paris (flag: far: 10130 km from the musician's other places): The sentence says the 13th arrondissement of Paris, and the fact gives only Paris.
+- **Hương Lan** — played_with — Wanbi Tuấn Anh: The item is Wanbi Tuấn Anh, born in 1987, who cannot be the Tuấn Anh singing on 1987-88 albums.
+- **Hương Lan** — played_with — Lam Phương: The sentences name Phương Lam, a singing partner, but the match is the songwriter Lam Phương.
+- **Hương Lan** — played_with — Phương Thanh: The item is a singer born in 1973, a searched namesake who does not fit this 1989 cải lương recording.
+- **Hương Lan** — played_with — Thanh Huyen: The searched item appears to be the Hanoi folk singer, a namesake of the performer on these overseas-label albums.
+- **Jo Privat** — born — rue de Charenton: The sentence gives the address 85 bis rue de Charenton, but the fact has only the long street.
+- **Juan Habichuela** — student_of — José Carmona: The sentence is about his sons and nephew, not a teacher, and the item is a Colombian boxer.
+- **Kailash Kher** — performed — Congo River (flag: far: 2754 km from the musician's other places; namesake: this name is matched to Q974 in 2 other facts): The sentence means the country Congo, not the Congo River.
+- **Kailash Kher** — performed — Fillmore Auditorium (flag: namesake: this name is matched to Q1348537 in 3 other facts): The sentence means the Fillmore in San Francisco, but the item is the auditorium in Denver.
+- **Kailash Kher** — played_with — Kailasa: The names read are the brothers Paresh and Naresh Kamath, but the match is the band Kailasa.
+- **Lee Saeng-kang** — student_of — Oh Jin-seok: The sentence means a master of traditional wind instruments, but the item is a South Korean actor.
+- **Leonard Zhakata** — played_with — John Chibadura: The sentence only lists Chibadura among people who were part of the Sungura Boys, not as playing with Zhakata.
+- **Leonard Zhakata** — played_with — Leonard Dembo: The sentence only lists Dembo among people who were part of the Sungura Boys, not as playing with Zhakata.
+- **Leonid Utyosov** — lived — Mayakovskogo Street: The sentence gives the house at number 21, but the fact has only the street.
+- **Loketo** — has_member — Jean Baron: The sentence means Loketo's co-founder, a Congolese singer (Q116751517), but the item is a French musician of the same name.
+- **Lucila Campos** — performed — Cañete: The Festival de Arte Negro is in Cañete, Peru, but the item is Cañete in Chile.
+- **Luckey Roberts** — collaborated — Howard E. Johnson: The item is a musician born in 1908, but the sentence means the lyricist Howard Johnson (1887-1941).
+- **Luckey Roberts** — work_performed_by — Molly Williams: The sentence means a show performer, but the item is Molly Williams the firefighter.
+- **Michael Coleman** — born — County Sligo: The sentence gives the more specific Knockgrania, near Ballymote, not only County Sligo.
+- **Nadezhda Plevitskaya** — lived — Vinnikovo: The item is a Vinnikovo in Vologda Oblast, not her childhood village in the Kursk region.
+- **Nadezhda Plevitskaya** — lived — Kyiv: The sentence only says she set off for Kyiv to try the stage, not that she made a home or stayed for months there.
+- **Nadezhda Plevitskaya** — performed — Vinnikovo: The item is a Vinnikovo in Vologda Oblast, but the sentence means her native village near Kursk.
+- **Nadezhda Plevitskaya** — performed — Lyceum № 13: The sentence means a girls' gymnasium in Yaroslavl, but the item is a school in Rostov-on-Don.
+- **Nadezhda Plevitskaya** — played_with — ロシア民族楽器オーケストラ: The sentence means Andreyev's Great Russian Orchestra, but the item is labelled only as a Russian folk-instrument orchestra in general.
+- **Nihal Nelson** — performed — Moratuwa: The sentence says only that he was popular in Moratuwa as a singer, and popularity is not a performance.
+- **Nihal Nelson** — student_of — R. A. Chandrasena: The sentence says only that a record was released under Chandrasena's guidance, not that Nelson studied with him.
+- **Noknoi** — born — Yang Chum Noi: The Thai sentence gives the village of Ban Chom, but the fact says only the subdistrict of Yang Chum Noi.
+- **Park Yeon** — born — Simcheon-myeon: The sentence gives the village of Godang-ri, but the fact says only Simcheon.
+- **Pashupati Sharma** — born — Nepal: The sentence gives Putalibazar in Syangja District, but the fact says only Nepal.
+- **Paul Matavire** — born — Mwenezi District: The sentence gives the more specific Maranda, in Mwenezi District.
+- **Peter Gabriel** — collaborated — Bayete: Bayete in this list of musicians is the keyboardist Todd Cochran (Bayeté), not the South African group.
+- **Porfirio Vásquez** — lived — Lima: The sentence states the more specific Breña district of Lima, but the fact gives only Lima.
+- **Quinteto Violado** — performed — Mosteiro de São Bento: The sentence means the monastery in Olinda, Pernambuco, but the item is the one in Rio de Janeiro.
+- **Quinteto Violado** — performed — Faculdade de Direito do Recife: The sentence means the Faculty of Philosophy of UFPE, but the item is the Recife law school.
+- **Quinteto Violado** — performed — Fazenda Nova: The sentence means Fazenda Nova in Pernambuco (Nova Jerusalém theatre), but the item is a municipality in Goiás.
+- **Quinteto Violado** — performed — Rio de Janeiro (flag: namesake: this name is matched to Q8678 in 312 other facts): The item is the state of Rio de Janeiro, but the sentence means the city where the nightclub was.
+- **Raymond Ramnarine** — performed — San Fernando Valley (flag: far: 6314 km from the musician's other places; namesake: this name is matched to Q2241864 in 4 other facts): The sentence means San Fernando, Trinidad, not the San Fernando Valley in California.
+- **Raymond Ramnarine** — performed — Trinidad: The sentence says San Fernando, Trinidad, and the fact gives only Trinidad.
+- **Redsan** — lived — Nairobi: The sentence gives the more specific Majengo in Nairobi, but the fact says only Nairobi.
+- **Residente** — influenced_by — Tego Calderón: Admiration for Tego Calderón explains his choice of label; no influence on his music is stated.
+- **Rico J. Puno** — lived — Manila: The sentence says he was raised in Balic-balic, Sampaloc, but the fact gives only Manila.
+- **Roberto De Simone** — collaborated — Bruno Tommaso: The sentence lists a Nuova Compagnia di Canto Popolare album and does not mention Bruno Tommaso.
+- **Roberto De Simone** — collaborated — Maria Pia De Vito: The sentence does not mention Maria Pia De Vito.
+- **Roland Hayes** — played_with — Lawrence Brown: The item is the jazz trombonist Lawrence Brown (1907-1988), not the pianist who accompanied Hayes in 1920.
+- **Roland Hayes** — student_of — Billy Hayes: William Hayes is his father, not a teacher, and the item is an unrelated American writer and actor.
+- **Roland Hayes** — student_of — Arthur Hubbard: The item is a footballer born in 1911, not the Boston singing teacher.
+- **Roland Hayes** — student_of — Arthur W. Calhoun: The item is an American academic, not the Chattanooga organist and choir director.
+- **Rosalía** — lived — La Morera: The sentence says only that they bought the house, not that she lived there.
+- **ST12** — collaborated — Takashi Hazama (flag: musician: the other person is not a musician in Wikidata): The item is a Japanese footballer, not the featured artist Hazama.
+- **ST12** — has_member — Kiki Dee: Kiki is the Indonesian band's keyboardist, not the British singer Kiki Dee.
+- **ST12** — has_member — Yovie & Nuno: The member is the guitarist Diat, formerly of Yovie & Nuno, not the band Yovie & Nuno.
+- **Salman Ahmad** — active — New York University: The sentence names the City University of New York, not New York University.
+- **Salman Ahmad** — performed — Temple Beth Sholom (flag: far: 1752 km from the musician's other places): The concert was at the temple in Roslyn Heights, New York, but the item is a synagogue in Miami Beach, Florida.
+- **Sardar Ali Takkar** — born — Mardan: The sentences give Takkar village as the birth place, but the fact says only Mardan.
+- **Sharda Sinha** — born — Bihar: The infobox gives Hulas, Bihar, but the fact says only Bihar.
+- **Silverio Franconetti** — active — calle del Rosario: The sentence means calle Rosario in Seville, but the item is a street in Madrid.
+- **Slim Whitman** — member_of — Stardusters: The item is an American jazz vocal group, not the band Whitman had a brief stint with.
+- **Soum Bill** — collaborated — Chantal Taïba: The sentence is only a name and a song title and does not state that they worked together.
+- **Soum Bill** — collaborated — Katie Price: "Price@" is not the British television personality Katie Price.
+- **Tale Ognenovski** — lived — Brusnik,  Bitola: The sentence says only that he began to play the clarinet in Brusnik, not that he lived there.
+- **The Evening Birds** — has_member — The Linda Lindas: Linda is the singer Solomon Linda, not the American band The Linda Lindas.
+- **Thomas Chauke** — born — South Africa: The sentence gives the more specific birthplace Saselemani, Limpopo, and the fact says only South Africa.
+- **Tomoka Nagasu** — work_arranged_by — SunSet Swish: The arranger is Junzo Ishida, a person, but the item is the band SunSet Swish.
+- **Tongai Moyo** — died — St Anne's Hospital (flag: far: 8581 km from the musician's other places): The item is a ruined hospital in Ripon, England, but the sentence means St Anne's Hospital in Harare.
+- **Vasily Andreyev** — lived — Pushkinskaya Street, Saint Petersburg: The sentence gives the address Pushkinskaya 1, but the fact has only the street.
+- **Zarsanga** — born — Lakki Marwat: The sentence gives the village of Zafar Mamakhel, but the fact says only Lakki Marwat.
+- **Émile Waldteufel** — died — Paris: The sentence says he died at home in the 9th arrondissement, and the fact gives only Paris.
+- **Émile Waldteufel** — student_of — Lazare Lévy: The sentence means his father, an orchestra leader, not the pianist Lazare Lévy (1882-1964), and states no teaching.

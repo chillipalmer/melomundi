@@ -54,3 +54,9 @@ role = "performed"
 place = "wd:Q287359"   # Estádio José Alvalade
 reason = "Claude's stage check: database check: The concert was around 1994, in the former stadium (Q3059094), but the item is the present stadium that replaced it."
 review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q45"   # Portugal
+reason = "Claude's stage check: database check: The sentence gives the origin as Coimbra, Portugal, and the fact says only Portugal."
+review = true

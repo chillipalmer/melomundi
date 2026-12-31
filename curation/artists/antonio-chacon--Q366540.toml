@@ -1,0 +1,14 @@
+# Antonio Chacón
+artist = "wd:Q366540"
+
+[[reject]]
+role = "performed"
+place = "wd:Q15682"   # Cádiz
+reason = "Claude's stage check: database check: The sentence means fairs across the province of Cádiz, but the item is the city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15679"   # Badajoz
+reason = "Claude's stage check: database check: The sentence lists fairs of the provinces of Cádiz, Sevilla, Badajoz and Huelva, but the item is the city of Badajoz."
+review = true

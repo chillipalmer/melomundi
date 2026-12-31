@@ -1,0 +1,14 @@
+# Soum Bill
+artist = "wd:Q3491728"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2956322"   # Chantal Taïba
+reason = "Claude's stage check: database check: The sentence is only a name and a song title and does not state that they worked together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q237602"   # Katie Price
+reason = "Claude's stage check: database check: \"Price@\" is not the British television personality Katie Price."
+review = true

@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q1755440"   # Chhapra
 reason = "Claude's stage check: database check: The sentence gives the village of Kutubpur, but the fact says only Chhapra."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q7461412"   # Shahabad District
+reason = "Claude's stage check: database check: The infobox states the more specific Qutubpur, but the fact gives only the Shahabad district."
+review = true

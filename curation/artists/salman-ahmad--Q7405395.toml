@@ -1,0 +1,14 @@
+# Salman Ahmad
+artist = "wd:Q7405395"
+
+[[reject]]
+role = "active"
+place = "wd:Q49210"   # New York University
+reason = "Claude's stage check: database check: The sentence names the City University of New York, not New York University."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7698483"   # Temple Beth Sholom
+reason = "Claude's stage check: database check: The concert was at the temple in Roslyn Heights, New York, but the item is a synagogue in Miami Beach, Florida."
+review = true

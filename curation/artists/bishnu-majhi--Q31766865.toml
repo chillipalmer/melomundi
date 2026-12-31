@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q28448"   # Syangja District
 reason = "Claude's stage check: database check: The sentence names Ratnapur VDC in Syangja District, but the fact gives only the district."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q837"   # Nepal
+reason = "Claude's stage check: database check: The sentence gives the more specific Ratnapur in Syangja District, not only Nepal."
+review = true

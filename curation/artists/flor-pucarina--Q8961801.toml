@@ -18,3 +18,9 @@ role = "lived"
 place = "wd:Q2868"   # Lima
 reason = "Claude's stage check: database check: The sentence says she settled in La Parada in La Victoria, so Lima alone is less specific than stated."
 review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2482813"   # La Victoria
+reason = "Claude's stage check: database check: The sentence says she settled in La Parada, a neighbourhood, and the fact gives only the wider district of La Victoria."
+review = true

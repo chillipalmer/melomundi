@@ -12,3 +12,9 @@ role = "born"
 place = "wd:Q50261"   # Yeongdong County
 reason = "Claude's stage check: database check: The sentence gives Godang-ri, Simcheon, in Yeongdong, but the fact says only Yeongdong County."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q12604934"   # Simcheon-myeon
+reason = "Claude's stage check: database check: The sentence gives the village of Godang-ri, but the fact says only Simcheon."
+review = true

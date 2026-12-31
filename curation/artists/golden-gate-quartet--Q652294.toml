@@ -1,0 +1,8 @@
+# Golden Gate Quartet
+artist = "wd:Q652294"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q712586"   # Blind Willie Johnson
+reason = "Claude's stage check: database check: The member is the quartet's baritone Willie Johnson, not the blues musician Blind Willie Johnson."
+review = true

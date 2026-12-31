@@ -1,0 +1,26 @@
+# Chế Linh
+artist = "wd:Q10748727"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6480679"   # Lam Phương
+reason = "Claude's stage check: database check: The sentence names Phương Lam, a partner on the album, but the item is the songwriter Lam Phương, a different name."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q10743634"   # Bồ Đề
+reason = "Claude's stage check: database check: The sentence means a school named Bồ Đề, but the item is a ward of Hanoi."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4931071"   # Bo De River
+reason = "Claude's stage check: database check: Bo De is a school he attended, but the item is a river."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6480679"   # Lam Phương
+reason = "Claude's stage check: database check: The sentence names Phương Lam, but the item is the songwriter Lam Phương."
+review = true

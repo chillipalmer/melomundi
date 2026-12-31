@@ -1,0 +1,14 @@
+# Raymond Ramnarine
+artist = "wd:Q119257442"
+
+[[reject]]
+role = "performed"
+place = "wd:Q816843"   # San Fernando Valley
+reason = "Claude's stage check: database check: The sentence means San Fernando, Trinidad, not the San Fernando Valley in California."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q128323"   # Trinidad
+reason = "Claude's stage check: database check: The sentence says San Fernando, Trinidad, and the fact gives only Trinidad."
+review = true

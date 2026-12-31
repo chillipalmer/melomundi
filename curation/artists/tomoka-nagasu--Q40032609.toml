@@ -1,0 +1,8 @@
+# Tomoka Nagasu
+artist = "wd:Q40032609"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q857641"   # SunSet Swish
+reason = "Claude's stage check: database check: The arranger is Junzo Ishida, a person, but the item is the band SunSet Swish."
+review = true

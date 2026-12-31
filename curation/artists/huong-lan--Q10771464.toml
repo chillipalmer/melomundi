@@ -1,0 +1,62 @@
+# Hương Lan
+artist = "wd:Q10771464"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10834328"   # Wanbi Tuấn Anh
+reason = "Claude's stage check: database check: The item is Wanbi Tuấn Anh, born in 1987, who cannot be the Tuấn Anh singing on 1987-88 albums."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10834328"   # Wanbi Tuấn Anh
+reason = "Claude's stage check: database check: Wanbi Tuấn Anh was born in 1987, so he cannot be the Tuấn Anh on 1987 and 1988 recordings."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: The sentence says the 13th arrondissement of Paris, and the fact gives only Paris."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7710379"   # Thanh Thảo
+reason = "Claude's stage check: database check: The item is a pop singer, a searched namesake who does not fit the performer on this cải lương excerpts album."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6480679"   # Lam Phương
+reason = "Claude's stage check: database check: The item is the songwriter Lam Phương, but the sentences name a performer called Phương Lam."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1923822"   # Phương Thanh
+reason = "Claude's stage check: database check: The item is a singer born in 1973, implausible for this 1989 overseas album with Hữu Phước and Chí Tâm."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10824744"   # Thanh Huyen
+reason = "Claude's stage check: database check: The searched item appears to be a namesake, the Hanoi folk singer, not the overseas cải lương performer on these 1990s releases."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6480679"   # Lam Phương
+reason = "Claude's stage check: database check: The sentences name Phương Lam, a singing partner, but the match is the songwriter Lam Phương."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1923822"   # Phương Thanh
+reason = "Claude's stage check: database check: The item is a singer born in 1973, a searched namesake who does not fit this 1989 cải lương recording."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q10824744"   # Thanh Huyen
+reason = "Claude's stage check: database check: The searched item appears to be the Hanoi folk singer, a namesake of the performer on these overseas-label albums."
+review = true

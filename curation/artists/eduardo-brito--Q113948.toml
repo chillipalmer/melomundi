@@ -24,3 +24,9 @@ role = "died"
 place = "wd:Q1366107"   # San Cristóbal Province
 reason = "Claude's stage check: database check: The sentence gives the asylum at Nigua as the place of death, but the fact gives only the province."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q786"   # Dominican Republic
+reason = "Claude's stage check: database check: The sentence gives the more specific birthplace Puerto Plata, and the fact says only Dominican Republic."
+review = true

@@ -18,3 +18,9 @@ role = "performed"
 place = "wd:Q21560145"   # Alsos
 reason = "Claude's stage check: database check: The sentence means the Alsos in Athens, but the item is a settlement in Achaea."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q209065"   # Kingdom of Greece
+reason = "Claude's stage check: database check: The infobox gives the more specific Analipsi, Thessaloniki, not only the Kingdom of Greece."
+review = true
