@@ -19,5 +19,6 @@ for a in d["artists"]:
     for n, w in a.get("in", []):
         if n not in ns or w not in ("top", "named"): bad.append(f"{a['name']}: {n} {w}")
     if len({n for n, _ in a.get("in", [])}) != len(a.get("in", [])): bad.append(f"{a['name']}: a source twice")
+    if a.get("role") not in ("composer", "performer", "both"): bad.append(f"{a['name']}: role {a.get('role')!r}")
     if a.get("wiki") and not re.match(r"[a-z-]{2,12}:.", a["wiki"]): bad.append(f"{a['name']}: wiki {a['wiki']}")
 print("\n".join(bad) or f"fine: {len(d['sources'])} sources, {len(d['artists'])} artists")
