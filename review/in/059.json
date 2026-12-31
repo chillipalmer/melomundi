@@ -1,37 +1,30 @@
 {
- "key": "Q806239|link|has_member|wd:Q10750565",
- "musician": "Banda Blanca",
- "musician_qid": "Q806239",
+ "key": "Q6525874|link|played_with|wd:Q6525230",
+ "musician": "Leonard Zhakata",
+ "musician_qid": "Q6525874",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q10750565",
-  "reason": "Claude's stage check: database check: The sentences mean the band's drummer, not the Venezuelan singer José Luis Rodríguez.",
+  "type": "played_with",
+  "artist": "wd:Q6525230",
+  "reason": "Claude's stage check: database check: The sentence only lists Dembo among people who were part of the Sungura Boys, not as playing with Zhakata.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10750565",
+ "matched_to": "Q6525230",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "José Luis Rodríguez"
+    "Leonard Dembo"
    ],
-   "matched_label": "José Luis Rodríguez",
-   "how": "same name",
+   "matched_label": "Leonard Dembo",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1362596603",
-     "n": 27,
-     "sentence": "* José Luis Rodríguez – drums",
-     "status": "settled"
-    },
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
-     "n": 43,
-     "sentence": "*José Luis Rodríguez (batería)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348147102",
+     "n": 5,
+     "sentence": "He started writing his first song in 1986 and was a member of SUNGURA BOYS; Simon Chimbetu, Nicholas Zakariah, John Chibadura, Daiton Somanje, and Leonard Dembo were all part of the SUNGURA BOYS.",
      "status": "settled"
     }
    ]

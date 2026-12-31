@@ -1,32 +1,32 @@
 {
- "key": "Q2397929|fact|lived|osm:way:554402298|",
- "musician": "Bert Williams",
- "musician_qid": "Q2397929",
+ "key": "Q1976763|link|played_with|wd:Q20088651",
+ "musician": "Nadezhda Plevitskaya",
+ "musician_qid": "Q1976763",
  "mark": {
-  "role": "lived",
-  "place": "osm:way:554402298",
-  "reason": "Claude's stage check: database check: The point is in lower Manhattan near 14th Street, but 2309 Seventh Avenue is in Harlem.",
+  "type": "played_with",
+  "artist": "wd:Q20088651",
+  "reason": "Claude's stage check: database check: The sentence means Andreyev's Great Russian Orchestra, but the item is labelled only as a Russian folk-instrument orchestra in general.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:554402298",
+ "matched_to": "Q20088651",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "2309 Seventh Avenue"
+    "Великорусский оркестр"
    ],
-   "matched_label": "2309 Seventh Avenue",
-   "how": "address",
+   "matched_label": "ロシア民族楽器オーケストラ",
+   "how": "searched",
    "dates": [
-    "1922"
+    "1913"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393982785",
-     "n": 193,
-     "sentence": "He died at his home, 2309 Seventh Avenue in Manhattan, New York City, on March 4, 1922, at the age of 47.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
+     "n": 51,
+     "sentence": "В 1913 году певица Плевицкая дала концерт в Мариинском театре Санкт-Петербурга, выступив вместе с Великорусским оркестром.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q5672623|link|has_member|wd:Q2911992",
- "musician": "Amigos de Gines",
- "musician_qid": "Q5672623",
+ "key": "Q1040688|fact|formed|wd:Q1454|",
+ "musician": "Flatt and Scruggs",
+ "musician_qid": "Q1040688",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q2911992",
-  "reason": "Claude's stage check: database check: The item is a Spanish conductor and musicologist, not Alfredo Santiago of Gines.",
+  "role": "formed",
+  "place": "wd:Q1454",
+  "reason": "Claude's stage check: database check: North Carolina is given as Scruggs's own origin, not as the place where the duo was formed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2911992",
+ "matched_to": "Q1454",
  "facts": [
   {
-   "role": "has_member",
+   "role": "formed",
    "names_as_read": [
-    "Alfredo Santiago"
+    "North Carolina"
    ],
-   "matched_label": "Rodrigo Alfredo de Santiago Majó",
-   "how": "searched",
-   "dates": [
-    "1969"
-   ],
+   "matched_label": "North Carolina",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=157732865",
-     "n": 1,
-     "sentence": "Fue creado y fundado en 1969 por los hermanos trianeros Luis Baras y Carlos Baras, así como Alfredo Santiago y Juan Antonio Hurtado nacidos en el pueblo aljarafeño de Gines (Sevilla) que le da su nombre.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378810421",
+     "n": -1,
+     "sentence": "Infobox of the article. Origin: Tennessee (Flatt), North Carolina (Scruggs)",
      "status": "settled"
     }
    ]

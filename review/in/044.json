@@ -1,30 +1,68 @@
 {
- "key": "Q3619860|link|played_with|wd:Q134992985",
- "musician": "Antonio María Romeu",
- "musician_qid": "Q3619860",
+ "key": "Q10771464|link|collaborated|wd:Q10834328",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q134992985",
-  "reason": "Claude's stage check: database check: The sentence names only Alfredo Valdés, flautist of Romeu's first line-up, and nothing ties him to this differently named musician found by search.",
+  "type": "collaborated",
+  "artist": "wd:Q10834328",
+  "reason": "Claude's stage check: database check: Wanbi Tuấn Anh was born in 1987, so he cannot be the Tuấn Anh on 1987 and 1988 recordings.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q134992985",
+ "matched_to": "Q10834328",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Tuấn Anh"
+   ],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [
+    "1987",
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 89,
+     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 107,
+     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Alfredo Valdés"
+    "Tuấn Anh"
    ],
-   "matched_label": "Alfredo Valdés-Brito Ibáñez",
+   "matched_label": "Wanbi Tuấn Anh",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1987",
+    "1988"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173854222",
-     "n": 10,
-     "sentence": "La formación inicial fue: Romeu (piano); Feliciano Facenda (violín); Alfredo Valdés (flauta); Rafael Calazán (contrabajo); Remigio Valdés (timbal); Juan de la Merced (güiro).",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 89,
+     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 107,
+     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
      "status": "settled"
     }
    ]

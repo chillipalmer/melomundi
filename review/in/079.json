@@ -1,30 +1,32 @@
 {
- "key": "Q4967141|fact|performed|wd:Q33946|",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q10356440|fact|performed|wd:Q2820360|",
+ "musician": "Quinteto Violado",
+ "musician_qid": "Q10356440",
  "mark": {
   "role": "performed",
-  "place": "wd:Q33946",
-  "reason": "Claude's stage check: database check: The sentence names Sokolov, and the fact gives only Czechoslovakia.",
+  "place": "wd:Q2820360",
+  "reason": "Claude's stage check: database check: The sentence means the monastery in Olinda, Pernambuco, but the item is the one in Rio de Janeiro.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q33946",
+ "matched_to": "Q2820360",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Checoslováquia"
+    "Mosteiro de São Bento"
    ],
-   "matched_label": "Czechoslovakia",
+   "matched_label": "Mosteiro de São Bento",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1975"
+   ],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 9,
-     "sentence": "No ano seguinte actuam nos Festivais Internacionais de Sokolov (Checoslováquia) e de Berlim (RDA).",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
+     "n": 18,
+     "sentence": "Em 1975 montou o espetáculo Folguedo (lançado em disco pela Philips), apresentado no adro do Mosteiro de São Bento, de Olinda - PE.",
      "status": "settled"
     }
    ]

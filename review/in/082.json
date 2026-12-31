@@ -1,30 +1,32 @@
 {
- "key": "Q4967141|fact|performed|wd:Q287359|",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q10356440|fact|performed|wd:Q41428|",
+ "musician": "Quinteto Violado",
+ "musician_qid": "Q10356440",
  "mark": {
   "role": "performed",
-  "place": "wd:Q287359",
-  "reason": "Claude's stage check: database check: The concert was around 1994, in the former stadium (Q3059094), but the item is the present stadium that replaced it.",
+  "place": "wd:Q41428",
+  "reason": "Claude's stage check: database check: The item is the state of Rio de Janeiro, but the sentence means the city where the nightclub was.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q287359",
+ "matched_to": "Q41428",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Estádio de Alvalade"
+    "Rio de Janeiro"
    ],
-   "matched_label": "Estádio José Alvalade",
+   "matched_label": "Rio de Janeiro",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1972"
+   ],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 40,
-     "sentence": "Participam na compilação Filhos da Madrugada, de homenagem a José Afonso, editado em 1994, e actuam no Estádio de Alvalade num concerto com as restantes bandas presentes nesta compilação.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
+     "n": 13,
+     "sentence": "Ainda em 1972 fez temporada na boate Monsieur Pujol e no restaurante Di Monaco, no Rio de Janeiro, e no Teatro Vila Velha, de Salvador - BA, seguindo-se atuação no show O Anjo Guerreiro contra as baronesas, em Recife.",
      "status": "settled"
     }
    ]

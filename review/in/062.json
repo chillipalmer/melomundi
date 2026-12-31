@@ -1,48 +1,32 @@
 {
- "key": "Q1131682|link|collaborated|wd:Q762",
- "musician": "Banda Calypso",
- "musician_qid": "Q1131682",
+ "key": "Q5982203|fact|performed|wd:Q3753|",
+ "musician": "Lucila Campos",
+ "musician_qid": "Q5982203",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q762",
-  "reason": "Claude's stage check: database check: The sentence means the Brazilian singer Leonardo, not Leonardo da Vinci.",
+  "role": "performed",
+  "place": "wd:Q3753",
+  "reason": "Claude's stage check: database check: The Festival de Arte Negro is in Cañete, Peru, but the item is Cañete in Chile.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q762",
+ "matched_to": "Q3753",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Leonardo"
+    "Cañete"
    ],
-   "matched_label": "Leonardo da Vinci",
+   "matched_label": "Cañete",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1975"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
-     "n": 84,
-     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Leonardo"
-   ],
-   "matched_label": "Leonardo da Vinci",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
-     "n": 84,
-     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174579650",
+     "n": 16,
+     "sentence": "Para 1975 es invitada al Festival de Arte Negro de Cañete, donde se hace merecedora del máximo premio junto a Pepe Villalobos por la canción \"Negrito Chinchiví\".",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q449171|link|student_of|wd:Q2033174",
- "musician": "Alvin Lucier",
- "musician_qid": "Q449171",
+ "key": "Q137212360|fact|born|wd:Q230597|",
+ "musician": "Etelvina Maldonado",
+ "musician_qid": "Q137212360",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2033174",
-  "reason": "Claude's stage check: database check: The sentence is only the title of an interview and does not mention Quincy Porter.",
+  "role": "born",
+  "place": "wd:Q230597",
+  "reason": "Claude's stage check: database check: The birth place stated is Santa Ana, Bolívar, and the fact gives only the department.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2033174",
+ "matched_to": "Q230597",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Quincy Porter"
+    "Bolívar"
    ],
-   "matched_label": "Quincy Porter",
-   "how": "searched",
+   "matched_label": "Bolívar Department",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
-     "n": 101,
-     "sentence": "*Alvin Lucier in conversation with Thomas Moore",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1329933512",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Santa Ana, Bolívar, Colombia",
      "status": "settled"
     }
    ]

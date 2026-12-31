@@ -1,30 +1,30 @@
 {
- "key": "Q300430|link|influenced_by|wd:Q923104",
- "musician": "A Guy Called Gerald",
- "musician_qid": "Q300430",
+ "key": "Q366540|fact|performed|wd:Q15682|",
+ "musician": "Antonio Chacón",
+ "musician_qid": "Q366540",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q923104",
-  "reason": "Claude's stage check: database check: The sentence only says May's music was played on Manchester radio, not that it influenced Gerald.",
+  "role": "performed",
+  "place": "wd:Q15682",
+  "reason": "Claude's stage check: database check: The sentence means fairs across the province of Cádiz, but the item is the city.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q923104",
+ "matched_to": "Q15682",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Derrick May"
+    "Cádiz"
    ],
-   "matched_label": "Derrick May",
-   "how": "link",
+   "matched_label": "Cádiz",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 9,
-     "sentence": "Around 1983 with electro booming and early hip hop, breakdancing and b-boy culture from Detroit and Chicago – from producers such as Juan Atkins, Derrick May, Kevin Saunderson was being played by Stu Allan on Piccadilly Radio and imported directly into Manchester's specialist record shops.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=168653527",
+     "n": 5,
+     "sentence": "Con los hermanos Molina, Javier, insigne tocaor, y Antonio, bailaor, hace su primera gira profesional por ferias de la provincia de Cádiz, Sevilla, Badajoz y Huelva.",
      "status": "settled"
     }
    ]

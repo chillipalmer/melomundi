@@ -1,32 +1,30 @@
 {
- "key": "Q237378|fact|performed|wd:Q38888|",
- "musician": "Ajda Pekkan",
- "musician_qid": "Q237378",
+ "key": "Q113948|fact|born|wd:Q786|",
+ "musician": "Eduardo Brito",
+ "musician_qid": "Q113948",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q38888",
-  "reason": "Claude's stage check: database check: The sentence means the Olympia music hall in Paris, but the item is Olympia in Greece.",
+  "role": "born",
+  "place": "wd:Q786",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Puerto Plata, and the fact says only Dominican Republic.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q38888",
+ "matched_to": "Q786",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Olympia"
+    "Dominican Republic"
    ],
-   "matched_label": "Olympia",
-   "how": "searched",
-   "dates": [
-    "1976"
-   ],
+   "matched_label": "Dominican Republic",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38694390",
-     "n": 55,
-     "sentence": "Ajda Pekkan 1976 yılında Olympia, Paris müzikholünde pek çok şarkısının Türkçe versiyonlarını seslendirdiği Fransız şarkıcı Enrico Macias ile seri konserler vermiştir.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348896908",
+     "n": 3,
+     "sentence": "Brito was born Eleuterio Brito in Puerto Plata, Dominican Republic.",
      "status": "settled"
     }
    ]

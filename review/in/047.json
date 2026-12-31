@@ -1,32 +1,52 @@
 {
- "key": "Q16492076|fact|died|wd:Q597|",
- "musician": "António Menano",
- "musician_qid": "Q16492076",
+ "key": "Q10771464|link|collaborated|wd:Q1923822",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "role": "died",
-  "place": "wd:Q597",
-  "reason": "Claude's stage check: database check: The sentence gives his home address in São Jorge de Arroios, so Lisbon alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q1923822",
+  "reason": "Claude's stage check: database check: The item is a singer born in 1973, implausible for this 1989 overseas album with Hữu Phước and Chí Tâm.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q597",
+ "matched_to": "Q1923822",
  "facts": [
   {
-   "role": "died",
+   "role": "collaborated",
    "names_as_read": [
-    "Lisboa"
+    "Phương Thanh"
    ],
-   "matched_label": "Lisbon",
-   "how": "link",
+   "matched_label": "Phương Thanh",
+   "how": "searched",
    "dates": [
-    "11 de setembro de 1969"
+    "1989"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73059324",
-     "n": 9,
-     "sentence": "Viria a falecer vítima de aterosclerose generalizada a 11 de setembro de 1969, na sua residência na rua José Falcão, n.º 57, 5.º esquerdo, freguesia de São Jorge de Arroios, em Lisboa.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 121,
+     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Phương Thanh"
+   ],
+   "matched_label": "Phương Thanh",
+   "how": "searched",
+   "dates": [
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 121,
+     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
      "status": "settled"
     }
    ]

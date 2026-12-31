@@ -1,30 +1,41 @@
 {
- "key": "Q22837657|fact|active|wd:Q19702588|",
- "musician": "Bhubaneswari Mishra",
- "musician_qid": "Q22837657",
+ "key": "Q13015875|fact|born|wd:Q61736696|",
+ "musician": "Noknoi",
+ "musician_qid": "Q13015875",
  "mark": {
-  "role": "active",
-  "place": "wd:Q19702588",
-  "reason": "Claude's stage check: database check: The sentence means the Kendriya Vidyalaya in Puri, not the one in Rayagada.",
+  "role": "born",
+  "place": "wd:Q61736696",
+  "reason": "Claude's stage check: database check: The Thai sentence gives the village of Ban Chom, but the fact says only the subdistrict of Yang Chum Noi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q19702588",
+ "matched_to": "Q61736696",
  "facts": [
   {
-   "role": "active",
+   "role": "born",
    "names_as_read": [
-    "କେନ୍ଦ୍ରୀୟ ବିଦ୍ୟାଳୟ"
+    "Sisaket Province",
+    "จังหวัดศรีสะเกษ"
    ],
-   "matched_label": "Kendriya Vidyalaya, Rayagada",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Yang Chum Noi",
+   "how": "correction",
+   "dates": [
+    "11 October 1957",
+    "11 ตุลาคม พ.ศ. 2500"
+   ],
    "sentences": [
     {
-     "lang": "or",
-     "url": "https://or.wikipedia.org/w/index.php?oldid=510174",
-     "n": 11,
-     "sentence": "ପୁରୀସ୍ଥିତ କେନ୍ଦ୍ରୀୟ ବିଦ୍ୟାଳୟରେ ସେ ବହୁ ବର୍ଷ ସଙ୍ଗୀତ ଶିକ୍ଷୟତ୍ରୀ ଭାବରେ କାର୍ଯ୍ୟ କରିଥିଲେ ।",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377962075",
+     "n": 3,
+     "sentence": "Noknoi was born as Urai Sihawong () on 11 October 1957 in Sisaket Province.",
+     "status": "settled"
+    },
+    {
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13331128",
+     "n": 2,
+     "sentence": "2500 อยู่ที่บ้านจอม ตำบลยางชุมน้อย อำเภอยางชุมน้อย จังหวัดศรีสะเกษ เป็นบุตรสาวคนสุดท้องในจำนวนพี่น้อง 6 คน ของนายสม สีหะวงษ์ และ นางผัน สีหะวงษ์ เป็นศิลปินลูกทุ่งหมอลำ นกน้อยเริ่มต้นการเข้าสู่วงการบันเทิงโดยเข้าประกวดร้องเพลงที่สถานีวิทยุ เธอกวาดรางวัลชนะเลิศมาทุกเวที ด้วยคะแนนที่เป็นเอกฉันท์ปราศจากข้อกังขา โดยเธอมักจะใช้เพลงของ ผ่องศรี วรนุช และ เรียม ดาราน้อยไปประกวด และได้มาสมัครเข้าร่วมวงดนตรีเพชรพิณทองของนพดล ดวงพร ในตำแหน่งนักร้อง แต่เนื่องด้วยเธอยังเด็กมากจึงได้รับหน้าที่เลี้ยงลูกให้หัวหน้าวงและเป็นหางเครื่องในเวลาต่อมา ก่อนที่จะได้บันทึกเสียงเพลงแรกในชีวิตคือเพลง \"คอยรักจากเสียงพิณ\" และยังมีอีกหลายบทเพลงเช่น ดำขี่หลี่ สัจจาหญิง ภาพถ่ายวิญญาณรัก เหมือนดั่งนกขมิ้น คอยอ้ายบ่มา ซึ่งสร้างชื่อให้เธอเป็นที่รู้จักทั่วภาคอิสาน",
      "status": "settled"
     }
    ]

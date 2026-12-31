@@ -1,30 +1,52 @@
 {
- "key": "Q464678|fact|active|wd:Q483154|",
- "musician": "Ayşe Şan",
- "musician_qid": "Q464678",
+ "key": "Q10771464|link|played_with|wd:Q1923822",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "role": "active",
-  "place": "wd:Q483154",
-  "reason": "Claude's stage check: database check: The sentence names the radio of the city of Gaziantep (Q93338), but the item is the province.",
+  "type": "played_with",
+  "artist": "wd:Q1923822",
+  "reason": "Claude's stage check: database check: The item is a singer born in 1973, a searched namesake who does not fit this 1989 cải lương recording.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q483154",
+ "matched_to": "Q1923822",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Entab"
+    "Phương Thanh"
    ],
-   "matched_label": "Gaziantep Province",
+   "matched_label": "Phương Thanh",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1989"
+   ],
    "sentences": [
     {
-     "lang": "ku",
-     "url": "https://ku.wikipedia.org/w/index.php?oldid=2069927",
-     "n": 39,
-     "sentence": "Eyşe Şanê bi hevkariya zilamekî yê bi navê Naîl Baysû du salan li radiyoya bajarê Entabê bi zimanê tirkî stran gotin.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 121,
+     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Phương Thanh"
+   ],
+   "matched_label": "Phương Thanh",
+   "how": "searched",
+   "dates": [
+    "1989"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 121,
+     "sentence": "* Làng Văn 86 (1989): Tâm Sự Người Viễn Xứ (LVCD 176: Vợ Chồng Cua), với Hữu Phước, Chí Tâm, Phương Thanh",
      "status": "settled"
     }
    ]

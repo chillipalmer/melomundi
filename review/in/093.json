@@ -1,32 +1,32 @@
 {
- "key": "Q1029506|fact|performed|wd:Q40846|",
- "musician": "Camilo Sesto",
- "musician_qid": "Q1029506",
+ "key": "Q3440096|link|played_with|wd:Q727621",
+ "musician": "Roland Hayes",
+ "musician_qid": "Q3440096",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q40846",
-  "reason": "Claude's stage check: database check: The sentence says Puerto de la Cruz, Tenerife, and the fact gives only the island.",
+  "type": "played_with",
+  "artist": "wd:Q727621",
+  "reason": "Claude's stage check: database check: The item is the jazz trombonist Lawrence Brown (1907-1988), not the pianist who accompanied Hayes in 1920.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q40846",
+ "matched_to": "Q727621",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Tenerife"
+    "Lawrence Brown"
    ],
-   "matched_label": "Tenerife",
-   "how": "link",
+   "matched_label": "Lawrence Brown",
+   "how": "searched",
    "dates": [
-    "mayo"
+    "May 1920"
    ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
-     "n": 27,
-     "sentence": "En mayo, durante la última edición del Festival de la Canción del Atlántico en Puerto de la Cruz, Tenerife, obtuvo el tercer premio, con la canción «Mendigo de amor», compuesta por Juan Pardo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371002034",
+     "n": 35,
+     "sentence": "He began lessons with Sir George Henschel, who was the first conductor of the Boston Symphony Orchestra, and gave his first recital in London's Aeolian Hall in May 1920, with pianist Lawrence Brown as his accompanist.",
      "status": "settled"
     }
    ]

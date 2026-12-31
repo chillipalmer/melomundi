@@ -1,37 +1,52 @@
 {
- "key": "Q318452|link|influenced_by|wd:Q172763",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q10748727|link|collaborated|wd:Q6480679",
+ "musician": "Chế Linh",
+ "musician_qid": "Q10748727",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q172763",
-  "reason": "Claude's stage check: database check: The sentences only say one member took an interest in Joy Division, not that they influenced Air's music.",
+  "type": "collaborated",
+  "artist": "wd:Q6480679",
+  "reason": "Claude's stage check: database check: The sentence names Phương Lam, a partner on the album, but the item is the songwriter Lam Phương, a different name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q172763",
+ "matched_to": "Q6480679",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Joy Division"
+    "Phương Lam"
    ],
-   "matched_label": "Joy Division",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Lam Phương",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 61,
-     "sentence": "Dunckel later took an interest in what he called the \"English dark rock\" of Siouxsie and the Banshees and Joy Division, while being a fan of David Bowie, Iggy Pop and Lou Reed.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
+     "n": 91,
+     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Phương Lam"
+   ],
+   "matched_label": "Lam Phương",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
+   "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 10,
-     "sentence": "Jean-Benoît Dunckel grandit en écoutant de la musique classique et de la musique électronique avec des groupes comme Kraftwerk, puis il s'intéresse à ce qu'il appelle le « rock sombre » anglais, avec des groupes comme Siouxsie and the Banshees et Joy Division.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
+     "n": 91,
+     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
      "status": "settled"
     }
    ]

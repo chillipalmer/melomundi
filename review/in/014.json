@@ -1,30 +1,32 @@
 {
- "key": "Q621855|link|teacher_of|wd:Q5957804",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q3306026|fact|born|wd:Q3908|",
+ "musician": "Avelino Cachafeiro",
+ "musician_qid": "Q3306026",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q5957804",
-  "reason": "Claude's stage check: database check: The sentence is only a list of names under 'violin' and does not state that Saba taught them.",
+  "role": "born",
+  "place": "wd:Q3908",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Soutelo de Montes, and the fact says only Galicia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5957804",
+ "matched_to": "Q3908",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "born",
    "names_as_read": [
-    "ساسان سپنتا"
+    "Galicia"
    ],
-   "matched_label": "Sasan Sepanta",
+   "matched_label": "Galicia",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "May 26, 1899"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 369,
-     "sentence": "ویلن: قدرت‌الله انتظامی، حبیب‌الله بدیعی، رحمت‌الله بدیعی، محمدعلی بهارلو، محمود تاجبخش، علی تجویدی، پرویز تناولی، عبدالله جهان‌پناه، اسماعیل چشم‌آذر، مهدی خالدی، همایون خرم، حسین دهلوی، محمود ذوالفنون، ساسان سپنتا، عباس شاپوری، فرهاد فخرالدینی، ابراهیم قنبری‌مهر، لطف‌الله مفخم پایان، مهدی مفتاح، محمد میرنقیبی، اسدالله ملک، پرویز یاحقی.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343165614",
+     "n": 3,
+     "sentence": "Cachafeiro was born in Soutelo de Montes in Galicia, Spain, into a family of musicians from Terra de Montes, and he learned to play the bagpipes with his grandfather Xan.",
      "status": "settled"
     }
    ]

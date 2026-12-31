@@ -1,32 +1,30 @@
 {
- "key": "Q237378|fact|performed|wd:Q938562|",
- "musician": "Ajda Pekkan",
- "musician_qid": "Q237378",
+ "key": "Q729101|fact|born|wd:Q209065|",
+ "musician": "Dionysis Savvopoulos",
+ "musician_qid": "Q729101",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q938562",
-  "reason": "Claude's stage check: database check: The sentence means Maçka in Istanbul, where KüçükÇiftlik Park is, not the town in Trabzon Province.",
+  "role": "born",
+  "place": "wd:Q209065",
+  "reason": "Claude's stage check: database check: The infobox gives the more specific Analipsi, Thessaloniki, not only the Kingdom of Greece.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q938562",
+ "matched_to": "Q209065",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Maçka"
+    "Kingdom of Greece"
    ],
-   "matched_label": "Maçka",
-   "how": "searched",
-   "dates": [
-    "18 Eylül 2021"
-   ],
+   "matched_label": "Kingdom of Greece",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38694390",
-     "n": 147,
-     "sentence": "Sanatçı hemen ardından 31 Ağustos 2021'de Kuruçeşme Açıkhava Sahnesi'nde ve 18 Eylül 2021'de Maçka'da KüçükÇiftlik Park'ta konserler verdi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392570096",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Analipsi, Thessaloniki, Kingdom of Greece",
      "status": "settled"
     }
    ]

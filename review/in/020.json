@@ -1,30 +1,30 @@
 {
- "key": "Q318452|link|influenced_by|wd:Q1698",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q4967141|fact|formed|wd:Q45|",
+ "musician": "Brigada Victor Jara",
+ "musician_qid": "Q4967141",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1698",
-  "reason": "Claude's stage check: database check: The sentence says only that Dunckel grew up listening to Gainsbourg, not that he influenced the music.",
+  "role": "formed",
+  "place": "wd:Q45",
+  "reason": "Claude's stage check: database check: The sentence gives the origin as Coimbra, Portugal, and the fact says only Portugal.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1698",
+ "matched_to": "Q45",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "formed",
    "names_as_read": [
-    "Serge Gainsbourg"
+    "Portugal"
    ],
-   "matched_label": "Serge Gainsbourg",
+   "matched_label": "Portugal",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 59,
-     "sentence": "Dunckel grew up listening to both classical and electronic music, especially Kraftwerk, as well as the 1960s and 1970s music of Serge Gainsbourg.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1344613903",
+     "n": -1,
+     "sentence": "Infobox of the article. Origin: Coimbra, Portugal",
      "status": "settled"
     }
    ]

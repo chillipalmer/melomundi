@@ -1,48 +1,30 @@
 {
- "key": "Q4472054|link|collaborated|wd:Q1192339",
- "musician": "A. L. Lloyd",
- "musician_qid": "Q4472054",
+ "key": "Q366540|fact|performed|wd:Q15679|",
+ "musician": "Antonio Chacón",
+ "musician_qid": "Q366540",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1192339",
-  "reason": "Claude's stage check: database check: The sentence only quotes MacColl describing Lloyd and states no joint work.",
+  "role": "performed",
+  "place": "wd:Q15679",
+  "reason": "Claude's stage check: database check: The sentence lists fairs of the provinces of Cádiz, Sevilla, Badajoz and Huelva, but the item is the city of Badajoz.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1192339",
+ "matched_to": "Q15679",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Ewan MacColl"
+    "Badajoz"
    ],
-   "matched_label": "Ewan MacColl",
-   "how": "link",
+   "matched_label": "Badajoz",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
-     "n": 21,
-     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Ewan MacColl"
-   ],
-   "matched_label": "Ewan MacColl",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384368111",
-     "n": 21,
-     "sentence": "Ewan MacColl is quoted as describing Lloyd affectionately as \"a walking toby jug\".",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=168653527",
+     "n": 5,
+     "sentence": "Con los hermanos Molina, Javier, insigne tocaor, y Antonio, bailaor, hace su primera gira profesional por ferias de la provincia de Cádiz, Sevilla, Badajoz y Huelva.",
      "status": "settled"
     }
    ]

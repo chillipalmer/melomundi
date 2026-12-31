@@ -1,39 +1,48 @@
 {
- "key": "Q621855|fact|active|wd:Q86753439|",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q3525389|link|played_with|wd:Q7562666",
+ "musician": "Anuradha Sriram",
+ "musician_qid": "Q3525389",
  "mark": {
-  "role": "active",
-  "place": "wd:Q86753439",
-  "reason": "Claude's stage check: database check: The match is a conservatory in Jordan, while the sentence means the one Khaleqi opened in Iran.",
+  "type": "played_with",
+  "artist": "wd:Q7562666",
+  "reason": "Claude's stage check: database check: The sentence names only Soolamangalam Rajalakshmi, but the item is the duo of sisters.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q86753439",
+ "matched_to": "Q7562666",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "هنرستان موسیقی ملی"
+    "சூலமங்கலம் இராஜலட்சுமி"
    ],
-   "matched_label": "National Music Conservatory",
+   "matched_label": "Soolamangalam Sisters",
    "how": "searched",
-   "dates": [
-    "۱۳۲۹"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 179,
-     "sentence": "در ماهِ مهر همین سال، هنرستان موسیقی ملی توسط روح‌الله خالقی افتتاح شد و ابوالحسن صبا تدریسِ ویلن و سه‌تار را در این هنرستان آغاز کرد.",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4692918",
+     "n": 4,
+     "sentence": "‘கந்தன் கருணை’யில் ‘ஆறுமுகமான பொருள்...’ பாடலில் சூலமங்கலம் இராஜலட்சுமியுடன் இணைந்து ஒலிக்கும் குரல் அவருடையதுதான்.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "சூலமங்கலம் இராஜலட்சுமி"
+   ],
+   "matched_label": "Soolamangalam Sisters",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 368,
-     "sentence": "[[پرونده:Ostad Abol Hasan Saba-Manoochehr Sadeghi-Faramarz Payvar.jpg|بندانگشتی|ایستاده|چپ|صبا در میانِ شاگردانش از راست: فرامرز پایور، ابوالحسن صبا، منوچهر صادقی]] ابوالحسن صبا در طول سال‌های تدریس خود در مدرسهٔ عالی موسیقی، هنرستان موسیقی دولتی، هنرستان موسیقی ملی و کلاس‌های اختصاصی خود، شاگردانِ بسیاری را در رشته‌های مختلف پرورش داد که از آن جمله می‌توان به تفکیک رشته و ترتیب حروف الفبا، به هنرمندان زیر اشاره کرد:",
+     "lang": "ta",
+     "url": "https://ta.wikipedia.org/w/index.php?oldid=4692918",
+     "n": 4,
+     "sentence": "‘கந்தன் கருணை’யில் ‘ஆறுமுகமான பொருள்...’ பாடலில் சூலமங்கலம் இராஜலட்சுமியுடன் இணைந்து ஒலிக்கும் குரல் அவருடையதுதான்.",
      "status": "settled"
     }
    ]

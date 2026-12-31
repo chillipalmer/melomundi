@@ -1,30 +1,68 @@
 {
- "key": "Q806239|fact|performed|wd:Q11260|",
- "musician": "Banda Blanca",
- "musician_qid": "Q806239",
+ "key": "Q1391295|link|played_with|wd:Q6347882",
+ "musician": "Kailash Kher",
+ "musician_qid": "Q1391295",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q11260",
-  "reason": "Claude's stage check: database check: The sentence means Broadway in Los Angeles, but the match is Broadway in New York.",
+  "type": "played_with",
+  "artist": "wd:Q6347882",
+  "reason": "Claude's stage check: database check: The names read are the brothers Paresh and Naresh Kamath, but the match is the band Kailasa.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11260",
+ "matched_to": "Q6347882",
  "facts": [
   {
-   "role": "performed",
+   "role": "member_of",
    "names_as_read": [
-    "Calle Broadway"
+    "Kailasa"
    ],
-   "matched_label": "Broadway",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kailasa",
+   "how": "link",
+   "dates": [
+    "2006",
+    "2004"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
-     "n": 35,
-     "sentence": "* Carnaval de la Calle Broadway en Los Ángeles, California",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
+     "n": 19,
+     "sentence": "In 2006, Kailash Kher released Teri Deewani on his debut album Kailasa, performed by his Sufi fusion band Kailasa.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
+     "n": 26,
+     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Paresh Kamath",
+    "Naresh Kamath"
+   ],
+   "matched_label": "Kailasa",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
+     "n": 26,
+     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
+     "n": 26,
+     "sentence": "Kher formed the band Kailasa in Mumbai in 2004 with Mumbai-based brothers Paresh Kamath and Naresh Kamath.",
      "status": "settled"
     }
    ]

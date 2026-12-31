@@ -1,32 +1,32 @@
 {
- "key": "Q1029506|fact|performed|wd:Q3544569|",
- "musician": "Camilo Sesto",
- "musician_qid": "Q1029506",
+ "key": "Q28843759|fact|lived|wd:Q20106003|",
+ "musician": "Rosalía",
+ "musician_qid": "Q28843759",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3544569",
-  "reason": "Claude's stage check: database check: The festival was at the Can Zam park, but the item is the metro station.",
+  "role": "lived",
+  "place": "wd:Q20106003",
+  "reason": "Claude's stage check: database check: The sentence says only that they bought the house, not that she lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3544569",
+ "matched_to": "Q20106003",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Can Zam"
+    "La Morera"
    ],
-   "matched_label": "Can Zam",
-   "how": "searched",
+   "matched_label": "La Morera",
+   "how": "correction",
    "dates": [
-    "17 de abril"
+    "2022"
    ],
    "sentences": [
     {
      "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
-     "n": 162,
-     "sentence": "El 17 de abril, Camilo Sesto cantó en el festival organizado por Radio Tele-Taxi en Can Zam (Santa Coloma de Gramenet, Barcelona) interpretando temas como «Perdóname», «No sabes cuánto te quiero» y «Mola mazo».",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176949895",
+     "n": 308,
+     "sentence": "En 2022, compraron La Morera, una casa modernista construida en 1905 en las afueras de Manresa por 2,2 millones de euros, declarada bien cultural de interés local.",
      "status": "settled"
     }
    ]

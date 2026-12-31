@@ -1,50 +1,30 @@
 {
- "key": "Q621855|link|teacher_of|wd:Q109551676",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q436699|fact|born|wd:Q408|",
+ "musician": "Banjo Paterson",
+ "musician_qid": "Q436699",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q109551676",
-  "reason": "Claude's stage check: database check: The sentence only lists names under vocals and does not say Saba taught them.",
+  "role": "born",
+  "place": "wd:Q408",
+  "reason": "Claude's stage check: database check: The sentence gives Narrambla, near Orange, New South Wales, but the fact says only Australia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q109551676",
+ "matched_to": "Q408",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "ملکه برومند"
+    "Australia"
    ],
-   "matched_label": "Q109551676",
-   "how": "link",
-   "dates": [
-    "۱۳۱۷"
-   ],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 156,
-     "sentence": "در این سفر که چهار ماه به‌طول انجامید هنرمندانی نظیر مرتضی محجوبی، جواد بدیع‌زاده، جلال‌الدین تاج اصفهانی، حسین‌قلی طاطایی، ملوک ضرابی و ملکه برومند، آثاری از صبا، مهرتاش و حسین یاحقی را با صدای تاج اصفهانی و ملکه برومند (با نام مستعار «م.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "teacher_of",
-   "names_as_read": [
-    "ملکه برومند"
-   ],
-   "matched_label": "Q109551676",
-   "how": "link",
+   "matched_label": "Australia",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 377,
-     "sentence": "آواز: احمد ابراهیمی، ملکه برومند، غلامحسین بنان، حسین خواجه امیری (ایرج)، اکبر گلپایگانی (گلپا)، منوچهر همایون‌پور، رضاقلی‌میرزا ظلی.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: \"Narrambla\", near Orange, New South Wales, Australia",
      "status": "settled"
     }
    ]

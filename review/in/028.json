@@ -1,32 +1,32 @@
 {
- "key": "Q237378|link|collaborated|wd:Q20476933",
- "musician": "Ajda Pekkan",
- "musician_qid": "Q237378",
+ "key": "Q286616|fact|died|wd:Q90|",
+ "musician": "Émile Waldteufel",
+ "musician_qid": "Q286616",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q20476933",
-  "reason": "Claude's stage check: database check: Aker only wrote lyrics for songs Pekkan sang, which is performed_work_by, not collaborated.",
+  "role": "died",
+  "place": "wd:Q90",
+  "reason": "Claude's stage check: database check: The sentence says he died at home in the 9th arrondissement, and the fact gives only Paris.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20476933",
+ "matched_to": "Q90",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "Ülkü Aker"
+    "Paris"
    ],
-   "matched_label": "Ülkü Aker",
+   "matched_label": "Paris",
    "how": "link",
    "dates": [
-    "1987"
+    "12 February 1915"
    ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38694390",
-     "n": 91,
-     "sentence": "1987 yılında Ülkü Aker ve Fikret Şeneş'in sözlerini yazdığı \"Kim Olsa Anlatır\", \"Yalnızlık Yolcusu\" gibi şarkılarla özel hayranları için eşsiz olarak nitelenen ve o dönemin gençleri için unutulmaz bir albüm olmasına rağmen Süperstar 83 adlı albümün gölgesinde kalan Süperstar 4 albümünü hazırladı.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242759394",
+     "n": 0,
+     "sentence": "vignette|Plaque commémorative d'Émile Waldteufel Grand'Rue à Strasbourg [[Fichier:PL Waldteufel.jpg|vignette|Tombe d'Émile Waldteufel au cimetière du Père-Lachaise à Paris]] Charles Émile Lévy Waldteufel, connu sous le nom d'Émile Waldteufel, né à Strasbourg le et mort le à Paris, à son domicile du 9e arrondissement de Paris, est un compositeur français.",
      "status": "settled"
     }
    ]

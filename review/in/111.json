@@ -1,30 +1,32 @@
 {
- "key": "Q10695|fact|performed|wd:Q773318|",
- "musician": "Dan Ar Braz",
- "musician_qid": "Q10695",
+ "key": "Q982300|fact|lived|wd:Q4384780|",
+ "musician": "Vasily Andreyev",
+ "musician_qid": "Q982300",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q773318",
-  "reason": "Claude's stage check: database check: Bercy here means the concert arena, but the item is the administrative quarter of Paris.",
+  "role": "lived",
+  "place": "wd:Q4384780",
+  "reason": "Claude's stage check: database check: The sentence gives the address Pushkinskaya 1, but the fact has only the street.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q773318",
+ "matched_to": "Q4384780",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Bercy"
+    "Пушкинская улица, 1"
    ],
-   "matched_label": "Quartier de Bercy",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Pushkinskaya Street, Saint Petersburg",
+   "how": "correction",
+   "dates": [
+    "1894"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242734635",
-     "n": 160,
-     "sentence": "Enregistré à Bruxelles, un nouvel album intitulé Les Perches du Nil sort le chez Sony Music lors de la Nuit de la Saint-Patrick à Bercy, où il interprète la chanson Le nom du vent écrite par Christian Lemoine.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=153918148",
+     "n": 43,
+     "sentence": "* 1894 год — Пушкинская улица, 1.",
      "status": "settled"
     }
    ]

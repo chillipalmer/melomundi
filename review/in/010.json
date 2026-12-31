@@ -1,30 +1,30 @@
 {
- "key": "Q621855|fact|active|wd:Q60686|",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q3525389|link|performed_work_by|wd:Q5646399",
+ "musician": "Anuradha Sriram",
+ "musician_qid": "Q3525389",
  "mark": {
-  "role": "active",
-  "place": "wd:Q60686",
-  "reason": "Claude's stage check: database check: The sentence means the higher music conservatory in Iran, not the China Conservatory of Music.",
+  "type": "performed_work_by",
+  "artist": "wd:Q5646399",
+  "reason": "Claude's stage check: database check: The sentence says she collaborated with Hamsalekha, not that she performed a work written by him without working together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q60686",
+ "matched_to": "Q5646399",
  "facts": [
   {
-   "role": "active",
+   "role": "performed_work_by",
    "names_as_read": [
-    "هنرستان عالی موسیقی"
+    "Hamsalekha"
    ],
-   "matched_label": "China Conservatory of Music",
-   "how": "searched",
+   "matched_label": "Hamsalekha",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 164,
-     "sentence": "او در همین زمان با سِمَتِ هنرآموز کلاس هنرستان عالی موسیقی، به استخدام وزارت فرهنگ و هنر درآمد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392548883",
+     "n": 27,
+     "sentence": "She recorded numerous songs and collaborated frequently with Hamsalekha and V. Ravichandran.",
      "status": "settled"
     }
    ]

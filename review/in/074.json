@@ -1,57 +1,30 @@
 {
- "key": "Q4904074|link|work_performed_by|wd:Q8073435",
- "musician": "Biddu",
- "musician_qid": "Q4904074",
+ "key": "Q4801952|fact|born|wd:Q12604934|",
+ "musician": "Park Yeon",
+ "musician_qid": "Q4801952",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q8073435",
-  "reason": "Claude's stage check: database check: The sentence only says Biddu signed him for an album, not that he performed Biddu's work.",
+  "role": "born",
+  "place": "wd:Q12604934",
+  "reason": "Claude's stage check: database check: The sentence gives the village of Godang-ri, but the fact says only Simcheon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q8073435",
+ "matched_to": "Q12604934",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Zoheb Hassan"
+    "Godang-ri, Simcheon, Yeongdong"
    ],
-   "matched_label": "Zohaib Hassan",
-   "how": "link",
-   "dates": [
-    "1980s"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 10,
-     "sentence": "Following the decline of disco in the Western world, he later found success in Asia during the 1980s, where he launched the careers of the late Pakistani pop singer Nazia Hassan and her brother Zoheb; he produced their debut album Disco Deewane, which charted in fourteen countries and became the best-selling Asian pop album up until that time, and helped the duo eventually sell 60 million records worldwide.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 107,
-     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Zoheb Hassan"
-   ],
-   "matched_label": "Zohaib Hassan",
-   "how": "searched",
+   "matched_label": "Simcheon-myeon",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 107,
-     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369850699",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Godang-ri, Simcheon, Yeongdong, Yanggwang Province, Goryeo",
      "status": "settled"
     }
    ]

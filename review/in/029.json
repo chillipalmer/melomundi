@@ -1,32 +1,30 @@
 {
- "key": "Q449171|fact|performed|wd:Q1634948|",
- "musician": "Alvin Lucier",
- "musician_qid": "Q449171",
+ "key": "Q286616|link|student_of|wd:Q941939",
+ "musician": "Émile Waldteufel",
+ "musician_qid": "Q286616",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1634948",
-  "reason": "Claude's stage check: database check: The sentence only says he met two composers at a concert there, not that he performed.",
+  "type": "student_of",
+  "artist": "wd:Q941939",
+  "reason": "Claude's stage check: database check: The sentence means his father, an orchestra leader, not the pianist Lazare Lévy (1882-1964), and states no teaching.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1634948",
+ "matched_to": "Q941939",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Town Hall"
+    "Lazare Levy"
    ],
-   "matched_label": "The Town Hall",
-   "how": "link",
-   "dates": [
-    "1963"
-   ],
+   "matched_label": "Lazare Lévy",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
-     "n": 8,
-     "sentence": "At a 1963 Chamber Chorus concert at New York's Town Hall, Lucier met Gordon Mumma and Robert Ashley, experimental composers who were also directors of the ONCE Festival.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
+     "n": 4,
+     "sentence": "His father, Lazare Levy, led a respected orchestra, and his brother Léon was a successful performer.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q449171|link|student_of|wd:Q553493",
- "musician": "Alvin Lucier",
- "musician_qid": "Q449171",
+ "key": "Q293773|fact|born|wd:Q82142|",
+ "musician": "Estrella Morente",
+ "musician_qid": "Q293773",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q553493",
-  "reason": "Claude's stage check: database check: The sentence only names a conversation with Thomas Moore and says nothing of Arthur Berger.",
+  "role": "born",
+  "place": "wd:Q82142",
+  "reason": "Claude's stage check: database check: The sentence says she was born in Las Gabias, so the province alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q553493",
+ "matched_to": "Q82142",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "Arthur Berger"
+    "Granada"
    ],
-   "matched_label": "Arthur Berger",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Province of Granada",
+   "how": "link",
+   "dates": [
+    "14 August 1980"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
-     "n": 101,
-     "sentence": "*Alvin Lucier in conversation with Thomas Moore",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1350357517",
+     "n": 1,
+     "sentence": "She was born on 14 August 1980 in Las Gabias, Granada in southern Spain.",
      "status": "settled"
     }
    ]

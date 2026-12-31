@@ -1,32 +1,30 @@
 {
- "key": "Q621855|fact|performed|wd:Q5951153|",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q109053|fact|studied|wd:Q7791284|",
+ "musician": "Art Tatum",
+ "musician_qid": "Q109053",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q5951153",
-  "reason": "Claude's stage check: database check: The sentence means Sepah Street in Tehran, but the item is a street in Qazvin.",
+  "role": "studied",
+  "place": "wd:Q7791284",
+  "reason": "Claude's stage check: database check: He attended Jefferson School in Toledo, but the item is a private school in St. Louis, Missouri.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5951153",
+ "matched_to": "Q7791284",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "خیابان سپه"
+    "Jefferson School"
    ],
-   "matched_label": "Sepah Street",
+   "matched_label": "Thomas Jefferson School",
    "how": "searched",
-   "dates": [
-    "۲۴ اردیبهشت ۱۳۲۳"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 171,
-     "sentence": "نخستین اجرای ارکستر ملی، ۲۴ اردیبهشت ۱۳۲۳ در سالن دبستان نظامی، در خیابان سپه تهران، با حضور صبا و رهبری خالقی برگزار شد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
+     "n": 29,
+     "sentence": "Tatum first attended Jefferson School in Toledo, then moved to the School for the Blind in Columbus, Ohio, late in 1924.",
      "status": "settled"
     }
    ]

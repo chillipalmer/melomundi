@@ -1,48 +1,30 @@
 {
- "key": "Q300430|link|played_with|wd:Q7535347",
- "musician": "A Guy Called Gerald",
- "musician_qid": "Q300430",
+ "key": "Q340559|link|student_of|wd:Q4257638",
+ "musician": "Akhmet Zhubanov",
+ "musician_qid": "Q340559",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q7535347",
-  "reason": "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games.",
+  "type": "student_of",
+  "artist": "wd:Q4257638",
+  "reason": "Claude's stage check: database check: The sentence means his father Quan, but the item is the Soviet actor Kuan Lekerov.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7535347",
+ "matched_to": "Q4257638",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Wendy Page"
+    "Қуан"
    ],
-   "matched_label": "Skin Games",
-   "how": "link",
+   "matched_label": "Kuan Lekerov",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 37,
-     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Wendy Page"
-   ],
-   "matched_label": "Skin Games",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 37,
-     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
+     "lang": "kk",
+     "url": "https://kk.wikipedia.org/w/index.php?oldid=3582756",
+     "n": 27,
+     "sentence": "Ашғалиевтен, әкесі Қуаннан, ағасы Құдайбергеннен тәлім алып, музыка өнеріне ден қояды.",
      "status": "settled"
     }
    ]

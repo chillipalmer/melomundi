@@ -1,30 +1,30 @@
 {
- "key": "Q436699|fact|lived|wd:Q8052489|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q3308117|fact|born|wd:Q179325|",
+ "musician": "Michael Coleman",
+ "musician_qid": "Q3308117",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8052489",
-  "reason": "Claude's stage check: database check: The family lived on Buckinbah Station near Yeoval, not in Yeoval itself.",
+  "role": "born",
+  "place": "wd:Q179325",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Knockgrania, near Ballymote, not only County Sligo.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8052489",
+ "matched_to": "Q179325",
  "facts": [
   {
-   "role": "lived",
+   "role": "born",
    "names_as_read": [
-    "Yeoval"
+    "County Sligo"
    ],
-   "matched_label": "Yeoval",
+   "matched_label": "County Sligo",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": 5,
-     "sentence": "Paterson's family lived on the isolated Buckinbah Station near Yeoval NSW until he was five when his father lost his wool clip in a flood and was forced to sell up.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1355448114",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Knockgrania, near Ballymote, County Sligo, Ireland",
      "status": "settled"
     }
    ]

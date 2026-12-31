@@ -1,52 +1,30 @@
 {
- "key": "Q1131682|link|collaborated|wd:Q8049826",
- "musician": "Banda Calypso",
- "musician_qid": "Q1131682",
+ "key": "Q725945|link|work_performed_by|wd:Q16212264",
+ "musician": "Luckey Roberts",
+ "musician_qid": "Q725945",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q8049826",
-  "reason": "Claude's stage check: database check: The sentence means the daughter of Joelma and Ximbinha, not the British DJ Yasmin.",
+  "type": "work_performed_by",
+  "artist": "wd:Q16212264",
+  "reason": "Claude's stage check: database check: The sentence means a show performer, but the item is Molly Williams the firefighter.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q8049826",
+ "matched_to": "Q16212264",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Yasmin"
+    "Molly Williams"
    ],
-   "matched_label": "Yasmin",
-   "how": "searched",
-   "dates": [
-    "fevereiro de 2009"
-   ],
+   "matched_label": "Molly Williams",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73560609",
-     "n": 75,
-     "sentence": "Em fevereiro de 2009, foi lançado o oitavo álbum de estúdio, Amor sem Fim, que contou com a participação especial dos levantadores de toadas David Assayag e Edilson Santana, da dupla Edu & Maraial e da filha de Joelma e Ximbinha, Yasmin.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Yasmin"
-   ],
-   "matched_label": "Yasmin",
-   "how": "searched",
-   "dates": [
-    "fevereiro de 2009"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73560609",
-     "n": 75,
-     "sentence": "Em fevereiro de 2009, foi lançado o oitavo álbum de estúdio, Amor sem Fim, que contou com a participação especial dos levantadores de toadas David Assayag e Edilson Santana, da dupla Edu & Maraial e da filha de Joelma e Ximbinha, Yasmin.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389855818",
+     "n": 119,
+     "sentence": "Many of their successful numbers were performed by famous show celebrities include They wrote successful numbers for such famous show folk as Molly Williams, Nora Bayes, Bert Williams, Al Jolson, Sophie Tucker, and Marie Cahill.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q4967141|link|collaborated|wd:Q939347",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q119257442|fact|performed|wd:Q816843|",
+ "musician": "Raymond Ramnarine",
+ "musician_qid": "Q119257442",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q939347",
-  "reason": "Claude's stage check: database check: The sentence only lists both as participants on the same record, not as working together.",
+  "role": "performed",
+  "place": "wd:Q816843",
+  "reason": "Claude's stage check: database check: The sentence means San Fernando, Trinidad, not the San Fernando Valley in California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q939347",
+ "matched_to": "Q816843",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Sérgio Godinho"
+    "San Fernando"
    ],
-   "matched_label": "Sérgio Godinho",
-   "how": "link",
-   "dates": [],
+   "matched_label": "San Fernando Valley",
+   "how": "searched",
+   "dates": [
+    "January 26, 2013"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 64,
-     "sentence": "Novas vos Trago é um disco com a participação de Amélia Muge, Sérgio Godinho, Gaiteiros de Lisboa, João Afonso e Brigada Victor Jara onde são interpretados dois \"romances\", género de música portuguesa de transmissão oral espalhado por várias partes do mundo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367855476",
+     "n": 2,
+     "sentence": "On January 26, 2013, Ramnarine participated in a singing performance competition in San Fernando, Trinidad.",
      "status": "settled"
     }
    ]

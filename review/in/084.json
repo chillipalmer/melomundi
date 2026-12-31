@@ -1,37 +1,32 @@
 {
- "key": "Q4967141|link|has_member|wd:Q7322612",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q119257442|fact|performed|wd:Q128323|",
+ "musician": "Raymond Ramnarine",
+ "musician_qid": "Q119257442",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q7322612",
-  "reason": "Claude's stage check: database check: The item is a Portuguese footballer, not the band's pianist and accordionist.",
+  "role": "performed",
+  "place": "wd:Q128323",
+  "reason": "Claude's stage check: database check: The sentence says San Fernando, Trinidad, and the fact gives only Trinidad.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7322612",
+ "matched_to": "Q128323",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Ricardo Dias"
+    "Trinidad"
    ],
-   "matched_label": "Ricardo Dias",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Trinidad",
+   "how": "searched",
+   "dates": [
+    "January 26, 2013"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344613903",
-     "n": 21,
-     "sentence": "*Ricardo Dias - piano, flute, accordion and bagpipe",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 106,
-     "sentence": "*Ricardo Dias - Piano, Flauta, Acordeão e Gaita de Foles",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367855476",
+     "n": 2,
+     "sentence": "On January 26, 2013, Ramnarine participated in a singing performance competition in San Fernando, Trinidad.",
      "status": "settled"
     }
    ]

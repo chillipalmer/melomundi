@@ -1,30 +1,30 @@
 {
- "key": "Q806239|link|has_member|wd:Q19842080",
- "musician": "Banda Blanca",
- "musician_qid": "Q806239",
+ "key": "Q6525874|link|played_with|wd:Q112232463",
+ "musician": "Leonard Zhakata",
+ "musician_qid": "Q6525874",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q19842080",
-  "reason": "Claude's stage check: database check: The item is a Venezuelan singer and composer, not the member of this Honduran band.",
+  "type": "played_with",
+  "artist": "wd:Q112232463",
+  "reason": "Claude's stage check: database check: The sentence only lists Chibadura among people who were part of the Sungura Boys, not as playing with Zhakata.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q19842080",
+ "matched_to": "Q112232463",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Armando Martínez"
+    "John Chibadura"
    ],
-   "matched_label": "Armando Martínez",
-   "how": "searched",
+   "matched_label": "John Chibadura",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
-     "n": 49,
-     "sentence": "Como es lógico en los grupos hay cambios de músicos y se retira Adan Rodríguez, Julio Ardón, Jorge Morales, Miguel Martínez y Jerónimo <Amione; entran en su lugar, Edgardo Cuestas, Carlos Vigil y Armando Martínez quienes hasta la fecha están integrados en la Banda Blanca.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1348147102",
+     "n": 5,
+     "sentence": "He started writing his first song in 1986 and was a member of SUNGURA BOYS; Simon Chimbetu, Nicholas Zakariah, John Chibadura, Daiton Somanje, and Leonard Dembo were all part of the SUNGURA BOYS.",
      "status": "settled"
     }
    ]

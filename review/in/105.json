@@ -1,32 +1,32 @@
 {
- "key": "Q715704|link|played_with|wd:Q233371",
- "musician": "China Dolls",
- "musician_qid": "Q715704",
+ "key": "Q4261556|link|has_member|wd:Q5252640",
+ "musician": "ST12",
+ "musician_qid": "Q4261556",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q233371",
-  "reason": "Claude's stage check: database check: Tae in a concert from 2000 is not Taeyeon of Girls' Generation, who debuted years later.",
+  "type": "has_member",
+  "artist": "wd:Q5252640",
+  "reason": "Claude's stage check: database check: The member is the guitarist Diat, formerly of Yovie & Nuno, not the band Yovie & Nuno.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q233371",
+ "matched_to": "Q5252640",
  "facts": [
   {
-   "role": "played_with",
+   "role": "has_member",
    "names_as_read": [
-    "Tae"
+    "Nuno"
    ],
-   "matched_label": "Taeyeon",
-   "how": "searched",
+   "matched_label": "Yovie & Nuno",
+   "how": "link",
    "dates": [
-    "July 2000"
+    "2005–2009"
    ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13487157",
-     "n": 49,
-     "sentence": "*\"GegeMeimei concert\" (with Tae), Taiwan (July 2000)",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
+     "n": 66,
+     "sentence": "* Diat Yovie & Nuno – gitaris (2005–2009)",
      "status": "settled"
     }
    ]

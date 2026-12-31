@@ -1,30 +1,90 @@
 {
- "key": "Q300430|link|influenced_by|wd:Q366714",
- "musician": "A Guy Called Gerald",
- "musician_qid": "Q300430",
+ "key": "Q620990|link|performed_work_by|wd:Q319708",
+ "musician": "Alexandrov Ensemble",
+ "musician_qid": "Q620990",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q366714",
-  "reason": "Claude's stage check: database check: The sentence only says Atkins's music was played on Manchester radio, not that it influenced Gerald.",
+  "type": "performed_work_by",
+  "artist": "wd:Q319708",
+  "reason": "Claude's stage check: database check: The sentence says Alexandrov wrote the song but not that the ensemble performed it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q366714",
+ "matched_to": "Q319708",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "has_member",
    "names_as_read": [
-    "Juan Atkins"
+    "Alexander Vasilyevich Alexandrov",
+    "Александр Васильевич Александров",
+    "А. В. Александров"
    ],
-   "matched_label": "Juan Atkins",
+   "matched_label": "Alexander Alexandrov",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1928–1946",
+    "1928—1946"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 9,
-     "sentence": "Around 1983 with electro booming and early hip hop, breakdancing and b-boy culture from Detroit and Chicago – from producers such as Juan Atkins, Derrick May, Kevin Saunderson was being played by Stu Allan on Piccadilly Radio and imported directly into Manchester's specialist record shops.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
+     "n": 4,
+     "sentence": "It is named for its first director, Alexander Vasilyevich Alexandrov (1883–1946).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
+     "n": 16,
+     "sentence": "Born into a peasant family, Alexander Vasilyevich Alexandrov became the first artistic director of the ensemble, choirmaster, conductor, teacher and the public figure who wrote the music to the State Anthem of the Soviet Union.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
+     "n": 116,
+     "sentence": "* 1928–1946 – Major General Alexander Vasilyevich Alexandrov, People's Artist of the Soviet Union, founding artistic director and conductor of the Ensemble, awarded the Stalin Prize, composed the State Anthem of the Soviet Union and various other songs for the ensemble",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
+     "n": 10,
+     "sentence": "Основным организатором и первым музыкальным руководителем ансамбля стал профессор Московской консерватории имени П. И. Чайковского, впоследствии — народный артист СССР, композитор Александр Васильевич Александров (1883—1946); он возглавлял ансамбль на протяжении Александров на момент создания коллектива был гражданским человеком, возглавить армейский коллектив песни и пляски его убедил Народный комиссар по военным и морским делам СССР Климент Ефремович Ворошилов.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
+     "n": 22,
+     "sentence": "Одновременно тем же орденом был награждён руководитель ансамбля А. В. Александров, а 10 участников, начальник П.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
+     "n": 99,
+     "sentence": "* 1928—1946 — Александр Васильевич Александров, народный артист СССР, лауреат Сталинских премий, доктор искусствоведения, профессор Московской консерватории, генерал-майор.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Alexander Vasilyevich Alexandrov"
+   ],
+   "matched_label": "Alexander Alexandrov",
+   "how": "link",
+   "dates": [
+    "1941"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388601866",
+     "n": 145,
+     "sentence": "It is interesting that \"Svyaschennaya Voyna\", written by Alexander Vasilyevich Alexandrov in 1941, helped Soviet soldiers to protect their Motherland and is still popular in Slovakia, Poland and Bulgaria.",
      "status": "settled"
     }
    ]

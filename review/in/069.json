@@ -1,32 +1,30 @@
 {
- "key": "Q4893307|fact|performed|wd:Q7953894|",
- "musician": "Bernard Kabanda",
- "musician_qid": "Q4893307",
+ "key": "Q1976763|fact|lived|wd:Q1899|",
+ "musician": "Nadezhda Plevitskaya",
+ "musician_qid": "Q1976763",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7953894",
-  "reason": "Claude's stage check: database check: The sentence means WOMAD's Reading festival, but the item is WOMAD Charlton Park near Malmesbury, a different place.",
+  "role": "lived",
+  "place": "wd:Q1899",
+  "reason": "Claude's stage check: database check: The sentence only says she set off for Kyiv to try the stage, not that she made a home or stayed for months there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7953894",
+ "matched_to": "Q1899",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Reading"
+    "Киев"
    ],
-   "matched_label": "WOMAD Charlton Park",
+   "matched_label": "Kyiv",
    "how": "link",
-   "dates": [
-    "1999"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393679106",
-     "n": 1,
-     "sentence": "He had just realised fame in the world music circuit through his appearances at WOMAD in the US and the UK in 1999 before he died of AIDS less than two months after his performance at Womad's Reading festival, aged only 40.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
+     "n": 12,
+     "sentence": "Покинув монастырь, она отправилась в Киев, чтобы попробовать себя на эстраде.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q13056928|fact|born|wd:Q1348|",
- "musician": "Angur Bala",
- "musician_qid": "Q13056928",
+ "key": "Q8961801|fact|lived|wd:Q2482813|",
+ "musician": "Flor Pucarina",
+ "musician_qid": "Q8961801",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1348",
-  "reason": "Claude's stage check: database check: The sentence gives Kashipur in Kolkata, but the fact says only Kolkata.",
+  "role": "lived",
+  "place": "wd:Q2482813",
+  "reason": "Claude's stage check: database check: The sentence says she settled in La Parada, a neighbourhood, and the fact gives only the wider district of La Victoria.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1348",
+ "matched_to": "Q2482813",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "কলকাতা"
+    "Lima"
    ],
-   "matched_label": "Kolkata",
-   "how": "searched",
+   "matched_label": "La Victoria",
+   "how": "correction",
    "dates": [
-    "২৩ জুলাই, ১৯০৬"
+    "1944"
    ],
    "sentences": [
     {
-     "lang": "bn",
-     "url": "https://bn.wikipedia.org/w/index.php?oldid=8983834",
-     "n": 4,
-     "sentence": "তার জন্ম কলকাতার কাশিপুরে।",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175369670",
+     "n": 3,
+     "sentence": "Fue hija de Félix Chávez Tello y Alejandra Rojas Iparraguirre, con quien Leonor llegara a Lima en 1944, radicándose en La Parada, un barrio comercial y dinámico asentamiento de los provincianos marginados de ese entonces en el distrito de La Victoria, la recibió como a una de sus hijas predilectas.",
      "status": "settled"
     }
    ]

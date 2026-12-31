@@ -1,30 +1,30 @@
 {
- "key": "Q115053295|fact|lived|wd:Q813337|",
- "musician": "Blakkayo",
- "musician_qid": "Q115053295",
+ "key": "Q175195|link|collaborated|wd:Q812532",
+ "musician": "Peter Gabriel",
+ "musician_qid": "Q175195",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q813337",
-  "reason": "Claude's stage check: database check: The sentence names the Plaisance neighbourhood in Rose Hill, but the fact gives only the whole town of Beau Bassin-Rose Hill.",
+  "type": "collaborated",
+  "artist": "wd:Q812532",
+  "reason": "Claude's stage check: database check: Bayete in this list of musicians is the keyboardist Todd Cochran (Bayeté), not the South African group.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q813337",
+ "matched_to": "Q812532",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Rose Hill"
+    "Bayete"
    ],
-   "matched_label": "Beau Bassin-Rose Hill",
-   "how": "link",
+   "matched_label": "Bayete",
+   "how": "correction",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240369276",
-     "n": 3,
-     "sentence": "Il grandit dans le quartier difficile de Roche Bois avant de s'installer à l'adolescence dans le quartier de Plaisance à Rose Hill.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394107696",
+     "n": 283,
+     "sentence": "Gabriel is known for choosing top-flight collaborators, from co-producers such as Ezrin, Fripp, Lillywhite and Lanois to musicians such as Natalie Merchant, Elizabeth Fraser, L. Shankar, Trent Reznor, Youssou N'Dour, Larry Fast, Nusrat Fateh Ali Khan, Sinéad O'Connor, Kate Bush, Ane Brun, Paula Cole, John Giblin, Dave Gregory, Peter Hammill, Papa Wemba, Manu Katché, Bayete, Milton Nascimento, Phil Collins, Stewart Copeland and OneRepublic.",
      "status": "settled"
     }
    ]

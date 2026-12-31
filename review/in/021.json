@@ -1,37 +1,30 @@
 {
- "key": "Q318452|link|influenced_by|wd:Q189080",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q10748727|fact|studied|wd:Q10743634|",
+ "musician": "Chế Linh",
+ "musician_qid": "Q10748727",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q189080",
-  "reason": "Claude's stage check: database check: The sentences only say that Dunckel is a fan of and admires Lou Reed, with no influence on Air's music stated.",
+  "role": "studied",
+  "place": "wd:Q10743634",
+  "reason": "Claude's stage check: database check: The sentence means a school named Bồ Đề, but the item is a ward of Hanoi.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q189080",
+ "matched_to": "Q10743634",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "studied",
    "names_as_read": [
-    "Lou Reed"
+    "trường Bồ Đề"
    ],
-   "matched_label": "Lou Reed",
-   "how": "link",
+   "matched_label": "Bồ Đề",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 61,
-     "sentence": "Dunckel later took an interest in what he called the \"English dark rock\" of Siouxsie and the Banshees and Joy Division, while being a fan of David Bowie, Iggy Pop and Lou Reed.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 11,
-     "sentence": "Il admire aussi David Bowie, Iggy Pop et Lou Reed.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
+     "n": 9,
+     "sentence": "Sau chín tháng làm việc, ông dành dụm được một số tiền và quyết định quay lại việc học tại trường Bồ Đề rồi sau đó là trường Nguyễn Công Trứ và trường Chu Văn An - nơi ông học chung và kết thân với 2 người về sau cũng là những nghệ sĩ nổi tiếng là ca sĩ Giang Tử và nhà văn Nguyễn Ngọc Ngạn.",
      "status": "settled"
     }
    ]

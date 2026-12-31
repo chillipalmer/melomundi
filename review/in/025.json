@@ -1,46 +1,32 @@
 {
- "key": "Q318452|link|played_with|wd:Q347986",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q3026925|fact|studied|wd:Q123469425|",
+ "musician": "Didier Bilé",
+ "musician_qid": "Q3026925",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q347986",
-  "reason": "Claude's stage check: database check: The item is the Sex Pistols guitarist, not the touring musician who played with Air in 2007.",
+  "role": "studied",
+  "place": "wd:Q123469425",
+  "reason": "Claude's stage check: database check: The Cocody university is the public one now named Félix Houphouët-Boigny, but the item is a private French-language university.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q347986",
+ "matched_to": "Q123469425",
  "facts": [
   {
-   "role": "played_with",
+   "role": "studied",
    "names_as_read": [
-    "Steve Jones"
+    "université d'Abidjan-Cocody"
    ],
-   "matched_label": "Steve Jones",
+   "matched_label": "Université française d'Abidjan",
    "how": "searched",
    "dates": [
-    "2007"
+    "1990"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 76,
-     "sentence": "They also invited Dave Palmer on their 2004 tour and drummer Earl Harvin, Vincent Taurelle and Steve Jones on their 2007 tour.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 115,
-     "sentence": "* Pocket Symphony (JB Dunckel, Nicolas Godin, Steve Jones, Vincent Taurelle, Earl Harvin)",
-     "status": "settled"
-    },
-    {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 125,
-     "sentence": "* Pocket Symphony (JB Dunckel, Nicolas Godin, Steve Jones, Vincent Taurelle, Earl Harvin)",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241958725",
+     "n": 2,
+     "sentence": "Il fait ses études universitaires à l’université d'Abidjan-Cocody, en 1990 et s’installe sur le campus de Yopougonoù les racines d’un nouveau genre musical voient le jour : le zouglou.",
      "status": "settled"
     }
    ]

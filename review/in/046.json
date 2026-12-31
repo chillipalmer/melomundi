@@ -1,30 +1,120 @@
 {
- "key": "Q5698958|fact|lived|wd:Q119352258|",
- "musician": "Antonio Martín García",
- "musician_qid": "Q5698958",
+ "key": "Q10771464|link|collaborated|wd:Q6480679",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q119352258",
-  "reason": "Claude's stage check: database check: The street is in Cádiz, near the Plaza de la Cruz Verde, not the Calle San Vicente in Seville.",
+  "type": "collaborated",
+  "artist": "wd:Q6480679",
+  "reason": "Claude's stage check: database check: The item is the songwriter Lam Phương, but the sentences name a performer called Phương Lam.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q119352258",
+ "matched_to": "Q6480679",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "calle San Vicente"
+    "Phương Lam"
    ],
-   "matched_label": "Calle San Vicente",
+   "matched_label": "Lam Phương",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1993",
+    "1994",
+    "1996"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=167478908",
-     "n": 1,
-     "sentence": "Desde el 17 de febrero de 2018, su nombre, aparece dando nombre a la Plaza la Cruz Verde compartiendo, a petición suya, cartel con la mítica plaza viñera, cerca de la calle San Vicente, donde pasó su infancia.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 132,
+     "sentence": "* Làng Văn 156 (1993): Lòng Mẹ 2 (LVCD 131), với Phương Lam",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 136,
+     "sentence": "* Làng Văn 182 (1994): Ngẫu Hứng Lý Qua Cầu, với Phương Lam",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 140,
+     "sentence": "* Làng Văn 204 (1996): Qua Ngõ Nhà Em, với Phương Lam",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Lam Phương"
+   ],
+   "matched_label": "Lam Phương",
+   "how": "searched",
+   "dates": [
+    "1996",
+    "2012",
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 71,
+     "sentence": "* TNCD 124 (1996) - Những Khía Cạnh Cuộc Đời (Tình Khúc Lam Phương), với Thế Sơn",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 253,
+     "sentence": "* Tác Giả & Tuyệt Phẩm 1 (2012) - Lam Phương & Trúc Phương",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 254,
+     "sentence": "* Tác Giả & Tuyệt Phẩm 2 (2013) - Tình khúc Lam Phương - Mộng Ước Tình Yêu, với Huy Sinh",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Phương Lam"
+   ],
+   "matched_label": "Lam Phương",
+   "how": "searched",
+   "dates": [
+    "1993",
+    "1994",
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 132,
+     "sentence": "* Làng Văn 156 (1993): Lòng Mẹ 2 (LVCD 131), với Phương Lam",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 136,
+     "sentence": "* Làng Văn 182 (1994): Ngẫu Hứng Lý Qua Cầu, với Phương Lam",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 140,
+     "sentence": "* Làng Văn 204 (1996): Qua Ngõ Nhà Em, với Phương Lam",
      "status": "settled"
     }
    ]

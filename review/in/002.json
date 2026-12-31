@@ -1,48 +1,32 @@
 {
- "key": "Q300430|link|collaborated|wd:Q7535347",
- "musician": "A Guy Called Gerald",
- "musician_qid": "Q300430",
+ "key": "Q620990|fact|based|wd:Q4191032|",
+ "musician": "Alexandrov Ensemble",
+ "musician_qid": "Q620990",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7535347",
-  "reason": "Claude's stage check: database check: The sentence names the singer Wendy Page, but the item is the band Skin Games.",
+  "role": "based",
+  "place": "wd:Q4191032",
+  "reason": "Claude's stage check: database check: The sentence gives the building at No. 20, building 1, and the item is only the street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7535347",
+ "matched_to": "Q4191032",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "based",
    "names_as_read": [
-    "Wendy Page"
+    "Земледельческий переулок, дом 20, строение 1"
    ],
-   "matched_label": "Skin Games",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Zemledelchesky Lane",
+   "how": "searched",
+   "dates": [
+    "2013"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 37,
-     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Wendy Page"
-   ],
-   "matched_label": "Skin Games",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386854123",
-     "n": 37,
-     "sentence": "Essence was Simpson's first song-based rather than dance/club album, featuring guests such as Lou Rhodes, David Simpson, Lady Miss Kier and Wendy Page.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154878203",
+     "n": 57,
+     "sentence": "Александрова, перед зданием Ансамбля по адресу Земледельческий переулок, дом 20, строение 1 был торжественно открыт памятник А.",
      "status": "settled"
     }
    ]

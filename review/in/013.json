@@ -1,37 +1,50 @@
 {
- "key": "Q621855|link|influenced_by|wd:Q255",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q109053|link|teacher_of|wd:Q431656",
+ "musician": "Art Tatum",
+ "musician_qid": "Q109053",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q255",
-  "reason": "Claude's stage check: database check: The sentences say only that he liked Beethoven best and kept a bust of him, not that Beethoven influenced his music.",
+  "type": "teacher_of",
+  "artist": "wd:Q431656",
+  "reason": "Claude's stage check: database check: The sentence only says Tatum encountered Hazel Scott, not that he taught her.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q255",
+ "matched_to": "Q431656",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "influenced",
    "names_as_read": [
-    "بتهوون"
+    "Hazel Scott"
    ],
-   "matched_label": "Ludwig van Beethoven",
+   "matched_label": "Hazel Scott",
+   "how": "searched",
+   "dates": [
+    "1939"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
+     "n": 80,
+     "sentence": "Consequently, biographer Karen Chilton noted that Scott's subsequent recordings beginning in 1939 clearly reflect a distinctive, Tatum-inspired swing style.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Hazel Scott"
+   ],
+   "matched_label": "Hazel Scott",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 36,
-     "sentence": "از میان آهنگسازان غربی بیشتر از همه بتهوون را دوست داشت و مجسمهٔ او را در اتاقش نگهداری می‌کرد.",
-     "status": "settled"
-    },
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 259,
-     "sentence": "او از میان آهنگسازان غربی بیشتر از همه به بتهوون علاقه داشت و مجسمهٔ او را در اتاقش نگهداری می‌کرد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
+     "n": 75,
+     "sentence": "In New York, Tatum encountered a 13-year-old Hazel Scott, who was a musical child prodigy and classical piano student at Juilliard.",
      "status": "settled"
     }
    ]

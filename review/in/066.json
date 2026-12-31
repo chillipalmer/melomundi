@@ -1,30 +1,32 @@
 {
- "key": "Q436699|fact|lived|wd:Q2918297|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q1976763|fact|lived|wd:Q4111588|",
+ "musician": "Nadezhda Plevitskaya",
+ "musician_qid": "Q1976763",
  "mark": {
   "role": "lived",
-  "place": "wd:Q2918297",
-  "reason": "Claude's stage check: database check: The sentence gives the home as Queen Street, Woollahra, more specific than the suburb.",
+  "place": "wd:Q4111588",
+  "reason": "Claude's stage check: database check: The item is a Vinnikovo in Vologda Oblast, not her childhood village in the Kursk region.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2918297",
+ "matched_to": "Q4111588",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Woollahra"
+    "Винниково"
    ],
-   "matched_label": "Woollahra",
+   "matched_label": "Vinnikovo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1911"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": 40,
-     "sentence": "Their first home was in Queen Street, Woollahra.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
+     "n": 49,
+     "sentence": "В 1911 году артистка приобрела владение в Мороскином лесу рядом с селом Винниково, где провела значительную часть своего детства.",
      "status": "settled"
     }
    ]

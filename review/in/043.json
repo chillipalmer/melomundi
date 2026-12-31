@@ -1,37 +1,68 @@
 {
- "key": "Q3619860|link|arranged_work_by|wd:Q5993525",
- "musician": "Antonio María Romeu",
- "musician_qid": "Q3619860",
+ "key": "Q10771464|link|played_with|wd:Q10834328",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q5993525",
-  "reason": "Claude's stage check: database check: The match is a Spanish actor (1898-1958), not the songwriter Manuel Luna who wrote La cleptomanía.",
+  "type": "played_with",
+  "artist": "wd:Q10834328",
+  "reason": "Claude's stage check: database check: The item is Wanbi Tuấn Anh, born in 1987, who cannot be the Tuấn Anh singing on 1987-88 albums.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5993525",
+ "matched_to": "Q10834328",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "Manuel Luna"
+    "Tuấn Anh"
    ],
-   "matched_label": "Manuel Luna",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [
+    "1987",
+    "1988"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365347247",
-     "n": 21,
-     "sentence": "He also arranged songs by Sindo Garay, Rosendo Ruiz, Manuel Corona, Eusebio Delfín, and Manuel Luna, as well as adaptations of classical works by Mozart and Rossini.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 89,
+     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
      "status": "settled"
     },
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173854222",
-     "n": 23,
-     "sentence": "También arreglos a temas como Guarina y Perla marina de (Sindo Garay), Mares y arenas de (Rosendo Ruiz Quevedo), Mercedes de (Manuel Corona), Aquella boca de (Eusebio Delfín) o La cleptomanía de (Manuel Luna) por mencionar algunos.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 107,
+     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Tuấn Anh"
+   ],
+   "matched_label": "Wanbi Tuấn Anh",
+   "how": "searched",
+   "dates": [
+    "1987",
+    "1988"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 89,
+     "sentence": "* Thanh Lan 94 (1987) - Ngẫn Ngơ Sầu (TLCD 28), với Duy Quang, Tuấn Anh, Tuấn Vũ",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 107,
+     "sentence": "* Làng Văn 45 (1988): Sầu Kỷ Nữ (Làng Văn CD 099: Tình Yêu Như Bài Ca), với Tuấn Anh, Tuấn Đạt",
      "status": "settled"
     }
    ]

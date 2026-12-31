@@ -1,32 +1,32 @@
 {
- "key": "Q449171|link|work_performed_by|wd:Q16206743",
- "musician": "Alvin Lucier",
- "musician_qid": "Q449171",
+ "key": "Q919632|fact|performed|wd:Q930361|",
+ "musician": "Eubie Blake",
+ "musician_qid": "Q919632",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q16206743",
-  "reason": "Claude's stage check: database check: Trevor Cox is an academic and broadcaster, plainly not a musician.",
+  "role": "performed",
+  "place": "wd:Q930361",
+  "reason": "Claude's stage check: database check: \"The Goldfield\" is a venue where he played winters, not the town of Goldfield, Nevada.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16206743",
+ "matched_to": "Q930361",
  "facts": [
   {
-   "role": "work_performed_by",
+   "role": "performed",
    "names_as_read": [
-    "Trevor Cox"
+    "Goldfield"
    ],
-   "matched_label": "Trevor Cox",
-   "how": "link",
+   "matched_label": "Goldfield",
+   "how": "searched",
    "dates": [
-    "2014"
+    "1907 to 1914"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1385100012",
-     "n": 114,
-     "sentence": "*I Am Sitting in a Room (1969). Performance by Trevor Cox from 2014 using the acoustics of the Inchindown oil tanks that hold the world record for the ‘longest echo‛.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392683550",
+     "n": 17,
+     "sentence": "Blake played at the Goldfield during the winters from 1907 to 1914, and spent his summers playing clubs in Atlantic City.",
      "status": "settled"
     }
    ]

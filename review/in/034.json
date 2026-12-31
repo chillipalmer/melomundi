@@ -1,50 +1,30 @@
 {
- "key": "Q9609477|link|performed_work_by|wd:Q10343492",
- "musician": "Amado Batista",
- "musician_qid": "Q9609477",
+ "key": "Q919632|link|student_of|wd:Q6759475",
+ "musician": "Eubie Blake",
+ "musician_qid": "Q919632",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q10343492",
-  "reason": "Claude's stage check: database check: The item is the priest Padre Zezinho, not the songwriter José Fernandes.",
+  "type": "student_of",
+  "artist": "wd:Q6759475",
+  "reason": "Claude's stage check: database check: The item is an American judge, not the church organist who was Blake's neighbour.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10343492",
+ "matched_to": "Q6759475",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "José Fernandes"
+    "Margaret Marshall"
    ],
-   "matched_label": "José Fernandes de Oliveira",
+   "matched_label": "Margaret H. Marshall",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
-     "n": 17,
-     "sentence": "Entre outras, tiveram sucesso as músicas \"Serenata\", composta por ele e José Fernandes , \"O Julgamento\", escrita Walter José e Sebastião Ferreira da Silva, \"O Acidente\", de Roberto Ney e Deny Wilson, \"Ah!",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "José Fernandes"
-   ],
-   "matched_label": "José Fernandes de Oliveira",
-   "how": "searched",
-   "dates": [
-    "1998"
-   ],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
-     "n": 20,
-     "sentence": "Em 1998, lançou seu primeiro álbum ao vivo, Amado Batista Ao Vivo, que teve músicas como \"Anjo Bom\", de Sebastião Ferreira da Silva e Ary Gonçalves, \"Seresteiro das Noites\", composta por José Fernandes, \"Vida Cor de Rosa\", escrita por Odair José, Xandó e Ricardo Noronha, além de músicas em parceria com Reginaldo Sodré, como \"Pra Que Fugir de Mim\" e \"Como Na Primeira Vez\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392683550",
+     "n": 14,
+     "sentence": "When Blake was seven, he received music lessons from a neighbor, Margaret Marshall, an organist for the Methodist church.",
      "status": "settled"
     }
    ]

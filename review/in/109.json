@@ -1,30 +1,37 @@
 {
- "key": "Q1134101|link|played_with|wd:Q334652",
- "musician": "Cornershop",
- "musician_qid": "Q1134101",
+ "key": "Q40032609|link|work_arranged_by|wd:Q857641",
+ "musician": "Tomoka Nagasu",
+ "musician_qid": "Q40032609",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q334652",
-  "reason": "Claude's stage check: database check: Touring with Stereolab as separate bands is sharing a bill, not making music together.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q857641",
+  "reason": "Claude's stage check: database check: The arranger is Junzo Ishida, a person, but the item is the band SunSet Swish.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q334652",
+ "matched_to": "Q857641",
  "facts": [
   {
-   "role": "played_with",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "Stereolab"
+    "石田順三"
    ],
-   "matched_label": "Stereolab",
-   "how": "link",
+   "matched_label": "SunSet Swish",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372106555",
-     "n": 15,
-     "sentence": "The band also toured Europe with Beck, Stereolab and Oasis.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=110878473",
+     "n": 91,
+     "sentence": "# 風、薫る 作曲：長須与佳、編曲：石田順三",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=110878473",
+     "n": 93,
+     "sentence": "# 若葉色に吹かれて 作曲：長須与佳、編曲：隆勇人・石田順三",
      "status": "settled"
     }
    ]

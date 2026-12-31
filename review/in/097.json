@@ -1,30 +1,49 @@
 {
- "key": "Q1029506|fact|performed|wd:Q1340365|",
- "musician": "Camilo Sesto",
- "musician_qid": "Q1029506",
+ "key": "Q3918487|fact|born|wd:Q993859|",
+ "musician": "Sardar Ali Takkar",
+ "musician_qid": "Q3918487",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1340365",
-  "reason": "Claude's stage check: database check: The sentence says only Casino Las Vegas, and nothing identifies it as the Westgate resort.",
+  "role": "born",
+  "place": "wd:Q993859",
+  "reason": "Claude's stage check: database check: The sentences give Takkar village as the birth place, but the fact says only Mardan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1340365",
+ "matched_to": "Q993859",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Casino Las Vegas"
+    "Mardan",
+    "مردان"
    ],
-   "matched_label": "Westgate Las Vegas Resort & Casino",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mardan",
+   "how": "link",
+   "dates": [
+    "15 July 1956",
+    "1956",
+    "1956ء"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
-     "n": 91,
-     "sentence": "Después de una gira, Camilo se presentó nuevamente en el Casino Las Vegas con nueva exhibición, producción y arreglos, entre el público se encuentran Priscilla Presley, Julio Iglesias, Miguel Bosé, José Luis Rodríguez y KC and the Sunshine Band, entre otros.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352894559",
+     "n": 0,
+     "sentence": "Sardar Ali Takkar (, born 15 July 1956) in Takkar village (Takht Bai) Mardan is a Pakistani Pashto singer.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1352894559",
+     "n": 6,
+     "sentence": "He was born in 1956 at Takkar village (Takht Bhai) in Mardan, Khyber Pakhtunkhwa, Pakistan.",
+     "status": "settled"
+    },
+    {
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=5474968",
+     "n": 0,
+     "sentence": "سردار علی ٹکر (پیدائش: 15 جولائی 1956ء) پشتو زبان کے گلوکار ہیں اور غنی خان کو ایک نئی جہت میں پیش کرنے کے لیے مشہور ہیں۔ سردار علی ٹکر پیشے کے لحاظ سے مہندس ہیں مگر وجہ شہرت پشتو گائیکی ہے۔ آپ نے پشاور سے اپنی تعلیم مکمل کی اور آپ کو موسیقی میں گراں قدر خدمات کے صلے میں صدر پاکستان کی جانب سے ایوارڈ برائے حسن کارکردگی سے نوازا گیا۔ سردار علی ٹکر 1956ء میں ٹکر گاؤں جو تخت بائی ضلع مردان میں واقع ہے پیدا ہوئے۔ دسویں کا امتحان مقامی سرکاری اسکول سے پاس کیا اور مردان بورڈ میں اول پوزیشن حاصل کی۔ بارہویں کا امتحان امتیازی نمبروں سے گورنمنٹ کالج مردان سے پاس کیا اور پشاور میں انجنئیرنگ کے شعبہ میں داخل ہوئے۔ تعلیم مکمل کرنے کے بعد طویل عرصہ تک کینیڈا اور برطانیہ میں مقیم رہے۔",
      "status": "settled"
     }
    ]

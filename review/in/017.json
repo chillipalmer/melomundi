@@ -1,37 +1,30 @@
 {
- "key": "Q621855|link|influenced_by|wd:Q83326",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q4901706|fact|born|wd:Q7461412|",
+ "musician": "Bhikhari Thakur",
+ "musician_qid": "Q4901706",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q83326",
-  "reason": "Claude's stage check: database check: Bartók is only called a favourite, admired composer; no influence on Saba's music is stated.",
+  "role": "born",
+  "place": "wd:Q7461412",
+  "reason": "Claude's stage check: database check: The infobox states the more specific Qutubpur, but the fact gives only the Shahabad district.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q83326",
+ "matched_to": "Q7461412",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "بلا بارتوک"
+    "Shahabad"
    ],
-   "matched_label": "Béla Bartók",
+   "matched_label": "Shahabad District",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 260,
-     "sentence": "غیر از بتهوون، بلا بارتوک، زلتان کدای و سرگئی پروکوفیف نیز از آهنگسازان مورد علاقهٔ صبا بودند.",
-     "status": "settled"
-    },
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 261,
-     "sentence": "بارتوک را به دلیل این‌که آهنگ‌های محلی کشورش مجارستان را که به برخی نغمه‌های موسیقی ایرانی شباهت دارد، مورد استفاده قرار داده بود، تحسین می‌کرد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387770984",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Qutubpur, Shahabad, Bengal Presidency, British India (now Saran District, Bihar, India)",
      "status": "settled"
     }
    ]

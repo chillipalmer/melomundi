@@ -1,32 +1,32 @@
 {
- "key": "Q2743459|fact|performed|wd:Q19600070|",
- "musician": "Cheikh Raymond Leyris",
- "musician_qid": "Q2743459",
+ "key": "Q4261556|link|has_member|wd:Q447101",
+ "musician": "ST12",
+ "musician_qid": "Q4261556",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q19600070",
-  "reason": "Claude's stage check: database check: The 1954 concert was at the Université populaire, not the later University of Constantine 2.",
+  "type": "has_member",
+  "artist": "wd:Q447101",
+  "reason": "Claude's stage check: database check: Kiki is the Indonesian band's keyboardist, not the British singer Kiki Dee.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q19600070",
+ "matched_to": "Q447101",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Université populaire de Constantine"
+    "Kiki"
    ],
-   "matched_label": "University of Constantine 2",
+   "matched_label": "Kiki Dee",
    "how": "searched",
    "dates": [
-    "1954"
+    "2005–2009"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242675937",
-     "n": 22,
-     "sentence": "En 2011, Bertrand Dicale publie une biographie de Cheikh Raymond, complétée par une anthologie de ses morceaux sortie par Universal, le principal enregistrement disponible jusque-là étant celui d'un concert donné en 1954 à l'Université populaire de Constantine, sorti en 1994 sur le label Al Sur.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
+     "n": 67,
+     "sentence": "* Kiki – keyboard (2005–2009)",
      "status": "settled"
     }
    ]

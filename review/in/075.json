@@ -1,65 +1,32 @@
 {
- "key": "Q4904074|link|work_performed_by|wd:Q3242258",
- "musician": "Biddu",
- "musician_qid": "Q4904074",
+ "key": "Q25621041|fact|born|wd:Q837|",
+ "musician": "Pashupati Sharma",
+ "musician_qid": "Q25621041",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q3242258",
-  "reason": "Claude's stage check: database check: The sentence only says Biddu signed her for an album, not that she performed a work he wrote.",
+  "role": "born",
+  "place": "wd:Q837",
+  "reason": "Claude's stage check: database check: The sentence gives Putalibazar in Syangja District, but the fact says only Nepal.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3242258",
+ "matched_to": "Q837",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Nazia Hassan"
+    "Nepal"
    ],
-   "matched_label": "Nazia Hassan",
-   "how": "link",
-   "dates": [
-    "1980s",
-    "1982"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 10,
-     "sentence": "Following the decline of disco in the Western world, he later found success in Asia during the 1980s, where he launched the careers of the late Pakistani pop singer Nazia Hassan and her brother Zoheb; he produced their debut album Disco Deewane, which charted in fourteen countries and became the best-selling Asian pop album up until that time, and helped the duo eventually sell 60 million records worldwide.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 107,
-     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 112,
-     "sentence": "The 15-year-old teenage Pakistani singer Nazia Hassan became a household name across South Asia.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "Nazia Hassan"
-   ],
-   "matched_label": "Nazia Hassan",
+   "matched_label": "Nepal",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "31 October 1982"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390479729",
-     "n": 107,
-     "sentence": "Riding on the popularity of the song and the film, Biddu decided to sign Nazia Hassan and her brother Zoheb Hassan up for an Urdu pop album, something hitherto not tried in India.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391414404",
+     "n": 0,
+     "sentence": "Pashupati Sharma is a Nepalese folk singer born on 31 October 1982 in Putalibazar Municipality Ward Number 3 of Syangja District, Nepal.",
      "status": "settled"
     }
    ]

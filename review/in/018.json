@@ -1,38 +1,32 @@
 {
- "key": "Q621855|link|teacher_of|wd:Q1681063",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q31766865|fact|born|wd:Q837|",
+ "musician": "Bishnu Majhi",
+ "musician_qid": "Q31766865",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q1681063",
-  "reason": "Claude's stage check: database check: Tanavoli is a sculptor and painter, plainly not a musician.",
+  "role": "born",
+  "place": "wd:Q837",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Ratnapur in Syangja District, not only Nepal.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1681063",
+ "matched_to": "Q837",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "born",
    "names_as_read": [
-    "Parviz Tanavoli",
-    "پرویز تناولی"
+    "Nepal"
    ],
-   "matched_label": "Parviz Tanavoli",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Nepal",
+   "how": "searched",
+   "dates": [
+    "26 June 1986"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390395270",
-     "n": 6,
-     "sentence": "Amongst his many students who went on to become great masters of Persian traditional music were Faramarz Payvar, Manoochehr Sadeghi, Habibollah Badiei, Rahmatollah Badiyi, Abbas Emadi, Ali Tajvidi, Mahmoud Tajbakhsh, Sassan Sepanta, Saeid Gharachorloo, Parviz Yahaghi, Dariush Safvat, Gholam-Hossein Banan, Parviz Tanavoli, Talieh Kamran and Hossein Tehrani.",
-     "status": "settled"
-    },
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 369,
-     "sentence": "ویلن: قدرت‌الله انتظامی، حبیب‌الله بدیعی، رحمت‌الله بدیعی، محمدعلی بهارلو، محمود تاجبخش، علی تجویدی، پرویز تناولی، عبدالله جهان‌پناه، اسماعیل چشم‌آذر، مهدی خالدی، همایون خرم، حسین دهلوی، محمود ذوالفنون، ساسان سپنتا، عباس شاپوری، فرهاد فخرالدینی، ابراهیم قنبری‌مهر، لطف‌الله مفخم پایان، مهدی مفتاح، محمد میرنقیبی، اسدالله ملک، پرویز یاحقی.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373160830",
+     "n": 7,
+     "sentence": "Majhi was born to father, Tara Bahadur Majhi, and mother, Dharma Kumari, on 26 June 1986 (12 Ashad 2043 BS) in Ratnapur VDC of Syangja District in Nepal.",
      "status": "settled"
     }
    ]

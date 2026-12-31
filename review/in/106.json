@@ -1,32 +1,30 @@
 {
- "key": "Q43834|fact|died|wd:Q3798753|",
- "musician": "Clementina de Jesus",
- "musician_qid": "Q43834",
+ "key": "Q7679102|fact|lived|wd:Q850337|",
+ "musician": "Tale Ognenovski",
+ "musician_qid": "Q7679102",
  "mark": {
-  "role": "died",
-  "place": "wd:Q3798753",
-  "reason": "Claude's stage check: database check: The sentence says only Rio de Janeiro, but the item is the neighbourhood of Inhaúma.",
+  "role": "lived",
+  "place": "wd:Q850337",
+  "reason": "Claude's stage check: database check: The sentence says only that he began to play the clarinet in Brusnik, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3798753",
+ "matched_to": "Q850337",
  "facts": [
   {
-   "role": "died",
+   "role": "lived",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Brusnik"
    ],
-   "matched_label": "Inhaúma",
-   "how": "link",
-   "dates": [
-    "19 de julho de 1987"
-   ],
+   "matched_label": "Brusnik,  Bitola",
+   "how": "correction",
+   "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73634980",
-     "n": 0,
-     "sentence": "Clementina de Jesus da Silva (Valença, 7 de fevereiro de 1901 — Rio de Janeiro, 19 de julho de 1987), também conhecida como Tina ou Quelé, foi uma cantora brasileira.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372341014",
+     "n": 191,
+     "sentence": "His music repertoire is folk dances, jazz (besides others he includes works by Benny Goodman and Artie Shaw), concerts from Carl Maria von Weber Mozart and Ernesto Cavallini...This is Tale Ognenovski who began to play the clarinet in the village of Brusnik near Bitola, who with this wooden instrument toured the world and received well-deserved applause wherever he performed.\" Macedonian Radio-Television produced the cassette MP 2137 (1989).",
      "status": "settled"
     }
    ]

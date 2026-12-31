@@ -1,30 +1,32 @@
 {
- "key": "Q1134101|link|played_with|wd:Q11901",
- "musician": "Cornershop",
- "musician_qid": "Q1134101",
+ "key": "Q7821003|fact|died|wd:Q17536420|",
+ "musician": "Tongai Moyo",
+ "musician_qid": "Q7821003",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q11901",
-  "reason": "Claude's stage check: database check: Touring on the same bill as Beck does not state that they made music together.",
+  "role": "died",
+  "place": "wd:Q17536420",
+  "reason": "Claude's stage check: database check: The item is a ruined hospital in Ripon, England, but the sentence means St Anne's Hospital in Harare.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q11901",
+ "matched_to": "Q17536420",
  "facts": [
   {
-   "role": "played_with",
+   "role": "died",
    "names_as_read": [
-    "Beck"
+    "St Anne's Hospital"
    ],
-   "matched_label": "Beck",
-   "how": "link",
-   "dates": [],
+   "matched_label": "St Anne's Hospital",
+   "how": "searched",
+   "dates": [
+    "15 October 2011"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372106555",
-     "n": 15,
-     "sentence": "The band also toured Europe with Beck, Stereolab and Oasis.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393236466",
+     "n": 84,
+     "sentence": "Tongai Moyo succumbed to non-Hodgkin's lymphoma at St Anne's Hospital on the evening of Saturday 15 October 2011 in Harare.",
      "status": "settled"
     }
    ]

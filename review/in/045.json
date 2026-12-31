@@ -1,30 +1,52 @@
 {
- "key": "Q3619860|link|played_with|wd:Q5937784",
- "musician": "Antonio María Romeu",
- "musician_qid": "Q3619860",
+ "key": "Q10771464|link|collaborated|wd:Q7710379",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q5937784",
-  "reason": "Claude's stage check: database check: The item is a Spanish singer, not the flautist of Romeu's Cuban orchestra.",
+  "type": "collaborated",
+  "artist": "wd:Q7710379",
+  "reason": "Claude's stage check: database check: The item is a pop singer, a searched namesake who does not fit the performer on this cải lương excerpts album.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5937784",
+ "matched_to": "Q7710379",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Thanh Thảo"
+   ],
+   "matched_label": "Thanh Thảo",
+   "how": "searched",
+   "dates": [
+    "2000"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 145,
+     "sentence": "* Làng Văn 323 (2000): Trích Đoạn Cải Lương, với Phượng Mai, Thanh Thảo",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "José Antonio Díaz"
+    "Thanh Thảo"
    ],
-   "matched_label": "José Antonio Díaz Fernández",
+   "matched_label": "Thanh Thảo",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2000"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173854222",
-     "n": 12,
-     "sentence": "En los años veinte la orquesta incluye a Francisco Delabart (flauta); Augusto Valdés (clarinete); Juan Quevedo (violín); Aurelio Valdés y Félix Vásquez (güiro); Antonio María Romeu hijo (violín); Pedro Hernández (violín); Dihigo (trompeta); Regueira (trombón) y José Antonio Díaz (flauta).",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 145,
+     "sentence": "* Làng Văn 323 (2000): Trích Đoạn Cải Lương, với Phượng Mai, Thanh Thảo",
      "status": "settled"
     }
    ]

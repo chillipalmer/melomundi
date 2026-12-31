@@ -1,30 +1,32 @@
 {
- "key": "Q436699|fact|born|wd:Q580973|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q1976763|fact|performed|wd:Q15298888|",
+ "musician": "Nadezhda Plevitskaya",
+ "musician_qid": "Q1976763",
  "mark": {
-  "role": "born",
-  "place": "wd:Q580973",
-  "reason": "Claude's stage check: database check: The birth place is Narrambla, near Orange, not Orange itself.",
+  "role": "performed",
+  "place": "wd:Q15298888",
+  "reason": "Claude's stage check: database check: The sentence means a girls' gymnasium in Yaroslavl, but the item is a school in Rostov-on-Don.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q580973",
+ "matched_to": "Q15298888",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Orange, New South Wales"
+    "Екатерининская женская гимназия"
    ],
-   "matched_label": "Orange",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Lyceum № 13",
+   "how": "searched",
+   "dates": [
+    "1913"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: \"Narrambla\", near Orange, New South Wales, Australia",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154427363",
+     "n": 47,
+     "sentence": "В 1913 году, в рамках торжеств, посвящённых 300-летию династии Романовых, Плевицкая пела на приёме для императорской семьи в здании Екатерининской женской гимназии Ярославля.",
      "status": "settled"
     }
    ]

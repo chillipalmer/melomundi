@@ -1,30 +1,32 @@
 {
- "key": "Q621855|link|teacher_of|wd:Q5608827",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q5726566|fact|performed|wd:Q6170844|",
+ "musician": "Bernarda de Utrera",
+ "musician_qid": "Q5726566",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q5608827",
-  "reason": "Claude's stage check: database check: The sentence only lists santur players and does not say he taught them.",
+  "role": "performed",
+  "place": "wd:Q6170844",
+  "reason": "Claude's stage check: database check: The sentence means the tablao Zambra in Madrid, not the village of Zambra in Córdoba province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q5608827",
+ "matched_to": "Q6170844",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "performed",
    "names_as_read": [
-    "حسین صبا"
+    "Zambra"
    ],
-   "matched_label": "Hossein Saba",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Zambra",
+   "how": "searched",
+   "dates": [
+    "1957"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 370,
-     "sentence": "سنتور: فرامرز پایور، منوچهر جهانبگلو، محمد حیدری، رضا شفیعیان، منوچهر صادقی، منصور صارمی، حسین صبا، مرتضی عبدالرسولی، طلیعه کامران، حسین ملک، مهدی ناظمی.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175798966",
+     "n": 6,
+     "sentence": "En ese año, ambas debutaron en el tablao Zambra de Madrid.",
      "status": "settled"
     }
    ]

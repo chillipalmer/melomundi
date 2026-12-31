@@ -1,30 +1,30 @@
 {
- "key": "Q621855|link|member_of|wd:Q6066674",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q109053|fact|lived|osm:way:1069087084|",
+ "musician": "Art Tatum",
+ "musician_qid": "Q109053",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q6066674",
-  "reason": "Claude's stage check: database check: The match is the modern National Orchestra, founded decades after Saba's death, not the earlier ensemble meant.",
+  "role": "lived",
+  "place": "osm:way:1069087084",
+  "reason": "Claude's stage check: database check: The house is in Toledo, Ohio, but the matched street and coordinates are in Los Angeles.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6066674",
+ "matched_to": "osm:way:1069087084",
  "facts": [
   {
-   "role": "member_of",
+   "role": "lived",
    "names_as_read": [
-    "ارکستر ملی"
+    "1123 City Park Avenue"
    ],
-   "matched_label": "Iran's National Orchestra",
-   "how": "searched",
+   "matched_label": "1123 City Park Avenue",
+   "how": "address",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 170,
-     "sentence": "از جمله نوازندگان این ارکستر می‌توان به ابوالحسن صبا، حبیب سماعی، موسی معروفی، علی‌محمد خادم میثاق، عبدالعلی وزیری، جواد بدیع‌زاده، احمد فروتن راد، مهدی برکشلی و مهدی خالدی اشاره کرد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393237873",
+     "n": 349,
+     "sentence": "In 2003, a historical marker was placed outside Tatum's childhood home at 1123 City Park Avenue in Toledo, but by 2017 the unoccupied property was in a state of disrepair.",
      "status": "settled"
     }
    ]

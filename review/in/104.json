@@ -1,30 +1,40 @@
 {
- "key": "Q2962744|fact|lived|wd:Q1007103|",
- "musician": "Cherif Kheddam",
- "musician_qid": "Q2962744",
+ "key": "Q4261556|link|collaborated|wd:Q23823778",
+ "musician": "ST12",
+ "musician_qid": "Q4261556",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1007103",
-  "reason": "Claude's stage check: database check: The item is a former commune in Eure, while the sentence means Épinay-sur-Seine next to Saint-Denis.",
+  "type": "collaborated",
+  "artist": "wd:Q23823778",
+  "reason": "Claude's stage check: database check: The item is a Japanese footballer, not the featured artist Hazama.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1007103",
+ "matched_to": "Q23823778",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Épinay"
+    "Hazama"
    ],
-   "matched_label": "Épinay",
+   "matched_label": "Takashi Hazama",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2023",
+    "2024"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242072755",
-     "n": 4,
-     "sentence": "Cinq ans plus tard il s’installe en France et s'établit à Saint-Denis puis à Épinay.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
+     "n": 140,
+     "sentence": "* \"Harapan Tak Kunjung Usai\" (feat Hazama) (2023)",
+     "status": "settled"
+    },
+    {
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30202172",
+     "n": 141,
+     "sentence": "* \"Cinta Tak Biasa\" (feat Hazama) (2024)",
      "status": "settled"
     }
    ]

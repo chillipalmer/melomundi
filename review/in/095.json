@@ -1,32 +1,30 @@
 {
- "key": "Q1029506|fact|performed|wd:Q6507418|",
- "musician": "Camilo Sesto",
- "musician_qid": "Q1029506",
+ "key": "Q7405395|fact|active|wd:Q49210|",
+ "musician": "Salman Ahmad",
+ "musician_qid": "Q7405395",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q6507418",
-  "reason": "Claude's stage check: database check: The sentence means a venue in Chicago, but the item is a hotel in New Orleans.",
+  "role": "active",
+  "place": "wd:Q49210",
+  "reason": "Claude's stage check: database check: The sentence names the City University of New York, not New York University.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6507418",
+ "matched_to": "Q49210",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "Le Pavillon"
+    "سٹی یونیورسٹی آف نیویارک"
    ],
-   "matched_label": "Le Pavillon Hotel",
+   "matched_label": "New York University",
    "how": "searched",
-   "dates": [
-    "11 de mayo"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=176423668",
-     "n": 110,
-     "sentence": "El 11 de mayo Sesto actúa en Chicago, donde reúne a más de quince mil personas en Le Pavillon.",
+     "lang": "ur",
+     "url": "https://ur.wikipedia.org/w/index.php?oldid=9395675",
+     "n": 0,
+     "sentence": "سلمان احمد ( پیدائش 12 دسمبر 1963) ایک پاکستانی نژاد امریکی موسیقار، راک گٹارسٹ ، فزیشن ، ایکٹوسٹ اور سٹی یونیورسٹی آف نیویارک میں پروفیسر ہیں۔",
      "status": "settled"
     }
    ]

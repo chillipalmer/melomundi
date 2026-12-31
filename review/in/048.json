@@ -1,32 +1,82 @@
 {
- "key": "Q535188|fact|born|wd:Q12574|",
- "musician": "Aristide Bruant",
- "musician_qid": "Q535188",
+ "key": "Q10771464|link|collaborated|wd:Q10824744",
+ "musician": "Hương Lan",
+ "musician_qid": "Q10771464",
  "mark": {
-  "role": "born",
-  "place": "wd:Q12574",
-  "reason": "Claude's stage check: database check: The sentence gives the village of Courtenay, so Loiret alone is less specific than stated.",
+  "type": "collaborated",
+  "artist": "wd:Q10824744",
+  "reason": "Claude's stage check: database check: The searched item appears to be a namesake, the Hanoi folk singer, not the overseas cải lương performer on these 1990s releases.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q12574",
+ "matched_to": "Q10824744",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "Loiret"
+    "Thanh Huyền"
    ],
-   "matched_label": "Loiret",
-   "how": "link",
+   "matched_label": "Thanh Huyen",
+   "how": "searched",
    "dates": [
-    "6 May 1851"
+    "1993",
+    "1994"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1307947942",
-     "n": 3,
-     "sentence": "Born Louis Armand Aristide Bruand in the village of Courtenay, Loiret in France, Bruant left his home in 1866 at age fifteen, following his father's death, to find employment.",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 189,
+     "sentence": "* Phượng Hoàng 53 (1993) - Hương Cau Quê Ngoại, với Chí Tam, Phượng Mai, Thanh Huyền",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 190,
+     "sentence": "* Phượng Hoàng 54 (1993) - Rước Tình Về Với Quê Hương, với Hữu Phước, Chí Tâm, Thanh Huyền",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 268,
+     "sentence": "* Sao Đêm 7 (1994) - Thân Em Như Tấm Lụa Đào với Linh Tuấn, Thanh Huyền",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Thanh Huyền"
+   ],
+   "matched_label": "Thanh Huyen",
+   "how": "searched",
+   "dates": [
+    "1993",
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 189,
+     "sentence": "* Phượng Hoàng 53 (1993) - Hương Cau Quê Ngoại, với Chí Tam, Phượng Mai, Thanh Huyền",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 190,
+     "sentence": "* Phượng Hoàng 54 (1993) - Rước Tình Về Với Quê Hương, với Hữu Phước, Chí Tâm, Thanh Huyền",
+     "status": "settled"
+    },
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75931063",
+     "n": 268,
+     "sentence": "* Sao Đêm 7 (1994) - Thân Em Như Tấm Lụa Đào với Linh Tuấn, Thanh Huyền",
      "status": "settled"
     }
    ]

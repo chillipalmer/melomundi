@@ -1,48 +1,32 @@
 {
- "key": "Q1131682|link|played_with|wd:Q762",
- "musician": "Banda Calypso",
- "musician_qid": "Q1131682",
+ "key": "Q541493|fact|lived|wd:Q4473142|",
+ "musician": "Leonid Utyosov",
+ "musician_qid": "Q541493",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q762",
-  "reason": "Claude's stage check: database check: The sentence means the Brazilian singer Leonardo, not Leonardo da Vinci.",
+  "role": "lived",
+  "place": "wd:Q4473142",
+  "reason": "Claude's stage check: database check: The sentence gives the house at number 21, but the fact has only the street.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q762",
+ "matched_to": "Q4473142",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Leonardo"
+    "Улица Маяковского"
    ],
-   "matched_label": "Leonardo da Vinci",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mayakovskogo Street",
+   "how": "correction",
+   "dates": [
+    "1929—1936"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
-     "n": 84,
-     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Leonardo"
-   ],
-   "matched_label": "Leonardo da Vinci",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386228078",
-     "n": 84,
-     "sentence": "The band continued bringing their musical diversity, among them the mixture of Axe and Calipso the song Chiclete com Calypso which includes the participation of Bell Marques vocalist Chiclete com Banana, a light mixture of country in the song Mais uma Chance which includes the participation of the singer Leonardo, and one taken from Tecnobrega in the song Nessa Balada.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156655774",
+     "n": 839,
+     "sentence": "* В 1996 году на доме по улице Маяковского (бывшая Надеждинская), 21 в Санкт-Петербурге (бывший доходный дом страхового общества «Россия»), в кв.",
      "status": "settled"
     }
    ]

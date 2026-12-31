@@ -1,32 +1,30 @@
 {
- "key": "Q43834|fact|lived|wd:Q8678|",
- "musician": "Clementina de Jesus",
- "musician_qid": "Q43834",
+ "key": "Q108757845|link|has_member|wd:Q107014885",
+ "musician": "The Evening Birds",
+ "musician_qid": "Q108757845",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q8678",
-  "reason": "Claude's stage check: database check: The sentence names the district Osvaldo Cruz in Rio de Janeiro, and the fact gives only the city.",
+  "type": "has_member",
+  "artist": "wd:Q107014885",
+  "reason": "Claude's stage check: database check: Linda is the singer Solomon Linda, not the American band The Linda Lindas.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8678",
+ "matched_to": "Q107014885",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Rio de Janeiro"
+    "Linda"
    ],
-   "matched_label": "Rio de Janeiro",
-   "how": "link",
-   "dates": [
-    "1940"
-   ],
+   "matched_label": "The Linda Lindas",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371027027",
-     "n": 1,
-     "sentence": "Born in Carambita, a district on the outskirts of Valença, south of Rio de Janeiro, she moved with her family when she was eight years old to the district Osvaldo Cruz, in Rio de Janeiro.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369984846",
+     "n": 7,
+     "sentence": "Linda found employment at Johannesburg's Carlton Hotel and started a new group that retained the Evening Birds name.",
      "status": "settled"
     }
    ]

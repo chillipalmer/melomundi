@@ -1,56 +1,30 @@
 {
- "key": "Q338693|link|performed_work_by|wd:Q121655",
- "musician": "Carmélia Alves",
- "musician_qid": "Q338693",
+ "key": "Q2723290|fact|born|wd:Q1165|",
+ "musician": "Sharda Sinha",
+ "musician_qid": "Q2723290",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q121655",
-  "reason": "Claude's stage check: database check: She covered hits sung by Carmen Miranda, and the sentence does not say Miranda wrote them.",
+  "role": "born",
+  "place": "wd:Q1165",
+  "reason": "Claude's stage check: database check: The infobox gives Hulas, Bihar, but the fact says only Bihar.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q121655",
+ "matched_to": "Q1165",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "born",
    "names_as_read": [
-    "Carmen Miranda",
-    "Carmem Miranda"
+    "Bihar"
    ],
-   "matched_label": "Carmen Miranda",
+   "matched_label": "Bihar",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371025851",
-     "n": 7,
-     "sentence": "She was very interested in Carmen Miranda and listened to her music on Rádio Tupi.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73588449",
-     "n": 4,
-     "sentence": "Foi cantora da boate do hotel Copacabana Palace e cantava sambas no estilo de Carmem Miranda.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "Carmen Miranda"
-   ],
-   "matched_label": "Carmen Miranda",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371025851",
-     "n": 8,
-     "sentence": "Alves gained success in the 1950s with the hit \"Sabiá na gaiola.\" She began her career at the Hotel Copacabana in Rio de Janeiro, where she performed covers of hits by Carmen Miranda.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388067412",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Hulas, Bihar, India",
      "status": "settled"
     }
    ]

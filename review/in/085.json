@@ -1,30 +1,30 @@
 {
- "key": "Q4967141|link|collaborated|wd:Q9015054",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q10991541|fact|lived|wd:Q3870|",
+ "musician": "Redsan",
+ "musician_qid": "Q10991541",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q9015054",
-  "reason": "Claude's stage check: database check: Both are only listed as participants on a various-artists album, not as working on the same piece.",
+  "role": "lived",
+  "place": "wd:Q3870",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Majengo in Nairobi, but the fact says only Nairobi.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q9015054",
+ "matched_to": "Q3870",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "João Afonso"
+    "Nairobi"
    ],
-   "matched_label": "João Afonso",
+   "matched_label": "Nairobi",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 64,
-     "sentence": "Novas vos Trago é um disco com a participação de Amélia Muge, Sérgio Godinho, Gaiteiros de Lisboa, João Afonso e Brigada Victor Jara onde são interpretados dois \"romances\", género de música portuguesa de transmissão oral espalhado por várias partes do mundo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391107017",
+     "n": 4,
+     "sentence": "He was raised in the informal housing sector in Majengo in Nairobi, Kenya.",
      "status": "settled"
     }
    ]

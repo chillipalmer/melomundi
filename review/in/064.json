@@ -1,30 +1,30 @@
 {
- "key": "Q436699|fact|lived|wd:Q65924251|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q725945|link|collaborated|wd:Q15524906",
+ "musician": "Luckey Roberts",
+ "musician_qid": "Q725945",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q65924251",
-  "reason": "Claude's stage check: database check: The sentence means Queen Street in Woollahra, Sydney, but the item is a street in the City of London.",
+  "type": "collaborated",
+  "artist": "wd:Q15524906",
+  "reason": "Claude's stage check: database check: The item is a musician born in 1908, but the sentence means the lyricist Howard Johnson (1887-1941).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q65924251",
+ "matched_to": "Q15524906",
  "facts": [
   {
-   "role": "lived",
+   "role": "collaborated",
    "names_as_read": [
-    "Queen Street"
+    "Howard E. Johnson"
    ],
-   "matched_label": "Queen Street",
-   "how": "searched",
+   "matched_label": "Howard E. Johnson",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": 40,
-     "sentence": "Their first home was in Queen Street, Woollahra.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389855818",
+     "n": 172,
+     "sentence": "by Luckey Roberts (composer) with Alex Rogers and Howard E. Johnson (lyrics) Published by Leo Feist, New York.",
      "status": "settled"
     }
    ]

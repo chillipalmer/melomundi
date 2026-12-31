@@ -1,37 +1,30 @@
 {
- "key": "Q318452|link|influenced_by|wd:Q44892",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q10748727|fact|studied|wd:Q4931071|",
+ "musician": "Chế Linh",
+ "musician_qid": "Q10748727",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q44892",
-  "reason": "Claude's stage check: database check: The sentences say only that Dunckel grew up listening to Kraftwerk, which is not a stated influence.",
+  "role": "studied",
+  "place": "wd:Q4931071",
+  "reason": "Claude's stage check: database check: Bo De is a school he attended, but the item is a river.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q44892",
+ "matched_to": "Q4931071",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "studied",
    "names_as_read": [
-    "Kraftwerk"
+    "Bo De"
    ],
-   "matched_label": "Kraftwerk",
-   "how": "link",
+   "matched_label": "Bo De River",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392777549",
-     "n": 59,
-     "sentence": "Dunckel grew up listening to both classical and electronic music, especially Kraftwerk, as well as the 1960s and 1970s music of Serge Gainsbourg.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 10,
-     "sentence": "Jean-Benoît Dunckel grandit en écoutant de la musique classique et de la musique électronique avec des groupes comme Kraftwerk, puis il s'intéresse à ce qu'il appelle le « rock sombre » anglais, avec des groupes comme Siouxsie and the Banshees et Joy Division.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1353410673",
+     "n": 14,
+     "sentence": "He attended Bo De and later Nguyen Cong Tru.",
      "status": "settled"
     }
    ]

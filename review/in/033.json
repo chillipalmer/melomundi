@@ -1,50 +1,32 @@
 {
- "key": "Q9609477|link|collaborated|wd:Q10343492",
- "musician": "Amado Batista",
- "musician_qid": "Q9609477",
+ "key": "Q919632|link|member_of|wd:Q7747682",
+ "musician": "Eubie Blake",
+ "musician_qid": "Q919632",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q10343492",
-  "reason": "Claude's stage check: database check: The item is the priest Padre Zezinho, not the songwriter José Fernandes.",
+  "type": "member_of",
+  "artist": "wd:Q7747682",
+  "reason": "Claude's stage check: database check: The item is a different organisation, not James Reese Europe's Society Orchestra.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q10343492",
+ "matched_to": "Q7747682",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "member_of",
    "names_as_read": [
-    "José Fernandes"
+    "Society Orchestra"
    ],
-   "matched_label": "José Fernandes de Oliveira",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
-     "n": 17,
-     "sentence": "Entre outras, tiveram sucesso as músicas \"Serenata\", composta por ele e José Fernandes , \"O Julgamento\", escrita Walter José e Sebastião Ferreira da Silva, \"O Acidente\", de Roberto Ney e Deny Wilson, \"Ah!",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "José Fernandes"
-   ],
-   "matched_label": "José Fernandes de Oliveira",
+   "matched_label": "The Little Orchestra Society",
    "how": "searched",
    "dates": [
-    "1998"
+    "1912"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73440020",
-     "n": 20,
-     "sentence": "Em 1998, lançou seu primeiro álbum ao vivo, Amado Batista Ao Vivo, que teve músicas como \"Anjo Bom\", de Sebastião Ferreira da Silva e Ary Gonçalves, \"Seresteiro das Noites\", composta por José Fernandes, \"Vida Cor de Rosa\", escrita por Odair José, Xandó e Ricardo Noronha, além de músicas em parceria com Reginaldo Sodré, como \"Pra Que Fugir de Mim\" e \"Como Na Primeira Vez\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392683550",
+     "n": 24,
+     "sentence": "In 1912, Blake began playing in vaudeville with James Reese Europe's Society Orchestra, which accompanied Vernon and Irene Castle's ballroom dance act.",
      "status": "settled"
     }
    ]

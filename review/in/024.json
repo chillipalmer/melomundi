@@ -1,37 +1,52 @@
 {
- "key": "Q318452|link|played_with|wd:Q7358582",
- "musician": "Air",
- "musician_qid": "Q318452",
+ "key": "Q10748727|link|played_with|wd:Q6480679",
+ "musician": "Chế Linh",
+ "musician_qid": "Q10748727",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q7358582",
-  "reason": "Claude's stage check: database check: The sentence means Air's touring keyboardist, not the anti-folk singer Roger Manning.",
+  "artist": "wd:Q6480679",
+  "reason": "Claude's stage check: database check: The sentence names Phương Lam, but the item is the songwriter Lam Phương.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7358582",
+ "matched_to": "Q6480679",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Phương Lam"
+   ],
+   "matched_label": "Lam Phương",
+   "how": "searched",
+   "dates": [
+    "1994"
+   ],
+   "sentences": [
+    {
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
+     "n": 91,
+     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Roger Manning"
+    "Phương Lam"
    ],
-   "matched_label": "Roger Manning",
+   "matched_label": "Lam Phương",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1994"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 38,
-     "sentence": "Pour la tournée de ', Air s'entoure de musiciens américains tels que Justin Meldal-Johnsen à la basse, Brian Kehew et Roger Manning aux claviers et Brian Reitzell à la batterie.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241802742",
-     "n": 109,
-     "sentence": "* Moon Safari (JB Dunckel, Nicolas Godin, Brian Reitzell, Roger Manning , Brian Kehew, Justin Meldal Johnsen)",
+     "lang": "vi",
+     "url": "https://vi.wikipedia.org/w/index.php?oldid=75714005",
+     "n": 91,
+     "sentence": "*1994: Làng Văn 174: Đối diện với Phương Lam",
      "status": "settled"
     }
    ]

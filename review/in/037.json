@@ -1,30 +1,32 @@
 {
- "key": "Q4762297|link|has_member|wd:Q120401617",
- "musician": "Ángel Viloria",
- "musician_qid": "Q4762297",
+ "key": "Q1405092|fact|formed|wd:Q414|",
+ "musician": "Flor de Piedra",
+ "musician_qid": "Q1405092",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q120401617",
-  "reason": "Claude's stage check: database check: The item is a footballer, not the tambora player of the band.",
+  "role": "formed",
+  "place": "wd:Q414",
+  "reason": "Claude's stage check: database check: The sentence only calls the group Argentine, a nationality, and does not say where it was formed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q120401617",
+ "matched_to": "Q414",
  "facts": [
   {
-   "role": "has_member",
+   "role": "formed",
    "names_as_read": [
-    "Luis Quintero"
+    "Argentina"
    ],
-   "matched_label": "Luis Quintero",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Argentina",
+   "how": "searched",
+   "dates": [
+    "agosto de 1999"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1285019611",
-     "n": 2,
-     "sentence": "The band featured Angel Viloria on the accordion (the accordion player was the traditional leader), Ramón E. García on alto saxophone, Luis Quintero on tambora and Dioris Valladares on vocals.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174084035",
+     "n": 0,
+     "sentence": "Flor de Piedra fue una agrupación musical argentina, formada en agosto de 1999.",
      "status": "settled"
     }
    ]

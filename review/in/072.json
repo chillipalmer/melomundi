@@ -1,32 +1,32 @@
 {
- "key": "Q2397929|fact|died|osm:way:554402298|",
- "musician": "Bert Williams",
- "musician_qid": "Q2397929",
+ "key": "Q16733383|link|student_of|wd:Q7273430",
+ "musician": "Nihal Nelson",
+ "musician_qid": "Q16733383",
  "mark": {
-  "role": "died",
-  "place": "osm:way:554402298",
-  "reason": "Claude's stage check: database check: The address is in Harlem, but the geocoded point is far downtown near Chelsea.",
+  "type": "student_of",
+  "artist": "wd:Q7273430",
+  "reason": "Claude's stage check: database check: The sentence says only that a record was released under Chandrasena's guidance, not that Nelson studied with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:way:554402298",
+ "matched_to": "Q7273430",
  "facts": [
   {
-   "role": "died",
+   "role": "student_of",
    "names_as_read": [
-    "2309 Seventh Avenue"
+    "R. A. Chandrasena"
    ],
-   "matched_label": "2309 Seventh Avenue",
-   "how": "address",
+   "matched_label": "R. A. Chandrasena",
+   "how": "searched",
    "dates": [
-    "March 4, 1922"
+    "1963"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393982785",
-     "n": 193,
-     "sentence": "He died at his home, 2309 Seventh Avenue in Manhattan, New York City, on March 4, 1922, at the age of 47.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371454121",
+     "n": 14,
+     "sentence": "Nelson's first recording Lassanata Pipunu Wanamal, written by Munasinghe, was released in SLBC as an EP on 31 March 1963 under the guidance of Chandrasena.",
      "status": "settled"
     }
    ]

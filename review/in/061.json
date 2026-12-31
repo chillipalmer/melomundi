@@ -1,52 +1,47 @@
 {
- "key": "Q1131682|link|played_with|wd:Q8049826",
- "musician": "Banda Calypso",
- "musician_qid": "Q1131682",
+ "key": "Q90811030|link|has_member|wd:Q16944973",
+ "musician": "Loketo",
+ "musician_qid": "Q90811030",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q8049826",
-  "reason": "Claude's stage check: database check: The item is a British DJ and singer, not the daughter of Joelma and Ximbinha.",
+  "type": "has_member",
+  "artist": "wd:Q16944973",
+  "reason": "Claude's stage check: database check: The sentence means Loketo's co-founder, a Congolese singer (Q116751517), but the item is a French musician of the same name.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q8049826",
+ "matched_to": "Q16944973",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "has_member",
    "names_as_read": [
-    "Yasmin"
+    "Jean Baron"
    ],
-   "matched_label": "Yasmin",
-   "how": "searched",
+   "matched_label": "Jean Baron",
+   "how": "link",
    "dates": [
-    "fevereiro de 2009"
+    "années 1990",
+    "1986-1995"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73560609",
-     "n": 75,
-     "sentence": "Em fevereiro de 2009, foi lançado o oitavo álbum de estúdio, Amor sem Fim, que contou com a participação especial dos levantadores de toadas David Assayag e Edilson Santana, da dupla Edu & Maraial e da filha de Joelma e Ximbinha, Yasmin.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
+     "n": 18,
+     "sentence": "Dans les années 1990, les seniors, si on peut les appeler ainsi, ont sorti des albums solo, comme Jean Baron, Lucien Bokilo et Diblo Dibala.",
      "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Yasmin"
-   ],
-   "matched_label": "Yasmin",
-   "how": "searched",
-   "dates": [
-    "fevereiro de 2009"
-   ],
-   "sentences": [
+    },
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73560609",
-     "n": 75,
-     "sentence": "Em fevereiro de 2009, foi lançado o oitavo álbum de estúdio, Amor sem Fim, que contou com a participação especial dos levantadores de toadas David Assayag e Edilson Santana, da dupla Edu & Maraial e da filha de Joelma e Ximbinha, Yasmin.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
+     "n": 23,
+     "sentence": "Le troisième fondateur de Loketo, Jean Baron, a également quitté le groupe.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240714746",
+     "n": 47,
+     "sentence": "* Jean Baron : 1986-1995",
      "status": "settled"
     }
    ]

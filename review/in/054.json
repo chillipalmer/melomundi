@@ -1,60 +1,32 @@
 {
- "key": "Q28039875|link|collaborated|wd:Q4459887",
- "musician": "Babes Wodumo",
- "musician_qid": "Q28039875",
+ "key": "Q1391295|fact|performed|wd:Q3503|",
+ "musician": "Kailash Kher",
+ "musician_qid": "Q1391295",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q4459887",
-  "reason": "Claude's stage check: database check: The match is an American rapper, while the sentence evidently means a South African act.",
+  "role": "performed",
+  "place": "wd:Q3503",
+  "reason": "Claude's stage check: database check: The sentence means the country Congo, not the Congo River.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4459887",
+ "matched_to": "Q3503",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Skillz"
+    "Congo"
    ],
-   "matched_label": "Skillz",
+   "matched_label": "Congo River",
    "how": "searched",
    "dates": [
-    "July 2020",
-    "July of year 2020"
+    "2012"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372002972",
-     "n": 5,
-     "sentence": "In July 2020, she released her second album Idando Kazi which included the hit song,\"eLamont\" featuring Mampintsha (former Big Nuz member) as well as Skillz.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372002972",
-     "n": 15,
-     "sentence": "In July of year 2020, she released her sophomore studio album Idando Kazi via West Ink Records' featuring Mampintsha, Skillz, T.N.S, Madanon, Worst Behavior and many others.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Skillz"
-   ],
-   "matched_label": "Skillz",
-   "how": "searched",
-   "dates": [
-    "July 2020"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372002972",
-     "n": 5,
-     "sentence": "In July 2020, she released her second album Idando Kazi which included the hit song,\"eLamont\" featuring Mampintsha (former Big Nuz member) as well as Skillz.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387700819",
+     "n": 39,
+     "sentence": "In 2012, as part of Kailasa's third Nepal tour, Kher performed in Dhaka (Bangladesh), Nairobi (Kenya), Zimbabwe, Congo, Karachi (Pakistan), and Muscat (Oman).",
      "status": "settled"
     }
    ]

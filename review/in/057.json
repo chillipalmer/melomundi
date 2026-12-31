@@ -1,30 +1,32 @@
 {
- "key": "Q806239|fact|performed|wd:Q2142493|",
- "musician": "Banda Blanca",
- "musician_qid": "Q806239",
+ "key": "Q12611691|link|student_of|wd:Q117133844",
+ "musician": "Lee Saeng-kang",
+ "musician_qid": "Q12611691",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2142493",
-  "reason": "Claude's stage check: database check: The sentence means Calle 8 in Miami, not 8th Street in Manhattan.",
+  "type": "student_of",
+  "artist": "wd:Q117133844",
+  "reason": "Claude's stage check: database check: The sentence means a master of traditional wind instruments, but the item is a South Korean actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2142493",
+ "matched_to": "Q117133844",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Calle 8"
+    "오진석"
    ],
-   "matched_label": "Calle 8",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Oh Jin-seok",
+   "how": "link",
+   "dates": [
+    "1942년"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175422552",
-     "n": 34,
-     "sentence": "* Carnaval de La Calle 8 de Miami",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42542740",
+     "n": 5,
+     "sentence": "1942년부터 이수덕, 지영희, 김문일, 전용선, 오진석, 방태진, 이충선, 한일섭, 임동선, 한주환, 강백천 등 여러 명인에게 단소, 소금, 퉁소, 대금, 피리, 태평소, 쌍피리 등의 여러 관악기들을 사사했다.",
      "status": "settled"
     }
    ]

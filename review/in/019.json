@@ -1,30 +1,32 @@
 {
- "key": "Q621855|link|teacher_of|wd:Q16047091",
- "musician": "Abolhasan Saba",
- "musician_qid": "Q621855",
+ "key": "Q13016417|fact|born|wd:Q13014111|",
+ "musician": "Boonyong Ketkhong",
+ "musician_qid": "Q13016417",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q16047091",
-  "reason": "Claude's stage check: database check: The sentence is only a list of singers and does not say Saba taught him.",
+  "role": "born",
+  "place": "wd:Q13014111",
+  "reason": "Claude's stage check: database check: The sentence states the more specific Wang Sing subdistrict in Bang Khun Thian, but the fact gives only the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16047091",
+ "matched_to": "Q13014111",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "born",
    "names_as_read": [
-    "احمد ابراهیمی"
+    "จังหวัดพระนคร"
    ],
-   "matched_label": "Q16047091",
+   "matched_label": "Phra Nakhon Province",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "28 มีนาคม พ.ศ. 2463"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45204689",
-     "n": 377,
-     "sentence": "آواز: احمد ابراهیمی، ملکه برومند، غلامحسین بنان، حسین خواجه امیری (ایرج)، اکبر گلپایگانی (گلپا)، منوچهر همایون‌پور، رضاقلی‌میرزا ظلی.",
+     "lang": "th",
+     "url": "https://th.wikipedia.org/w/index.php?oldid=13142120",
+     "n": 4,
+     "sentence": "2463 ที่ตำบลวันสิงห์ อำเภอบางขุนเทียน จังหวัดพระนคร เป็นบุตรชายคนโตของนายเที่ยง และนางเขียน เกตุคง บิดามารดามีอาชีพเป็นนักแสดง ซึ่งต้องย้ายสถานที่ประกอบอาชีพบ่อย ๆ เมื่อยังเยาว์จึงอาศัยอยู่กับตาและยายที่จังหวัดสมุทรสาคร ได้รับการศึกษาชั้นต้นที่วัดช่องลม และเริ่มหัดเรียนดนตรีไทยกับละม้าย (หรือทองหล่อ) ซึ่งเป็นครูสอนดนตรี อยู่บ้านข้างวัดหัวแหลม จังหวัดสมุทรสาคร",
      "status": "settled"
     }
    ]

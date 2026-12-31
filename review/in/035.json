@@ -1,32 +1,41 @@
 {
- "key": "Q5672623|fact|formed|wd:Q8717|",
- "musician": "Amigos de Gines",
- "musician_qid": "Q5672623",
+ "key": "Q3066919|fact|born|wd:Q13150172|",
+ "musician": "Farida Parveen",
+ "musician_qid": "Q3066919",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q8717",
-  "reason": "Claude's stage check: database check: The sentence says Gines, Seville, and the fact gives only Seville.",
+  "role": "born",
+  "place": "wd:Q13150172",
+  "reason": "Claude's stage check: database check: The sentence names the village in Kalam Union where she was born, but the fact gives only the union.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q8717",
+ "matched_to": "Q13150172",
  "facts": [
   {
-   "role": "formed",
+   "role": "born",
    "names_as_read": [
-    "Seville"
+    "নাটোর জেলা",
+    "Natore"
    ],
-   "matched_label": "Seville",
-   "how": "searched",
+   "matched_label": "Kalam Union",
+   "how": "correction",
    "dates": [
-    "1969"
+    "১৯৫৪ খ্রিষ্টাব্দের ৩১ ডিসেম্বর",
+    "31 December 1954"
    ],
    "sentences": [
     {
+     "lang": "bn",
+     "url": "https://bn.wikipedia.org/w/index.php?oldid=9223029",
+     "n": 5,
+     "sentence": "ফরিদা পারভীন ১৯৫৪ খ্রিষ্টাব্দের ৩১ ডিসেম্বর নাটোর জেলার সিংড়া উপজেলার কলম ইউনিয়নের শাঔঁল গ্রামে জন্মগ্রহণ করেন।",
+     "status": "settled"
+    },
+    {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1239202513",
-     "n": 0,
-     "sentence": "The Amigos de Gines are a traditional Spanish singing group for the singing of sevillanas formed in Gines, Seville in 1969.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1371232491",
+     "n": 2,
+     "sentence": "Parveen was born on 31 December 1954 in Natore, and was brought up in Kushtia.",
      "status": "settled"
     }
    ]

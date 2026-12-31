@@ -1,39 +1,32 @@
 {
- "key": "Q4967141|fact|formed|wd:Q45412|",
- "musician": "Brigada Victor Jara",
- "musician_qid": "Q4967141",
+ "key": "Q10356440|fact|performed|wd:Q986512|",
+ "musician": "Quinteto Violado",
+ "musician_qid": "Q10356440",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q45412",
-  "reason": "Claude's stage check: database check: The sentences say the members came from Coimbra, not that the group was formed there.",
+  "role": "performed",
+  "place": "wd:Q986512",
+  "reason": "Claude's stage check: database check: The sentence means Fazenda Nova in Pernambuco (Nova Jerusalém theatre), but the item is a municipality in Goiás.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q45412",
+ "matched_to": "Q986512",
  "facts": [
   {
-   "role": "formed",
+   "role": "performed",
    "names_as_read": [
-    "Coimbra"
+    "Fazenda Nova"
    ],
-   "matched_label": "Coimbra",
-   "how": "link",
+   "matched_label": "Fazenda Nova",
+   "how": "searched",
    "dates": [
-    "1975"
+    "outubro de 1971"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344613903",
-     "n": 1,
-     "sentence": "The band was formed in 1975, by a group of young people from Coimbra that was participating in one of the massive literacy campaigns carried out by the provisional governments that administered Portugal in the years after the Carnation Revolution of 1974.",
-     "status": "settled"
-    },
-    {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=72302945",
-     "n": 1,
-     "sentence": "Começou como um grupo informal de jovens de Coimbra e tornou-se um dos mais duradouros e importantes grupos de música tradicional portuguesa.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73089610",
+     "n": 3,
+     "sentence": "Em outubro de 1971, quando se apresentou no Teatro da Nova Jerusalém (Fazenda Nova PE), seus integrantes foram chamados de \"os violados\", nascendo dai o Quinteto Violado.",
      "status": "settled"
     }
    ]

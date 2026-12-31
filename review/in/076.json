@@ -1,32 +1,30 @@
 {
- "key": "Q27967811|link|collaborated|wd:Q9081183",
- "musician": "Black Motion",
- "musician_qid": "Q27967811",
+ "key": "Q7152267|fact|born|wd:Q15260492|",
+ "musician": "Paul Matavire",
+ "musician_qid": "Q7152267",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q9081183",
-  "reason": "Claude's stage check: database check: The sentence means South African trumpeter Mo-T, but the item is American rapper T-Mo.",
+  "role": "born",
+  "place": "wd:Q15260492",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Maranda, in Mwenezi District.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q9081183",
+ "matched_to": "Q15260492",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Mo-T"
+    "Mwenezi District"
    ],
-   "matched_label": "T-Mo",
-   "how": "searched",
-   "dates": [
-    "2019"
-   ],
+   "matched_label": "Mwenezi District",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392110646",
-     "n": 19,
-     "sentence": "Towards the end of 2019, they announced \"Everything\" featuring South African singer Afrotraction and trumpeter Mo-T. The song was released on November 15, 2020.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1333243092",
+     "n": 0,
+     "sentence": "Paul Matavire was a blind Zimbabwean musician and songwriter born in Maranda, Mwenezi District.",
      "status": "settled"
     }
    ]
