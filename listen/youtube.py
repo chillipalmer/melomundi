@@ -8,7 +8,7 @@ import datetime as dt, json, math, os, re, sys, unicodedata, urllib.error, urlli
 
 KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 TODAY = dt.date.today()
-BAD = re.compile(r"\b(interview|documentary|documental|documentaire|biograph\w*|biografia|tutorial|lesson|karaoke|reaction|cover(ed)? by|tribute|"
+BAD = re.compile(r"\b(interview|entrevista|making of|behind the scenes|sampler|documentary|documental|documentaire|biograph\w*|biografia|tutorial|lesson|karaoke|reaction|cover(ed)? by|tribute|"
                  r"lecture|trailer|teaser|podcast|explained|full album|mix(tape)?|dj set|playlist|jukebox|non ?stop|compilation|shorts?|news|"
                  r"how to|reviews?|unboxing|ringtone|slowed|sped up|nightcore|type beat|ai cover|masterclass|quiz|homenagem|homenaje|obituary)\b", re.I)
 
