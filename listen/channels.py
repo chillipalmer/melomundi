@@ -31,7 +31,7 @@ def song(t, names):
     return k.strip()
 
 
-def videos(ch, names, known):
+def videos(ch, names, known, no=()):
     """The channel's most played pieces of music: [ids], [[title, views, known]], how many titles are known."""
     for pre in ("UULP", "UU"):                                # popular videos; all of them, newest first
         r = ask("playlistItems", part="contentDetails", playlistId=pre + ch[2:], maxResults=50)
@@ -45,7 +45,7 @@ def videos(ch, names, known):
     for v in sorted(r["items"], key=lambda v: -int(v.get("statistics", {}).get("viewCount", 0))):
         t = v["snippet"]["title"]; s = song(t, names); hit = any(f" {k} " in f" {key(t)} " for k in known); hits += hit
         n = seconds(v["contentDetails"].get("duration")); views = int(v.get("statistics", {}).get("viewCount", 0))
-        if not 80 <= n <= MOST or not playable(v) or BAD.search(t) or v["snippet"].get("liveBroadcastContent", "none") != "none" or s in seen: continue
+        if not 80 <= n <= MOST or not playable(v) or BAD.search(t) or any(key(k) in key(t) for k in no) or v["snippet"].get("liveBroadcastContent", "none") != "none" or s in seen: continue
         # a song: known as theirs, or a recording YouTube got from the label, or one YouTube itself files under music
         auto = "Provided to YouTube by" in v["snippet"].get("description", "")
         topic = any("usic" in x for x in v.get("topicDetails", {}).get("topicCategories", []))
@@ -53,7 +53,6 @@ def videos(ch, names, known):
         seen.add(s); out.append((v["id"], t, views, hit, n, auto))
     out = [x for x in out if x[4] <= LONG] or sorted(out, key=lambda x: x[4])[:2]      # something long only where there is nothing shorter
     return [x[0] for x in out[:5]], [[x[1][:90], x[2], int(x[3]), x[4], int(x[5])] for x in out[:5]], hits
-
 
 
 def main():
@@ -64,8 +63,9 @@ def main():
     S, R = load("channels.json"), load("channels_review.json")
     old = lambda d, days: (TODAY - dt.date.fromisoformat(d)).days >= days
     ok = json.load(open("listen/channels_ok.json")) if os.path.exists("listen/channels_ok.json") else {}
+    no = json.load(open("listen/channels_no.json"))           # words in titles that aren't songs, by hand
     S = {q: x for q, x in S.items() if q in K}
-    due = [q for q, x in S.items() if x.get("v") and q in ok and (old(x["at"], 20) or x.get("r") != RULES)]
+    due = [q for q, x in S.items() if x.get("v") and q in ok and (old(x["at"], 20) or x.get("r") != RULES or x.get("no") != no.get(q))]
     todo = due + [q for q in K if q not in S and K[q][1]] + [q for q in K if q not in S and not K[q][1]]
     n = 0
     for q in todo:
@@ -84,12 +84,12 @@ def main():
                     if any(a in t or a.replace(" ", "") in t.replace(" ", "") for a in names): cs.append((c["id"], c["snippet"]["title"]))
         best = None
         for c, title in dict.fromkeys(cs):
-            v = videos(c, names, titles)
+            v = videos(c, names, titles, no.get(q, ()))
             if v is None: break
             if how == "name" and not v[2]: continue
             if v[0] and (best is None or v[2] > best[1][2]): best = (c, v, title)
         if LEFT[0] <= 0: break
-        S[q] = {"at": str(TODAY), "r": RULES, **({"c": best[0], "v": best[1][0]} if best else {"c": ch} if ch else {})}; n += 1
+        S[q] = {"at": str(TODAY), "r": RULES, **({"no": no[q]} if q in no else {}), **({"c": best[0], "v": best[1][0]} if best else {"c": ch} if ch else {})}; n += 1
         R[q] = {"at": str(TODAY), "name": name, "how": how, "channel": best[0] if best else ch, "title": best[2] if best else None, "hits": best[1][2] if best else 0, "videos": best[1][1] if best else []}
     S = {q: x for q, x in S.items() if not (x.get("v") and old(x["at"], 29))}
     R = {q: x for q, x in R.items() if x["videos"] and not old(x["at"], 25)}
