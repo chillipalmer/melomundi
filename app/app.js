@@ -598,24 +598,88 @@ function neighbours(id) {          // [{other, type, out}]
   return FL.C.get(id) || [];
 }
 const said = (a, c) => `${esc(nameOf(a))} ${(SAID[c.type] || ["is connected with", "is connected with"])[c.out]} ${esc(nameOf(c.other))}`;
-// where to next: {to, a, b (places), why}
+// Which part of the world a place is in, by the nearest of these points: continent, then the language mostly sung there.
+// Only coarse, for the flights' variety: no border is drawn from it.
+const AREAS = `NA en 45 -75,40 -74,34 -84,30 -90,42 -88,39 -105,34 -118,47 -122,51 -114,61 -150,33.5 -112,32.9 -115.5,32.7 -117.1,35.1 -106.6,29.5 -98.5,27.5 -97.8,26 -81,30 -97,45 -93,37 -95,50 -97,45 -64
+NA fr 47 -72
+LA es 32.3 -116.6,28 -106,25.7 -101,19 -99,21 -89,15 -90,13 -86,10 -84,9 -79.5,23 -82,20.5 -76,18.8 -70.5,18.2 -66.3,10 -66,8 -72,4.6 -74,10.5 -75,3.4 -76.5,-1 -79,-12 -77,-7 -79,-16 -71,-17 -66,-25 -57,-25 -65,-33 -71,-41 -72,-34 -58,-31 -64,-34.5 -56,-45 -68
+LA pt -3 -60,-1.5 -48,-4 -39,-8 -35,-13 -38.5,-16 -49,-20 -44,-23 -43,-23.5 -46.6,-30 -51,-20 -55,-25.5 -50,2.8 -60.7
+CA en 18 -77,10.6 -61.3,13 -59.6,13 -61,17 -62,25 -77,6.5 -58,5.5 -55,17.3 -88.5
+CA fr 19 -72.5,16.2 -61.5,14.6 -61,5 -52.5
+EU en 51.5 -0.1,53.5 -2,55.9 -4,53.3 -6.3,52 -9,51.5 -3.5,57.5 -4
+EU es 40.4 -3.7,41.4 2.2,37.4 -6,43.3 -3,43 -8,39.5 -0.4,28 -16
+EU pt 38.7 -9.1,41.1 -8.3,37.7 -25.6
+EU fr 48.9 2.3,45.7 4.8,43.5 5,44.8 -0.6,48.1 -2,50.5 4.4,42 9
+EU de 52.5 13.4,48.1 11.5,50.1 8.7,53.5 10,51.3 7,48.2 16.4,47 15,47.2 8.5,51 13.7
+EU nl 52.3 4.9,51.1 4
+EU it 41.9 12.5,45.4 9.2,45.5 12,43.8 11.2,40.8 14.3,38 14,39.5 9
+EU no 55.7 12.5,59.3 18,59.9 10.7,60.4 5.3,63.5 16,64 -21,62 -7,68 20
+EU fi 60.2 25,63 27,59.4 25,57 24,54.9 24
+EU pl 52.2 21,50 20,54.3 18.6,51 17,50 14.4,49 17,48.5 19
+EU hu 47.5 19,46.8 24,44.4 26,47 28.5,45.8 21.2
+EU sr 45.8 16,43.9 18.4,44.8 20.5,42 21.4,41.3 19.8,42.7 23.3,42.5 26,46 14.5
+EU el 38 23.7,40.6 23,35.3 25,39 21
+EU ru 55.7 37.6,59.9 30,50.4 30.5,49.8 24,48 35,46.5 30.7,53.9 27.5,56.8 60.6,55 83,62 129,52 104,43 132,56 45
+ME tr 41 29,39.9 32.9,38.4 27.1,37 37,39 41,40.4 49.8
+ME ka 41.7 44.8,40.2 44.5
+ME he 32.1 34.8,31.8 35.1
+ME ar 30 31.2,24 33,33.9 35.5,33.5 36.3,32 36,33.3 44.4,24.7 46.7,21.5 39.2,15.4 44.2,12.8 45,29.4 48,25.2 55.3,23.6 58.5,26 50.5,15.6 32.5,32.9 13.2,36.8 10.2,36.8 3,35.7 -0.6,34 -6.8,31.6 -8,18 -16
+ME fa 35.7 51.4,32.6 51.7,29.6 52.5,36.3 59.6,38 46.3,34.5 69.2,34.3 62.2,38.6 68.8
+AS uz 41.3 69.2,39.7 66.9,37.9 58.4,43.2 76.9,42.9 74.6,51 71
+AS hi 28.6 77.2,31.5 74.3,24.9 67,33.7 73,26.9 75.8,26.8 81,25.3 83,23 72.6,19 72.8,21 79,27.7 85.3,30 67
+AS bn 22.6 88.4,23.8 90.4,26 92,20.3 85.8
+AS ta 13 80.2,17.4 78.5,13 77.6,10 76.3,9 78,6.9 79.9
+AS zh 39.9 116.4,31.2 121.5,30.6 104,23.1 113.3,22.3 114.2,25 121.5,34.3 109,36 103,45.8 126.6,43.8 87.6
+AS bo 29.7 91.1,27.5 89.6,47.9 106.9
+AS ja 35.7 139.7,34.7 135.5,43 141,33.6 130.4,26.3 127.8
+AS ko 37.6 127,35.2 129,39 125.8
+AS th 13.8 100.5,18 102.6,16 104,18.8 99,11.6 104.9,16.8 96.2,21 96
+AS vi 21 105.8,16 108,10.8 106.7
+AS ms 3.1 101.7,1.3 103.8,-6.2 106.8,-7.6 110.5,-8.6 115.2,-7.3 112.7,3.6 98.7,-5 119.5,-3.7 128.2,1.5 110.3
+AS tl 14.6 121,10.3 124,7 125.5
+AF ma 12.6 -8,11.5 -5,9.6 -13.6,13.5 -15,16.7 -3
+AF wo 14.7 -17.4,11.9 -15.6,15 -23.5
+AF yo 6.5 3.4,9 7.5,12 8.5,6.4 2.4,5 7.5
+AF ak 5.6 -0.2,6.7 -1.6,5.3 -4,12.4 -1.5,8.5 -13,6.3 -10.8,13.5 2.1
+AF ln -4.3 15.3,-11.7 27.5,0.5 25,4 11.5,3.9 9.7,0.4 9.5,4.4 18.6,12.1 15
+AF pt -8.8 13.2,-25.9 32.6,-19 35,0.3 6.7
+AF sw -6.8 39.3,-1.3 36.8,-4 39.7,0.3 32.6,-2 30,-3.4 29.4,-11.7 43.3
+AF am 9 38.7,15.3 38.9,2 45.3,9.6 44
+AF mg -18.9 47.5,-23.4 43.7,-20.2 57.5,-21.1 55.5,-4.6 55.5
+AF zu -26.2 28,-29.9 31,-33.9 18.4,-17.8 31,-20.1 28.6,-15.4 28.3,-22.6 17.1,-24.6 25.9,-15.8 35,-29.3 27.5
+OC en -33.9 151.2,-37.8 145,-27.5 153,-31.9 115.9,-34.9 138.6,-12.5 131,-42.9 147.3,-23.7 133.9,-17 145.8,-36.8 174.8,-41.3 174.8,-43.5 172.6
+OC pi 21.3 -157.9,-17.5 -149.6,-13.8 -171.8,-21.1 -175.2,-18.1 178.4,-9.4 147.2,-6 145,-9.4 160,-17.7 168.3,-22.3 166.4,-27.1 -109.4,13.4 144.8,-21.2 -159.8`
+  .split("\n").flatMap(l => { const [land, tongue, ...r] = l.split(" "); return r.join(" ").split(",").map(x => { const [lat, lon] = x.split(" ").map(Number); return { land, tongue, lat, lon }; }); });
+const areaOf = p => p.area ||= AREAS.reduce((m, a) => { const d = km(p, a); return d < m[0] ? [d, a] : m; }, [Infinity, null])[1];
+// how much a flight to a place would be a change: of continent, of language, and away from where the last stops were
+function change(p) {
+  const a = areaOf(p), last = FL.trail.slice(-8).map(areaOf).reverse(), here = last[0];
+  const run = k => { let n = 0; while (last[n] && last[n][k] === a[k]) n++; return n; };
+  const lands = last.filter(x => x.land === a.land).length, tongues = last.filter(x => x.tongue === a.tongue).length;
+  const w = (a.land !== here.land ? 4 : 1) * (a.tongue !== here.tongue ? 2 : 1) / (1 + lands) / (1 + tongues);
+  return { w, stuck: run("tongue") >= 2 || run("land") >= 3 };       // a third in a row in one language, a fourth on one continent
+}
+// where to next: {to, pid, why}
 function nextStop(id) {
   const here = D.P.get(FL.at), fresh = x => x !== id && !FL.seen.has(x) && canFly(x);
   const far = pid => { const p = D.P.get(pid); return p && km(here, p) > FAR; };
-  const opts = [];
+  const pick = opts => opts.map(o => [o, change(D.P.get(o.pid))]).filter(([, c]) => !c.stuck).map(([o, c]) => [o.w * c.w * Math.random(), o]).sort((a, b) => b[0] - a[0])[0]?.[1];
+  let opts = [];
   for (const c of neighbours(id)) if (fresh(c.other) && far(D.loc.get(c.other))) opts.push({ to: c.other, pid: D.loc.get(c.other), why: said(id, c), w: 3 });
   // a place in their own life, and a musician from there
   const been = new Set();
   for (const f of (D.bySubj.get(id) || []).slice().sort(byDate)) if (f.pid && WENT[f.role] && !been.has(f.pid) && far(f.pid)) { been.add(f.pid);
     const xs = (FL.from.get(f.pid) || []).filter(x => fresh(x.id)), o = any(xs);
     if (o) opts.push({ to: o.id, pid: f.pid, why: `${esc(nameOf(id))} ${WENT[f.role]} ${esc(D.P.get(f.pid).name)}, ${o.role === "origin" ? "the home of " + esc(nameOf(o.id)) : `where ${esc(nameOf(o.id))} ${HOME[o.role]}`}`, w: f.role === "performed" ? .6 : 1.5 }); }
-  if (!opts.length) for (const c of neighbours(id)) for (const d of neighbours(c.other))      // through somebody in between
+  const direct = pick(opts); if (direct) return direct;
+  opts = [];                                                                                  // through somebody in between
+  for (const c of neighbours(id)) for (const d of neighbours(c.other))
     if (fresh(d.other) && far(D.loc.get(d.other))) opts.push({ to: d.other, pid: D.loc.get(d.other), why: `${said(id, c)}. ${said(c.other, d)}`, w: 1 });
-  if (opts.length) {       // rather a region not heard lately
-    const fit = o => o.w * (FL.trail.slice(-6).every(p => km(p, D.P.get(o.pid)) > 1500) ? 3 : 1) * Math.random();
-    return opts.map(o => [fit(o), o]).sort((a, b) => b[0] - a[0])[0][1];
-  }
-  const all = FL.all.filter(fresh), xs = all.filter(x => far(D.loc.get(x))), to = any(xs.length ? xs : all.length ? all : FL.all);
+  const via = pick(opts); if (via) return via;
+  const mine = new Set(D.A.get(id)?.genres || []);                                             // somebody of the same genre
+  opts = []; for (const x of FL.all) if (fresh(x) && far(D.loc.get(x))) { const g = D.A.get(x).genres.find(g => mine.has(g)); if (g) opts.push({ to: x, pid: D.loc.get(x), why: `${esc(nameOf(id))} and ${esc(nameOf(x))} have a genre in common: ${esc(nameOf(g))}`, w: 1 }); }
+  const kin = pick(opts); if (kin) return kin;
+  const all = FL.all.filter(fresh), to = pick(all.filter(x => far(D.loc.get(x))).map(x => ({ to: x, pid: D.loc.get(x), w: 1 })))?.to || any(all.length ? all : FL.all);
   return { to, pid: D.loc.get(to), why: "No connection left from here, so a flight into the blue" };
 }
 function startFlight() {

@@ -8,9 +8,14 @@ import datetime as dt, json, math, os, re, sys, unicodedata, urllib.error, urlli
 
 KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 TODAY = dt.date.today()
-BAD = re.compile(r"\b(interview|entrevista|making of|behind the scenes|sampler|documentary|documental|documentaire|biograph\w*|biografia|tutorial|lesson|karaoke|reaction|cover(ed)? by|tribute|"
-                 r"lecture|trailer|teaser|podcast|explained|full album|mix(tape)?|dj set|playlist|jukebox|non ?stop|compilation|shorts?|news|"
-                 r"how to|reviews?|unboxing|ringtone|slowed|sped up|nightcore|type beat|ai cover|masterclass|quiz|homenagem|homenaje|obituary)\b", re.I)
+BAD = re.compile(r"\b(interview\w*|entrevista\w*|entretien|intervista|intervju|making[- ]of|behind the scenes|sampler|document[aá]r\w*|documental|documentaire|biograph\w*|biograf[ií]a|tutorial|lesson|karaoke|reaction|cover(ed)? by|tribute|"
+                 r"lecture|trailer|teaser|podcast|explained|full (album|concert|show)|[aá]lbum completo|album complet|show completo|concierto completo|mix(tape)?|dj set|playlist|jukebox|non ?stop|compilation|shorts?|news|"
+                 r"how to|reviews?|unboxing|ringtone|slowed|sped up|nightcore|type beat|ai cover|masterclass|quiz|homenagem|homenaje|obituary|"
+                 r"backstage|bastidores|soundcheck|vlog|q ?& ?a|announce(s|ment)?|episode|epis[oó]dio|episodio|epk|press conference|speech|discurso|discours|talks? (about|to|with)|speaks? (about|on|to|with)|"
+                 r"story (of|behind)|history of|hist[oó]ria d[aeo]|historia de|histoire d[eu]|tour diary|in the studio|workshop|ted ?x|acervo digital|depoimento|bate[- ]papo|painel|palestra|rehearsal|ensaio|ensayo|r[eé]p[eé]tition|"
+                 r"message (from|to)|mensaje|mensagem|birthday|memoriam|funeral|award speech|acceptance|unplugged full|medley completo|live ?stream|audiobook|reportage|reportaje|report)\b"
+                 r"|интервью|документальн|фильм|репортаж|ドキュメンタリー|インタビュー|인터뷰|采访|訪問|纪录片|紀錄片|مقابلة|لقاء|وثائقي|حوار|مصاحبه|مستند", re.I)
+LONG, MOST = 480, 900                                          # seconds: a song is rarely longer; the most, where there is nothing shorter
 
 
 def key(s):
@@ -51,7 +56,7 @@ def score(v, names):
     """How surely the video is a piece of music by (or with) the musician; 0: not at all."""
     s = v["snippet"]; title, chan, desc = key(s["title"]), key(s["channelTitle"]), s.get("description", "")
     n = seconds(v.get("contentDetails", {}).get("duration"))   # missing for a stream to come
-    if not 80 <= n <= 1500 or not playable(v) or BAD.search(s["title"]) or s.get("liveBroadcastContent", "none") != "none":
+    if not 80 <= n <= MOST or not playable(v) or BAD.search(s["title"]) or s.get("liveBroadcastContent", "none") != "none":
         return 0
     auto = "Provided to YouTube by" in desc
     credit = key(" ".join(x for x in desc.split("\n")[1:4] if "·" in x)) if auto else ""
@@ -64,7 +69,7 @@ def score(v, names):
         if within(a, title): p = max(p, 5 if " " in a or not re.search(r"[a-z]", a) or key(re.split(r"[:–—|-]", s["title"])[0]) == a else 2)
     if p < 5:
         return 0
-    return p + min(math.log10(int(v.get("statistics", {}).get("viewCount", 0)) + 1), 7) / 3.5 - (1 if n > 720 else 0)
+    return p + min(math.log10(int(v.get("statistics", {}).get("viewCount", 0)) + 1), 7) / 3.5 - (1.5 if n > LONG else 0)
 
 
 def main():
@@ -78,13 +83,13 @@ def main():
     want = {q for q, *_ in need if not (have.get("wd:" + q) or [None])[0]}
     S = {q: x for q, x in S.items() if q in want and x.get("hand") == hand.get(q)}
     # every video again after 20 days
-    due = [q for q, x in S.items() if x.get("v") and old(x["at"], 20)]
+    due = [q for q, x in S.items() if x.get("v") and (old(x["at"], 20) or x.get("r") != 2)]
     for i in range(0, len(due), 50):
         d = yt("videos", part="status,contentDetails", id=",".join(S[q]["v"] for q in due[i:i + 50]))
         if d is None: break
-        ok = {v["id"] for v in d["items"] if playable(v)}
+        ok = {v["id"] for v in d["items"] if playable(v) and seconds(v.get("contentDetails", {}).get("duration")) <= MOST}
         for q in due[i:i + 50]:
-            if S[q]["v"] in ok: S[q]["at"] = str(TODAY)
+            if S[q]["v"] in ok: S[q].update(at=str(TODAY), r=2)
             else: del S[q]
     # what could not be looked up again in time goes, whatever the reason
     S = {q: x for q, x in S.items() if not (x.get("v") and old(x["at"], 29))}
@@ -103,7 +108,7 @@ def main():
         vs = d["items"]
         names = [k for k in dict.fromkeys(key(x) for x in [name, *al]) if len(k) > 1]
         best = max(vs, key=lambda v: score(v, names), default=None); p = score(best, names) if best else 0
-        S[q] = {"at": str(TODAY), **({"v": best["id"]} if p else {}), **({"hand": h} if h else {})}
+        S[q] = {"at": str(TODAY), **({"v": best["id"], "r": 2} if p else {}), **({"hand": h} if h else {})}
         R[q] = {"at": str(TODAY), "name": name, "score": round(p, 1), "title": best["snippet"]["title"] if p else None, "channel": best["snippet"]["channelTitle"] if p else None,
                 "others": [[v["snippet"]["title"][:80], v["snippet"]["channelTitle"], v.get("contentDetails", {}).get("duration")] for v in vs[:4]] if not p else []}
     R = {q: x for q, x in R.items() if not old(x["at"], 25)}
