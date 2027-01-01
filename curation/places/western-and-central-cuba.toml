@@ -1,0 +1,12 @@
+# The country side of the punto: from Pinar del Río to Camagüey, not the east
+place = "mm:western-and-central-cuba"
+name = "Western and central Cuba"
+precision = "region"
+lat = 22.5
+lon = -80.9
+radius_m = 250000
+sources = [{ url = "https://wikipedia.com/wiki/Punto_Cubano" }]
+
+[[parent]]
+place = "wd:Q241"
+relation = "country"

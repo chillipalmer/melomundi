@@ -805,7 +805,7 @@ split_from = "uruguayan-candombe-murga-song"
 [timba]
 name = "Timba"
 region = "Caribbean"
-origin = "Cuba"
+origin = "Cuba (Havana)"
 split_from = "timba-cuban-rumba"
 
 [cuban-rumba]
@@ -1453,10 +1453,10 @@ note = "Checked against scholarship, 2 Jan 2027. Nemours Jean-Baptiste, night of
 
 [[timba.fact]]
 role = "originated"
-place = "wd:Q241"   # Cuba
+place = "wd:Q1563"   # Havana
 date = "1988"
-sources = [{ url = "https://en.wikipedia.org/wiki/Timba", quote = "1988, Cuba" }]
-note = "Genre split, approved by Noah"
+sources = [{ url = "https://en.wikipedia.org/wiki/Timba", quote = "1988, Cuba" }, { url = "https://worldmusiccentral.org/artist-profiles-los-van-van/", quote = "the sound of Havana in the 1990s" }]
+note = "Checked against scholarship, 2 Jan 2027. NG La Banda, Havana. Before: Cuba"
 
 [[mariachi.fact]]
 role = "originated"
@@ -5251,14 +5251,15 @@ sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Two-tone_(music_g
 [songo]
 name = "Songo"
 region = "Caribbean"
-origin = "Cuba"
+origin = "Cuba (Havana)"
 wikidata = "Q1756680"
 
 [[songo.fact]]
 role = "originated"
-place = "wd:Q241"
-date = "1970/1974"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Songo_music&oldid=1328974782", quote = "created by the group Los Van Van in the early 1970s" }]
+place = "wd:Q1563"   # Havana
+date = "1969/1974"
+sources = [{ url = "https://www.pbs.org/buenavista/music/a_songo.html", quote = "A modern Afro-Cuban dance-music style originating in Havana, popularized in the 1970s by the group Los Van Van" }, { url = "https://www.timba.com/encyclopedia_pages/juan-formell-y-los-van-van", quote = "the 1969 group made the transition from changüí 68 to the first incarnation of a style which Formell called songo" }]
+note = "Checked against scholarship, 2 Jan 2027. Before: Cuba, 1970/1974"
 
 [twoubadou]
 name = "Twoubadou"
@@ -5476,14 +5477,15 @@ note = "No sourced date"
 [guajira]
 name = "Guajira"
 region = "Caribbean"
-origin = "Cuba"
+origin = "Cuba (Havana)"
 wikidata = "Q787663"
 
 [[guajira.fact]]
 role = "originated"
-place = "wd:Q241"
-date = "1899"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Guajira_(music)&oldid=1388162105", quote = "inaugurated a new genre with his song \"El arroyo que murmura\", the first Cuban guajira" }]
+place = "wd:Q1563"   # Havana
+date = "1896/1899"
+note = "Checked against scholarship, 2 Jan 2027. The theatre guajira: Marín Varona's El brujo, 1896, then Anckermann's El arroyo que murmura, 1899. Before: Cuba, 1899"
+sources = [{ url = "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADn_Varona", quote = "the first Cuban guajira which has been historically documented" }, { url = "https://en.wikipedia.org/w/index.php?title=Guajira_(music)&oldid=1388162105", quote = "inaugurated a new genre with his song \"El arroyo que murmura\", the first Cuban guajira" }]
 
 [musica-popular-colombia]
 name = "Música popular (Colombia)"
@@ -7131,3 +7133,190 @@ place = "wd:Q1563"   # Havana
 date = "1800/1849"
 sources = [{ url = "https://www.pbs.org/buenavista/music/a_habanera.html", quote = "The musical descendant of the contradanza, the habanera or contradanza habanera (Havana-style contradanza)" }, { url = "https://muse.jhu.edu/books/9781592137367/9781592137367-3.pdf" }]
 note = "Checked against scholarship, 2 Jan 2027. In Havana simply the local contradanza, whose earliest surviving piece dates from 1803; the name came from abroad"
+
+[guaracha]
+name = "Guaracha"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q1552806"
+
+[[guaracha.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "17XX"
+sources = [{ url = "https://diariodecuba.com/cultura/1289530836_2121.html", quote = "Se cantaba y bailaba entre el pueblo simple habanero desde el siglo XVIII" }, { url = "https://papiro.unizar.es/ojs/index.php/tropelias/article/view/555/541" }]
+note = "Checked against scholarship, 2 Jan 2027. Older than the bufo theatre that made it famous from 1868; some scholars place its origin in that theatre"
+
+[trova]
+name = "Trova"
+region = "Caribbean"
+origin = "Cuba (Santiago de Cuba)"
+wikidata = "Q2420447"
+
+[[trova.fact]]
+role = "originated"
+place = "wd:Q117040"   # Santiago de Cuba
+date = "1850/1899"
+sources = [{ url = "https://latinpop.fiu.edu/VI%20Los%20trovadores.pdf", quote = "está presente en Cuba posiblemente desde mediados del siglo pasado o antes, especialmente en la zona oriental de Cuba, en Santiago" }, { url = "https://en.culturacubana.net/?p=2150", quote = "emerged in the eastern region of Cuba, specifically in the province of Santiago de Cuba" }]
+note = "Checked against scholarship, 2 Jan 2027. Pepe Sánchez (1856-1918) is called its father"
+
+[nueva-trova]
+name = "Nueva trova"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q497957"
+
+[[nueva-trova.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "1967/1968"
+sources = [{ url = "https://www.memoriachilena.gob.cl/temas/dest.asp?id=nuevacanciontrova", quote = "surgido hacia fines del año 1967 y comienzos de 1968" }, { url = "https://oncubanews.com/sociedad/1968-vi", quote = "en febrero de 1968, la propia Casa convocara a cantar en uno de sus salones, por primera vez, a tres jóvenes" }]
+note = "Checked against scholarship, 2 Jan 2027. Casa de las Américas, Havana; the movement was formally founded in Manzanillo on 2 December 1972"
+
+[filin]
+name = "Filin"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q5393053"
+
+[[filin.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "194X"
+sources = [{ url = "https://www.thecubanhistory.com/?p=72365", quote = "surgida en La Habana y paralelamente en México en la década de los años cuarenta del siglo XX" }, { url = "https://www.ecured.cu/Filin_(género_musical)", quote = "En una casa del callejón de Hammel" }]
+note = "Checked against scholarship, 2 Jan 2027. The circle around Tirso and Ángel Díaz in Callejón de Hammel"
+
+[pachanga]
+name = "Pachanga"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q367751"
+
+[[pachanga.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "1959"
+sources = [{ url = "https://en.wikipedia.org/wiki/La_Pachanga_(song)", quote = "The song was premiered by the Charanga band of the flautist Melquiades Fundora in Havana" }, { url = "https://en.wikipedia.org/wiki/Eduardo_Davidson", quote = "debuted on May 21, 1959, on the CMQ television's musical program" }]
+note = "Checked against scholarship, 2 Jan 2027. Eduardo Davidson's song; its great vogue came in New York about 1960"
+
+[descarga]
+name = "Descarga"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q28219760"
+
+[[descarga.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "195X"
+sources = [{ url = "https://en.wikipedia.com/wiki/Descarga", quote = "it was developed in Havana during the 1950s" }, { url = "https://www.npr.org/sections/altlatino/2018/10/04/654037061/cuban-treasures-unearthed-panart-records-unveils-remastered-jam-sessions" }]
+note = "Checked against scholarship, 2 Jan 2027. Bebo Valdés's session of 1952 and Panart's Cuban Jam Sessions from 1956"
+
+[punto-cubano]
+name = "Punto cubano"
+region = "Caribbean"
+origin = "Cuba (west and centre)"
+wikidata = "Q3410882"
+
+[[punto-cubano.fact]]
+role = "originated"
+place = "mm:western-and-central-cuba"   # Western and central Cuba
+date = "17XX"
+sources = [{ url = "https://latinpop.fiu.edu/III%20Musica%20guajira.pdf", quote = "debe haber sido el primer género musical autóctono que se constituyó como tal en Cuba, posiblemente hacia fines del siglo XVIII" }, { url = "https://wikipedia.com/wiki/Punto_Cubano", quote = "became popular in the western and central regions of Cuba in the 17th century, and consolidated as a genre in the 18th century" }]
+note = "Checked against scholarship, 2 Jan 2027. Also punto guajiro; roots in Andalusia and the Canary Islands"
+
+[changui]
+name = "Changüí"
+region = "Caribbean"
+origin = "Cuba (Guantánamo)"
+wikidata = "Q1062199"
+
+[[changui.fact]]
+role = "originated"
+place = "wd:Q115319"   # Guantánamo Province
+date = "1850/1869"
+sources = [{ url = "https://afropop.org/articles/ben-lapidus-on-changüí-music-of-eastern-cuba", quote = "It probably coalesced sometime around the 1850s, 1860s in the far eastern region of Cuba" }]
+note = "Checked against scholarship, 2 Jan 2027. Benjamin Lapidus, author of the only study in English; Wikipedia says early 19th century"
+
+[tumba-francesa]
+name = "Tumba francesa"
+region = "Caribbean"
+origin = "Cuba (Oriente)"
+wikidata = "Q976802"
+
+[[tumba-francesa.fact]]
+role = "originated"
+place = "wd:Q1500652"   # Oriente Province
+date = "1790/1829"
+sources = [{ url = "https://ich.unesco.org/en/RL/00052", quote = "brought to Cuba by Haitian slaves who were resettled in the island’s eastern regions following the unrest in Haiti during the 1790s" }, { url = "https://ich.unesco.org/es/RL/la-tumba-francesa-00052?RL=00052&lang=fr", quote = "Los primeros testimonios escritos de esta tradición datan de principios del siglo XIX" }]
+note = "Checked against scholarship, 2 Jan 2027. Santiago de Cuba, Guantánamo and Holguín"
+
+[son-montuno]
+name = "Son montuno"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q290869"
+
+[[son-montuno.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "194X"
+sources = [{ url = "https://muse.jhu.edu/book/2531", quote = "the highly influential son montuno style of music he created in the 1940s" }]
+note = "Checked against scholarship, 2 Jan 2027. Arsenio Rodríguez's conjunto in Havana (David F. García); the term itself is older and points to the mountains of Oriente"
+
+[contradanza]
+name = "Contradanza"
+region = "Caribbean"
+origin = "Cuba (Havana)"
+wikidata = "Q1775526"
+
+[[contradanza.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+date = "../1803"
+sources = [{ url = "https://theclassicjournal.uga.edu/index.php/2017/04/09/danzon-de-cuba-music-and-dancing", quote = "the first example of this kind of dance was “San Pascual Bailon” which was published in Havana in 1803" }, { url = "https://muse.jhu.edu/books/9781592137367/9781592137367-3.pdf" }]
+note = "Checked against scholarship, 2 Jan 2027. Carpentier traced it to Saint-Domingue by way of Santiago; Lapique, Galán and Manuel argue for Havana"
+
+[conga]
+name = "Conga"
+region = "Caribbean"
+origin = "Cuba (Santiago de Cuba and Havana)"
+wikidata = "Q1125657"
+
+[[conga.fact]]
+role = "originated"
+place = "wd:Q117040"   # Santiago de Cuba
+sources = [{ url = "https://revistas.unal.edu.co/index.php/ccaribe/article/download/60727/57516/308404" }, { url = "https://en.wikipedia.org/wiki/Conga_(music)", quote = "Santiago de Cuba and Havana" }]
+note = "Checked against scholarship, 2 Jan 2027. Street music of the carnival comparsas; its beginnings are undocumented, so no date"
+
+[[conga.fact]]
+role = "originated"
+place = "wd:Q1563"   # Havana
+sources = [{ url = "https://revistas.unal.edu.co/index.php/ccaribe/article/download/60727/57516/308404" }, { url = "https://en.wikipedia.org/wiki/Conga_(music)", quote = "Santiago de Cuba and Havana" }]
+note = "Checked against scholarship, 2 Jan 2027. Street music of the carnival comparsas; its beginnings are undocumented, so no date"
+
+[pilon]
+name = "Pilón"
+region = "Caribbean"
+origin = "Cuba (Santiago de Cuba)"
+wikidata = "Q23925185"
+
+[[pilon.fact]]
+role = "originated"
+place = "wd:Q117040"   # Santiago de Cuba
+date = "1963"
+sources = [{ url = "https://oncubanews.com/cultura/musica/murio-enrique-bonne-creador-del-ritmo-pilon", quote = "El primer Pilón en grabarse fue “Baila José Ramón”, en 1963" }, { url = "https://www.ecured.cu/Enrique_Bonne_Castillo", quote = "Fue el creador del ritmo Pilón, uno de los más populares en la década de 1960" }]
+note = "Checked against scholarship, 2 Jan 2027. Enrique Bonne with Pacho Alonso, both from Santiago; another source says 1964, Wikipedia the 1950s"
+
+[cubaton]
+name = "Cubatón"
+region = "Caribbean"
+origin = "Cuba (Santiago de Cuba)"
+wikidata = "Q108297222"
+
+[[cubaton.fact]]
+role = "originated"
+place = "wd:Q117040"   # Santiago de Cuba
+date = "2000/2004"
+sources = [{ url = "https://en.wikipedia.org/wiki/Candyman_(singer)", quote = "one of the first artists to use the Jamaican dancehall and ragga musical styles in his compositions, thus creating the first unique cubatón sound in the early 2000s" }, { url = "https://www.revistadelauniversidad.mx/downloads/c3374579-1c9b-474e-b25b-f2e8ee298144/rum-MAY.2019-dossier-regueton-musica-tradicional.pdf", quote = "el movimiento del reguetón en Cuba surgió —por supuesto— en el oriente de la isla" }]
+note = "Checked against scholarship, 2 Jan 2027. Picked up from Jamaican radio; then Havana (Cubanito 20.02)"
