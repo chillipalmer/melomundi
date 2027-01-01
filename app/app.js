@@ -581,11 +581,13 @@ $("#listen").addEventListener("click", e => {
 });
 
 // ---------------------------------------------------------------- flight mode
-// A YouTube video from somewhere in the world; then an aeroplane follows one of that musician's connections to
-// another place, and the musician there is heard. Whole videos, five minutes at most; "Fly on" leaves earlier.
+// A YouTube video from somewhere in the world; then an aeroplane flies to another place, and a musician there is heard.
+// "Anywhere" (the usual mode): any musician, the style of music drawn by lot first, so that a genre with one musician
+// comes up as often as pop. "Linked": the aeroplane follows one of the musician's connections. Whole videos, five minutes at most; "Fly on" leaves earlier.
 const FL = { on: false, seen: new Set(), leg: 0 }, STAY = 5 * 60e3, FAR = 250;
 const canFly = id => isYT(D.L[id]) && D.P.has(D.loc.get(id));
 const km = (a, b) => { const r = Math.PI / 180; return 12742 * Math.asin(Math.min(1, Math.sqrt(Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2))); };
+const flyMode = () => store.get("flymode", "any");
 const any = xs => xs[Math.floor(Math.random() * xs.length)];
 const SAID = { taught: ["taught", "studied with"], member_of: ["was a member of", "had as a member"], influenced: ["influenced", "was influenced by"],
   collaborated: ["worked with", "worked with"], played_with: ["played with", "played with"], performed_work: ["performed works by", "was performed by"],
@@ -656,11 +658,28 @@ function change(p) {
   const a = areaOf(p), last = FL.trail.slice(-8).map(areaOf).reverse(), here = last[0];
   const run = k => { let n = 0; while (last[n] && last[n][k] === a[k]) n++; return n; };
   const lands = last.filter(x => x.land === a.land).length, tongues = last.filter(x => x.tongue === a.tongue).length;
-  const w = (a.land !== here.land ? 4 : 1) * (a.tongue !== here.tongue ? 2 : 1) / (1 + lands) / (1 + tongues);
+  const w = (a.land !== here?.land ? 4 : 1) * (a.tongue !== here?.tongue ? 2 : 1) / (1 + lands) / (1 + tongues);
   return { w, stuck: run("tongue") >= 2 || run("land") >= 3 };       // a third in a row in one language, a fourth on one continent
+}
+// the styles the charts are made of: at most one stop in five, and musicians who have other styles too come after those who don't
+const CHARTS = /\bpop\b|\br&b|hip hop|^(rock|indie|electronic|soul|disco|reggaeton|latin trap|trap|urbano|house|trance|edm|dance|heavy metal|country|new wave|afrobeats)\b/i;
+function anywhere() {
+  const styles = new Map(), charts = g => g !== "" && CHARTS.test(nameOf(g));
+  const before = new Set(store.get("flown", []));                          // nor the last 400 heard on earlier flights
+  for (const x of FL.all) if (!FL.seen.has(x) && !before.has(x)) for (const g of D.A.get(x).genres.length ? D.A.get(x).genres : [""]) push(styles, g, x);
+  const late = FL.styles.slice(-4).some(charts), lots = [...styles.keys()].filter(g => !FL.styles.slice(-30).includes(g) && !(late && charts(g)));
+  const opts = [];
+  for (let i = 0; i < 25 && lots.length; i++) {
+    const g = any(lots), xs = styles.get(g), pure = xs.filter(x => !D.A.get(x).genres.some(charts)), x = any(!charts(g) && pure.length ? pure : xs), pid = D.loc.get(x);
+    if (!charts(g) && !pure.length && Math.random() < .7) continue;        // only chart musicians in this style
+    const c = change(D.P.get(pid)); if (!c.stuck) opts.push([c.w * Math.random(), { to: x, pid, style: g, why: g ? `${esc(nameOf(g))}: ${esc(nameOf(x))}` : `Next: ${esc(nameOf(x))}` }]);
+  }
+  if (opts.length) return opts.sort((a, b) => b[0] - a[0])[0][1];
+  const left = FL.all.filter(x => !FL.seen.has(x)), to = any(left.length ? left : FL.all); return { to, pid: D.loc.get(to), why: `Next: ${esc(nameOf(to))}` };
 }
 // where to next: {to, pid, why}
 function nextStop(id) {
+  if (flyMode() === "any") return anywhere();
   const here = D.P.get(FL.at), fresh = x => x !== id && !FL.seen.has(x) && canFly(x);
   const far = pid => { const p = D.P.get(pid); return p && km(here, p) > FAR; };
   const pick = opts => opts.map(o => [o, change(D.P.get(o.pid))]).filter(([, c]) => !c.stuck).map(([o, c]) => [o.w * c.w * Math.random(), o]).sort((a, b) => b[0] - a[0])[0]?.[1];
@@ -688,17 +707,20 @@ function startFlight() {
   for (const a of FL.all) { const had = new Set(); for (const f of (D.bySubj.get(a) || []).slice().sort(byDate)) if (HOME[f.role] && f.pid && !had.has(f.pid)) { had.add(f.pid); push(FL.from, f.pid, { id: a, role: f.role }); } }
   const v = hist[hist.length - 1], open1 = v?.t === "artist" && !$("#info").hidden && canFly(v.id) ? v.id : null;
   const pool = S.genre ? FL.all.filter(inGenre) : [];
-  const first = open1 || any(pool.length ? pool : FL.all);
-  Object.assign(FL, { on: true, seen: new Set(), trail: [], at: D.loc.get(first), why: "", leg: FL.leg + 1 });
+  Object.assign(FL, { seen: new Set(), trail: [], styles: [] });
+  const first = open1 || (pool.length ? any(pool) : flyMode() === "any" ? anywhere().to : any(FL.all));
+  Object.assign(FL, { on: true, at: D.loc.get(first), why: "", leg: FL.leg + 1 });
   if (innerWidth < 760) $("#collapse").click();
   flyButton(); arrive({ to: first, pid: FL.at, why: "" }, true);
 }
+const flyModes = () => { for (const b of document.querySelectorAll("[data-flymode]")) b.setAttribute("aria-pressed", b.dataset.flymode === flyMode()); };
+flyModes(); $("#flymodes").addEventListener("click", e => { const b = e.target.closest("[data-flymode]"); if (b) { store.set("flymode", b.dataset.flymode); flyModes(); } });
 const flyButton = () => { $("#fly").textContent = FL.on ? "End the flight" : "✈ Take a flight"; $("#fly").classList.toggle("strong", !FL.on); };
 // the musician's videos one at a time, in no fixed order
 const videosOf = id => { const [k, x] = D.L[id]; return k === "v" ? x.slice().sort(() => Math.random() - .5) : [x]; };
 function arrive(stop, first) {
   clearTimeout(FL.timer); clearPlane();
-  const p = D.P.get(stop.pid); Object.assign(FL, { id: stop.to, at: stop.pid, why: stop.why, flying: false, heard: false }); FL.seen.add(stop.to); FL.trail.push(p);
+  const p = D.P.get(stop.pid); Object.assign(FL, { id: stop.to, at: stop.pid, why: stop.why, flying: false, heard: false }); FL.seen.add(stop.to); store.set("flown", [...store.get("flown", []).filter(x => x !== stop.to), stop.to].slice(-400)); FL.trail.push(p); FL.styles.push(stop.style ?? D.A.get(stop.to).genres[0] ?? "");
   open({ t: "artist", id: stop.to }); if (innerWidth < 760) minimise(true);
   if (map.getSource("hl")) { highlight(null); map.getSource("hl").setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); applyVisibility(); }
   FL.videos = videosOf(stop.to); play(stop.to, false, FL.videos[0]);
