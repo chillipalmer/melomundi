@@ -1446,10 +1446,10 @@ note = "Genre split, approved by Noah. Checked against the articles 29 Dec 2026"
 
 [[kompa.fact]]
 role = "originated"
-place = "wd:Q790"   # Haiti
+place = "wd:Q34261"   # Port-au-Prince
 date = "1955"
-sources = [{ url = "https://en.wikipedia.org/wiki/Compas", quote = "1955, Haiti" }]
-note = "Genre split, approved by Noah"
+sources = [{ url = "https://lenouvelliste.com/en/article/258266/pour-les-70-ans-du-compas-direct-40-groupes-qui-ont-marque-levolution-de-ce-genre-musical", quote = "a nightclub near Place Sainte-Anne in Port-au-Prince" }]
+note = "Checked against scholarship, 2 Jan 2027. Nemours Jean-Baptiste, night of 25 to 26 July 1955"
 
 [[timba.fact]]
 role = "originated"
@@ -1467,10 +1467,17 @@ note = "Genre split, approved by Noah"
 
 [[norteno.fact]]
 role = "originated"
-place = "wd:Q96"
+place = "wd:Q15282"   # Nuevo León
 date = "1870/1899"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Norte%C3%B1o_%28music%29&oldid=1393561050", quote = "Late 19th Century, Northeastern Mexico" }, { url = "https://en.wikipedia.org/wiki/Norteño_(music)", quote = "Late 19th Century, Northeastern Mexico" }]
-note = "Genre split, approved by Noah; the source says northeastern Mexico, which has no Wikidata item. Checked against the articles 29 Dec 2026"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Norte%C3%B1o_%28music%29&oldid=1393561050", quote = "Late 19th Century, Northeastern Mexico" }, { url = "https://www.redalyc.org/journal/139/13964406014/13964406014.pdf" }]
+note = "Checked against scholarship, 2 Jan 2027. Northeastern Mexico, which has no Wikidata item: Nuevo León and Tamaulipas stand for it"
+
+[[norteno.fact]]
+role = "originated"
+place = "wd:Q80007"   # Tamaulipas
+date = "1870/1899"
+sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Norte%C3%B1o_%28music%29&oldid=1393561050", quote = "Late 19th Century, Northeastern Mexico" }]
+note = "Checked against scholarship, 2 Jan 2027. Northeastern Mexico, which has no Wikidata item: Nuevo León and Tamaulipas stand for it"
 
 [[tejano.fact]]
 role = "originated"
@@ -4940,9 +4947,10 @@ wikidata = "Q16986699"
 
 [[cha-cha-cha.fact]]
 role = "originated"
-place = "wd:Q241"
-date = "1950/1954"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cha-cha-ch%C3%A1_(music)&oldid=1327051870", quote = "developed from the danzón-mambo in the early 1950s" }]
+place = "wd:Q1563"   # Havana
+date = "1951/1953"
+sources = [{ url = "https://www.pbs.org/buenavista/music/a_chachacha.html", quote = "originated around 1953 in the charangas of Havana" }, { url = "https://en.wikipedia.org/wiki/La_enga%C3%B1adora", quote = "a song he composed in Havana sometime in 1951" }]
+note = "Checked against scholarship, 2 Jan 2027. Enrique Jorrín with the Orquesta América"
 
 [chutney]
 name = "Chutney"
@@ -5781,22 +5789,15 @@ note = "Its present form dates from 1949"
 [cueca]
 name = "Cueca"
 region = "Latin America"
-origin = "Chile / Bolivia"
+origin = "Chile"
 wikidata = "Q766240"
 
 [[cueca.fact]]
 role = "originated"
-place = "wd:Q298"
-date = "1775/1799"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cueca&oldid=1366107241", quote = "It dates back to the late 18th century, and its origin is disputed" }]
-note = "The origin is disputed"
-
-[[cueca.fact]]
-role = "originated"
-place = "wd:Q750"
-date = "1775/1799"
-sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Cueca&oldid=1366107241", quote = "It dates back to the late 18th century, and its origin is disputed" }]
-note = "The origin is disputed"
+place = "wd:Q298"   # Chile
+date = "1824/1825"
+sources = [{ url = "https://www.memoriachilena.gob.cl/602/w3-article-93131.html", quote = "había llegado a Chile en el siglo XIX, precisamente hacia el año 1824" }, { url = "https://revistas.ucm.es/index.php/CMIB/article/download/61172/4564456547840/4564456554240", quote = "su arribo al país desde Lima" }]
+note = "Checked against scholarship, 2 Jan 2027. Grew out of the zamacueca, which came from Lima; it spread from Chile to Bolivia and Argentina. Claro Valdés argued for an older Arab-Andalusian root"
 
 [reggae-en-espanol]
 name = "Reggae en español"
@@ -6851,3 +6852,135 @@ place = "wd:Q5465"
 date = "1887"
 sources = [{ url = "https://en.wikipedia.org/w/index.php?title=Kaapse_Klopse&oldid=1343789946", quote = "It is estimated that the first carnival troupe was organised in 1887" }]
 note = "the custom since the mid-19th century"
+
+[trap]
+name = "Trap"
+region = "Global / North America & UK"
+origin = "USA (Atlanta)"
+wikidata = "Q2913982"
+
+[[trap.fact]]
+role = "originated"
+place = "wd:Q23556"   # Atlanta
+date = "1995/2003"
+sources = [{ url = "https://online.berklee.edu/takenote/trap-music-where-it-came-from-and-where-its-going/", quote = "In 1995, Atlanta-based hip-hop group Goodie Mob was one of the first on record to use the term" }, { url = "https://www.npr.org/transcripts/1193297765", quote = "In 2003, T.I. and other Atlanta rappers created new subgenre of rap" }]
+note = "Checked against scholarship, 2 Jan 2027. From the word's first use on record to the genre under that name"
+
+[miami-bass]
+name = "Miami bass"
+region = "Global / North America & UK"
+origin = "USA (Miami)"
+wikidata = "Q546206"
+
+[[miami-bass.fact]]
+role = "originated"
+place = "wd:Q8652"   # Miami
+date = "1985"
+sources = [{ url = "https://en.wikipedia.org/wiki/MC_ADE", quote = "His 1985 single, \"Bass Rock Express\", is considered to be the start of Miami bass" }, { url = "https://www.wlrn.org/post/miami-bass-king-performance-recalls-history-miami-bass" }]
+note = "Checked against scholarship, 2 Jan 2027. Liberty City and the other Black neighbourhoods"
+
+[son-jarocho]
+name = "Son jarocho"
+region = "Latin America"
+origin = "Mexico (Veracruz)"
+wikidata = "Q1797650"
+
+[[son-jarocho.fact]]
+role = "originated"
+place = "mm:sotavento-veracruz"   # southern Veracruz
+date = "17XX"
+sources = [{ url = "https://digitalcc.coloradocollege.edu/record/3586/files/Son_Jarocho__A_Transnational_Cultural_Exchange_and_the_Revitalization_of_a_Traditional_Music_Form_PDF.pdf", quote = "originates in a tropical region referred to as the Sotavento" }, { url = "https://en.wikipedia.org/wiki/Son_jarocho", quote = "18th century Veracruz" }]
+note = "Checked against scholarship, 2 Jan 2027. Traced back to at least 1776, when a colonial edict banned El Chuchumbé"
+
+[currulao]
+name = "Currulao"
+region = "Latin America"
+origin = "Colombia / Ecuador (Pacific coast)"
+wikidata = "Q5794983"
+
+[[currulao.fact]]
+role = "originated"
+place = "mm:pacific-coast-of-southern-colombia"   # Pacific coast of southern Colombia
+sources = [{ url = "https://festival.si.edu/2009/las-americas/cantadoras-del-pacifico/smithsonian", quote = "the traditional music of the Colombian Pacific coast" }]
+note = "Checked against scholarship, 2 Jan 2027. No sourced date"
+
+[[currulao.fact]]
+role = "originated"
+place = "wd:Q335526"   # Esmeraldas Province
+sources = [{ url = "https://folklife.si.edu/magazine/women-marimberas-of-colombia-ecuador", quote = "this region and the Esmeraldas province in Ecuador were one and the same" }]
+note = "Checked against scholarship, 2 Jan 2027. The marimba tradition spans today's border. No sourced date"
+
+[sanjuanito]
+name = "Sanjuanito"
+region = "Latin America"
+origin = "Ecuador (Imbabura)"
+wikidata = "Q6120148"
+
+[[sanjuanito.fact]]
+role = "originated"
+place = "wd:Q321863"   # Imbabura Province
+sources = [{ url = "https://repositorio.flacsoandes.edu.ec/bitstream/10469/9904/1/REXTN-SA14-11-Banning.pdf" }, { url = "https://en.wikipedia.org/wiki/Sanjuanito", quote = "associated with, but not specific to, the Otavalo people" }]
+note = "Checked against scholarship, 2 Jan 2027. Indigenous music of the northern highlands; the exact origin is disputed. No sourced date"
+
+[marinera]
+name = "Marinera"
+region = "Latin America"
+origin = "Peru (Lima)"
+wikidata = "Q222445"
+
+[[marinera.fact]]
+role = "originated"
+place = "wd:Q2868"   # Lima
+date = "1879/1883"
+sources = [{ url = "https://www.actaonline.org/?p=660", quote = "The Marinera of Lima (or Marinera Limeña) is the direct descendant of the original Zamacueca" }, { url = "https://redae.uc.cl/index.php/TL/article/download/82436/62850/242282" }]
+note = "Checked against scholarship, 2 Jan 2027. The Lima zamacueca, older, was renamed marinera at the time of the War of the Pacific"
+
+[saya]
+name = "Saya"
+region = "Latin America"
+origin = "Bolivia (Yungas)"
+
+[[saya.fact]]
+role = "originated"
+place = "wd:Q389311"   # Nor Yungas Province
+sources = [{ url = "https://voices.uchicago.edu/clascontextos/2018/03", quote = "The Saya is from Nor Yungas" }, { url = "https://entrediversidades.unach.mx/index.php/entrediversidades/article/view/341/542", quote = "heredado en sus comunidades nativas en los Yungas" }]
+note = "Checked against scholarship, 2 Jan 2027. Afro-Bolivian communities; not the later caporales. No sourced date"
+
+[guarania]
+name = "Guarania"
+region = "Latin America"
+origin = "Paraguay (Asunción)"
+wikidata = "Q3278092"
+
+[[guarania.fact]]
+role = "originated"
+place = "wd:Q2933"   # Asunción
+date = "1925-01"
+sources = [{ url = "https://www.ultimahora.com/2025-ano-centenario-de-la-guarania", quote = "se estrenaba en enero de 1925 la primera guarania denominada Jejuí" }, { url = "https://en.wikipedia.org/wiki/Guarania_(music)" }]
+note = "Checked against scholarship, 2 Jan 2027. Created by José Asunción Flores"
+
+[chacarera]
+name = "Chacarera"
+region = "Latin America"
+origin = "Argentina (Santiago del Estero)"
+wikidata = "Q597493"
+
+[[chacarera.fact]]
+role = "originated"
+place = "wd:Q44827"   # Santiago del Estero Province
+date = "18XX"
+sources = [{ url = "https://www.lanacion.com.ar/economia/campo/la-chacarera-y-su-recorrido-por-la-geografia-nacional-nid893864/", quote = "la tradición oral dice que nació en Santiago del Estero" }, { url = "https://en.wikipedia.org/wiki/Chacarera" }]
+note = "Checked against scholarship, 2 Jan 2027. By tradition; musicologists point out that nothing written names it there before Chazarreta, early 20th century"
+
+[musica-caipira]
+name = "Música caipira"
+region = "Brazil"
+origin = "Brazil (São Paulo countryside)"
+wikidata = "Q134587424"
+
+[[musica-caipira.fact]]
+role = "originated"
+place = "wd:Q175"   # São Paulo (state)
+date = "1929"
+sources = [{ url = "https://revistapesquisa.fapesp.br/o-triunfo-da-viola-no-campo-e-na-cidade/", quote = "com as primeiras gravações, a partir de 1929, ela deu origem a um gênero, a música caipira" }, { url = "https://www.scielo.br/j/ea/a/Q7Rpt74m3VvH5355jPDpVVH/" }]
+note = "Checked against scholarship, 2 Jan 2027. The genre of that name; the rural singing with viola is colonial and wider (São Paulo, Minas Gerais, Goiás)"
