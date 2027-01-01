@@ -17,6 +17,7 @@ const puts = [];
 globalThis.fetch = async (url, opt = {}) => {
   url = String(url);
   if (url.endsWith("/cdn-cgi/access/certs")) return new Response(JSON.stringify({ keys: [jwk] }));
+  if (url.startsWith("https://api.deezer.com/")) return new Response(JSON.stringify({ data: [{ title: "A", artist: { name: "B" }, preview: "https://cdnt-preview.dzcdn.net/x.mp3" }, { title: "C", preview: "" }, { title: "D", preview: "https://evil.example/x.mp3" }] }));
   const m = url.match(/contents\/(.*?)(\?|$)/);
   if (opt.method === "PUT") { puts.push([m[1], JSON.parse(opt.body)]); return new Response("{}"); }
   if (m[1] === "curation/artists") return new Response(JSON.stringify(Object.keys(files).map(p => ({ name: p.split("/").pop(), path: p }))));
@@ -50,3 +51,6 @@ console.log("no ACCESS_AUD: good", (await worker.fetch(req("/api/me", good), noA
 const r2 = await worker.fetch(req("/api/edit", good, { method: "POST", body: JSON.stringify({ edits }), headers: { Origin: "https://evil.example" } }), env);
 console.log("cross-origin", r2.status);
 for (const [p, b] of puts) console.log("PUT", p, b.sha || "(new)", JSON.stringify(Buffer.from(b.content, "base64").toString()).slice(0, 160));
+
+const dz = await worker.fetch(req("/listen/deezer/artist/27"), env); console.log("deezer", dz.status, JSON.stringify(await dz.json()),
+  "| bad id", await (await worker.fetch(req("/listen/deezer/artist/27/../x"), env)).text(), "| post", (await worker.fetch(req("/listen/deezer/album/1", null, { method: "POST" }), env)).status);

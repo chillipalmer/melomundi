@@ -281,6 +281,10 @@ function addLayers() {
   // dark edges keep both readable on the light base map
   const line = (id, source, color, width, opacity = 1) => map.addLayer({ id, type: "line", source, layout: { "line-cap": "round" },
     paint: { "line-color": color, "line-width": width, "line-opacity": opacity } });
+  map.addSource("flight", { type: "geojson", data: empty() });
+  line("flight-edge", "flight", "#070a12", 5.5, .7);
+  line("flight", "flight", "#ffffff", 2.6);
+  map.setPaintProperty("flight", "line-dasharray", [1.4, 1.6]);
   line("hlconn-edge", "hlconn", "#070a12", 2.8, .45);
   line("hlconn", "hlconn", connColor, 1.5);
   line("hlpath-edge", "hlpath", "#070a12", 5, .8);
@@ -337,7 +341,7 @@ function refresh() {
 }
 function applyVisibility() {
   const vis = { mus: ["mus"], genre: ["genre-area", ...MARKS], conn: ["conn", "connpt"], org: ["org", "org-edge"], event: ["event", "event-edge"], song: ["song", "song-edge"] };
-  for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] ? "visible" : "none");
+  for (const [k, ids] of Object.entries(vis)) for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", S.on[k] && !(FL.on && (k === "conn" || k === "genre")) ? "visible" : "none");      // in flight: a quiet globe
   drawKey();
 }
 // ---------------------------------------------------------------- key: only what is showing
@@ -534,23 +538,158 @@ function hear(id) {
   const links = LINKS.map(([n, u], i) => l[i + 2] ? `<a href="${u}${esc(l[i + 2])}" target="_blank" rel="noopener">${n}</a>` : "").join("");
   return l[0] || links ? `<div class="hear">${l[0] ? `<button class="chip strong" data-hear="${esc(id)}">▶ Listen</button>` : ""}${links}</div>` : "";
 }
-function listen(id, other) {
-  const l = D.L[id], [k, x] = other && l.alt || l, yt = "lyv".includes(k), e = encodeURIComponent(k === "v" ? x[0] : x);
-  const src = k === "v" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1${x.length > 1 ? "&playlist=" + x.slice(1).map(encodeURIComponent).join(",") : ""}` : k === "y" ? `https://www.youtube-nocookie.com/embed/${e}?autoplay=1&playsinline=1` : k === "l" ? `https://www.youtube-nocookie.com/embed/videoseries?list=${e}&autoplay=1&playsinline=1`
-    : `https://widget.deezer.com/widget/dark/${k === "b" ? "album" : "artist"}/${e}${k === "b" ? "" : "/top_tracks"}?autoplay=true&radius=true&tracklist=true`;
-  $("#listen").innerHTML = `<div class="now"><button class="link" data-back="${esc(id)}" title="Show ${esc(nameOf(id))}">♪ ${esc(nameOf(id))}</button><button id="hush" class="icon" aria-label="Stop" title="Stop">×</button></div>
-    <iframe src="${src}" title="${yt ? "YouTube" : "Deezer"} player: ${esc(nameOf(id))}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write" allowfullscreen></iframe>
-    <p>${yt ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.` : "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."}
-      Nothing playing? ${l.alt ? `<button class="link" data-other="${esc(id)}" data-k="${other ? "" : 1}">${other ? "YouTube" : "Deezer"}</button> · ` : ""}<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(nameOf(id) + " music")}" target="_blank" rel="noopener">Search YouTube</a></p>`;
-  $("#listen").hidden = false;
+// the player itself is in player.js
+const listenBox = () => { if (!$("#stage")) { $("#listen").innerHTML = `<div class="now" id="nowbar"></div><div id="stage"></div><p id="listennote"></p>`; Player.mount($("#stage"), heard); } };
+let NOW = null;                                          // {id, k, other}: what is playing
+const isYT = l => "lyv".includes(l?.[0] || "-");
+function listen(id, other) { if (FL.on) endFlight(false); play(id, other); }
+function play(id, other, x) {
+  const l = D.L[id], s = other && l.alt || l, k = s[0];
+  listenBox(); NOW = { id, k, other }; $("#listen").hidden = false; $("#info").hidden = false;
+  nowBar(); note(); Player.play(k === "v" && x ? "y" : k, x || s[1]);
 }
-function hush() { $("#listen").hidden = true; $("#listen").innerHTML = ""; }
+function nowBar() {
+  const { id } = NOW;
+  $("#nowbar").innerHTML = `<button class="link" data-back="${esc(id)}" title="Show ${esc(nameOf(id))}">♪ ${esc(nameOf(id))}</button>${FL.on
+    ? `<button class="chip" id="flynext">✈ Fly on</button>` : ""}<button id="hush" class="icon" aria-label="${FL.on ? "End the flight" : "Stop"}" title="${FL.on ? "End the flight" : "Stop"}">×</button>`;
+}
+function note(extra = "") {
+  const { id, k, other } = NOW, l = D.L[id], yt = "lyv".includes(k);
+  const swap = (to, label) => `<button class="link" data-other="${esc(id)}" data-k="${to}">${label}</button> · `;
+  $("#listennote").innerHTML = (FL.on && FL.why ? `<b class="leg">${FL.why}</b>` : "") + (extra ? `<b>${extra}</b> ` : "") + (yt
+    ? `YouTube's <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">terms</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a> apply.`
+    : Player.mode === "dw" ? "Deezer plays 30 seconds of each piece, or all of it if you are logged in there."
+    : `30-second extracts from Deezer. <button class="link" data-full="${esc(id)}">Whole pieces</button> for those logged in there.`)
+    + (FL.on ? "" : ` Nothing playing? ${l.alt ? other ? swap("", "YouTube") : swap(1, "Deezer") : ""}<a href="https://www.youtube.com/results?search_query=${encodeURIComponent(nameOf(id) + " music")}" target="_blank" rel="noopener">Search YouTube</a>`);
+}
+// what the player reports
+function heard(what) {
+  if (!NOW) return;
+  if (what === "blocked") note(Player.mode === "yt" ? "Your browser wants one press on the video. After that, everything plays by itself." : "Press ▶ on a piece.");
+  else if (what === "playing" || what === "widget") note();
+  else if (what === "error" && !FL.on) note("YouTube doesn't play this one here.");
+  if (FL.on) flightHeard(what);
+}
+function hush() { if (FL.on) endFlight(false); Player.stop(); NOW = null; $("#listen").hidden = true; }
 $("#listen").addEventListener("click", e => {
   if (e.target.closest("#hush")) return hush();
+  if (e.target.closest("#flynext")) return takeOff();
+  const w = e.target.closest("[data-full]"); if (w) { const l = D.L[w.dataset.full], [k, x] = NOW.other && l.alt || l; return Player.widget(k, x); }
   const o = e.target.closest("[data-other]"); if (o) return listen(o.dataset.other, !!o.dataset.k);
   const b = e.target.closest("[data-back]"), v = hist[hist.length - 1];
-  if (b) v && v.t === "artist" && v.id === b.dataset.back ? minimise(false) : open({ t: "artist", id: b.dataset.back });
+  if (b) v && v.t === "artist" && v.id === b.dataset.back ? minimise(!FL.on ? false : !minimised()) : open({ t: "artist", id: b.dataset.back });
 });
+
+// ---------------------------------------------------------------- flight mode
+// A YouTube video from somewhere in the world; then an aeroplane follows one of that musician's connections to
+// another place, and the musician there is heard. Whole videos, five minutes at most; "Fly on" leaves earlier.
+const FL = { on: false, seen: new Set(), leg: 0 }, STAY = 5 * 60e3, FAR = 250;
+const canFly = id => isYT(D.L[id]) && D.P.has(D.loc.get(id));
+const km = (a, b) => { const r = Math.PI / 180; return 12742 * Math.asin(Math.min(1, Math.sqrt(Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2))); };
+const any = xs => xs[Math.floor(Math.random() * xs.length)];
+const SAID = { taught: ["taught", "studied with"], member_of: ["was a member of", "had as a member"], influenced: ["influenced", "was influenced by"],
+  collaborated: ["worked with", "worked with"], played_with: ["played with", "played with"], performed_work: ["performed works by", "was performed by"],
+  arranged_work: ["arranged works by", "was arranged by"], text_setting: ["set texts by", "had texts set by"] };
+const WENT = { born: "was born in", lived: "lived in", died: "died in", performed: "performed in", studied: "studied in", recorded: "recorded in", composed: "composed in",
+  formed: "was formed in", based: "was based in", origin: "came from", active: "was active in" };
+const HOME = { born: "was born", formed: "was formed", origin: "", based: "was based", lived: "lived" };
+function neighbours(id) {          // [{other, type, out}]
+  FL.C ||= D.C.reduce((m, c) => { push(m, c.from, { other: c.to, type: c.type, out: 0 }); push(m, c.to, { other: c.from, type: c.type, out: 1 }); return m; }, new Map());
+  return FL.C.get(id) || [];
+}
+const said = (a, c) => `${esc(nameOf(a))} ${(SAID[c.type] || ["is connected with", "is connected with"])[c.out]} ${esc(nameOf(c.other))}`;
+// where to next: {to, a, b (places), why}
+function nextStop(id) {
+  const here = D.P.get(FL.at), fresh = x => x !== id && !FL.seen.has(x) && canFly(x);
+  const far = pid => { const p = D.P.get(pid); return p && km(here, p) > FAR; };
+  const opts = [];
+  for (const c of neighbours(id)) if (fresh(c.other) && far(D.loc.get(c.other))) opts.push({ to: c.other, pid: D.loc.get(c.other), why: said(id, c), w: 3 });
+  // a place in their own life, and a musician from there
+  const been = new Set();
+  for (const f of (D.bySubj.get(id) || []).slice().sort(byDate)) if (f.pid && WENT[f.role] && !been.has(f.pid) && far(f.pid)) { been.add(f.pid);
+    const xs = (FL.from.get(f.pid) || []).filter(x => fresh(x.id)), o = any(xs);
+    if (o) opts.push({ to: o.id, pid: f.pid, why: `${esc(nameOf(id))} ${WENT[f.role]} ${esc(D.P.get(f.pid).name)}, ${o.role === "origin" ? "the home of " + esc(nameOf(o.id)) : `where ${esc(nameOf(o.id))} ${HOME[o.role]}`}`, w: f.role === "performed" ? .6 : 1.5 }); }
+  if (!opts.length) for (const c of neighbours(id)) for (const d of neighbours(c.other))      // through somebody in between
+    if (fresh(d.other) && far(D.loc.get(d.other))) opts.push({ to: d.other, pid: D.loc.get(d.other), why: `${said(id, c)}. ${said(c.other, d)}`, w: 1 });
+  if (opts.length) {       // rather a region not heard lately
+    const fit = o => o.w * (FL.trail.slice(-6).every(p => km(p, D.P.get(o.pid)) > 1500) ? 3 : 1) * Math.random();
+    return opts.map(o => [fit(o), o]).sort((a, b) => b[0] - a[0])[0][1];
+  }
+  const all = FL.all.filter(fresh), xs = all.filter(x => far(D.loc.get(x))), to = any(xs.length ? xs : all.length ? all : FL.all);
+  return { to, pid: D.loc.get(to), why: "No connection left from here, so a flight into the blue" };
+}
+function startFlight() {
+  FL.all = [...D.A.keys()].filter(canFly); if (!FL.all.length) return;
+  FL.from = new Map();                           // place -> [{id, role}]: whose home it was
+  for (const a of FL.all) { const had = new Set(); for (const f of (D.bySubj.get(a) || []).slice().sort(byDate)) if (HOME[f.role] && f.pid && !had.has(f.pid)) { had.add(f.pid); push(FL.from, f.pid, { id: a, role: f.role }); } }
+  const v = hist[hist.length - 1], open1 = v?.t === "artist" && !$("#info").hidden && canFly(v.id) ? v.id : null;
+  const pool = S.genre ? FL.all.filter(inGenre) : [];
+  const first = open1 || any(pool.length ? pool : FL.all);
+  Object.assign(FL, { on: true, seen: new Set(), trail: [], at: D.loc.get(first), why: "", leg: FL.leg + 1 });
+  if (innerWidth < 760) $("#collapse").click();
+  flyButton(); arrive({ to: first, pid: FL.at, why: "" }, true);
+}
+const flyButton = () => { $("#fly").textContent = FL.on ? "End the flight" : "✈ Take a flight"; $("#fly").classList.toggle("strong", !FL.on); };
+// the musician's videos one at a time, in no fixed order
+const videosOf = id => { const [k, x] = D.L[id]; return k === "v" ? x.slice().sort(() => Math.random() - .5) : [x]; };
+function arrive(stop, first) {
+  clearTimeout(FL.timer); clearPlane();
+  const p = D.P.get(stop.pid); Object.assign(FL, { id: stop.to, at: stop.pid, why: stop.why, flying: false, heard: false }); FL.seen.add(stop.to); FL.trail.push(p);
+  open({ t: "artist", id: stop.to }); if (innerWidth < 760) minimise(true);
+  if (map.getSource("hl")) { highlight(null); map.getSource("hl").setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); applyVisibility(); }
+  FL.videos = videosOf(stop.to); play(stop.to, false, FL.videos[0]);
+  setPad(); if (first) map.flyTo({ center: [p.lon, p.lat], zoom: 4, duration: 2500, essential: true });
+}
+function flightHeard(what) {
+  if (FL.flying) return;
+  if (what === "playing" && !FL.heard) { FL.heard = true; FL.timer = setTimeout(takeOff, STAY); }
+  else if (what === "ended") takeOff();
+  else if (what === "error") { FL.videos.shift(); if (FL.videos.length && D.L[FL.id][0] === "v") play(FL.id, false, FL.videos[0]); else takeOff(); }
+}
+function takeOff() {
+  if (!FL.on || FL.flying) return;
+  clearTimeout(FL.timer); FL.flying = true; const leg = ++FL.leg;
+  const a = D.P.get(FL.at), stop = nextStop(FL.id), b = D.P.get(stop.pid), d = km(a, b);
+  FL.why = `${stop.why} · ${esc(a.name)} → ${esc(b.name)}, ${Math.round(d).toLocaleString("en")} km`; note(); minimise(true);
+  const ms = matchMedia("(prefers-reduced-motion: reduce)").matches || a === b ? 1200 : Math.min(11000, 4500 + d * .7);
+  Player.fade(ms * .9);
+  const land = () => { if (FL.on && leg === FL.leg) arrive({ ...stop, why: FL.why }); };
+  flyPlane(a, b, ms, () => FL.on && leg === FL.leg, land);
+}
+function endFlight(tidy = true) {
+  FL.on = false; FL.leg++; clearTimeout(FL.timer); clearPlane(); setPad(); flyButton(); applyVisibility(); if (NOW) { nowBar(); note(); }
+  if (tidy) hush();
+}
+// the globe's free part, beside or above the player
+const setPad = () => { const w = innerWidth, off = { top: 0, bottom: 0, left: 0, right: 0 }; if (FL.on) Object.assign(off, w < 760 ? { bottom: Math.min(330, innerHeight * .42) } : { right: 400 }); map.setPadding(off); };
+let plane = null;
+function clearPlane() { plane?.remove(); plane = null; map.getSource("flight")?.setData(empty()); }
+const PLANE = `<svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path d="M12 1.5c.9 0 1.5 1.3 1.5 3v4.6l8.3 5v2.1l-8.3-2.6v4.7l2.6 1.9v1.5L12 20.5l-4.1 1.2v-1.5l2.6-1.9v-4.7l-8.3 2.6v-2.1l8.3-5V4.5c0-1.7.6-3 1.5-3z" fill="#fff" stroke="#070a12" stroke-width="1" stroke-linejoin="round"/></svg>`;
+function flyPlane(a, b, ms, still, land) {
+  clearPlane(); highlight(null);
+  const pts = a === b ? [[a.lon, a.lat], [b.lon, b.lat]] : arc(a, b, 240), n = pts.length - 1, far = km(a, b);
+  const at = t => { const x = t * n, i = Math.min(n - 1, Math.floor(x)), f = x - i; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; };
+  const head = t => { const i = Math.min(n - 1, Math.floor(t * n)), r = Math.PI / 180, [x1, y1] = pts[i], [x2, y2] = pts[i + 1], dl = (x2 - x1) * r;
+    return Math.atan2(Math.sin(dl) * Math.cos(y2 * r), Math.cos(y1 * r) * Math.sin(y2 * r) - Math.sin(y1 * r) * Math.cos(y2 * r) * Math.cos(dl)) / r; };
+  const el = document.createElement("div"); el.className = "plane"; el.innerHTML = PLANE;
+  plane = new maplibregl.Marker({ element: el, rotationAlignment: "map", pitchAlignment: "map" }).setLngLat(pts[0]).setRotation(head(0)).addTo(map);
+  const z0 = map.getZoom(), cruise = Math.max(1.7, Math.min(4.2, 5.4 - Math.log2(1 + far / 700))), [cx, cy] = [map.getCenter().lng, map.getCenter().lat];
+  const ease = t => t < .5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2;
+  let t0 = null, drawn = -1, over = false;
+  const done = () => { if (!over) { over = true; clearTimeout(guard); if (still()) map.jumpTo({ center: [b.lon, b.lat], zoom: 4 }); land(); } };
+  const guard = setTimeout(done, ms + 1500);                 // also when the tab is in the background and draws nothing
+  requestAnimationFrame(function step(now) {
+    if (over) return; if (!still()) { over = true; clearTimeout(guard); return; }
+    t0 ??= now; const u = Math.min(1, (now - t0) / ms), t = ease(u), p = at(t);
+    plane?.setLngLat(p).setRotation(head(t));
+    const k = Math.min(1, u / .15), zEnd = 4, z = u < .5 ? z0 + (Math.min(cruise, z0) - z0) * ease(Math.min(1, u * 2)) : Math.min(cruise, z0) + (zEnd - Math.min(cruise, z0)) * ease(u * 2 - 1);
+    const dx = ((p[0] - cx + 540) % 360 + 360) % 360 - 180;
+    map.jumpTo({ center: [cx + dx * k, cy + (p[1] - cy) * k], zoom: z });
+    const i = Math.floor(t * n); if (i !== drawn) { drawn = i; map.getSource("flight")?.setData({ type: "Feature", geometry: { type: "LineString", coordinates: [...pts.slice(0, i + 1), p] }, properties: {} }); }
+    u < 1 ? requestAnimationFrame(step) : done();
+  });
+}
+$("#fly").addEventListener("click", () => FL.on ? endFlight() : startFlight());
 
 function viewArtist(id) {
   const a = D.A.get(id); if (!a) return `<p class="empty">Unknown artist ${esc(id)}</p>`;
@@ -699,7 +838,7 @@ function highlightConn(c) {
 }
 function highlightPlace(p) { map.getSource("hl")?.setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--neutral"))] }); map.getSource("hlpath")?.setData(empty()); map.getSource("hlconn")?.setData(empty()); selected(); }
 function fit(coords) {
-  if (!coords.length) return;
+  if (!coords.length || FL.on) return;       // in flight the aeroplane leads
   if (coords.length === 1) return map.flyTo({ center: coords[0], zoom: Math.max(map.getZoom(), 4), essential: true });
   const b = coords.reduce((b, c) => b.extend(c), new maplibregl.LngLatBounds(coords[0], coords[0]));
   const w = map.getContainer().clientWidth, h = map.getContainer().clientHeight;
@@ -922,7 +1061,7 @@ getJSON("data/core.json", (n, total) => {
     D.TOP = t.genres || {};
     for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; if (x.v && !(l[id] || [])[0]) l[id] = ["y", x.v, ...(l[id] || []).slice(2)]; }
     for (const [q, v] of Object.entries(c)) { const id = "wd:" + q, o = l[id] || []; l[id] = ["v", v, ...o.slice(2)]; if (o[0] && o[0] !== "l") l[id].alt = o.slice(0, 2); }
-    D.L = l; redraw();
+    D.L = l; redraw(); $("#fly").disabled = false;
   });
   // saved edits the map now has: drop them (a build that started after the save includes it)
   if (core.built_at) { S.saved = S.saved.filter(e => Date.parse(e.at) > Date.parse(core.built_at)); store.set("mm.saved", S.saved); }

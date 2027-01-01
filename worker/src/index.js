@@ -3,6 +3,8 @@
 //   GET  /api/me     who is logged in (through Cloudflare Access), or 401
 //   GET  /api/login  Access sends you through its login first; then back to the app
 //   POST /api/edit   {edits: [...]} -> appended to curation files in the GitHub repo
+//   GET  /listen/deezer/artist/123, /listen/deezer/album/123   the 30-second extracts Deezer's public API gives
+//                    (it can't be asked from the page itself); open to everyone, like the app
 //
 // Settings (Workers & Pages -> melomundi -> Settings -> Variables and secrets):
 //   GITHUB_TOKEN        secret: fine-grained token for the repo, Contents read and write
@@ -18,6 +20,8 @@
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const dz = url.pathname.match(/^\/listen\/deezer\/(artist|album)\/(\d{1,12})$/);
+    if (dz) return request.method === "GET" ? extracts(dz[1], dz[2]) : json({ error: "not allowed" }, 405);
     if (!url.pathname.startsWith("/api/")) return secure(await env.ASSETS.fetch(request));
     try {
       const { email: who, reason } = await identity(request, env);
@@ -38,11 +42,21 @@ export default {
   },
 };
 
+async function extracts(kind, id) {
+  try {
+    const r = await fetch(`https://api.deezer.com/${kind}/${id}/${kind === "artist" ? "top?limit=15" : "tracks?limit=30"}`, { signal: AbortSignal.timeout(6000) });
+    const d = await r.json();
+    const tracks = (d.data || []).filter(t => /^https:\/\/[\w.-]+\.dzcdn\.net\//.test(t.preview || "")).slice(0, 15)
+      .map(t => ({ title: String(t.title), artist: String(t.artist?.name || ""), preview: t.preview }));
+    return new Response(JSON.stringify({ tracks }), { headers: { "content-type": "application/json", "cache-control": "private, max-age=120" } });   // the addresses of the extracts expire
+  } catch { return json({ tracks: [] }, 502); }
+}
+
 // the page may run only its own scripts; it may reach only the map tiles, Wikidata's search
-// and, in a frame, the Deezer and YouTube players
+// and, in a frame, the Deezer and YouTube players; sound only from Deezer's extracts (data: a moment of silence)
 const CSP = "default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
   "font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org; " +
-  "connect-src 'self' https://tiles.openfreemap.org https://www.wikidata.org; frame-src https://widget.deezer.com https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
+  "connect-src 'self' https://tiles.openfreemap.org https://www.wikidata.org; media-src data: https://*.dzcdn.net; frame-src https://widget.deezer.com https://www.youtube-nocookie.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
 function secure(res) {
   const r = new Response(res.body, res);
   r.headers.set("Content-Security-Policy", CSP);
