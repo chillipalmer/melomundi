@@ -1,0 +1,24 @@
+name: Preview of the app
+# The app of this branch as a version of the Worker that isn't the live site (its own address, in the log).
+on:
+  push:
+    branches: ["tools/preview"]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q --depth 1 origin site-data listen-data
+          mkdir -p app/data
+          git archive origin/site-data app-data | tar -x -C app/data --strip-components=1 || { git fetch -q --depth 1 origin site-data; git archive FETCH_HEAD app-data | tar -x -C app/data --strip-components=1; }
+          git fetch -q --depth 1 origin listen-data; git show FETCH_HEAD:listen_yt.json > app/data/listen_yt.json
+          git show FETCH_HEAD:channels.json > /tmp/channels.json; python3 listen/approved.py /tmp/channels.json app/data/listen_ch.json
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: versions upload --preview-alias flight
