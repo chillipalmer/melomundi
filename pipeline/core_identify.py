@@ -314,7 +314,7 @@ def text_only_writers(facts, cache, out):
         if f["kind"] == "person" and not f.get("drop"):
             who.setdefault(f["qid"] or "name:" + C.fold(f["name"]), []).append(f)
     subjects = {f["_s"] for f in facts if not f.get("drop")}
-    found = {k: fs for k, fs in who.items() if k not in subjects and any(f["role"] == "set_text_by" for f in fs)
+    found = {k: fs for k, fs in who.items() if k not in subjects and any(f["role"] in ("set_text_by", "performed_work_by") for f in fs)
              and all(f["role"] in SET_ONLY for f in fs) and k not in out.get("worked", ())
              and not (k.startswith("name:") and k[5:] in out.get("worked_names", ()))}
     items(cache, sorted(k for k in found if not k.startswith("name:")))
@@ -325,6 +325,8 @@ def text_only_writers(facts, cache, out):
         it = cache["items"].get(k, {})
         if occ[k] & music or (it.get("p31") and HUMAN not in it["p31"]):
             continue                             # a musician or a group
+        if not any(f["role"] == "set_text_by" for f in fs) and "Q49757" not in occ[k]:
+            continue                             # only sung: a poet goes (Noah, 2 Jan 2027), a songwriter Wikidata doesn't know as one stays
         for f in fs:
             f["drop"] = "a writer whose words were set to music without them"
             n += 1

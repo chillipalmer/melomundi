@@ -1500,6 +1500,9 @@ def test_writers_only_set_to_music_are_left_out():
     assert left(("Q8", "set_text_by", "Q3", "a lyricist")) == ["a lyricist"]
     assert left(("Q8", "set_text_by", "Q4", "Tasso"), out={"worked": {"Q4"}}) == ["Tasso"]
     assert left(("Q8", "set_text_by", None, "Tibbs"), ("Q8", "performed_work_by", None, "A Composer")) == ["A Composer"]
+    # only sung, never "set": a poet goes too (Noah, 2 Jan 2027: all poets out), another writer doesn't
+    assert left(("Q8", "performed_work_by", "Q1", "Mir Taqi Mir")) == []
+    assert left(("Q8", "performed_work_by", "Q5", "unknown to Wikidata")) == ["unknown to Wikidata"]
     d = I.left_out()
     assert "Q168962" in d["worked"] and not d["worked"] & set(d["people"])
 
