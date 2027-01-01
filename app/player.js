@@ -10,7 +10,7 @@ const Player = (() => {
   const YTO = "https://www.youtube-nocookie.com";
   const SILENCE = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
   let box = null, cb = () => {}, frame = null, ready = false, hello = null, watch = null, wait = null, fading = null;
-  let mode = null, run = 0, pressed = false, started = false, ids = [];
+  let mode = null, run = 0, pressed = false, started = false, ids = [], left = 0;
   const audio = new Audio(); audio.preload = "auto";
   let tracks = [], at = 0;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -37,13 +37,13 @@ const Player = (() => {
     const state = m.event === "onStateChange" ? m.info : m.event === "infoDelivery" ? m.info?.playerState : undefined;
     if (state === 1) { clearTimeout(wait); if (!started) { started = pressed = true; cb("playing"); } }
     else if (state === 0 && started) { started = false; cb("ended"); }
-    if (m.event === "onError") { clearTimeout(wait); cb("error", m.info); }
+    if (m.event === "onError") { clearTimeout(wait); if (left > 0) { left--; tell("nextVideo"); expect(); } else cb("error", m.info); }
   });
   // not playing after a while: the browser wants a press in the player itself (this once)
   const expect = () => { clearTimeout(wait); const r = run; wait = setTimeout(() => { if (r === run && !started) cb("blocked"); }, 4500); };
   function youtube(kind, x) {               // "v": [videos], "y": a video, "l": a list of videos
     stopAudio(); mode = "yt"; run++; started = false; clearInterval(fading);
-    ids = kind === "l" ? [] : [].concat(x);
+    ids = kind === "l" ? [] : [].concat(x); left = kind === "l" ? 3 : ids.length - 1;     // videos to skip to when one can't be played here
     const q = new URLSearchParams({ autoplay: 1, playsinline: 1, enablejsapi: 1, rel: 0, origin: location.origin });
     if (!frame) {
       if (kind === "l") q.set("list", x); else if (ids.length > 1) q.set("playlist", ids.slice(1).join(","));

@@ -567,6 +567,7 @@ function heard(what) {
   if (!NOW) return;
   if (what === "blocked") note(Player.mode === "yt" ? "Your browser wants one press on the video. After that, everything plays by itself." : "Press ▶ on a piece.");
   else if (what === "playing" || what === "widget") note();
+  else if (what === "error" && !FL.on) note("YouTube doesn't play this one here.");
   if (FL.on) flightHeard(what);
 }
 function hush() { if (FL.on) endFlight(false); Player.stop(); NOW = null; $("#listen").hidden = true; }
