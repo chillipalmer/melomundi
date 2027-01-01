@@ -1,0 +1,38 @@
+# Pyotr Leshchenko
+artist = "wd:Q1188776"
+
+[[reject]]
+role = "performed"
+place = "wd:Q47476"   # Alhambra
+reason = "Claude's stage check: database check: The sentence means a theatre in Bucharest, not the Alhambra in Granada, Spain."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q90"   # Paris
+reason = "Claude's stage check: database check: He took only ballet lessons in Paris, which is not studying music there."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1773"   # Riga
+reason = "Claude's stage check: database check: The sentence says he worked in a Riga cafe until December 1930, which supports active or performed, not a home there."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q2933758"   # Calea Victoriei
+reason = "Claude's stage check: database check: The sentence gives the address as Calea Victoriei no. 2, but the match is only the long street as a whole."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18677875"   # Normandy
+reason = "Claude's stage check: database check: \"Normandie\" is a restaurant where he was offered a dancer's job, not the French region."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q178382"   # Jūrmala
+reason = "Claude's stage check: database check: Jurmala here is the name of a summer restaurant, not the city."
+review = true

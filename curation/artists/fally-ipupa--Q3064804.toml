@@ -1,0 +1,14 @@
+# Fally Ipupa
+artist = "wd:Q3064804"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q236811"   # Olivia Lufkin
+reason = "Claude's stage check: database check: Nothing ties the guest Olivia in Abidjan to the Japanese singer Olivia Lufkin."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q60603733"   # Miss Benny
+reason = "Claude's stage check: database check: Ben-J is the French rapper, not the American actress Miss Benny."
+review = true

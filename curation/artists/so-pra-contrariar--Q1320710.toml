@@ -1,0 +1,14 @@
+# Só Pra Contrariar
+artist = "wd:Q1320710"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q10322338"   # MC Serginho & Lacraia
+reason = "Claude's stage check: database check: The sentence means a member of the pagode group, but the match is a funk carioca duo."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q132560867"   # Juliano Floss
+reason = "Claude's stage check: database check: The item is a young dancer and influencer, not the band's percussionist Juliano."
+review = true

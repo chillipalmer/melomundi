@@ -1,0 +1,14 @@
+# The Carter Family
+artist = "wd:Q1412029"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q465636"   # Doc Watson
+reason = "Claude's stage check: database check: The sentence credits Maybelle's own playing as the inspiration, not the group."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The broadcasts were on XERA in Villa Acuña, Mexico; the sentences only say the family stayed in Texas."
+review = true

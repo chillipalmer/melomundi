@@ -1,0 +1,14 @@
+# Chaba Zahouania
+artist = "wd:Q444179"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q141981127"   # Ikbal Vockal
+reason = "Claude's stage check: database check: The sentence credits the group TLF, but the item is the individual rapper Ikbal Vockal."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q141981127"   # Ikbal Vockal
+reason = "Claude's stage check: database check: The sentence means the rap group TLF, but the match is Ikbal Vockal, an individual rapper."
+review = true

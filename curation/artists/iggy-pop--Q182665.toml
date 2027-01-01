@@ -1,0 +1,44 @@
+# Iggy Pop
+artist = "wd:Q182665"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1479074"   # U.K. Subs
+reason = "Claude's stage check: database check: The sentence names the bassist Alvin Gibbs, not the band U.K. Subs."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1123997"   # Waldorf-Astoria Hotel (New York, N.Y.)
+reason = "Claude's stage check: database check: The sentence only says Pop appeared at Madonna's induction at the hotel, not that Pop performed there."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q11649"   # Nirvana
+reason = "Claude's stage check: database check: The influence stated is that of the Stooges' album, a group and not Iggy Pop himself."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7684761"   # Tappan Zee High School
+reason = "Claude's stage check: database check: The sentence means Tappan Junior High, now a middle school, not Tappan Zee High School."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16145932"   # Kevin Armstrong
+reason = "Claude's stage check: database check: The sentence is about an album ranking and does not mention Kevin Armstrong."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1242553"   # Lonnie Liston Smith
+reason = "Claude's stage check: database check: The Hammond organist Dr. Lonnie Smith is meant, not the pianist Lonnie Liston Smith."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q180598"   # The Smiths
+reason = "Claude's stage check: database check: The sentence credits the influence to the Stooges' album Raw Power, so to the group and not to Iggy Pop."
+review = true

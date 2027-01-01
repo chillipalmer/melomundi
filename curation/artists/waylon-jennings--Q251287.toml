@@ -1,0 +1,32 @@
+# Waylon Jennings
+artist = "wd:Q251287"
+
+[[reject]]
+role = "born"
+place = "wd:Q202736"   # Littlefield
+reason = "Claude's stage check: database check: He was born on a farm near Littlefield, not in the town."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q202736"   # Littlefield
+reason = "Claude's stage check: database check: The sentence states only an audition for a radio spot, not a performance."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5977"   # Buddy Holly
+reason = "Claude's stage check: database check: Holly set up the session and hired him on bass, which is playing together, not a stated shared credit."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6326461"   # KBZO
+reason = "Claude's stage check: database check: The sentence means the station KDAV, but the match is KBZO, a different Lubbock station."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1099503"   # Clear Lake (California)
+reason = "Claude's stage check: database check: The 1959 Clear Lake show was in Clear Lake, Iowa, not at the lake in California."
+review = true

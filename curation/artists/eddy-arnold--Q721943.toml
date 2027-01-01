@@ -1,0 +1,20 @@
+# Eddy Arnold
+artist = "wd:Q721943"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4765563"   # Anita Kerr
+reason = "Claude's stage check: database check: The sentence names the Anita Kerr Singers, a group, but the item is Anita Kerr herself."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1018680"   # Coconut Grove
+reason = "Claude's stage check: database check: The sentence means the Coconut Grove in Los Angeles, but the item is the Miami neighbourhood."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4765563"   # Anita Kerr
+reason = "Claude's stage check: database check: The sentence names the vocal group the Anita Kerr Singers, but the match is Anita Kerr the person."
+review = true

@@ -1,0 +1,14 @@
+# The Trammps
+artist = "wd:Q1685123"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q114834007"   # IShowSpeed
+reason = "Claude's stage check: database check: The sentence means the trombonist Harold Watkins, but the item is the streamer IShowSpeed."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q20986588"   # Jimmy "Preacher" Ellis
+reason = "Claude's stage check: database check: The item is a blues musician and namesake, not the Trammps' lead singer Jimmy Ellis."
+review = true

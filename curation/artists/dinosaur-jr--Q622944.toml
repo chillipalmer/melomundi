@@ -1,0 +1,8 @@
+# Dinosaur Jr.
+artist = "wd:Q622944"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q18153282"   # Gobble Hoof
+reason = "Claude's stage check: database check: The sentence means the singer Charlie Nakajima, but the item is the band Gobble Hoof."
+review = true

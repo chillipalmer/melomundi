@@ -1,0 +1,14 @@
+# Shimi Tavori
+artist = "wd:Q2893357"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7290595"   # Ran Eliran
+reason = "Claude's stage check: database check: Eliran is Tavori's own son, not the singer Ran Eliran."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q46247565"   # Static & Ben El Tavori
+reason = "Claude's stage check: database check: The son is Ben El Tavori himself, but the item is the duo Static & Ben El Tavori."
+review = true

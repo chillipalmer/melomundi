@@ -1,0 +1,14 @@
+# Barry White
+artist = "wd:Q213647"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3184492"   # Love Unlimited
+reason = "Claude's stage check: database check: The sentence is only about contracts and production, not about performing together."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q587064"   # South Los Angeles
+reason = "Claude's stage check: database check: The sentence states the more specific Watts neighborhood, but the fact says only South Los Angeles."
+review = true

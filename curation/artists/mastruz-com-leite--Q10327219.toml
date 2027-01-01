@@ -1,0 +1,32 @@
+# Mastruz com Leite
+artist = "wd:Q10327219"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2232922"   # Raimundo Fagner
+reason = "Claude's stage check: database check: The band's guitarist Raimundo is not the singer Raimundo Fagner."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q835653"   # Kátia
+reason = "Claude's stage check: database check: The item is a Brazilian footballer called Kátia, not the singer Kátia Cilene."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q308840"   # Jean-Claude Van Damme
+reason = "Claude's stage check: database check: The band's drummer Jean is not the film actor."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q18243347"   # Cezar & Paulinho
+reason = "Claude's stage check: database check: The sentence means the band's saxophonist Paulinho, not the duo Cezar & Paulinho."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16941077"   # Valéria Barros
+reason = "Claude's stage check: database check: The sentence gives only the first name Valéria, and nothing in it supports matching her to Valéria Barros."
+review = true

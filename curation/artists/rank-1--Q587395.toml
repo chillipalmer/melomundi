@@ -1,0 +1,26 @@
+# Rank 1
+artist = "wd:Q587395"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q312112"   # Cosmic Gate
+reason = "Claude's stage check: database check: The sentences name Nic Chagall himself, not the duo Cosmic Gate."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q526385"   # Kush
+reason = "Claude's stage check: database check: The match is a rock band, not the Kush credited on this trance single."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q526385"   # Kush
+reason = "Claude's stage check: database check: The item is a rock band called Kush, not the Kush on the trance track with Armin van Buuren."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q312112"   # Cosmic Gate
+reason = "Claude's stage check: database check: The sentences name Nic Chagall, one person with his own item, but the match is the duo Cosmic Gate."
+review = true

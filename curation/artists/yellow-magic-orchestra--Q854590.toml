@@ -1,0 +1,44 @@
+# Yellow Magic Orchestra
+artist = "wd:Q854590"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5238365"   # David Palmer
+reason = "Claude's stage check: database check: The item is an American musician, not the English drummer who played YMO's farewell concerts."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q34600"   # Kyoto
+reason = "Claude's stage check: database check: The sentence only reports a single release and mentions no performance in Kyoto."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q271283"   # 808 State
+reason = "Claude's stage check: database check: The sentence only says 808 State contributed to a remix album, not that YMO influenced their music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7473516"   # Tokyo
+reason = "Claude's stage check: database check: The sentence places the festival at Yumenoshima, a Tokyo neighbourhood, and the fact gives only Tokyo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q862452"   # Makuhari Messe
+reason = "Claude's stage check: database check: The sentence only says Sakamoto helped organize a festival there, not that YMO performed."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q924993"   # The Orb
+reason = "Claude's stage check: database check: The sentence only says The Orb took part in a tribute remix album, not that they were influenced."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q206112"   # Willie Nelson
+reason = "Claude's stage check: database check: The sentence means the English guitarist Bill Nelson, not Willie Nelson."
+review = true

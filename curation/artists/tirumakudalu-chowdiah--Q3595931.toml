@@ -1,0 +1,14 @@
+# Tirumakudalu Chowdiah
+artist = "wd:Q3595931"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q15719822"   # Bidaram Krishnappa
+reason = "Claude's stage check: database check: The sentence only says Krishnappa slapped him from the audience, not that they played together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7906028"   # V. Dakshinamoorthy
+reason = "Claude's stage check: database check: The sentence means a Carnatic percussionist, but the item is the composer V. Dakshinamoorthy (1919-2013), a namesake."
+review = true

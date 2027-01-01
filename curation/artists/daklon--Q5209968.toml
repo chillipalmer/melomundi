@@ -1,0 +1,8 @@
+# Daklon
+artist = "wd:Q5209968"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7055807"   # Orna Datz
+reason = "Claude's stage check: database check: The sentence names the duo Orna and Moshe Datz (Duo Datz, Q1266365), but the match is Orna Datz alone."
+review = true

@@ -1,0 +1,14 @@
+# Wongchan Phairot
+artist = "wd:Q16141153"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1186076"   # Democracy Monument
+reason = "Claude's stage check: database check: She sang at the Alexandra nightclub near the Democracy Monument, not at the monument itself."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1471396"   # Wat Phu Khao Thong
+reason = "Claude's stage check: database check: The Bangkok singer's Golden Mount temple fair is at Wat Saket, but the item is a temple in Ayutthaya."
+review = true

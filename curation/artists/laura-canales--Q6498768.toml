@@ -1,0 +1,20 @@
+# Laura Canales
+artist = "wd:Q6498768"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q22696303"   # Carlos Miranda
+reason = "Claude's stage check: database check: The album partner is a Tejano musician, but the item is a Spanish composer and conductor of the same name."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q22696303"   # Carlos Miranda
+reason = "Claude's stage check: database check: The item is a Spanish composer and pianist, not the singer on Canales's 1986 Tejano album."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2366591"   # Sunny & the Sunglows
+reason = "Claude's stage check: database check: The sentence means the singer Sunny Ozuna, but the item is the group Sunny & the Sunglows."
+review = true

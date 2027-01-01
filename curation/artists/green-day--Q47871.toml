@@ -1,0 +1,20 @@
+# Green Day
+artist = "wd:Q47871"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1025255"   # We the Kings
+reason = "Claude's stage check: database check: The sentence names the person Coley O'Toole, but the match is the band We the Kings."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q176"   # Quebec
+reason = "Claude's stage check: database check: The festival is in Quebec City, not merely the province."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7243006"   # Prima Donna
+reason = "Claude's stage check: database check: The sentence names Kevin Preston, a person, not the band Prima Donna."
+review = true

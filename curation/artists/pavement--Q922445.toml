@@ -1,0 +1,26 @@
+# Pavement
+artist = "wd:Q922445"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1439"   # Texas
+reason = "Claude's stage check: database check: The sentence places the concert at Austin City Limits, Texas, so Texas alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q824"   # Oregon
+reason = "Claude's stage check: database check: The sentence says Portland, Oregon, so Oregon alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1408"   # New Jersey
+reason = "Claude's stage check: database check: The sentence places the show in New Brunswick, so the state alone is less specific."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1965"   # New Brunswick
+reason = "Claude's stage check: database check: The sentence means New Brunswick, New Jersey, but the item is the Canadian province."
+review = true

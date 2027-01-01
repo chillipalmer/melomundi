@@ -1,0 +1,26 @@
+# Noriel
+artist = "wd:Q55641280"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2126816"   # Baby Rasta & Gringo
+reason = "Claude's stage check: database check: The sentences name Baby Rasta alone, but the item is the duo Baby Rasta & Gringo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence names the Coliseo Mario Quijote, but the fact gives only Puerto Rico."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2126816"   # Baby Rasta & Gringo
+reason = "Claude's stage check: database check: The cousin is Baby Rasta himself (Q118352330), but the item is the duo Baby Rasta & Gringo."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q2126816"   # Baby Rasta & Gringo
+reason = "Claude's stage check: database check: The sentence means Baby Rasta the singer, but the item is the duo Baby Rasta & Gringo."
+review = true

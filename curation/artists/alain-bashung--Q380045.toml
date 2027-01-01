@@ -1,0 +1,26 @@
+# Alain Bashung
+artist = "wd:Q380045"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3345805"   # Noël Deschamps
+reason = "Claude's stage check: database check: They only shared the opening part of a festival bill, which does not count as playing together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The Olympia here is a concert venue, but the item is the city of Olympia, Washington."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3441772"   # Ronnie Bird
+reason = "Claude's stage check: database check: They only shared the opening part of a festival bill; playing together is not stated."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3345805"   # Noël Deschamps
+reason = "Claude's stage check: database check: The sentence only says they shared a bill, not that Deschamps performed a work by Bashung."
+review = true

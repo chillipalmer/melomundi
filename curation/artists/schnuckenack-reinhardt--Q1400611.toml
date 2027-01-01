@@ -1,0 +1,26 @@
+# Schnuckenack Reinhardt
+artist = "wd:Q1400611"
+
+[[reject]]
+role = "lived"
+place = "wd:Q103217"   # Częstochowa
+reason = "Claude's stage check: database check: The sentences state only a deportation to the town, not a home or a stay of months there."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q1178494"   # Daweli Reinhardt
+reason = "Claude's stage check: database check: The sentence only says Daweli Reinhardt joined the group and states no family relation."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q165763"   # Principality of Waldeck
+reason = "Claude's stage check: database check: The Waldeck festivals were held at Burg Waldeck in the Hunsrück, not in the Principality of Waldeck."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q16013757"   # Peta Teanet
+reason = "Claude's stage check: database check: Peta is Reinhardt's violinist father, not the musician Peta Teanet."
+review = true

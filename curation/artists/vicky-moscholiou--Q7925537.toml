@@ -1,0 +1,218 @@
+# Vicky Moscholiou
+artist = "wd:Q7925537"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12874355"   # Vaggelis Papazoglou
+reason = "Claude's stage check: database check: Neither sentence mentions Papazoglou; the music is by Zambetas and Xarchakos."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q557003"   # Grigoris Bithikotsis
+reason = "Claude's stage check: database check: Bithikotsis is listed as another singer of these songs, while the music and lyrics are credited to others."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3567300"   # Giorgos Zampetas
+reason = "Claude's stage check: database check: Neither sentence says they made music together: one lists an album's composers and the other only reports Zampetas's recollection."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q437327"   # Dimitra Galani
+reason = "Claude's stage check: database check: The sentence does not mention Dimitra Galani at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16995578"   # Q16995578
+reason = "Claude's stage check: database check: Neither sentence names Christos Kolokotronis or a song by him."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q15485249"   # Michalis Koumbios
+reason = "Claude's stage check: database check: The sentence's credits do not name Michalis Koumbios at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q29861869"   # Dimitris Papadimitriou
+reason = "Claude's stage check: database check: The sentence does not mention Dimitris Papadimitriou at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2840736"   # Alekos Sakellarios
+reason = "Claude's stage check: database check: The sentence does not mention Sakellarios at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12879970"   # Lakis Papadopoulos
+reason = "Claude's stage check: database check: The sentence does not mention Lakis Papadopoulos at all."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q12879973"   # Lakis Chalkias
+reason = "Claude's stage check: database check: He is only listed as another singer on the same album, not as singing with her."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1500297"   # Vasilis Tsitsanis
+reason = "Claude's stage check: database check: Tsitsanis is only listed among others on the same album, not as performing with her."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3567300"   # Giorgos Zampetas
+reason = "Claude's stage check: database check: The sentence does not mention Giorgos Zampetas."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q22682035"   # Iosif Ritsiardis
+reason = "Claude's stage check: database check: The sentence does not mention Iosif Ritsiardis at all."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18123079"   # Michalis Zampetas
+reason = "Claude's stage check: database check: The sentence does not mention Michalis Zampetas at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q19725287"   # Gerasimos Lavranos
+reason = "Claude's stage check: database check: The quoted sentence does not mention Gerasimos Lavranos and credits other songwriters."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q12879973"   # Lakis Chalkias
+reason = "Claude's stage check: database check: Chalkias is only listed among other singers on the album; no joint work with Moscholiou is stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q9355309"   # Takis Morakis
+reason = "Claude's stage check: database check: The sentence does not mention Takis Morakis; its music credits are to Tsitsanis."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8075892"   # Zygos
+reason = "Claude's stage check: database check: The item is a town in northern Greece, while the sentence means the Zygos club in Plaka, Athens."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q7130553"   # Pantelis Thalassinos
+reason = "Claude's stage check: database check: The sentence's credits do not mention Thalassinos at all."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3746183"   # Persis
+reason = "Claude's stage check: database check: The royal court of Persia means Iran, but the item is the historical region of Persis (Fars)."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16014202"   # Mimis Traiforos
+reason = "Claude's stage check: database check: The sentence does not mention Mimis Traiforos among the album's writers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6502835"   # Lavrentis Machairitsas
+reason = "Claude's stage check: database check: The sentence does not mention Lavrentis Machairitsas among the album's writers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16332958"   # Giannis Karabesinis
+reason = "Claude's stage check: database check: None of the sentences mentions Giannis Karabesinis."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q12880672"   # Manolis Lidakis
+reason = "Claude's stage check: database check: The source sentence lists the composers and lyricists of an album and does not mention Manolis Lidakis."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15088660"   # Neraida
+reason = "Claude's stage check: database check: Neraida here is a music venue where she sang, but the item is a village in northwestern Greece."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q213916"   # Vergina
+reason = "Claude's stage check: database check: The sentence does not mention Vergina at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q6835930"   # Michalis Souyioul
+reason = "Claude's stage check: database check: The sentence does not name Michalis Souyioul among the writers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q16512516"   # Takis Soukas
+reason = "Claude's stage check: database check: The sentence given does not mention Takis Soukas or any work by him."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1313717"   # Manolis Chiotis
+reason = "Claude's stage check: database check: The sentence given does not mention Manolis Chiotis or any work by him."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2998436"   # Kostas Ferris
+reason = "Claude's stage check: database check: The sentence does not mention Kostas Ferris at all."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1500297"   # Vasilis Tsitsanis
+reason = "Claude's stage check: database check: Tsitsanis is only listed as another performer on the same album, on separate tracks."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q957828"   # Triana
+reason = "Claude's stage check: database check: The sentence means a Greek music venue run by Vasilis Cheilas, not the Triana district of Seville."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q21779012"   # Deilina
+reason = "Claude's stage check: database check: Deilina is a nightclub in Athens, not the village in Rodopi."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5563559"   # Giorgos Mouzakis
+reason = "Claude's stage check: database check: The sentence's credits do not name Giorgos Mouzakis at all."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q29862162"   # Thodoris Gkonis
+reason = "Claude's stage check: database check: The sentence does not name Thodoris Gkonis among the writers."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q331263"   # Giorgos Batis
+reason = "Claude's stage check: database check: The sentence does not mention Giorgos Batis at all."
+review = true

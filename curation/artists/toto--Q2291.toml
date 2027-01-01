@@ -1,0 +1,20 @@
+# Totò
+artist = "wd:Q2291"
+
+[[reject]]
+role = "died"
+place = "osm:way:23920509"   # via dei Monti Parioli
+reason = "Claude's stage check: database check: The sentence gives the house at number 4, while the fact has only the street."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3981904"   # Teatro Ambra Jovinelli
+reason = "Claude's stage check: database check: The sentence only says he decided to try his luck at the theatre, not that he performed there."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q4010732"   # Via Santa Maria Antesaecula
+reason = "Claude's stage check: database check: The sentence gives the birthplace as number 107 of the street, and the fact has only the street."
+review = true

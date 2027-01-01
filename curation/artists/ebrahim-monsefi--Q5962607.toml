@@ -1,0 +1,14 @@
+# Ebrahim Monsefi
+artist = "wd:Q5962607"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q74829151"   # Mehdi Saki
+reason = "Claude's stage check: database check: The sentence only lists Mehdi Saki among other people and does not say what they did with Monsefi's work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1397191"   # Mohsen Namjoo
+reason = "Claude's stage check: database check: The sentence only names Namjoo in a list and does not state that he performed a work by Monsefi."
+review = true

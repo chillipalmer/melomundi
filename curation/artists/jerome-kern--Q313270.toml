@@ -1,0 +1,26 @@
+# Jerome Kern
+artist = "wd:Q313270"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q5080946"   # Charles Miller
+reason = "Claude's stage check: database check: The item is a musician born in 1939, but the sentence means the arranger Charles Miller active in 1941."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q554610"   # Artur Rodziński
+reason = "Claude's stage check: database check: Rodziński only wished to commission a suite; the sentence does not say he performed a work by Kern."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7016763"   # Newark Tech High School
+reason = "Claude's stage check: database check: The sentence means the school that became Barringer High School, not Newark Tech High School."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q7328421"   # Richard Pierce
+reason = "Claude's stage check: database check: The item is an American historian born in 1918, not the harmony teacher Austin Pierce."
+review = true

@@ -1,0 +1,14 @@
+# Yolanda Adams
+artist = "wd:Q270869"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q34969"   # Benjamin Franklin
+reason = "Claude's stage check: database check: Franklin here is the singer of \"Spirit in the Dark\", Aretha Franklin, not Benjamin Franklin."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1294669"   # Edwin Hawkins
+reason = "Claude's stage check: database check: The sentence names the Edwin Hawkins Music and Arts Seminar Choir, but the item is Hawkins the person."
+review = true

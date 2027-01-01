@@ -1,0 +1,14 @@
+# Dave Brubeck
+artist = "wd:Q108597"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q9682"   # Elizabeth II
+reason = "Claude's stage check: database check: The sentence means his mother Elizabeth Ivey, but the item is Queen Elizabeth II."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q616591"   # Oberlin College
+reason = "Claude's stage check: database check: The sentence names the more specific Finney Chapel at Oberlin College, not just the college."
+review = true

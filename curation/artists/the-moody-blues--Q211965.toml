@@ -1,0 +1,68 @@
+# The Moody Blues
+artist = "wd:Q211965"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q25094992"   # Moody Bluegrass
+reason = "Claude's stage check: database check: The sentence names the person Emma Harvey, but the item is the album Moody Bluegrass."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6227357"   # John Cowan
+reason = "Claude's stage check: database check: The sentence only lists people involved and does not state a performance of the band's work."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1060576"   # The Drifters
+reason = "Claude's stage check: database check: The Drifters performed the song that was covered; nothing says they wrote it."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q898625"   # Philip Bliss
+reason = "Claude's stage check: database check: The item is the 19th-century hymn writer Philip Bliss, not the keyboardist Paul Bliss."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2295871"   # War
+reason = "Claude's stage check: database check: The name read is Eric Burdon, but the match is the band War."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2434211"   # Tim O'Brien
+reason = "Claude's stage check: database check: The sentence only lists people involved and does not state a performance of the band's work."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q210891"   # Glastonbury
+reason = "Claude's stage check: database check: The sentence means Glastonbury Festival, which is held at Pilton, not in the town of Glastonbury that was matched."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q539156"   # Sam Bush
+reason = "Claude's stage check: database check: The sentence only says he was involved in something and does not say he performed the band's work."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q13562100"   # Bessie Banks
+reason = "Claude's stage check: database check: Bessie Banks was the original singer of \"Go Now\", not its writer."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5385291"   # Erdington
+reason = "Claude's stage check: database check: The sentence names Erdington High Street, and the fact gives only the wider district of Erdington."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q371782"   # Alison Krauss
+reason = "Claude's stage check: database check: The sentence only lists people involved in something unnamed and does not say they performed the band's work."
+review = true

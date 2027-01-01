@@ -12,3 +12,9 @@ type = "played_with"
 artist = "wd:Q3374109"   # Pedro Peña
 reason = "Claude's stage check: database check: The item is a Spanish actor (1925-2014), not the flamenco guitarist who recorded with El Lebrijano."
 review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q28501690"   # Pedro Peña Fernández
+reason = "Claude's stage check: database check: The sentences only credit Pedro Peña on a record and state no family tie."
+review = true

@@ -1,0 +1,20 @@
+# Giorgos Zampetas
+artist = "wd:Q3567300"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q44480191"   # Nikos Veliotis
+reason = "Claude's stage check: database check: The item is a contemporary cellist and composer, not the singer who recorded Zampetas's song with Bemba Blanche."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q1524"   # Athens
+reason = "Claude's stage check: database check: The sentence says he moved to the Egaleo neighborhood, and the fact gives only Athens."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q3028225"   # Dimitris Papamichael
+reason = "Claude's stage check: database check: Papamichael is an actor and director, not a musician, who merely sang a song."
+review = true

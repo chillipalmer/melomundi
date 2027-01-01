@@ -1,0 +1,20 @@
+# Kumar Sanu
+artist = "wd:Q3200364"
+
+[[reject]]
+role = "lived"
+place = "wd:Q28419557"   # Panchanantala
+reason = "Claude's stage check: database check: The sentence means a place in north Kolkata, but the match lies far away near Berhampore."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q14221200"   # North Kolkata
+reason = "Claude's stage check: database check: The sentence names Gopal Bose Lane in the Sinthee area, but the fact says only North Kolkata."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7525119"   # Sinthee
+reason = "Claude's stage check: database check: The sentence gives the more specific Panchanantala at Gopal Bose Lane within the Sinthee area."
+review = true

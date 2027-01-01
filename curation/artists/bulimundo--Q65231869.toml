@@ -1,0 +1,14 @@
+# Bulimundo
+artist = "wd:Q65231869"
+
+[[reject]]
+role = "performed"
+place = "wd:Q272254"   # São Vicente
+reason = "Claude's stage check: database check: The sentence means the island of São Vicente in Cape Verde, not the municipality in Brazil."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q458510"   # Tony Carreira
+reason = "Claude's stage check: database check: Tony here is a Cape Verdean member from Opus 7, not the Portuguese singer Tony Carreira."
+review = true

@@ -1,0 +1,20 @@
+# The Smashing Pumpkins
+artist = "wd:Q184217"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q311050"   # Dimebag Darrell
+reason = "Claude's stage check: database check: The sentence only calls him Corgan's favorite contemporary guitarist and states no influence on the music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q317742"   # Johnny Marr
+reason = "Claude's stage check: database check: The sentence only says one member, James Iha, was into Johnny Marr and states no influence on the band's music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q164757"   # John McLaughlin
+reason = "Claude's stage check: database check: \"Mahavishnu\" here means the Mahavishnu Orchestra, the band, not John McLaughlin himself."
+review = true

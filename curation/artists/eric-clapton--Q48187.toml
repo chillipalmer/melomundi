@@ -1,0 +1,20 @@
+# Eric Clapton
+artist = "wd:Q48187"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1550716"   # Robert Randolph & The Family Band
+reason = "Claude's stage check: database check: The sentence means Robert Randolph himself, but the item is his band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7729772"   # The Derek Trucks Band
+reason = "Claude's stage check: database check: It was Derek Trucks himself who played with Clapton; his band, the matched item, only opened for him."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q182625"   # Windsor
+reason = "Claude's stage check: database check: The sentence means Windsor in Berkshire, England, not Windsor, Ontario."
+review = true

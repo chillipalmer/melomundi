@@ -1,0 +1,32 @@
+# Sonny Rollins
+artist = "wd:Q299208"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5133171"   # Clifton Anderson
+reason = "Claude's stage check: database check: Anderson is only named as a member of Rollins's band, which is played with, not a shared credit."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q279890"   # Germantown
+reason = "Claude's stage check: database check: The sentence means Germantown, New York, but the match is the Philadelphia neighbourhood."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q18419"   # Brooklyn
+reason = "Claude's stage check: database check: The sentence gives the address 195 Willoughby Walk, and the fact says only Brooklyn."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q164815"   # Woodstock Festival
+reason = "Claude's stage check: database check: He moved to the town of Woodstock, New York, but the item is the Woodstock Festival."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1239705"   # Donald Bailey
+reason = "Claude's stage check: database check: The sentence means a bassist, but the item is the drummer Donald Bailey (1934-2013)."
+review = true

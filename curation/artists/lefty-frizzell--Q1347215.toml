@@ -1,0 +1,20 @@
+# Lefty Frizzell
+artist = "wd:Q1347215"
+
+[[reject]]
+role = "performed"
+place = "wd:Q28837818"   # Ace of Clubs House
+reason = "Claude's stage check: database check: The Ace of Clubs was a nightclub in Big Spring, not the historic house in Texarkana."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q15051897"   # KGFL
+reason = "Claude's stage check: database check: The item is a radio station in Clinton, Arkansas, not KGFL in Roswell, New Mexico."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6385530"   # Keld
+reason = "Claude's stage check: database check: KELD is a radio station in El Dorado, but the item is a place in England."
+review = true

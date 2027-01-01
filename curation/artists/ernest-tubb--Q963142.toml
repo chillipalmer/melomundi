@@ -1,0 +1,14 @@
+# Ernest Tubb
+artist = "wd:Q963142"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q4912690"   # Billy Hayes
+reason = "Claude's stage check: database check: The item is a drummer; the \"Blue Christmas\" writer is the songwriter Billy Hayes, a separate item."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q721943"   # Eddy Arnold
+reason = "Claude's stage check: database check: The song is only called Arnold's because Tubb covered his record; it was written by someone else (Jenny Lou Carson)."
+review = true

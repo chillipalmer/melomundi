@@ -1,0 +1,32 @@
+# Porcupine Tree
+artist = "wd:Q213923"
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q1538284"   # Gorguts
+reason = "Claude's stage check: database check: The influence is stated for Luc Lemay personally, not for his band Gorguts."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2170757"   # Roxy Theatre
+reason = "Claude's stage check: database check: The sentence means the Roxy in Atlanta, but the item is at New York coordinates."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2170757"   # Roxy Theatre
+reason = "Claude's stage check: database check: The sentence means the Roxy in Atlanta, but the item is at New York coordinates."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q213393"   # John Wesley
+reason = "Claude's stage check: database check: The item is the founder of Methodism, not the guitarist who played with the band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q524822"   # Cobra Starship
+reason = "Claude's stage check: database check: The sentence means the bassist Nate Navarro, but the item is the band Cobra Starship."
+review = true

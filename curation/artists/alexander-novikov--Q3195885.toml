@@ -1,0 +1,14 @@
+# Alexander Novikov
+artist = "wd:Q3195885"
+
+[[reject]]
+role = "performed"
+place = "wd:Q159"   # Russia
+reason = "Claude's stage check: database check: РОССИЯ here is the name of a concert hall (ГЦКЗ «Россия»), not the country."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q215727"   # Iturup
+reason = "Claude's stage check: database check: The sentence names the village of Burevestnik, more specific than the island of Iturup."
+review = true

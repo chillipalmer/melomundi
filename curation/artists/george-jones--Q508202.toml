@@ -1,0 +1,20 @@
+# George Jones
+artist = "wd:Q508202"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q42775"   # Johnny Cash
+reason = "Claude's stage check: database check: The sentence states only a friendship with Cash, not playing together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1857178"   # Richmond International Airport
+reason = "Claude's stage check: database check: KRIC is a radio station in Beaumont, Texas, not the airport in Virginia."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q6339098"   # KTRM
+reason = "Claude's stage check: database check: The match is a KTRM in Missouri, not the station in Beaumont, Texas, that is now KZZB."
+review = true

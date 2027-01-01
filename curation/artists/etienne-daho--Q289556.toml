@@ -1,0 +1,50 @@
+# Étienne Daho
+artist = "wd:Q289556"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1631"   # Édith Piaf
+reason = "Claude's stage check: database check: Mon manège à moi was sung by Piaf but not written by them; the sentence calls it only a cover of Piaf."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q44634"   # Nico
+reason = "Claude's stage check: database check: Nico sang Chelsea Girls but did not write it, so it is not a work written by her."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q84"   # London
+reason = "Claude's stage check: database check: The sentence says only that an album was made in London, not that he lived there."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q293270"   # Sarah Cracknell
+reason = "Claude's stage check: database check: Daho's song is an adaptation of hers under a new title, which the instructions count as his own work."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q94477"   # Maurepas
+reason = "Claude's stage check: database check: Maurepas here is a district of Rennes, not the commune in Yvelines."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q840712"   # Ica
+reason = "Claude's stage check: database check: The sentence means the ICA in London, not the city of Ica in Peru."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1114588"   # Coming Soon
+reason = "Claude's stage check: database check: He only made a brief appearance in the band's video clip; no music made together is stated."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q563"   # Brigitte Fontaine
+reason = "Claude's stage check: database check: The sentence says Daho produced tracks for Fontaine's album, not that he performed a work by her."
+review = true

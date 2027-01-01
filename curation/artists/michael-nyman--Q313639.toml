@@ -1,0 +1,38 @@
+# Michael Nyman
+artist = "wd:Q313639"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4115007"   # Jamal Jumá
+reason = "Claude's stage check: database check: The sentence only says the text is by the poet Jumá, which is a text set to music, not work done together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q483203"   # Sting
+reason = "Claude's stage check: database check: The sentence only lists names after \"They include\" and never says Nyman performed with Sting."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q272069"   # Damon Albarn
+reason = "Claude's stage check: database check: The sentence only lists names under 'they include' and never says Nyman performed with Albarn."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q683009"   # Alva Noto
+reason = "Claude's stage check: database check: The sentence only lists names under 'they include' and never says Nyman performed with Alva Noto."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q62786790"   # Michael Giles
+reason = "Claude's stage check: database check: The item is a mathematician and computer scientist, not the drummer Mike Giles."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q801480"   # Stratford railway station
+reason = "Claude's stage check: database check: He was born in the Stratford district of London, not in its railway station."
+review = true

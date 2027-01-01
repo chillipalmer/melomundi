@@ -1,0 +1,104 @@
+# Tetsuya Komuro
+artist = "wd:Q719205"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1138433"   # TM Network
+reason = "Claude's stage check: database check: The sentence says he handled management for TM's members and staff, not that he played with them."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q39984"   # Cannes
+reason = "Claude's stage check: database check: He only spoke at a seminar in Cannes; no musical performance is stated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q454959"   # May J.
+reason = "Claude's stage check: database check: The sentence is only a fragment with a name and a date and states no collaboration."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1634356"   # Shibuya Public Hall
+reason = "Claude's stage check: database check: The sentence only reports a DVD release event at the hall and does not say he performed."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q306122"   # Hyde
+reason = "Claude's stage check: database check: The sentence says only that Hyde took part in an unnamed project, not that they performed a work by Komuro."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q199889"   # Kumamoto
+reason = "Claude's stage check: database check: The show was at Yachiyo-za, which is in Yamaga in Kumamoto Prefecture, but the item is Kumamoto city."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7813925"   # Tokyo Kōsei Nenkin Kaikan
+reason = "Claude's stage check: database check: The sentence says only that Komuro produced a live event held there, not that he performed."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q60"   # New York City
+reason = "Claude's stage check: database check: He moved his music production base to New York; the sentence does not say he made a home there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q16635"   # Guam
+reason = "Claude's stage check: database check: He produced events for the Guam tourism office; the sentence does not say he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q873578"   # Mitoyo
+reason = "Claude's stage check: database check: The concert was at Chichibugahama beach, but the item is the whole city of Mitoyo."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1342823"   # Kaela Kimura
+reason = "Claude's stage check: database check: The sentence only says Kimura took part in a project and does not say she performed a work by Komuro."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q307165"   # Globe
+reason = "Claude's stage check: database check: The name read is Marc Panther, a person, but the item is his band Globe."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7918905"   # Velfarre
+reason = "Claude's stage check: database check: The sentence names nicofarre, a different venue from the disco Velfarre that was matched."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2475763"   # Monoral
+reason = "Claude's stage check: database check: The sentence means the singer Aniss, but the match is the band Monoral."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1376066"   # Shin-Kiba Station
+reason = "Claude's stage check: database check: The sentence means the club ageHa in Shin-Kiba, not the railway station."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q969285"   # Stevie Salas
+reason = "Claude's stage check: database check: The sentence means the band Stevie Salas Colorcode, but the match is the person Stevie Salas."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11434346"   # Daihō-ji Temple
+reason = "Claude's stage check: database check: The concert was at Tafukuji (多福寺), but the match is a differently named temple, Daihō-ji in Kamakura."
+review = true

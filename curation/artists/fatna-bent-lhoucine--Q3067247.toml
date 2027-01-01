@@ -1,0 +1,14 @@
+# Fatna Bent Lhoucine
+artist = "wd:Q3067247"
+
+[[reject]]
+role = "performed"
+place = "wd:Q3408420"   # Youssoufia Province
+reason = "Claude's stage check: database check: The sentence says the city of Youssoufia; the item is the province."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q29514440"   # Hafida El Hassnaoui
+reason = "Claude's stage check: database check: The sentence names the group Oulad Ben Aguida and states no family relation to this singer."
+review = true

@@ -1,0 +1,38 @@
+# Bob Wills
+artist = "wd:Q888326"
+
+[[reject]]
+role = "performed"
+place = "wd:Q14704450"   # Municipal Auditorium
+reason = "Claude's stage check: database check: The sentence means the Municipal Auditorium in Shreveport, Louisiana, but the match is the one in Kansas City."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7089414"   # Omaha Civic Auditorium
+reason = "Claude's stage check: database check: The sentence means the Civic Auditorium in Oakland, California, not the one in Omaha."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q23768"   # Las Vegas
+reason = "Claude's stage check: database check: The sentence says only that he did well in Las Vegas, which is success there and not a stated performance."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q492012"   # Hall County
+reason = "Claude's stage check: database check: The sentence means Hall County in Texas, but the item is Hall County in Georgia."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q43"   # Turkey
+reason = "Claude's stage check: database check: The sentence means Turkey, Texas, in Hall County, not the country."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q652031"   # Wills Point
+reason = "Claude's stage check: database check: Wills Point here is a nightclub in Sacramento, not the city in Texas."
+review = true

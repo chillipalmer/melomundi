@@ -1,0 +1,38 @@
+# Mario Trevi
+artist = "wd:Q507659"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3719757"   # Eduardo Alfieri
+reason = "Claude's stage check: database check: The sentence only credits him as piano accompanist on a live recording, which is played_with, not a shared credit."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3866171"   # Mostra d'Oltremare
+reason = "Claude's stage check: database check: He sang at the Arena Flegrea, but the item is the larger Mostra d'Oltremare grounds."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3676362"   # Ciccio Merolla
+reason = "Claude's stage check: database check: The sentence is only a list fragment with a name and 'live 2019' and does not state shared credit on a work."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q3993313"   # Tony Tammaro
+reason = "Claude's stage check: database check: The sentence says only that Tammaro wrote the show's theme song, not that Trevi performed it."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3619325"   # Antonio Buonomo
+reason = "Claude's stage check: database check: The item is a different Italian musician, not the Neapolitan singer, who has his own item (Q3619324)."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q13178668"   # Pino Mauro
+reason = "Claude's stage check: database check: The sentence says he was due to present the song and the broadcast was suspended, so no joint performance is stated."
+review = true

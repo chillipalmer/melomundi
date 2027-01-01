@@ -1,0 +1,8 @@
+# Omar Geles
+artist = "wd:Q6050485"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1290153"   # Karamelo Santo
+reason = "Claude's stage check: database check: Karamelo Santo only used the chorus inside their own song Nunca, which is borrowing and not performing the work."
+review = true

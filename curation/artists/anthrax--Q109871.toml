@@ -1,0 +1,14 @@
+# Anthrax
+artist = "wd:Q109871"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q846373"   # The Temptations
+reason = "Claude's stage check: database check: The sentence only calls it a Temptations song; the group recorded it but did not write it."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q19285632"   # Hittman
+reason = "Claude's stage check: database check: The sentence names the person Dirk Kennedy, but the item is the band Hittman."
+review = true

@@ -1,0 +1,38 @@
+# Sugar Babe
+artist = "wd:Q11307978"
+
+[[reject]]
+role = "performed"
+place = "wd:Q11561413"   # Kiyosato
+reason = "Claude's stage check: database check: The sentence means Kiyosato in Yamanashi, but the item is a former municipality in Gunma."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11380473"   # Ginji Itō
+reason = "Claude's stage check: database check: The sentences name the band Coconut Bank, not Ginji Ito as a person."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3280212"   # Maison franco-japonaise
+reason = "Claude's stage check: database check: The sentence means the hall in Ochanomizu, while the matched item is placed at the later building in Ebisu."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11453715"   # Miyagi Prefectural Auditorium
+reason = "Claude's stage check: database check: The sentence lists only Haruomi Hosono and Eiichi Ohtaki as performers, not Sugar Babe."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11305545"   # Sankei hall
+reason = "Claude's stage check: database check: The sentence means the Sankei Hall in Osaka, but the item is the one in Tokyo."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q132720"   # Yamanashi Prefecture
+reason = "Claude's stage check: database check: The sentence gives the more specific place Kiyosato in Yamanashi, and the fact gives only the prefecture."
+review = true

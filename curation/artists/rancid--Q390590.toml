@@ -1,0 +1,20 @@
+# Rancid
+artist = "wd:Q390590"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1779"   # Louis Armstrong
+reason = "Claude's stage check: database check: The sentence means Tim Armstrong of Rancid, not Louis Armstrong."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q232264"   # San Francisco Bay
+reason = "Claude's stage check: database check: The sentence means the San Francisco Bay Area, but the item is the body of water."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q925641"   # Echo & the Bunnymen
+reason = "Claude's stage check: database check: The sentence names an act called Echo, which is not plainly Echo & the Bunnymen, a band formed long before Rancid."
+review = true

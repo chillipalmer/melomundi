@@ -1,0 +1,20 @@
+# Super Junior
+artist = "wd:Q239693"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q655239"   # Exile
+reason = "Claude's stage check: database check: Believe is only called Exile's track; nothing says the group wrote it."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q38370"   # Henry VIII of England
+reason = "Claude's stage check: database check: The item is the English king, not Henry, the Super Junior-M member."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q38370"   # Henry VIII of England
+reason = "Claude's stage check: database check: 헨리 is Henry, the Super Junior-M member, not the king of England."
+review = true

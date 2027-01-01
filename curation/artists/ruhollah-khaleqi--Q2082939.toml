@@ -1,0 +1,26 @@
+# Ruhollah Khaleqi
+artist = "wd:Q2082939"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q6066674"   # Iran's National Orchestra
+reason = "Claude's stage check: database check: The sentence means the orchestra Khaleqi founded in the 1940s, not the national orchestra founded in 1998."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q42053"   # Isfahan
+reason = "Claude's stage check: database check: The sentence gives the more specific Bagh-e No district of Isfahan as the place where the family settled."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5763208"   # Hossein Gol-e-Golab
+reason = "Claude's stage check: database check: The sentence says he set a poem by Gol-e-Golab to music, which is set_text_by, with no sign of working together."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q565405"   # Shemiran
+reason = "Claude's stage check: database check: The sentence gives the more specific Homayouni Street in Shemiran as the location of his house."
+review = true

@@ -1,0 +1,14 @@
+# Luis Pérez Meza
+artist = "wd:Q6701020"
+
+[[reject]]
+role = "performed"
+place = "wd:Q20286656"   # Teacapán
+reason = "Claude's stage check: database check: The sentence means a bar called Teacapán in Guasave, not the town."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1821482"   # Cosalá Municipality
+reason = "Claude's stage check: database check: The sentence gives La Rastra, in the municipality of Cosalá, so the municipality is less specific than stated."
+review = true

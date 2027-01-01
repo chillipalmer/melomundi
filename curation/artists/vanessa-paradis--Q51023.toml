@@ -1,0 +1,26 @@
+# Vanessa Paradis
+artist = "wd:Q51023"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q2946"   # Palace of Versailles
+reason = "Claude's stage check: database check: The sentence names the more specific opera house (L'Opéra) of the palace."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2946"   # Palace of Versailles
+reason = "Claude's stage check: database check: The sentence names the more specific opera house (L'Opéra) of the palace."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q37175"   # Johnny Depp
+reason = "Claude's stage check: database check: The sentences describe her partner Johnny Depp only as an actor, and he is not known mainly as a musician."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q72478"   # BB Brunes
+reason = "Claude's stage check: database check: The song was written by Adrien Gallo, but the item is his band BB Brunes."
+review = true

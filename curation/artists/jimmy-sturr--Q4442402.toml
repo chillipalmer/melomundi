@@ -1,0 +1,14 @@
+# Jimmy Sturr
+artist = "wd:Q4442402"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6396013"   # Kevin Chase
+reason = "Claude's stage check: database check: The item is a Canadian country singer-songwriter, not plainly the guitarist of Sturr's polka band."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q812"   # Florida
+reason = "Claude's stage check: database check: His hometown is the village of Florida, New York, not the state of Florida."
+review = true

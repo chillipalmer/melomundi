@@ -1,0 +1,14 @@
+# Fadhéla Dziria
+artist = "wd:Q3064382"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q982578"   # Meriem Fekkaï
+reason = "Claude's stage check: database check: She admired Fekkaï as a person; no influence on her music is stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3561"   # Algiers
+reason = "Claude's stage check: database check: El Djezaïr here is a cabaret in Paris, not the city of Algiers."
+review = true

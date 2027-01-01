@@ -1,0 +1,20 @@
+# Zouk Machine
+artist = "wd:Q227046"
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1086377"   # Christophe Maé
+reason = "Claude's stage check: database check: The song was recorded by Christiane, who wrote its words herself to Maé's music, so it is a co-written song of hers, not the group performing his work."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q6556008"   # Lior
+reason = "Claude's stage check: database check: The item is an Australian singer, not the backing singer who joined Zouk Machine."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3207655"   # La Compagnie Créole
+reason = "Claude's stage check: database check: The sentence names Jean-Marc Vivenza, but the item is the group La Compagnie Créole."
+review = true

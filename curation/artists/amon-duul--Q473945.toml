@@ -1,0 +1,26 @@
+# Amon Düül
+artist = "wd:Q473945"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2440913"   # Tommi Piper
+reason = "Claude's stage check: database check: The sentence is about Amon Düül II, a separate band with its own item, not Amon Düül."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2094661"   # Renate Knaup
+reason = "Claude's stage check: database check: The sentence names her as a member of Amon Düül II, which it contrasts with the original Amon Düül matched here."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7572476"   # Space Ritual
+reason = "Claude's stage check: database check: The sentence means the bassist Dave Anderson, but the match is the band Space Ritual."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6998"   # Freising
+reason = "Claude's stage check: database check: The sentence means Amon Düül II, a separate band with its own item (Q1319707), not Amon Düül."
+review = true

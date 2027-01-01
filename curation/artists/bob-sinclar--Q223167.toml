@@ -1,0 +1,26 @@
+# Bob Sinclar
+artist = "wd:Q223167"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q266640"   # Raffaella Carrà
+reason = "Claude's stage check: database check: The sentence describes a remixed version of Carrà's 1976 song, not the two performing together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q216899"   # Sophie Ellis-Bextor
+reason = "Claude's stage check: database check: The sentence only says he appears alongside her in a list of artists, not that they worked together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6096"   # Snoop Dogg
+reason = "Claude's stage check: database check: The sentence says only that he appears alongside Snoop Dogg, not that they made a work together."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q200577"   # Sean Paul
+reason = "Claude's stage check: database check: The sentence only says he appears alongside Sean Paul among other artists, not that they worked together."
+review = true

@@ -1,0 +1,26 @@
+# Kitty Wells
+artist = "wd:Q272913"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q6266037"   # Johnnie & Jack
+reason = "Claude's stage check: database check: The sentence only says how the duo was formed, not that Wells performed with them."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1676961"   # Jack Anglin
+reason = "Claude's stage check: database check: The sentence says only that Johnnie Wright and Anglin formed a duo, not that Wells played with him."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q1509"   # Tennessee
+reason = "Claude's stage check: database check: The sentence names Madison, Tennessee, which is more specific than the state."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q96742261"   # Nannie Louise Wright
+reason = "Claude's stage check: database check: The item is a composer born in 1879, not Johnnie Wright's sister Louise."
+review = true

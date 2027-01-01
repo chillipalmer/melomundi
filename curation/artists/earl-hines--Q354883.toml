@@ -1,0 +1,44 @@
+# Earl Hines
+artist = "wd:Q354883"
+
+[[reject]]
+role = "performed"
+place = "wd:Q853677"   # Grand Terrace
+reason = "Claude's stage check: database check: The sentence means the Grand Terrace venue where the orchestra did nightly shows, but the item is a city in California."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q229139"   # Peggy Lee
+reason = "Claude's stage check: database check: The sentence only lists her name and states no joint work or shared credit with Hines."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q21031632"   # Leroy Harris senior
+reason = "Claude's stage check: database check: The item is the guitarist born in 1895; Hines's band member was the saxophonist Leroy Harris junior."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q4930444"   # Blues Alley
+reason = "Claude's stage check: database check: The sentence only says a documentary about Hines was filmed at Blues Alley, not that he performed there."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q487027"   # Louis Armstrong and His Hot Five
+reason = "Claude's stage check: database check: The name read is Louis Armstrong the person, but the match is his band."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q137042"   # Nat King Cole
+reason = "Claude's stage check: database check: The sentence only names Cole in a list and does not say he played with Hines."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1688123"   # Jess Stacy
+reason = "Claude's stage check: database check: The sentence only says Stacy 'was one' of an unstated group and does not say they played with Hines."
+review = true

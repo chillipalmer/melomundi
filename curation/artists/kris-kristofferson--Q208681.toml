@@ -1,0 +1,14 @@
+# Kris Kristofferson
+artist = "wd:Q208681"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q164060"   # Brandi Carlile
+reason = "Claude's stage check: database check: He only covered Carlile's song, which is performing her work, not playing with her."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q1514"   # Janis Joplin
+reason = "Claude's stage check: database check: The sentence only says he befriended Joplin, not that she performed his work."
+review = true

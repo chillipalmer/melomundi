@@ -1,0 +1,8 @@
+# Mazz
+artist = "wd:Q6799080"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q136406231"   # Jimmy González y Grupo Mazz
+reason = "Claude's stage check: database check: The member was Jimmy González the person, but the match is the band he formed after Mazz split up."
+review = true

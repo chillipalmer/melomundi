@@ -1,0 +1,8 @@
+# Buk Bak
+artist = "wd:Q4986792"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q11256"   # Fidel Castro
+reason = "Claude's stage check: database check: The Castro they mentored is a music artist, not Fidel Castro."
+review = true

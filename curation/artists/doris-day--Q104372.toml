@@ -1,0 +1,14 @@
+# Doris Day
+artist = "wd:Q104372"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1768"   # Ella Fitzgerald
+reason = "Claude's stage check: database check: The sentence only says she listened to Fitzgerald on the radio, not that her music was influenced."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q808485"   # Barney Rapp
+reason = "Claude's stage check: database check: The sentence only says Rapp asked her to audition, not that they performed together."
+review = true

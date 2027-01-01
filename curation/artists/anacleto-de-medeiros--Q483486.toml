@@ -1,0 +1,14 @@
+# Anacleto de Medeiros
+artist = "wd:Q483486"
+
+[[reject]]
+role = "lived"
+place = "wd:Q2065325"   # Paquetá
+reason = "Claude's stage check: database check: His home neighbourhood is Paquetá in Rio de Janeiro, not the municipality of Paquetá in Piauí."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q41428"   # Rio de Janeiro
+reason = "Claude's stage check: database check: The sentence means the city of Rio de Janeiro, but the item is the state."
+review = true

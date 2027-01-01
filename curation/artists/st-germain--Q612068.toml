@@ -1,0 +1,38 @@
+# St Germain
+artist = "wd:Q612068"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q772779"   # Boy Gé Mendes
+reason = "Claude's stage check: database check: A bare discography line with artist and title does not show any shared credit with St Germain."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1930698"   # Michel Colombier
+reason = "Claude's stage check: database check: The line only lists a Pierre Henry and Michel Colombier track, apparently a remix, and states no joint work."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q326391"   # James Pennington
+reason = "Claude's stage check: database check: A bare listing of a Suburban Knight track does not state a credited collaboration."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q16733653"   # Pascal Ohsé
+reason = "Claude's stage check: database check: The line only lists Soel's album Memento and states no collaboration with Pascal Ohsé."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q544469"   # Pierre Henry
+reason = "Claude's stage check: database check: The line only lists a track by Pierre Henry and Michel Colombier and states no joint work with St Germain."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q42455"   # Björk
+reason = "Claude's stage check: database check: The line only lists a Björk track and states no work together or shared credit."
+review = true

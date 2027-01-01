@@ -1,0 +1,14 @@
+# Cheo Feliciano
+artist = "wd:Q683886"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q935746"   # Joe Cuba
+reason = "Claude's stage check: database check: He joined Joe Cuba's sextet, but the item is the man Joe Cuba, not a group."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q474980"   # Rubén Blades
+reason = "Claude's stage check: database check: They sang each other's previously recorded songs; nothing says Feliciano wrote them."
+review = true

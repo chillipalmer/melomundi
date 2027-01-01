@@ -1,0 +1,20 @@
+# The Crests
+artist = "wd:Q465246"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7175424"   # Peter Lemongello
+reason = "Claude's stage check: database check: The member was Peter Lemongello Jr., but the match is his father."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q26055091"   # The Willows
+reason = "Claude's stage check: database check: The sentence means the singer Tony Middleton, but the match is his group The Willows."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q7323359"   # Rich Merritt
+reason = "Claude's stage check: database check: The sentence means a singer in the group's line-up, but the item is an American activist."
+review = true

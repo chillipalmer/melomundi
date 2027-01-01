@@ -1,0 +1,20 @@
+# Payong Mookda
+artist = "wd:Q16140473"
+
+[[reject]]
+role = "born"
+place = "wd:Q1194112"   # Mae Klong
+reason = "Claude's stage check: database check: The sentence places the birth at Tha Sao, Mueang district, Ratchaburi, more specific than the whole Mae Klong river."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q16295624"   # Tha Sao
+reason = "Claude's stage check: database check: The sentence means Tha Sao in Mueang Ratchaburi, not the one in Kanchanaburi."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q13014460"   # Chin Faithes
+reason = "Claude's stage check: database check: The sentence is only a fragment with a name and a year and states no teaching by Payong."
+review = true

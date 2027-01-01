@@ -1,0 +1,26 @@
+# Blas Durán
+artist = "wd:Q5730048"
+
+[[reject]]
+role = "performed"
+place = "wd:Q102911"   # Holland
+reason = "Claude's stage check: database check: Holanda in a list of countries means the Netherlands, not the region of Holland."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q146246"   # Francia
+reason = "Claude's stage check: database check: The sentence means modern France, but the item is the Frankish Kingdom of 481-843."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8810"   # Granada
+reason = "Claude's stage check: database check: The item is the city in Spain, but the list of countries means the Caribbean nation of Grenada."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q9004642"   # Hondura de Huebra
+reason = "Claude's stage check: database check: 'Hondura' in the list of countries is Honduras, not a village in Spain."
+review = true

@@ -1,0 +1,20 @@
+# Thanos Mikroutsikos
+artist = "wd:Q729115"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q3070437"   # Yannis Papaioannou
+reason = "Claude's stage check: database check: He studied with the composer Yannis A. Papaioannou, but the item is the rebetiko musician (1913-1972)."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q3070437"   # Yannis Papaioannou
+reason = "Claude's stage check: database check: The teacher is the twelve-tone composer Papaioannou; the item is the rebetiko musician (1913-1972)."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q869194"   # Maria Dimitriadi
+reason = "Claude's stage check: database check: The sentences show Dimitriadi only as a singer of his works and state no family tie."
+review = true

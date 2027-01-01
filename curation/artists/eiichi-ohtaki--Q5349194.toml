@@ -1,0 +1,26 @@
+# Eiichi Ohtaki
+artist = "wd:Q5349194"
+
+[[reject]]
+role = "lived"
+place = "wd:Q6884770"   # Mizuho
+reason = "Claude's stage check: database check: The item is a former town in Kyoto prefecture, not Mizuho in Tokyo."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11649225"   # Shigeru Suzuki
+reason = "Claude's stage check: database check: The sentence only says Suzuki helped carry his coffin, not that they played together."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1092056"   # Akira Kobayashi
+reason = "Claude's stage check: database check: The sentence only says Ohtaki was a big fan of Kobayashi and wrote him a song, not that Kobayashi influenced his music."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q8977002"   # Hiroshi Kadokawa
+reason = "Claude's stage check: database check: The sentence says Ohtaki produced Kadokawa's song, not that he wrote it."
+review = true

@@ -1,0 +1,32 @@
+# Wonder Girls
+artist = "wd:Q476119"
+
+[[reject]]
+role = "performed"
+place = "wd:Q869"   # Thailand
+reason = "Claude's stage check: database check: The sentence gives Bangkok, but the fact says only Thailand."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q65920474"   # Kim So-hee
+reason = "Claude's stage check: database check: The Wonder Girls member So-hee is Ahn So-hee; the item is a different singer, Kim So-hee, born in 2003."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q108618"   # Orange County
+reason = "Claude's stage check: database check: The item is Orange County in New York state, while the tour stop listed beside LA is the one in California."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q102385"   # The Pussycat Dolls
+reason = "Claude's stage check: database check: The song is only called the Pussycat Dolls' song; nothing says the group wrote it."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q484082"   # Fin.K.L
+reason = "Claude's stage check: database check: The song is only called a Fin.K.L single; nothing says the group wrote it."
+review = true

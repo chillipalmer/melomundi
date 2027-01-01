@@ -1,0 +1,32 @@
+# Oskido
+artist = "wd:Q20981843"
+
+[[reject]]
+role = "lived"
+place = "wd:Q193250"   # Bulawayo
+reason = "Claude's stage check: database check: The sentence names Luveve Township, which is more specific than Bulawayo."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q360634"   # Toshi
+reason = "Claude's stage check: database check: The sentence means a South African house vocalist, but the match is the Japanese singer Toshi."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q3948"   # Brits
+reason = "Claude's stage check: database check: The sentence says Oukasie township, but the match is only the town of Brits."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q249462"   # Razzmatazz
+reason = "Claude's stage check: database check: The searched match is a Barcelona concert hall, a namesake of the club where this South African DJ started."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q360634"   # Toshi
+reason = "Claude's stage check: database check: Toshi here is a South African house vocalist, not the Japanese singer of that name."
+review = true

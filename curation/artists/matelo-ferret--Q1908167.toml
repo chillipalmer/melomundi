@@ -1,0 +1,14 @@
+# Matelo Ferret
+artist = "wd:Q1908167"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q3414633"   # Quintette à vent de Paris
+reason = "Claude's stage check: database check: He founded a jazz quintet in 1942, but the item is a classical wind quintet."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q120977"   # Guerino Mazzola
+reason = "Claude's stage check: database check: Guérino is an early musette accordionist, not the Swiss mathematician Guerino Mazzola."
+review = true

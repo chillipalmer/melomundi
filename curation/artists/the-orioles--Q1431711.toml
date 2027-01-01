@@ -1,0 +1,38 @@
+# The Orioles
+artist = "wd:Q1431711"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q862981"   # Billy Adams
+reason = "Claude's stage check: database check: The matched item is an American musician born in 1940, a namesake too young for this early vocal group."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q207947"   # Ralph Vaughan Williams
+reason = "Claude's stage check: database check: The item is the English composer, not the Orioles' guitarist Ralph Williams."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q718617"   # Billy Taylor
+reason = "Claude's stage check: database check: The sentence means a vocal group member, but the item is the jazz pianist Billy Taylor (1921-2010)."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4935629"   # Bobby Thomas
+reason = "Claude's stage check: database check: The sentence says only that Til met Thomas, a fan, not that he was a member."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q5224630"   # Darrell Glenn
+reason = "Claude's stage check: database check: The sentence names Glenn as the singer of the song they covered and does not say he wrote it."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5084993"   # Charlie Harris
+reason = "Claude's stage check: database check: The searched item appears to be a namesake (the jazz bassist), not the Orioles' pianist."
+review = true

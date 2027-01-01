@@ -18,3 +18,9 @@ type = "played_with"
 artist = "wd:Q17015305"   # Aja Volkman
 reason = "Claude's stage check: database check: The sentence means Addy's nephew Aja, not the American singer Aja Volkman."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q117"   # Ghana
+reason = "Claude's stage check: database check: The sentence gives the birthplace as Accra, Ghana, but the fact says only Ghana."
+review = true

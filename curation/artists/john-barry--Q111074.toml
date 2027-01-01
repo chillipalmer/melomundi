@@ -1,0 +1,14 @@
+# John Barry
+artist = "wd:Q111074"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q438175"   # Paul Waaktaar-Savoy
+reason = "Claude's stage check: database check: The sentence gives both music and lyrics to Waaktaar-Savoy alone, so it does not show shared work with Barry."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3477026"   # Oyster Bay
+reason = "Claude's stage check: database check: The sentence names Centre Island as where he lived, which is more specific than Oyster Bay."
+review = true

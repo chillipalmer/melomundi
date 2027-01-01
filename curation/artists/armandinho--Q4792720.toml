@@ -1,0 +1,32 @@
+# Armandinho
+artist = "wd:Q4792720"
+
+[[reject]]
+role = "died"
+place = "wd:Q597"   # Lisbon
+reason = "Claude's stage check: database check: The sentence gives the street address and parish where he died, which is more specific than Lisbon."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q10378952"   # Teatro da Rua dos Condes
+reason = "Claude's stage check: database check: The sentence means the Olímpia Club on the street Rua dos Condes, not the theatre of that name."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q597"   # Lisbon
+reason = "Claude's stage check: database check: The sentence gives the more specific Santo André, Lisbon, but the fact says only Lisbon."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q985517"   # Alfama
+reason = "Claude's stage check: database check: The sentence gives Pátio dos Quintalinhos as the birthplace, and the fact says only Alfama."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q16488288"   # Alfredo Augusto Gomes
+reason = "Claude's stage check: database check: The father is the metal turner Alfredo Augusto of Lisbon; the item is a differently named Alfredo Augusto Gomes."
+review = true

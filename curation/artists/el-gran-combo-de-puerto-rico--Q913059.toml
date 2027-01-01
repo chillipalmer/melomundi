@@ -1,0 +1,44 @@
+# El Gran Combo de Puerto Rico
+artist = "wd:Q913059"
+
+[[reject]]
+role = "based"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence says the orchestra is based in San Juan, so Puerto Rico alone is less specific."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5336399"   # Eddie Perez
+reason = "Claude's stage check: database check: The item is a country guitarist born in 1968, not the founding member of El Gran Combo."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5368662"   # Elías López-Sobá
+reason = "Claude's stage check: database check: The band's trumpeter Elias Lopez is not the Puerto Rican musician Elías López-Sobá."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q753529"   # Yankee Stadium
+reason = "Claude's stage check: database check: The 1973 concert was at the original Yankee Stadium, but the item's location is the new stadium opened in 2009."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q44241"   # San Juan
+reason = "Claude's stage check: database check: The sentences mean San Juan, Puerto Rico, but the item is San Juan, Argentina."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q11249"   # Midtown Manhattan
+reason = "Claude's stage check: database check: The sentence lists a dance hall, the Manhattan Center, not the Midtown district."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16301923"   # Luis Fernando Pérez
+reason = "Claude's stage check: database check: The item is a Spanish classical pianist, not the group's bass guitarist."
+review = true

@@ -1,0 +1,32 @@
+# R. Kelly
+artist = "wd:Q273055"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q21285312"   # Ali Kiba
+reason = "Claude's stage check: database check: The sentence only lists the members of a group and does not state work with Kelly."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q11617"   # Aaliyah
+reason = "Claude's stage check: database check: The sentences only describe writing and producing for Aaliyah, not a family tie."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q3037975"   # Douglas
+reason = "Claude's stage check: database check: The sentence gives a more specific home, the Ida B. Wells Homes, than the Douglas neighborhood."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3064804"   # Fally Ipupa
+reason = "Claude's stage check: database check: The sentence only lists the members of a group and does not say R. Kelly worked with them."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5105"   # Céline Dion
+reason = "Claude's stage check: database check: The sentence only credits Kelly with songwriting and production on Dion's albums, not with performing together."
+review = true

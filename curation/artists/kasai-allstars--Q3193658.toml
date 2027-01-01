@@ -1,0 +1,20 @@
+# Kasai Allstars
+artist = "wd:Q3193658"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q18162802"   # Shackleton
+reason = "Claude's stage check: database check: The album covers several Congotronics bands, and the sentences do not say Shackleton performed a Kasai Allstars work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q547272"   # Animal Collective
+reason = "Claude's stage check: database check: The album covers several bands' music and the sentences do not say Animal Collective performed a Kasai Allstars work."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q16663139"   # Mark Ernestus
+reason = "Claude's stage check: database check: The album holds covers, reworkings and inspired pieces on several bands' music; nothing says Ernestus performed a Kasai Allstars work."
+review = true

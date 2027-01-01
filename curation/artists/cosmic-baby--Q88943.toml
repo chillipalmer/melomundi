@@ -1,0 +1,14 @@
+# Cosmic Baby
+artist = "wd:Q88943"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q110579"   # Energy 52
+reason = "Claude's stage check: database check: The sentences name Paul Schmitz-Moormann (Kid Paul), but the item is the duo Energy 52."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q704262"   # Schiller
+reason = "Claude's stage check: database check: The sentence names Christopher von Deylen, who has his own item, but the match is the musical group Schiller."
+review = true

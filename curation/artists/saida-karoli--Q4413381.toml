@@ -6,3 +6,9 @@ role = "born"
 place = "wd:Q654259"   # Bukoba
 reason = "Claude's stage check: database check: The birth place is Rwongwe in Bukoba Rural district, not the city of Bukoba."
 review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q10741620"   # Bukoba District
+reason = "Claude's stage check: database check: The sentence gives the village Rwongwe, so the district alone is less specific."
+review = true

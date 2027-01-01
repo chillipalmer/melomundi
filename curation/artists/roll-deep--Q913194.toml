@@ -1,0 +1,14 @@
+# Roll Deep
+artist = "wd:Q913194"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q714"   # Stevie Wonder
+reason = "Claude's stage check: database check: Wonder of Roll Deep is a London grime producer, not Stevie Wonder."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q4952056"   # Boy Better Know
+reason = "Claude's stage check: database check: The sentences name the person DJ Maximum, but the item is the crew Boy Better Know."
+review = true

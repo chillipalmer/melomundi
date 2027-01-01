@@ -1,0 +1,8 @@
+# Cast
+artist = "wd:Q780072"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1860769"   # The La's
+reason = "Claude's stage check: database check: The member named is Barry Sutton, not his former band The La's."
+review = true

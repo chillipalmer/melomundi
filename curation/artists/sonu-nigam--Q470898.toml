@@ -1,0 +1,8 @@
+# Sonu Nigam
+artist = "wd:Q470898"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28147873"   # Birmingham Symphony Orchestra
+reason = "Claude's stage check: database check: The item is an early 20th century orchestra, which cannot have played on a 2008 album."
+review = true

@@ -1,0 +1,20 @@
+# Lo Ta-yu
+artist = "wd:Q2357659"
+
+[[reject]]
+role = "performed"
+place = "wd:Q996591"   # Hung Hom station
+reason = "Claude's stage check: database check: The sentence means a concert at the Hung Hom venue, the Hong Kong Coliseum, not the railway station."
+review = true
+
+[[reject_connection]]
+type = "set_text_by"
+artist = "wd:Q714408"   # Teng Yu-hsien
+reason = "Claude's stage check: database check: Teng was the composer of the older song, and its lyrics were rewritten rather than a text of his set to music."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1660503"   # Pasadena Conference Center
+reason = "Claude's stage check: database check: The sentence names the Pasadena Civic Auditorium, which has its own item, not the wider conference center."
+review = true

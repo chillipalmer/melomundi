@@ -1,0 +1,14 @@
+# Stavros Xarchakos
+artist = "wd:Q1347993"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q152505"   # Leonard Bernstein
+reason = "Claude's stage check: database check: Bernstein only encouraged him to study at Juilliard and corresponded with him, with no teaching stated."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3125051"   # Meteora
+reason = "Claude's stage check: database check: The sentence only says the concert took place at Meteora, not that Xarchakos performed in it."
+review = true

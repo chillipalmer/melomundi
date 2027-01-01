@@ -1,0 +1,8 @@
+# Maluma
+artist = "wd:Q17517186"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q910354"   # Wisin & Yandel
+reason = "Claude's stage check: database check: The sentence credits Yandel alone on \"El perdedor\", not the duo."
+review = true

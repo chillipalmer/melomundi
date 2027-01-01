@@ -1,0 +1,14 @@
+# Mikhail Shufutinsky
+artist = "wd:Q541833"
+
+[[reject]]
+role = "active"
+place = "wd:Q269373"   # Arbat Street
+reason = "Claude's stage check: database check: Arbat here is a Russian restaurant near Hollywood, not the Moscow street."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q39561"   # Burbank
+reason = "Claude's stage check: database check: The sentence only says he was offered a job in Burbank, not that he held it."
+review = true

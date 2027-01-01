@@ -1,0 +1,14 @@
+# Madan Mohan
+artist = "wd:Q422999"
+
+[[reject_connection]]
+type = "work_arranged_by"
+artist = "wd:Q3633978"   # Pritam Chakraborty
+reason = "Claude's stage check: database check: Pritam composed a new song adapted from Madan Mohan's tune, which is not an arrangement of his work."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q6373503"   # Kartar Singh
+reason = "Claude's stage check: database check: The item is a wrestler, not the Lahore teacher of classical music."
+review = true

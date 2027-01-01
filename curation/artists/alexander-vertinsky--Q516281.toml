@@ -1,0 +1,14 @@
+# Alexander Vertinsky
+artist = "wd:Q516281"
+
+[[reject]]
+role = "active"
+place = "wd:Q138908"   # Bolshoi Theatre
+reason = "Claude's stage check: database check: The sentence means the small Petrovsky theatre of his variety work, not the Bolshoi."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q534536"   # Arcadia
+reason = "Claude's stage check: database check: \"Arkadia\" is a summer garden venue from his emigre years, not the city in California."
+review = true

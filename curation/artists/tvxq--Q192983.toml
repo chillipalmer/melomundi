@@ -1,0 +1,26 @@
+# TVXQ
+artist = "wd:Q192983"
+
+[[reject]]
+role = "performed"
+place = "wd:Q1142992"   # Nissan Stadium
+reason = "Claude's stage check: database check: The sentences mean Nissan Stadium in Japan, but the item is the one in Nashville."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q18097"   # Korea
+reason = "Claude's stage check: database check: The concert was in present-day South Korea, but the item is the whole historical region of Korea, placed near the border."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q884"   # South Korea
+reason = "Claude's stage check: database check: The sentence names Gyeongju Citizens' Stadium, so South Korea alone is less specific than stated."
+review = true
+
+[[reject_connection]]
+type = "influenced"
+artist = "wd:Q5909378"   # Kim Myung-soo
+reason = "Claude's stage check: database check: The name read is Seulgi of Red Velvet, but the item is Kim Myung-soo (L of Infinite), a different person."
+review = true

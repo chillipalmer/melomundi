@@ -1,0 +1,20 @@
+# Jim & Jesse
+artist = "wd:Q6193271"
+
+[[reject]]
+role = "lived"
+place = "wd:Q1035968"   # Carfax
+reason = "Claude's stage check: database check: The match is Carfax in Oxford, England, not the community near Coeburn, Virginia."
+review = true
+
+[[reject]]
+role = "formed"
+place = "wd:Q1370"   # Virginia
+reason = "Claude's stage check: database check: The sentence gives the more specific Carfax, Virginia."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1849355"   # Mike Scott
+reason = "Claude's stage check: database check: The item is the British musician Mike Scott, not the American bluegrass banjo player in the Virginia Boys."
+review = true

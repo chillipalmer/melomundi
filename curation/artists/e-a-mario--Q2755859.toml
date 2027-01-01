@@ -1,0 +1,20 @@
+# E. A. Mario
+artist = "wd:Q2755859"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3719635"   # Edoardo Nicolardi
+reason = "Claude's stage check: database check: The sentence only tells of Nicolardi, a friend, seeing a commotion in a hospital; it states no joint work."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2634"   # Naples
+reason = "Claude's stage check: database check: The sentence gives the street and the Borgo S. Antonio Abate quarter, so Naples is less specific."
+review = true
+
+[[reject]]
+role = "lived"
+place = "osm:way:490414195"   # viale Elena
+reason = "Claude's stage check: database check: The street is today's viale Antonio Gramsci in Naples, but the coordinates fall well north of there, on another viale Elena."
+review = true

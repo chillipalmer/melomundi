@@ -1,0 +1,14 @@
+# Red Hot Chili Peppers
+artist = "wd:Q10708"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q190155"   # Van Halen
+reason = "Claude's stage check: database check: The sentence means the guitar player Eddie Van Halen, but the item is the band."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q824"   # Oregon
+reason = "Claude's stage check: database check: The sentence says Portland, Oregon, so the state alone is less specific."
+review = true

@@ -1,0 +1,14 @@
+# Guru Guru
+artist = "wd:Q678142"
+
+[[reject]]
+role = "based"
+place = "wd:Q69726"   # Langenthal
+reason = "Claude's stage check: database check: The item is the town in Switzerland, not the German village of Langenthal where the band had its inn."
+review = true
+
+[[reject]]
+role = "based"
+place = "wd:Q32752267"   # Finkenbach
+reason = "Claude's stage check: database check: The item is the river Finkenbach, while the sentence means the village where the band lived."
+review = true

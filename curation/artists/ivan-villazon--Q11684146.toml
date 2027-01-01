@@ -1,0 +1,14 @@
+# Iván Villazón
+artist = "wd:Q11684146"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q5727345"   # Beto Villa Jr.
+reason = "Claude's stage check: database check: The sentence means accordionist Beto Villa, but the item is Beto Villa Jr., a singer and actor."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5727345"   # Beto Villa Jr.
+reason = "Claude's stage check: database check: The item is the singer and actor Beto Villa Jr., not the accordionist Beto Villa who made the album."
+review = true

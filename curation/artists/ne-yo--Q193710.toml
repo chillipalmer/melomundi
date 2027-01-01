@@ -1,0 +1,8 @@
+# Ne-Yo
+artist = "wd:Q193710"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q491048"   # JAY B
+reason = "Claude's stage check: database check: The list of pop acts points to Justin Bieber as JB, not the Korean singer JAY B."
+review = true

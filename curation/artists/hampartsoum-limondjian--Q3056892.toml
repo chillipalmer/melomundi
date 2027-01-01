@@ -1,0 +1,20 @@
+# Hampartsoum Limondjian
+artist = "wd:Q3056892"
+
+[[reject]]
+role = "died"
+place = "wd:Q16869"   # Constantinople
+reason = "Claude's stage check: database check: The sentence gives the more specific Hasköy district, and the fact gives only Constantinople."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q4900443"   # Bahariye Mevlevihanesi
+reason = "Claude's stage check: database check: The sentences mean the lodge in Beşiktaş, but the item is the later Bahariye lodge, located in Eyüp."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q16869"   # Constantinople
+reason = "Claude's stage check: database check: The sentence states the Düzyan mansion in the Kuruçeşme district, but the fact says only Constantinople."
+review = true

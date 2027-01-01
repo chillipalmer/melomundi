@@ -1,0 +1,26 @@
+# Belo
+artist = "wd:Q16336873"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q10363935"   # Rodrigo Rodrigues
+reason = "Claude's stage check: database check: The item is a journalist and musician who shares the name, not evidently the songwriter who co-wrote with Belo."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q56352067"   # Adoration and Life Ministry
+reason = "Claude's stage check: database check: The sentence means the songwriter Walmir Alencar, but the item is the group Adoration and Life Ministry."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q17490041"   # Dhema
+reason = "Claude's stage check: database check: They only appeared in the same New Year's show, which is sharing a bill."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q19710361"   # Jota Moraes
+reason = "Claude's stage check: database check: Jota Moraes only wrote arrangements for the album, which is arranging, not collaboration."
+review = true

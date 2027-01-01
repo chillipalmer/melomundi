@@ -1,0 +1,14 @@
+# Yannis Markopoulos
+artist = "wd:Q382090"
+
+[[reject]]
+role = "performed"
+place = "wd:Q145"   # United Kingdom
+reason = "Claude's stage check: database check: The sentence says England (Αγγλία), but the fact is matched to the whole United Kingdom."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q6670264"   # London Concertante
+reason = "Claude's stage check: database check: The item is the present-day chamber group founded decades later, not the 1968 London Concertante Orchestra."
+review = true

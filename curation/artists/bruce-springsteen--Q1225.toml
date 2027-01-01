@@ -1,0 +1,38 @@
+# Bruce Springsteen
+artist = "wd:Q1225"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q113988026"   # Pacific High Recording
+reason = "Claude's stage check: database check: The studio meant is Pacific Recording in San Mateo, not Pacific High Recording in San Francisco."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1299"   # The Beatles
+reason = "Claude's stage check: database check: The sentence only says he saw the Beatles on television and states no influence on his music."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q23661"   # Wellington
+reason = "Claude's stage check: database check: The sentence means Wellington, Florida, not Wellington in New Zealand."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q272270"   # Soozie Tyrell
+reason = "Claude's stage check: database check: The sentence only says she stayed at home and missed the performance."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1587858"   # Harvard Square
+reason = "Claude's stage check: database check: The sentence means the Harvard Square Theater, but the item is the square itself."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q7291867"   # Randolph Street
+reason = "Claude's stage check: database check: The sentence means Randolph Street in New Jersey, but the item is the street in Chicago."
+review = true

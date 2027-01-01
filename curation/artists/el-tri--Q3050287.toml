@@ -1,0 +1,20 @@
+# El Tri
+artist = "wd:Q3050287"
+
+[[reject]]
+role = "performed"
+place = "wd:Q5409509"   # Hermitage of Saint Roch
+reason = "Claude's stage check: database check: The sentence means the Comuna de San Roque in Argentina, but the item is a hermitage in Vallanca, Spain."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6078521"   # Playa Silencio
+reason = "Claude's stage check: database check: The beach is El Silencio south of Lima, Peru, but the item is a beach in Spain."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6826206"   # Mexico City Arena
+reason = "Claude's stage check: database check: The quoted sentence only says a festival was held at the arena and does not say El Tri performed."
+review = true

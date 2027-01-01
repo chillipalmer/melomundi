@@ -1,0 +1,14 @@
+# Lady Saw
+artist = "wd:Q166036"
+
+[[reject]]
+role = "born"
+place = "wd:Q633565"   # Saint Mary Parish
+reason = "Claude's stage check: database check: The sentence names the village of Galina, which is more specific than Saint Mary Parish."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q151113"   # Billie Piper
+reason = "Claude's stage check: database check: The sentence means a record producer called Piper, not the British singer and actress Billie Piper."
+review = true

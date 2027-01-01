@@ -1,0 +1,26 @@
+# Eleftheria Arvanitaki
+artist = "wd:Q467057"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q236212"   # Petula Clark
+reason = "Claude's stage check: database check: The sentence only lists the other divas and does not say they made music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4950143"   # Ragga Gísla
+reason = "Claude's stage check: database check: The sentence only lists the other singers on the bill and does not say they made music together."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q272898"   # Eivør Pálsdóttir
+reason = "Claude's stage check: database check: The sentence only lists the other divas and does not state that they performed together."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q2473106"   # Koningin Elisabethzaal
+reason = "Claude's stage check: database check: The concerts were at Queen Elisabeth Hall in London, but the item is the hall in Antwerp."
+review = true

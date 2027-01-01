@@ -1,0 +1,44 @@
+# Stratos Dionysiou
+artist = "wd:Q7622239"
+
+[[reject]]
+role = "active"
+place = "wd:Q1795792"   # Stratos
+reason = "Claude's stage check: database check: Stratos is the name of a nightclub on Filellinon street, not the village in western Greece."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2617402"   # Ampelokipoi, Athens
+reason = "Claude's stage check: database check: The sentence means Ampelokipoi in Thessaloniki, but the match is the Athens district."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q17151"   # Thessaloniki
+reason = "Claude's stage check: database check: The sentences name the more specific Eptalofos in Ampelokipi, not just Thessaloniki."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1795792"   # Stratos
+reason = "Claude's stage check: database check: Stratos is a nightclub in the sentence, but the item is a village in western Greece."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q12877259"   # Eptalofos
+reason = "Claude's stage check: database check: The sentence means the Eptalofos neighbourhood of Ampelokipoi, Thessaloniki, not the village in Phocis."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q1522683"   # Yannis Papaioannou
+reason = "Claude's stage check: database check: The item is the composer born in 1910, not the rebetiko songwriter (1913–1972, Q3070437)."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q21601776"   # Kokkinia
+reason = "Claude's stage check: database check: The Asteras venue was in Kokkinia near Piraeus (now Nikaia), but the item is a village in Messenia."
+review = true

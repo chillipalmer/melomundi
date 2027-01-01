@@ -1,0 +1,26 @@
+# Zion & Lennox
+artist = "wd:Q205352"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q7202929"   # Play-N-Skillz
+reason = "Claude's stage check: database check: The sentence gives only a song title and year and does not mention Play-N-Skillz."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q6039731"   # Nely Galán
+reason = "Claude's stage check: database check: The sentence means the reggaeton producer Nely el Arma Secreta, but the item is television producer Nely Galán."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q3142854"   # Sasha Sokol
+reason = "Claude's stage check: database check: The sentence gives only the first name Sasha, and nothing in it points to the Mexican singer Sasha Sokol."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q28449583"   # Piso 21
+reason = "Claude's stage check: database check: The sentence is a fragment about El Poeta Callejero and does not mention Piso 21."
+review = true

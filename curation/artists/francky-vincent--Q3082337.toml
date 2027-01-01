@@ -1,0 +1,14 @@
+# Francky Vincent
+artist = "wd:Q3082337"
+
+[[reject]]
+role = "lived"
+place = "wd:Q734"   # Guyana
+reason = "Claude's stage check: database check: The sentence means French Guiana, where French military service was done, not the country Guyana."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q42735"   # Olympia
+reason = "Claude's stage check: database check: The sentence means the Olympia hall in Paris, not the city of Olympia in Washington State."
+review = true

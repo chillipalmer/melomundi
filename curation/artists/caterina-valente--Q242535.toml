@@ -1,0 +1,44 @@
+# Caterina Valente
+artist = "wd:Q242535"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q1798353"   # Silvio Francesco
+reason = "Claude's stage check: database check: The sentence is only a record catalogue number and names no one."
+review = true
+
+[[reject_connection]]
+type = "performed_work_by"
+artist = "wd:Q2914477"   # Bill Haley & His Comets
+reason = "Claude's stage check: database check: The sentence means Bill Haley himself, but the item is his band."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2914477"   # Bill Haley & His Comets
+reason = "Claude's stage check: database check: The sentence says Valente sang the duet with Bill Haley himself, but the match is his group, the Comets."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1798353"   # Silvio Francesco
+reason = "Claude's stage check: database check: The sentence is only a record label number and does not mention Silvio Francesco."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1726"   # Munich
+reason = "Claude's stage check: database check: The sentence describes a public appearance at the Bambi award ceremony, not a musical performance."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q313529"   # Tommy Dorsey
+reason = "Claude's stage check: database check: The sentence names the Tommy Dorsey Orchestra, not Tommy Dorsey himself."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2914477"   # Bill Haley & His Comets
+reason = "Claude's stage check: database check: She sang the duet with Bill Haley himself, but the item is his group Bill Haley & His Comets."
+review = true

@@ -1,0 +1,32 @@
+# Lynn Taitt
+artist = "wd:Q2228930"
+
+[[reject]]
+role = "lived"
+place = "wd:Q340"   # Montreal
+reason = "Claude's stage check: database check: The sentence says he was active, recorded and performed in Montreal, not that he had a home there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2700058"   # The Jets
+reason = "Claude's stage check: database check: The item is the Polynesian-American family band from the US, not the Jets who played with Taitt at the Montreal festival."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2700058"   # The Jets
+reason = "Claude's stage check: database check: Taitt's Jets were a Jamaican group of 1966, not the Polynesian-American family band."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q938570"   # Mississippi Sheiks
+reason = "Claude's stage check: database check: The Sheiks were a band in Jamaica, not the American Mississippi Sheiks."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q2914477"   # Bill Haley & His Comets
+reason = "Claude's stage check: database check: These Comets were a band in Jamaica, not Bill Haley's American group."
+review = true

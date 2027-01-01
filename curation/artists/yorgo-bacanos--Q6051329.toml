@@ -1,0 +1,20 @@
+# Yorgo Bacanos
+artist = "wd:Q6051329"
+
+[[reject]]
+role = "performed"
+place = "wd:Q16952987"   # Taksim Transfer Center
+reason = "Claude's stage check: database check: The item is a transit hub, not the Taksim district where the club was."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q5117030"   # Church of Saint Benoit, Istanbul
+reason = "Claude's stage check: database check: The item is a church, not the Lycée Saint Benoît, which has its own item."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q6670872"   # London Turkish Radio
+reason = "Claude's stage check: database check: The sentence means radio in Turkey in 1927, not the London Turkish Radio station."
+review = true

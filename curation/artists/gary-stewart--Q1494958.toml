@@ -1,0 +1,32 @@
+# Gary Stewart
+artist = "wd:Q1494958"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q105179052"   # Mike Lawler
+reason = "Claude's stage check: database check: The matched item is an American politician born in 1986, not the musician on the 1980 album."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q7959650"   # Wagon Wheel, Oxnard, California
+reason = "Claude's stage check: database check: The honky-tonk was in Okeechobee, Florida, not the Wagon Wheel neighbourhood of Oxnard, California."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q366584"   # George Strait
+reason = "Claude's stage check: database check: The sentence says Strait recorded two songs from the collection, not that Stewart wrote them."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q105179052"   # Mike Lawler
+reason = "Claude's stage check: database check: The item is an American politician, not the musician Mike Lawler who played on the album."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q584340"   # Fort Pierce
+reason = "Claude's stage check: database check: The sentence only says a friend visited his home there, not that he died there."
+review = true

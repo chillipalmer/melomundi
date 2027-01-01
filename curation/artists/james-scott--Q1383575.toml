@@ -1,0 +1,14 @@
+# James Scott
+artist = "wd:Q1383575"
+
+[[reject]]
+role = "studied"
+place = "wd:Q14704944"   # Lincoln East High School
+reason = "Claude's stage check: database check: The school was in Carthage, Missouri, but the item is a high school in Lincoln, Nebraska."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q6343"   # Carthage
+reason = "Claude's stage check: database check: The sentence means Carthage, Missouri, but the item is Carthage in Tunisia."
+review = true

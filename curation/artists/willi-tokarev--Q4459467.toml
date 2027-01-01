@@ -1,0 +1,14 @@
+# Willi Tokarev
+artist = "wd:Q4459467"
+
+[[reject]]
+role = "active"
+place = "wd:Q4378702"   # Primorsky
+reason = "Claude's stage check: database check: The sentence means the Primorsky restaurant in Brighton Beach, not a settlement in Primorsky Krai, Russia."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q1874"   # Odesa
+reason = "Claude's stage check: database check: The sentence means a restaurant called Odessa in Brighton Beach, not the city in Ukraine."
+review = true

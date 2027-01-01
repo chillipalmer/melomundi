@@ -1,0 +1,74 @@
+# Leontyne Price
+artist = "wd:Q233718"
+
+[[reject]]
+role = "performed"
+place = "wd:Q7309052"   # Regional Enterprise Tower
+reason = "Claude's stage check: database check: The item is a downtown office skyscraper, not the Nixon Theater where the tour played."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2631069"   # Gianandrea Noseda
+reason = "Claude's stage check: database check: The item is a conductor born in 1964, who cannot be the one who led this 1959 performance."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q220"   # Rome
+reason = "Claude's stage check: database check: The sentence only says \"that festival\" and never names Rome."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1494"   # Mississippi
+reason = "Claude's stage check: database check: The sentences say Laurel, Mississippi, and the fact gives only the state."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q581044"   # Lincoln Center
+reason = "Claude's stage check: database check: She hosted the concert and introduced excerpts; the sentence does not say she sang."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q3275637"   # University of Central Oklahoma
+reason = "Claude's stage check: database check: The college meant is in Wilberforce, Ohio, not the university in Edmond, Oklahoma."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q55019"   # Covent Garden
+reason = "Claude's stage check: database check: She sang at the opera house called Covent Garden, but the item is the London district, not the Royal Opera House."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q2394269"   # National Philharmonic Orchestra
+reason = "Claude's stage check: database check: The concert on the Mall in Washington points to a US orchestra, but the match is a British recording orchestra."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1144673"   # Royal Academy of Music
+reason = "Claude's stage check: database check: The sentences mean Philadelphia's Academy of Music, not the Royal Academy of Music in London."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5035903"   # Capitol Mall
+reason = "Claude's stage check: database check: The item is the street in Sacramento, California, not the Mall at the Capitol in Washington where the National concert took place."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q8022753"   # Wilmington College
+reason = "Claude's stage check: database check: The sentence places the campus in Delaware, but the item is Wilmington College in Ohio."
+review = true
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q273233"   # Paul Robeson
+reason = "Claude's stage check: database check: Robeson supported her and sang at a benefit with her, but did not teach her."
+review = true

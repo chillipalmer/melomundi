@@ -1,0 +1,14 @@
+# Lale Andersen
+artist = "wd:Q57374"
+
+[[reject]]
+role = "performed"
+place = "wd:Q200794"   # Eurovision Song Contest 1961
+reason = "Claude's stage check: database check: The sentence names the city of Cannes, but the item is the Eurovision Song Contest 1961, an event."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q2706"   # Bremerhaven
+reason = "Claude's stage check: database check: The sentence says she was born in Lehe, but the fact gives only the wider city of Bremerhaven."
+review = true

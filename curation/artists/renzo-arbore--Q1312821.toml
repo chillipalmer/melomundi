@@ -1,0 +1,14 @@
+# Renzo Arbore
+artist = "wd:Q1312821"
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q4336498"   # Orchestra della Svizzera Italiana
+reason = "Claude's stage check: database check: The sentence means Arbore's own Orchestra Italiana, but the match is a Swiss orchestra in Lugano."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q159"   # Russia
+reason = "Claude's stage check: database check: The sentence names the Kremlin's Palace of Congresses, but the fact says only Russia."
+review = true

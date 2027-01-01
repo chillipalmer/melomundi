@@ -1,0 +1,20 @@
+# Tammy Wynette
+artist = "wd:Q234017"
+
+[[reject]]
+role = "performed"
+place = "wd:Q2256"   # Birmingham
+reason = "Claude's stage check: database check: The sentence means Birmingham, Alabama, not Birmingham in England."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q2256"   # Birmingham
+reason = "Claude's stage check: database check: The sentences mean Birmingham, Alabama, but the match is the city in England."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q7838144"   # Tremont High School
+reason = "Claude's stage check: database check: The item is a school in Illinois, while the sentence means the one in Tremont, Mississippi."
+review = true

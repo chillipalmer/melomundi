@@ -1,0 +1,26 @@
+# The Human League
+artist = "wd:Q730158"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q36091"   # Minneapolis
+reason = "Claude's stage check: database check: The sentence only says the band was flown to Minneapolis, not that they recorded there."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7004371"   # Never the Bride
+reason = "Claude's stage check: database check: The sentence names the drummer Fergus Gerrand, not the band Never the Bride."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q540992"   # Mac and Katie Kissoon
+reason = "Claude's stage check: database check: The sentence names Katie Kissoon alone, but the match is the duo Mac and Katie Kissoon."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7026739"   # Nick Banks
+reason = "Claude's stage check: database check: The band's guitarist and keyboardist is not the item's Nick Banks, the English drummer."
+review = true

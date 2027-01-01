@@ -1,0 +1,14 @@
+# Chico O'Farrill
+artist = "wd:Q177824"
+
+[[reject_connection]]
+type = "student_of"
+artist = "wd:Q4886450"   # José Félix Guerrero
+reason = "Claude's stage check: database check: The item is a Spanish footballer, not the Cuban music teacher Félix Guerrero."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q18418991"   # José Mangual Jr.
+reason = "Claude's stage check: database check: The player in Machito's rhythm section was José Mangual Sr., not his son."
+review = true

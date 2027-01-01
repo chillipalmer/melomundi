@@ -1,0 +1,14 @@
+# The Fall
+artist = "wd:Q909916"
+
+[[reject]]
+role = "recorded"
+place = "wd:Q5357330"   # Electric Circus
+reason = "Claude's stage check: database check: The item is a Toronto television series, not the Manchester venue."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q5357330"   # Electric Circus
+reason = "Claude's stage check: database check: The sentence means the Manchester venue, but the item is a Canadian television series located in Toronto."
+review = true

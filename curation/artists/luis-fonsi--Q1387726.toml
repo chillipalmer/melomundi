@@ -1,0 +1,14 @@
+# Luis Fonsi
+artist = "wd:Q1387726"
+
+[[reject]]
+role = "born"
+place = "wd:Q1183"   # Puerto Rico
+reason = "Claude's stage check: database check: The sentence gives the more specific San Juan, Puerto Rico."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q5804605"   # Erika Ender
+reason = "Claude's stage check: database check: The sentence calls Ender only the song's author, which supports performing her work, not working on it together."
+review = true

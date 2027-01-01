@@ -1,0 +1,8 @@
+# James Horner
+artist = "wd:Q106221"
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q18385478"   # John Ryan
+reason = "Claude's stage check: database check: The sentence means the horn player John Ryan, but the item is an American record producer and songwriter."
+review = true

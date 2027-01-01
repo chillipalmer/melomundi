@@ -1,0 +1,20 @@
+# José Luis Perales
+artist = "wd:Q2707438"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q731513"   # Tony Dallara
+reason = "Claude's stage check: database check: Listening to Dallara's records is not a stated influence on his music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q160433"   # Gilbert Bécaud
+reason = "Claude's stage check: database check: The sentence only says he listened to Bécaud's records, not that they influenced his music."
+review = true
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q216341"   # Connie Francis
+reason = "Claude's stage check: database check: The sentence only says he listened to her records, not that she influenced his music."
+review = true

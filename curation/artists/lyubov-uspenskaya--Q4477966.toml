@@ -1,0 +1,32 @@
+# Lyubov Uspenskaya
+artist = "wd:Q4477966"
+
+[[reject]]
+role = "active"
+place = "wd:Q1874"   # Odesa
+reason = "Claude's stage check: database check: \"Odessa\" here is the name of a restaurant where she worked, not the city in Ukraine."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q12546122"   # Zhokey
+reason = "Claude's stage check: database check: The sentence means a restaurant in Kyiv, but the item is a place in Kazakhstan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q36817579"   # Slava KPSS
+reason = "Claude's stage check: database check: The item is a male Russian rapper, not the female singer Slava who sang the duet."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q36817579"   # Slava KPSS
+reason = "Claude's stage check: database check: The sentence means the female singer Slava, but the match is the rapper Slava KPSS."
+review = true
+
+[[reject]]
+role = "active"
+place = "wd:Q269373"   # Arbat Street
+reason = "Claude's stage check: database check: Arbat here is a restaurant, not the street in Moscow."
+review = true

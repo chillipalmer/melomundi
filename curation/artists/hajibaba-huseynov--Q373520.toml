@@ -1,0 +1,14 @@
+# Hajibaba Huseynov
+artist = "wd:Q373520"
+
+[[reject]]
+role = "performed"
+place = "wd:Q796"   # Iraq
+reason = "Claude's stage check: database check: The sentence only says his first visit was to Iraq with a delegation and does not state a performance."
+review = true
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q4394275"   # Zaur Rzayev
+reason = "Claude's stage check: database check: The item is a military officer, not the singer who was Huseynov's student."
+review = true

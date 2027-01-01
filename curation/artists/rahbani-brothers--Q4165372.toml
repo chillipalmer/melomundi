@@ -1,0 +1,14 @@
+# Rahbani brothers
+artist = "wd:Q4165372"
+
+[[reject_connection]]
+type = "teacher_of"
+artist = "wd:Q42966319"   # Huda Kathan
+reason = "Claude's stage check: database check: The sentence means Fairuz's sister Huda, but the match is the founder of Huda Beauty."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q200959"   # Carnegie Hall
+reason = "Claude's stage check: database check: The sentence credits only Fairuz at the Carnegie Hall concert and does not say the brothers performed."
+review = true

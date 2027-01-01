@@ -1,0 +1,14 @@
+# Joseph Koo
+artist = "wd:Q698537"
+
+[[reject]]
+role = "performed"
+place = "wd:Q15570"   # The Chinese University of Hong Kong
+reason = "Claude's stage check: database check: The university gave him a degree and its choir staged the concert; the sentence does not say he performed at the university."
+review = true
+
+[[reject]]
+role = "died"
+place = "wd:Q16"   # Canada
+reason = "Claude's stage check: database check: The sentence gives Richmond, but the fact says only Canada."
+review = true

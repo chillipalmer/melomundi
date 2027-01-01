@@ -1,0 +1,26 @@
+# Charles Mingus
+artist = "wd:Q107432"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q105875"   # Herbie Hancock
+reason = "Claude's stage check: database check: The sentence only lists who featured on an album and does not say Mingus played with Hancock."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q317161"   # Wayne Shorter
+reason = "Claude's stage check: database check: The sentence only lists players featured on an album and does not say Mingus played with them."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q211136"   # Jaco Pastorius
+reason = "Claude's stage check: database check: The sentence lists players on an album, without saying Mingus played with Pastorius."
+review = true
+
+[[reject_connection]]
+type = "related"
+artist = "wd:Q2363361"   # Sue Mingus
+reason = "Claude's stage check: database check: The name read is the Mingus Orchestra, a repertory band, not Sue Mingus, and no family link is stated."
+review = true

@@ -1,0 +1,32 @@
+# Afrika Bambaataa
+artist = "wd:Q316872"
+
+[[reject_connection]]
+type = "influenced_by"
+artist = "wd:Q1569035"   # Mantronix
+reason = "Claude's stage check: database check: The sentence names DJ Dee, a DJ active by 1977, not the later group Mantronix."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q928157"   # Bronx River
+reason = "Claude's stage check: database check: The sentence means the Bronx River Organization, a community venue, not the river."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q974239"   # Negril
+reason = "Claude's stage check: database check: Negril here is a New York club listed with the Roxy and Danceteria, not the town in Jamaica."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q7364963"   # Ronald Isley
+reason = "Claude's stage check: database check: Mr. Biggs here is a Bronx hip hop associate of Bambaataa, not Ronald Isley."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q24041312"   # The Jefferson Hotel
+reason = "Claude's stage check: database check: The sentence means a New York downtown club called The Jefferson, not the hotel in Washington, D.C."
+review = true

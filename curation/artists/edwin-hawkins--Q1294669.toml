@@ -1,0 +1,14 @@
+# Edwin Hawkins
+artist = "wd:Q1294669"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q4898857"   # Betty Jane Watson
+reason = "Claude's stage check: database check: The item is an American actress and singer, not the co-founder of the church youth choir."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q4898857"   # Betty Jane Watson
+reason = "Claude's stage check: database check: The item is an American actress and singer, not the gospel choir soloist Betty Watson."
+review = true

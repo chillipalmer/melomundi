@@ -1,0 +1,14 @@
+# Modest Mouse
+artist = "wd:Q431355"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q2390439"   # Talkdemonic
+reason = "Claude's stage check: database check: The member named is Lisa Molinaro, not her duo Talkdemonic."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q16842250"   # The Helio Sequence
+reason = "Claude's stage check: database check: The member named is the drummer Benjamin Weikel, but the item is the band The Helio Sequence."
+review = true

@@ -1,0 +1,26 @@
+# Gigi D'Alessio
+artist = "wd:Q585972"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q982694"   # Rosario Fiorello
+reason = "Claude's stage check: database check: The sentence only says Fiorello was invited as a guest to the television evening, not that they made music together."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q48261"   # Anna Tatangelo
+reason = "Claude's stage check: database check: The sentence only says he lives with Tatangelo, not that she performed a work of his."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q51108"   # piazza del Duomo
+reason = "Claude's stage check: database check: The sentence means piazza Duomo in Catania, but the match is the square in Milan."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q3619325"   # Antonio Buonomo
+reason = "Claude's stage check: database check: The item is a different Italian musician, not the Neapolitan singer, who has his own item (Q3619324)."
+review = true

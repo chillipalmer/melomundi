@@ -1,0 +1,14 @@
+# Junko Ohashi
+artist = "wd:Q11436643"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q11465246"   # Kiyohiko Ozaki
+reason = "Claude's stage check: database check: The Japanese sentence shows she travelled on his tour as the support act between sets, which is not playing with him."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q11402659"   # Yubari High School
+reason = "Claude's stage check: database check: The sentence means Yubari Kita High School, a separate school with its own item (Q11402658)."
+review = true

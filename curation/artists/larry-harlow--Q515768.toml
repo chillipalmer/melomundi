@@ -1,0 +1,20 @@
+# Larry Harlow
+artist = "wd:Q515768"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q29352191"   # Marty Sheller
+reason = "Claude's stage check: database check: Sheller is credited only as composer of a piece, which is performed_work_by rather than collaborated."
+review = true
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q312252"   # Andy Griffith
+reason = "Claude's stage check: database check: The item is the American actor, not the Andy who recorded a salsa album with Harlow."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q312252"   # Andy Griffith
+reason = "Claude's stage check: database check: Andy is Andy Harlow of the Salsa Brothers, not the actor Andy Griffith."
+review = true

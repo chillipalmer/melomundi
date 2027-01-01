@@ -1,0 +1,20 @@
+# Fares Karam
+artist = "wd:Q3066833"
+
+[[reject]]
+role = "performed"
+place = "wd:Q79"   # Egypt
+reason = "Claude's stage check: database check: The sentence names the Taba festivals, but the fact says only Egypt."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q858"   # Syria
+reason = "Claude's stage check: database check: The line is a bare title-like phrase naming Syria and does not say he performed there."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q810"   # Jordan
+reason = "Claude's stage check: database check: The entry names the Fuheis festival in Jordan, so Jordan alone is less specific than stated."
+review = true

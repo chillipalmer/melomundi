@@ -1,0 +1,14 @@
+# Judy Garland
+artist = "wd:Q11637"
+
+[[reject]]
+role = "lived"
+place = "wd:Q320514"   # Lancaster
+reason = "Claude's stage check: database check: The family moved to Lancaster, California, but the item's coordinates are those of Lancaster, Pennsylvania."
+review = true
+
+[[reject]]
+role = "lived"
+place = "wd:Q909993"   # Brentwood
+reason = "Claude's stage check: database check: Her home was in Brentwood, Los Angeles, but the item is Brentwood in Essex, England."
+review = true

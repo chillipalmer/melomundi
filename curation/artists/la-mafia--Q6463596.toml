@@ -1,0 +1,14 @@
+# La Mafia
+artist = "wd:Q6463596"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q1887722"   # ? and the Mysterians
+reason = "Claude's stage check: database check: The member is the bassist Rudy Martinez, not the band ? and the Mysterians."
+review = true
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q5340783"   # Eduardo Torres
+reason = "Claude's stage check: database check: The item is an organist and composer, not La Mafia's drummer."
+review = true

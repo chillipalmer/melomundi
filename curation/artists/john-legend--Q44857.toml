@@ -1,0 +1,44 @@
+# John Legend
+artist = "wd:Q44857"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q2873506"   # Avenue
+reason = "Claude's stage check: database check: The sentence means a record producer called Avenue, but the match is a boy band from The X Factor."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q49158"   # Springfield
+reason = "Claude's stage check: database check: The concert was in Springfield, Ohio, but the item's coordinates are those of Springfield, Massachusetts."
+review = true
+
+[[reject]]
+role = "recorded"
+place = "wd:Q191485"   # Louis Vuitton
+reason = "Claude's stage check: database check: The item is the fashion company, not the Paris headquarters building where the studio is."
+review = true
+
+[[reject]]
+role = "studied"
+place = "wd:Q49158"   # Springfield
+reason = "Claude's stage check: database check: The school is in Springfield, Ohio, but the item's coordinates are those of Springfield, Massachusetts."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1397"   # Ohio
+reason = "Claude's stage check: database check: The sentence says Springfield, Ohio, so Ohio alone is less specific than stated."
+review = true
+
+[[reject]]
+role = "born"
+place = "wd:Q1397"   # Ohio
+reason = "Claude's stage check: database check: The sentence gives Springfield, Ohio; only Ohio is less specific."
+review = true
+
+[[reject_connection]]
+type = "member_of"
+artist = "wd:Q5176999"   # Counterparts
+reason = "Claude's stage check: database check: The sentence means a University of Pennsylvania a cappella group, but the item is a Canadian hardcore band."
+review = true

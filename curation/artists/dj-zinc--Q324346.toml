@@ -1,0 +1,8 @@
+# DJ Zinc
+artist = "wd:Q324346"
+
+[[reject_connection]]
+type = "collaborated"
+artist = "wd:Q1154114"   # DJ Hype
+reason = "Claude's stage check: database check: The single pairs two separate tracks, one by each DJ, not a joint work."
+review = true

@@ -1,0 +1,8 @@
+# Sleeper
+artist = "wd:Q640008"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q475075"   # Eve's Plum
+reason = "Claude's stage check: database check: The sentence names the person Chris Giammalvo, but the item is a band, Eve's Plum."
+review = true

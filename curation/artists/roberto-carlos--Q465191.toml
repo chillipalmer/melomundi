@@ -1,0 +1,50 @@
+# Roberto Carlos
+artist = "wd:Q465191"
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q174957"   # Nina Simone
+reason = "Claude's stage check: database check: Simone on the Rede Globo special is the Brazilian singer, not Nina Simone."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q241801"   # Paulinho da Viola
+reason = "Claude's stage check: database check: The sentence means Paulinho, guitarist of Roberto Carlos's band and his son-in-law, not the samba singer Paulinho da Viola."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q2280243"   # Barón Rojo
+reason = "Claude's stage check: database check: The item is the Spanish metal band; the sentence means the Brazilian rock band Barão Vermelho."
+review = true
+
+[[reject_connection]]
+type = "played_with"
+artist = "wd:Q9024700"   # Lucinha Turnbull
+reason = "Claude's stage check: database check: The sentence means a backing singer called only Lucinha, and nothing identifies her as Lucinha Turnbull."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q4685492"   # Adriana Evans
+reason = "Claude's stage check: database check: The Brazilian tribute's singer is evidently Adriana Calcanhotto; the match is the American singer Adriana Evans."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q1806710"   # Itapemirim
+reason = "Claude's stage check: database check: The sentence means his home town, Cachoeiro de Itapemirim, but the item is the separate municipality of Itapemirim."
+review = true
+
+[[reject_connection]]
+type = "work_performed_by"
+artist = "wd:Q158175"   # Kid Rock
+reason = "Claude's stage check: database check: The sentence means a Brazilian rock act, evidently Kid Abelha, not the American Kid Rock."
+review = true
+
+[[reject]]
+role = "performed"
+place = "wd:Q188901"   # Sorocaba
+reason = "Claude's stage check: database check: The sentence says only that his car broke down on the way to a show in Sorocaba, not that he performed there."
+review = true

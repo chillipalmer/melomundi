@@ -1,0 +1,8 @@
+# Cameo
+artist = "wd:Q922528"
+
+[[reject_connection]]
+type = "has_member"
+artist = "wd:Q3807789"   # Jeff Nelson
+reason = "Claude's stage check: database check: The item is the Minor Threat drummer, not the Jeff Nelson who tours with Cameo."
+review = true
