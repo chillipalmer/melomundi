@@ -661,13 +661,13 @@ function change(p) {
   const w = (a.land !== here?.land ? 4 : 1) * (a.tongue !== here?.tongue ? 2 : 1) / (1 + lands) / (1 + tongues);
   return { w, stuck: run("tongue") >= 2 || run("land") >= 3 };       // a third in a row in one language, a fourth on one continent
 }
-// the styles the charts are made of: at most one stop in five, and musicians who have other styles too come after those who don't
+// the styles the charts are made of: about one stop in four and never two in a row, and musicians who have other styles too come after those who don't
 const CHARTS = /\bpop\b|\br&b|hip hop|^(rock|indie|electronic|soul|disco|reggaeton|latin trap|trap|urbano|house|trance|edm|dance|heavy metal|country|new wave|afrobeats)\b/i;
 function anywhere() {
   const styles = new Map(), charts = g => g !== "" && CHARTS.test(nameOf(g));
-  const before = new Set(store.get("flown", []));                          // nor the last 400 heard on earlier flights
+  const before = new Set(store.get("flown", []));                          // nor the last 100 heard, earlier flights included
   for (const x of FL.all) if (!FL.seen.has(x) && !before.has(x)) for (const g of D.A.get(x).genres.length ? D.A.get(x).genres : [""]) push(styles, g, x);
-  const late = FL.styles.slice(-4).some(charts), lots = [...styles.keys()].filter(g => !FL.styles.slice(-30).includes(g) && !(late && charts(g)));
+  const chart = !FL.styles.slice(-1).some(charts) && Math.random() < 1 / 3, lots = [...styles.keys()].filter(g => !FL.styles.slice(-30).includes(g) && charts(g) === chart);
   const opts = [];
   for (let i = 0; i < 25 && lots.length; i++) {
     const g = any(lots), xs = styles.get(g), pure = xs.filter(x => !D.A.get(x).genres.some(charts)), x = any(!charts(g) && pure.length ? pure : xs), pid = D.loc.get(x);
@@ -720,7 +720,7 @@ const flyButton = () => { $("#fly").textContent = FL.on ? "End the flight" : "âœ
 const videosOf = id => { const [k, x] = D.L[id]; return k === "v" ? x.slice().sort(() => Math.random() - .5) : [x]; };
 function arrive(stop, first) {
   clearTimeout(FL.timer); clearPlane();
-  const p = D.P.get(stop.pid); Object.assign(FL, { id: stop.to, at: stop.pid, why: stop.why, flying: false, heard: false }); FL.seen.add(stop.to); store.set("flown", [...store.get("flown", []).filter(x => x !== stop.to), stop.to].slice(-400)); FL.trail.push(p); FL.styles.push(stop.style ?? D.A.get(stop.to).genres[0] ?? "");
+  const p = D.P.get(stop.pid); Object.assign(FL, { id: stop.to, at: stop.pid, why: stop.why, flying: false, heard: false }); FL.seen.add(stop.to); if (FL.seen.size > 100) FL.seen.delete(FL.seen.values().next().value); store.set("flown", [...store.get("flown", []).filter(x => x !== stop.to), stop.to].slice(-100)); FL.trail.push(p); FL.styles.push(stop.style ?? D.A.get(stop.to).genres[0] ?? "");
   open({ t: "artist", id: stop.to }); if (innerWidth < 760) minimise(true);
   if (map.getSource("hl")) { highlight(null); map.getSource("hl").setData({ type: "FeatureCollection", features: [ptFeat(p.id, p.name, css("--brass"))] }); applyVisibility(); }
   FL.videos = videosOf(stop.to); play(stop.to, false, FL.videos[0]);
