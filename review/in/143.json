@@ -1,30 +1,32 @@
 {
- "key": "Q10990291|link|student_of|wd:Q3603400",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q467057|link|played_with|wd:Q4950143",
+ "musician": "Eleftheria Arvanitaki",
+ "musician_qid": "Q467057",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q3603400",
-  "reason": "Claude's stage check: database check: The teacher is an Egyptian musician, but the item is an Emirati footballer.",
+  "type": "played_with",
+  "artist": "wd:Q4950143",
+  "reason": "Claude's stage check: database check: The sentence only lists the other singers on the bill and does not say they made music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3603400",
+ "matched_to": "Q4950143",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "عبد العزيز محمد"
+    "Ragga Gisla"
    ],
-   "matched_label": "Abdulaziz Mohamed",
+   "matched_label": "Ragga Gísla",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 15,
-     "sentence": "ولما كانت لور مطربة طموحة فقد واصلت في مصر دراستها رغم تمكنها من أصول الموسيقى في لبنان، فتلقت دروسا في الموشحات والأدوار المصرية على أيدي فنانين مصريين كبار، منهم مرسي الحريري أحد كبار أساتذة الموشحات والأدوار في معهد الموسيقى العربية وهو من أكبر حفظة هذا التراث ومنهم محمد محمود صبح وهو أيضا أستاذ في هذا المجال تلقى دروسه على يد والده الشيخ محمود صبح أحد جهابذة فن الموسيقى، والموسيقار عبد العزيز محمد وهو أستاذ في المقامات العربية وكان صاحب فرقة موسيقية كبيرة يحيي بها الحفلات الكري ويصاحب كبار المطربين والمطربات في حفلاتهم كما كانت له مؤلفات موسيقية في شتى القوالب العربية لا تزال تذاع في الإذاعة المصرية حتى الآن، كما كان فهمي عوض وهو حجة في الموسيقى أحد أساتذتها.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372013071",
+     "n": 9,
+     "sentence": "The other \"divas\" were Sissel Kyrkjebø (Norway), Eivør Pálsdóttir (Faroe Islands), Petula Clark (UK), Ragga Gisla (Iceland) and Patricia Bardon (Ireland).",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q969163|link|played_with|wd:Q1746534",
- "musician": "Paul Hanmer",
- "musician_qid": "Q969163",
+ "key": "Q3567300|link|work_performed_by|wd:Q3028225",
+ "musician": "Giorgos Zampetas",
+ "musician_qid": "Q3567300",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1746534",
-  "reason": "Claude's stage check: database check: The sentence means a guitarist in South Africa, but the item is the American actor Paul Petersen.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3028225",
+  "reason": "Claude's stage check: database check: Papamichael is an actor and director, not a musician, who merely sang a song.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1746534",
+ "matched_to": "Q3028225",
  "facts": [
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Paul Petersen"
+    "Δημήτρης Παπαμιχαήλ"
    ],
-   "matched_label": "Paul Petersen",
-   "how": "searched",
+   "matched_label": "Dimitris Papamichael",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1327096011",
-     "n": 2,
-     "sentence": "He attended the University of Cape Town for two years before beginning a music career with guitarist Paul Petersen.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11827297",
+     "n": 68,
+     "sentence": "* Δεν είναι δρόμος η καρδιά - Δημήτρης Παπαμιχαήλ",
      "status": "settled"
     }
    ]

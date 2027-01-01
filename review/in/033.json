@@ -1,30 +1,32 @@
 {
- "key": "Q4790205|fact|performed|wd:Q612|",
- "musician": "Arian",
- "musician_qid": "Q4790205",
+ "key": "Q4115794|fact|studied|wd:Q16119173|",
+ "musician": "Assi El Hallani",
+ "musician_qid": "Q4115794",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q612",
-  "reason": "Claude's stage check: database check: The line only puts Dubai beside a band member's name and does not say the band performed there.",
+  "role": "studied",
+  "place": "wd:Q16119173",
+  "reason": "Claude's stage check: database check: The item is the conservatory in Damascus, Syria, while the sentence means one in Lebanon.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q612",
+ "matched_to": "Q16119173",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Dubai"
+    "Higher Institute of Music"
    ],
-   "matched_label": "Dubai",
+   "matched_label": "Higher Institute for Music",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1985–1990"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1360304163",
-     "n": 32,
-     "sentence": "* Milad Zendeh Naam (Electric Guitar) - Dubai",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389838551",
+     "n": 3,
+     "sentence": "El Helani studied for approximately five years (1985–1990) at the Higher Institute of Music in Lebanon, concentrating on the oud performance and Arab vocal techniques.",
      "status": "settled"
     }
    ]

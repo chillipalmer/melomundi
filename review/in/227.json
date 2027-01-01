@@ -1,32 +1,32 @@
 {
- "key": "Q909069|fact|performed|wd:Q988554|",
- "musician": "Vusi Mahlasela",
- "musician_qid": "Q909069",
+ "key": "Q111074|link|collaborated|wd:Q438175",
+ "musician": "John Barry",
+ "musician_qid": "Q111074",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q988554",
-  "reason": "Claude's stage check: database check: The item is the town of Hyde Park in New York State, not the park in London.",
+  "type": "collaborated",
+  "artist": "wd:Q438175",
+  "reason": "Claude's stage check: database check: The sentence gives both music and lyrics to Waaktaar-Savoy alone, so it does not show shared work with Barry.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q988554",
+ "matched_to": "Q438175",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Hyde Park"
+    "Paul Waaktaar-Savoy"
    ],
-   "matched_label": "Hyde Park",
-   "how": "searched",
+   "matched_label": "Paul Waaktaar-Savoy",
+   "how": "link",
    "dates": [
-    "2008"
+    "1987"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390236024",
-     "n": 8,
-     "sentence": "Vusi performed at Nelson Mandela's inauguration in 1994 and has subsequently performed at Nelson Mandela 90th Birthday Tribute in Hyde Park, London in 2008, and at Mandela Day at Radio City Music Hall in July 2009.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394219141",
+     "n": 147,
+     "sentence": "* The Living Daylights (music and lyrics by Paul Waaktaar-Savoy) (1987) In addition, a brief excerpt from the song \"Born Free\" is heard during a sequence in the non-EON Productions Bond film, Casino Royale (1967).",
      "status": "settled"
     }
    ]

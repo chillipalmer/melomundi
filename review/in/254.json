@@ -1,32 +1,30 @@
 {
- "key": "Q2920291|link|performed_work_by|wd:Q7338960",
- "musician": "Zehava Ben",
- "musician_qid": "Q2920291",
+ "key": "Q272913|link|played_with|wd:Q1676961",
+ "musician": "Kitty Wells",
+ "musician_qid": "Q272913",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q7338960",
-  "reason": "Claude's stage check: database check: She covered songs sung by Rivka Zohar, who is named as their singer, not their writer.",
+  "type": "played_with",
+  "artist": "wd:Q1676961",
+  "reason": "Claude's stage check: database check: The sentence says only that Johnnie Wright and Anglin formed a duo, not that Wells played with him.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7338960",
+ "matched_to": "Q1676961",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "רבקה זהר"
+    "Jack Anglin"
    ],
-   "matched_label": "Rivka Zohar",
+   "matched_label": "Jack Anglin",
    "how": "link",
-   "dates": [
-    "1998"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44260759",
-     "n": 40,
-     "sentence": "באותה שנה הוציאה את האלבום \"זמר שלוש התשובות\", בו ביצעה גרסאות כיסוי לשיריה של הזמרת רבקה זהר (ביניהם השיר \"זמר שלוש התשובות\"), ושרה את השיר \"אהבה אסורה\", שיר הנושא של הסרט בעל אותו השם, שזכה להצלחה גדולה וצורף בהמשך לאלבום.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379519205",
+     "n": 15,
+     "sentence": "Soon, Wright met Jack Anglin (who married Johnnie's sister Louise), and they became the duo Johnnie & Jack.",
      "status": "settled"
     }
    ]

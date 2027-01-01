@@ -1,30 +1,32 @@
 {
- "key": "Q6692305|fact|performed|wd:Q160642|",
- "musician": "Lovemore Majaivana",
- "musician_qid": "Q6692305",
+ "key": "Q963142|link|performed_work_by|wd:Q721943",
+ "musician": "Ernest Tubb",
+ "musician_qid": "Q963142",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q160642",
-  "reason": "Claude's stage check: database check: The sentence means Salisbury, now Harare, but the item is Salisbury in England.",
+  "type": "performed_work_by",
+  "artist": "wd:Q721943",
+  "reason": "Claude's stage check: database check: The song is only called Arnold's because Tubb covered his record; it was written by someone else (Jenny Lou Carson).",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q160642",
+ "matched_to": "Q721943",
  "facts": [
   {
-   "role": "performed",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Salisbury"
+    "Eddy Arnold"
    ],
-   "matched_label": "Salisbury",
+   "matched_label": "Eddy Arnold",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1949"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1371015817",
-     "n": 5,
-     "sentence": "After moving to the capital city, Salisbury (now Harare), he switched to singing in nightclubs, covering Tom Jones and Elvis Presley songs.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388179012",
+     "n": 36,
+     "sentence": "In 1949, Tubb helped the famed boogie-woogie Andrews Sisters crossover to the country charts when they teamed on Decca Records to record a cover of Eddy Arnold's \"Don't Rob Another Man's Castle\" and the Western swing-flavored \"I'm Bitin' My Fingernails and Thinking of You\".",
      "status": "settled"
     }
    ]

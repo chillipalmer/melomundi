@@ -1,60 +1,30 @@
 {
- "key": "Q1604035|link|played_with|wd:Q3217172",
- "musician": "Choc Stars",
- "musician_qid": "Q1604035",
+ "key": "Q1225|fact|lived|wd:Q23661|",
+ "musician": "Bruce Springsteen",
+ "musician_qid": "Q1225",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3217172",
-  "reason": "Claude's stage check: database check: A shared album with each band's own songs does not show the two bands playing together.",
+  "role": "lived",
+  "place": "wd:Q23661",
+  "reason": "Claude's stage check: database check: The sentence means Wellington, Florida, not Wellington in New Zealand.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3217172",
+ "matched_to": "Q23661",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Langa Langa Stars",
-    "Langa-Langa Stars"
+    "Wellington"
    ],
-   "matched_label": "Langa Langa Stars",
+   "matched_label": "Wellington",
    "how": "searched",
-   "dates": [
-    "1983"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
-     "n": 37,
-     "sentence": "Elles paraissent vers la fin de l'année 1983 sur co-album avec Langa Langa Stars pour leurs chansons Moyeke (Evoloko Jocker) et Nzembo elengui (Dindo Yogo).",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
-     "n": 150,
-     "sentence": "* 1983 : Moyeke / Tshala (avec Langa-Langa Stars)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Langa Langa Stars"
-   ],
-   "matched_label": "Langa Langa Stars",
-   "how": "searched",
-   "dates": [
-    "1983"
-   ],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239136301",
-     "n": 37,
-     "sentence": "Elles paraissent vers la fin de l'année 1983 sur co-album avec Langa Langa Stars pour leurs chansons Moyeke (Evoloko Jocker) et Nzembo elengui (Dindo Yogo).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394127615",
+     "n": 420,
+     "sentence": "The family owns and lives on a horse farm in Colts Neck Township and has a home in Rumson; they also own homes in Los Angeles and Wellington, Florida.",
      "status": "settled"
     }
    ]

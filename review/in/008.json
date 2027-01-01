@@ -1,32 +1,30 @@
 {
- "key": "Q401893|fact|lived|wd:Q1969289|",
- "musician": "Ahmet Kaya",
- "musician_qid": "Q401893",
+ "key": "Q316872|link|played_with|wd:Q7364963",
+ "musician": "Afrika Bambaataa",
+ "musician_qid": "Q316872",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1969289",
-  "reason": "Claude's stage check: database check: His home was in the Porte de Versailles quarter, but the item is the Paris Métro station.",
+  "type": "played_with",
+  "artist": "wd:Q7364963",
+  "reason": "Claude's stage check: database check: Mr. Biggs here is a Bronx hip hop associate of Bambaataa, not Ronald Isley.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1969289",
+ "matched_to": "Q7364963",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Porte de Versailles"
+    "Mr. Biggs"
    ],
-   "matched_label": "Porte de Versailles",
+   "matched_label": "Ronald Isley",
    "how": "searched",
-   "dates": [
-    "2000"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38745680",
-     "n": 114,
-     "sentence": "Hoşçakalın Gözüm isimli albümünün kayıtlarını yaparken, 16 Kasım 2000 gününün gecesi, Paris'in Porte de Versailles semtindeki evinde kalp krizi geçirmesi sonucu öldü.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394105175",
+     "n": 55,
+     "sentence": "Bambaataa had deejayed with his own sound system at the Bronx River Houses' Community Center, with Mr. Biggs, Queen Kenya, and Cowboy, who accompanied him in performances in the community.",
      "status": "settled"
     }
    ]

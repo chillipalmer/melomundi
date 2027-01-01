@@ -1,52 +1,32 @@
 {
- "key": "Q266555|link|performed_work_by|wd:Q7036271",
- "musician": "Chava Alberstein",
- "musician_qid": "Q266555",
+ "key": "Q888326|fact|lived|wd:Q492012|",
+ "musician": "Bob Wills",
+ "musician_qid": "Q888326",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q7036271",
-  "reason": "Claude's stage check: database check: The sentence says Lebovich arranged most of the album, not that he wrote the works she performed.",
+  "role": "lived",
+  "place": "wd:Q492012",
+  "reason": "Claude's stage check: database check: The sentence means Hall County in Texas, but the item is Hall County in Georgia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7036271",
+ "matched_to": "Q492012",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "אבי ליבוביץ'"
+    "Hall County"
    ],
-   "matched_label": "Avi Lebovich",
-   "how": "link",
-   "dates": [
-    "2008"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44419886",
-     "n": 113,
-     "sentence": "באפריל 2008 יצא אלבומה \"טבע האדם\", שנוצר בשיתוף פעולה עם מוזיקאי הג'אז אבי ליבוביץ', אותו פגשה תוך כדי עבודתה עם סטריט.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "אבי ליבוביץ'"
-   ],
-   "matched_label": "Avi Lebovich",
+   "matched_label": "Hall County",
    "how": "searched",
    "dates": [
-    "2008"
+    "1913"
    ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44419886",
-     "n": 114,
-     "sentence": "האלבום הולחן ברובו בידי ליבוביץ' והחזיר את אלברשטיין לעמדת \"הזמרת המבצעת\" לראשונה מאז שנות השמונים.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393580441",
+     "n": 28,
+     "sentence": "The family moved to Hall County in the Texas Panhandle in 1913, and in 1919 they bought a farm between the towns of Lakeview, Texas, and Turkey, Texas.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q10990291|link|student_of|wd:Q170419",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q467057|link|played_with|wd:Q272898",
+ "musician": "Eleftheria Arvanitaki",
+ "musician_qid": "Q467057",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q170419",
-  "reason": "Claude's stage check: database check: The teacher was the Lebanese musician Salim al-Helou, not the businessman Carlos Slim.",
+  "type": "played_with",
+  "artist": "wd:Q272898",
+  "reason": "Claude's stage check: database check: The sentence only lists the other divas and does not state that they performed together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q170419",
+ "matched_to": "Q272898",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "سليم الحلو"
+    "Eivør Pálsdóttir"
    ],
-   "matched_label": "Carlos Slim",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Eivør Pálsdóttir",
+   "how": "link",
+   "dates": [
+    "2006"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 5,
-     "sentence": "أراد والدها أن تكون على دراية كاملة بالموسيقى فعهد بها إلى الموسيقار اللبناني «بترو طراد» الذي قام بتعليمها العزف على العود، ثم كانت الخطوة الثانية اتقانها التدوين الموسيقي وحفظ الموشحات على يد الموسيقار اللبناني الكبير «سليم الحلو»، وذاع صيتها في بيروت كمطربة صغيرة ذات صوت أخاذ تغني لأم كلثوم حتى أطلقوا عليها في بلدها «أم كلثوم الصغيرة»، وكانت تحيي الأفراح وتشترك في بعض حفلات بيروت الصغيرة نسبيا.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372013071",
+     "n": 9,
+     "sentence": "The other \"divas\" were Sissel Kyrkjebø (Norway), Eivør Pálsdóttir (Faroe Islands), Petula Clark (UK), Ragga Gisla (Iceland) and Patricia Bardon (Ireland).",
      "status": "settled"
     }
    ]

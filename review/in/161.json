@@ -1,32 +1,48 @@
 {
- "key": "Q2481755|fact|performed|wd:Q21578|",
- "musician": "Maria de Barros",
- "musician_qid": "Q2481755",
+ "key": "Q3064382|link|influenced_by|wd:Q982578",
+ "musician": "Fadhéla Dziria",
+ "musician_qid": "Q3064382",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q21578",
-  "reason": "Claude's stage check: database check: The concert was at Petronello Gardens in the town of Princeton, New Jersey, not at Princeton University.",
+  "type": "influenced_by",
+  "artist": "wd:Q982578",
+  "reason": "Claude's stage check: database check: She admired Fekkaï as a person; no influence on her music is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q21578",
+ "matched_to": "Q982578",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Princeton"
+    "Meriem Fekkaï"
    ],
-   "matched_label": "Princeton University",
-   "how": "searched",
-   "dates": [
-    "2008"
-   ],
+   "matched_label": "Meriem Fekkaï",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382544032",
-     "n": 8,
-     "sentence": "That summer, she also performed in Princeton, New Jersey's Petronello Gardens.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240289667",
+     "n": 4,
+     "sentence": "Elle admirait aussi Meriem Fekkaï, qui l’aidera plus tard à former son orchestre.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Meriem Fekkaï"
+   ],
+   "matched_label": "Meriem Fekkaï",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=240289667",
+     "n": 10,
+     "sentence": "Une troupe de théâtre et de variétés va la prendre en charge par la suite et sur les conseils de son directeur de troupe et sous l'influence de Mustapha Skandrani et Mustapha Kechkoul, Fadhela Dziria finit par adopter le style algérois en intégrant le groupe de Meriem Fekkaï qui animait les soirées de fête algéroises.",
      "status": "settled"
     }
    ]

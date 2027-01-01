@@ -1,30 +1,32 @@
 {
- "key": "Q436699|fact|born|wd:Q3224|",
- "musician": "Banjo Paterson",
- "musician_qid": "Q436699",
+ "key": "Q16336873|link|played_with|wd:Q17490041",
+ "musician": "Belo",
+ "musician_qid": "Q16336873",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3224",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace \"Narrambla\", near Orange.",
+  "type": "played_with",
+  "artist": "wd:Q17490041",
+  "reason": "Claude's stage check: database check: They only appeared in the same New Year's show, which is sharing a bill.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3224",
+ "matched_to": "Q17490041",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Australia"
+    "Dhema"
    ],
-   "matched_label": "New South Wales",
-   "how": "correction",
-   "dates": [],
+   "matched_label": "Dhema",
+   "how": "link",
+   "dates": [
+    "2001"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1386311396",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: \"Narrambla\", near Orange, New South Wales, Australia",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73521866",
+     "n": 17,
+     "sentence": "Em 2001, ao lado de Dhema, Os Morenos e da bateria da Mocidade Independente de Padre Miguel, participou do show de réveillon na Praia do Recreio, no Rio de Janeiro.",
      "status": "settled"
     }
    ]

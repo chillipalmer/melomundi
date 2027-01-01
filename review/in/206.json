@@ -1,30 +1,30 @@
 {
- "key": "Q2287816|fact|active|wd:Q771|",
- "musician": "Simon Shaheen",
- "musician_qid": "Q2287816",
+ "key": "Q182665|link|collaborated|wd:Q1242553",
+ "musician": "Iggy Pop",
+ "musician_qid": "Q182665",
  "mark": {
-  "role": "active",
-  "place": "wd:Q771",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Mt. Holyoke College campus, not just the state.",
+  "type": "collaborated",
+  "artist": "wd:Q1242553",
+  "reason": "Claude's stage check: database check: The Hammond organist Dr. Lonnie Smith is meant, not the pianist Lonnie Liston Smith.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q771",
+ "matched_to": "Q1242553",
  "facts": [
   {
-   "role": "active",
+   "role": "collaborated",
    "names_as_read": [
-    "Massachusetts"
+    "Lonnie Smith"
    ],
-   "matched_label": "Massachusetts",
+   "matched_label": "Lonnie Liston Smith",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382281184",
-     "n": 8,
-     "sentence": "Shaheen also heads the Arabic Music Retreat, held annually at Mt. Holyoke College's campus in Massachusetts which brings together a large faculty instructing Arabic music for a week and concludes with a concert.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393033938",
+     "n": 243,
+     "sentence": "On his new album Breathe by Hammond master Lonnie Smith, Pop provides vocals on two tracks, \"Why Can't We Live Together\" (a cover version of the Timmy Thomas original) and on \"Sunshine Superman\" (a cover version of the Donovan original).",
      "status": "settled"
     }
    ]

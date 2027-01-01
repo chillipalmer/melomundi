@@ -1,48 +1,81 @@
 {
- "key": "Q6305532|link|played_with|wd:Q2712984",
- "musician": "Maria Alice",
- "musician_qid": "Q6305532",
+ "key": "Q289556|link|performed_work_by|wd:Q563",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2712984",
-  "reason": "Claude's stage check: database check: The item is a Brazilian footballer, not the clarinettist the sentence names.",
+  "type": "performed_work_by",
+  "artist": "wd:Q563",
+  "reason": "Claude's stage check: database check: The sentence says Daho produced tracks for Fontaine's album, not that he performed a work by her.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2712984",
+ "matched_to": "Q563",
  "facts": [
   {
    "role": "collaborated",
    "names_as_read": [
-    "Luís Morais"
+    "Brigitte Fontaine"
    ],
-   "matched_label": "Luís Morais",
+   "matched_label": "Brigitte Fontaine",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1995",
+    "2007"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1311711683",
-     "n": 5,
-     "sentence": "She soon moved to Lisbon, Portugal and began performing and recording with established artists such as the renowned clarinettist Luís Morais.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372833102",
+     "n": 9,
+     "sentence": "He has worked with Brigitte Fontaine, Arthur Baker, Air, Working Week, '80's new wave bands OMD and Comateens, Jane Birkin, Marianne Faithfull, Françoise Hardy, Charlotte Gainsbourg, Vanessa Paradis, Dani and more.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 4,
+     "sentence": "Étienne Daho a également collaboré avec une multitude d'artistes français et internationaux tels que Jacques Dutronc, Charlotte Gainsbourg, Alain Bashung, Françoise Hardy, Daniel Darc, Astrud Gilberto, Maïwenn, Christophe, Saint Étienne, Jane Birkin, Air, Brigitte Fontaine, Jacno, Jeanne Moreau, Bill Pritchard, Orchestral Manoeuvres in the Dark, Philippe Katerine, Vanessa Paradis, Catherine Deneuve, Dani, Lio, Lou Doillon, Dominique A, Debbie Harry ou encore Marianne Faithfull.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 60,
+     "sentence": "Brigitte Fontaine coécrit avec lui le texte de Jungle Pulse tandis qu'Étienne Daho adapte trois titres de Saint Étienne, Filthy, Suburban Autumn Lieutenant et Paper.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 62,
+     "sentence": "La même année, Daho coproduit l'album Genre humain de Fontaine qui signe le retour définitif de la diva sur le devant de la scène française.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 86,
+     "sentence": "[[Fichier:Etienne daho.jpg|thumb|left|Étienne Daho en concert à l'Olympia de Paris, en .]] En 2007, l'album L'Invitation, qui marque ses retrouvailles avec Brigitte Fontaine pour \"Toi jamais toujours\", est réalisé avec Édith Fambuena et enregistré entre Londres, Barcelone, Paris et Ibiza.",
      "status": "settled"
     }
    ]
   },
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Luís Morais"
+    "Brigitte Fontaine"
    ],
-   "matched_label": "Luís Morais",
-   "how": "same name",
-   "dates": [],
+   "matched_label": "Brigitte Fontaine",
+   "how": "link",
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1311711683",
-     "n": 5,
-     "sentence": "She soon moved to Lisbon, Portugal and began performing and recording with established artists such as the renowned clarinettist Luís Morais.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 57,
+     "sentence": "En 1995, il produit quatre titres de l'album Genre humain de Brigitte Fontaine (qu'il fait signer chez Virgin), produit l'album Faux témoin de Jacno et chante avec Jacques Dutronc Tous les goûts sont dans ma nature (le clip sera interdit sur les chaînes de télé, car jugé provocant).",
      "status": "settled"
     }
    ]

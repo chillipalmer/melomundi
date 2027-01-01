@@ -1,0 +1,33 @@
+{
+ "key": "Q193710|link|work_performed_by|wd:Q491048",
+ "musician": "Ne-Yo",
+ "musician_qid": "Q193710",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q491048",
+  "reason": "Claude's stage check: database check: The list of pop acts points to Justin Bieber as JB, not the Korean singer JAY B.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q491048",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "JB"
+   ],
+   "matched_label": "JAY B",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388365688",
+     "n": 85,
+     "sentence": "Ne-Yo has also written songs for Mary J. Blige, JB, Beyoncé, Monica, Alexandra Burke, Cheryl Cole, and Willow Smith's upcoming albums.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,30 +1,30 @@
 {
- "key": "Q7966917|link|member_of|wd:Q1982872",
- "musician": "Wambali Mkandawire",
- "musician_qid": "Q7966917",
+ "key": "Q44857|fact|recorded|wd:Q191485|",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q1982872",
-  "reason": "Claude's stage check: database check: The sentence means a Youth for Christ band he joined, but the item is the American Christian group NewSong.",
+  "role": "recorded",
+  "place": "wd:Q191485",
+  "reason": "Claude's stage check: database check: The item is the fashion company, not the Paris headquarters building where the studio is.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1982872",
+ "matched_to": "Q191485",
  "facts": [
   {
-   "role": "member_of",
+   "role": "recorded",
    "names_as_read": [
-    "New Song"
+    "Louis Vuitton headquarters"
    ],
-   "matched_label": "NewSong",
+   "matched_label": "Louis Vuitton",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1240608378",
-     "n": 13,
-     "sentence": "He joined \"New Song\" a Youth for Christ (YFC) band as a singer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 170,
+     "sentence": "The project was produced and co-written entirely by Pharrell Williams and was recorded primarily at Pharrell's studio inside the Louis Vuitton headquarters in Paris.",
      "status": "settled"
     }
    ]

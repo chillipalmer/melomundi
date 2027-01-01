@@ -1,0 +1,33 @@
+{
+ "key": "Q1347215|fact|performed|wd:Q6385530|",
+ "musician": "Lefty Frizzell",
+ "musician_qid": "Q1347215",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6385530",
+  "reason": "Claude's stage check: database check: KELD is a radio station in El Dorado, but the item is a place in England.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6385530",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "KELD"
+   ],
+   "matched_label": "Keld",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383761385",
+     "n": 13,
+     "sentence": "He began singing professionally before his teens, even earning a spot on the local radio station KELD in El Dorado.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

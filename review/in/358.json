@@ -1,0 +1,53 @@
+{
+ "key": "Q532475|link|played_with|wd:Q482149",
+ "musician": "Nathan Abshire",
+ "musician_qid": "Q532475",
+ "mark": {
+  "type": "played_with",
+  "artist": "wd:Q482149",
+  "reason": "Claude's stage check: database check: The sentence only says he saw Ardoin coming, not that they played together.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q482149",
+ "facts": [
+  {
+   "role": "influenced_by",
+   "names_as_read": [
+    "Amédé Ardoin"
+   ],
+   "matched_label": "Amédé Ardoin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391189074",
+     "n": 19,
+     "sentence": "He was also influenced by the musician Amédé Ardoin.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Amédé Ardoin"
+   ],
+   "matched_label": "Amédé Ardoin",
+   "how": "searched",
+   "dates": [
+    "1930s"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391189074",
+     "n": 21,
+     "sentence": "I'd see Amédé Ardoin coming full-stride down the way.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

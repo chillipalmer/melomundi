@@ -1,0 +1,33 @@
+{
+ "key": "Q6701020|fact|born|wd:Q1821482|",
+ "musician": "Luis Pérez Meza",
+ "musician_qid": "Q6701020",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1821482",
+  "reason": "Claude's stage check: database check: The sentence gives La Rastra, in the municipality of Cosalá, so the municipality is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1821482",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Cosalá"
+   ],
+   "matched_label": "Cosalá Municipality",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169113949",
+     "n": 1,
+     "sentence": "Luis Pérez Meza, cuyo nombre de pila fue Ignacio (lo cambió por el de un hermano prematuramente muerto) nació en La Rastra, municipio de Cosalá, Sinaloa.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

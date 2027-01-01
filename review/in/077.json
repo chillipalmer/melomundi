@@ -1,52 +1,30 @@
 {
- "key": "Q1811215|link|played_with|wd:Q3374109",
- "musician": "El Lebrijano",
- "musician_qid": "Q1811215",
+ "key": "Q242535|link|played_with|wd:Q313529",
+ "musician": "Caterina Valente",
+ "musician_qid": "Q242535",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q3374109",
-  "reason": "Claude's stage check: database check: The item is a Spanish actor (1925-2014), not the flamenco guitarist who recorded with El Lebrijano.",
+  "artist": "wd:Q313529",
+  "reason": "Claude's stage check: database check: The sentence names the Tommy Dorsey Orchestra, not Tommy Dorsey himself.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3374109",
+ "matched_to": "Q313529",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Pedro Peña"
-   ],
-   "matched_label": "Pedro Peña",
-   "how": "searched",
-   "dates": [
-    "1973"
-   ],
-   "sentences": [
-    {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
-     "n": 31,
-     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Pedro Peña"
+    "Tommy Dorsey Orchestra"
    ],
-   "matched_label": "Pedro Peña",
-   "how": "searched",
-   "dates": [
-    "1973"
-   ],
+   "matched_label": "Tommy Dorsey",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
-     "n": 31,
-     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 44,
+     "sentence": "Over the years, she performed with many international stars, including Chet Baker, Count Basie, Johnny Carson, Bing Crosby, Tommy Dorsey Orchestra, Sy Oliver, Buddy Rich Benny Goodman, Woody Herman, Danny Kaye, Dean Martin, Claus Ogerman, and Edmundo Ros.",
      "status": "settled"
     }
    ]

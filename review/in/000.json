@@ -1,30 +1,32 @@
 {
- "key": "Q4663345|fact|formed|wd:Q38585|",
- "musician": "Abana Ba Nasery",
- "musician_qid": "Q4663345",
+ "key": "Q16872|fact|studied|wd:Q7591071|",
+ "musician": "Aaron Kwok",
+ "musician_qid": "Q16872",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q38585",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific Bunyore, but the fact says only Western Province.",
+  "role": "studied",
+  "place": "wd:Q7591071",
+  "reason": "Claude's stage check: database check: The sentence names a St. John's (聖約翰) school, but the item is St. Paul's Co-educational College.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q38585",
+ "matched_to": "Q7591071",
  "facts": [
   {
-   "role": "formed",
+   "role": "studied",
    "names_as_read": [
-    "Western Province"
+    "聖約翰男女英文書院"
    ],
-   "matched_label": "Western Province",
-   "how": "link",
-   "dates": [],
+   "matched_label": "St. Paul's Co-educational College",
+   "how": "searched",
+   "dates": [
+    "1982年"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1345579193",
-     "n": 2,
-     "sentence": "The group came from Bunyore, Western Province.",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96274703",
+     "n": 12,
+     "sentence": "於香港出生，並在筲箕灣明華大廈長大，為家中老幺，家有兩兄（郭富榮、郭富根）、兩姊，曾就讀於慈幼學校、伊斯蘭脫維善紀念中學（1980年中三）和聖約翰男女英文書院（1982年中五），在父親的引薦下於景福金行當小職員，父親的目的是想他在大金行吸收經驗，從而方便打理自己的小金行。",
      "status": "settled"
     }
    ]

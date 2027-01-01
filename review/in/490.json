@@ -1,0 +1,35 @@
+{
+ "key": "Q848873|fact|performed|wd:Q13987|",
+ "musician": "Takuro Yoshida",
+ "musician_qid": "Q848873",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q13987",
+  "reason": "Claude's stage check: database check: The sentence only says Yamada Panda was summoned from Tokyo to Kyushu, not that Yoshida performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q13987",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "九州"
+   ],
+   "matched_label": "Kyushu",
+   "how": "searched",
+   "dates": [
+    "1999年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112361148",
+     "n": 1146,
+     "sentence": "何でかぐや姫がいないんだ?」と、山田パンダを無理やり東京から九州まで呼びつけたのがきっかけだった。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

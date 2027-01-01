@@ -1,32 +1,30 @@
 {
- "key": "Q5509012|fact|born|wd:Q56316111|",
- "musician": "Fundi Konde",
- "musician_qid": "Q5509012",
+ "key": "Q5173979|fact|born|wd:Q750583|",
+ "musician": "Cosmas Magaya",
+ "musician_qid": "Q5173979",
  "mark": {
   "role": "born",
-  "place": "wd:Q56316111",
-  "reason": "Claude's stage check: database check: The sentence names Mwabayanyundo village, so Kilifi District alone is less specific.",
+  "place": "wd:Q750583",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Mhondoro-Ngezi, but the fact gives only Southern Rhodesia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q56316111",
+ "matched_to": "Q750583",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "Kilifi District"
+    "Southern Rhodesia"
    ],
-   "matched_label": "Kilifi District",
+   "matched_label": "Southern Rhodesia",
    "how": "link",
-   "dates": [
-    "1924"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391159577",
-     "n": 6,
-     "sentence": "He was born in 1924 in Mwabayanyundo village, Kilifi District.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1357512722",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Mhondoro-Ngezi, Southern Rhodesia",
      "status": "settled"
     }
    ]

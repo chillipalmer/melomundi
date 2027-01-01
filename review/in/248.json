@@ -1,30 +1,32 @@
 {
- "key": "Q147186|link|played_with|wd:Q378858",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q3193658|link|work_performed_by|wd:Q16663139",
+ "musician": "Kasai Allstars",
+ "musician_qid": "Q3193658",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q378858",
-  "reason": "Claude's stage check: database check: The \"Gil Scott\" touring with Erykah Badu and Macy Gray is the singer Jill Scott, not Gil Scott-Heron.",
+  "type": "work_performed_by",
+  "artist": "wd:Q16663139",
+  "reason": "Claude's stage check: database check: The album holds covers, reworkings and inspired pieces on several bands' music; nothing says Ernestus performed a Kasai Allstars work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q378858",
+ "matched_to": "Q16663139",
  "facts": [
   {
-   "role": "played_with",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Gil Scott"
+    "Mark Ernestus"
    ],
-   "matched_label": "Gil Scott-Heron",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mark Ernestus",
+   "how": "link",
+   "dates": [
+    "2010"
+   ],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239324263",
-     "n": 34,
-     "sentence": "Elle accepte une tournée avec Erykah Badu, Gil Scott et Macy Gray.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236281901",
+     "n": 16,
+     "sentence": "Rockers, un double CD contenant des reprises, relectures et pièces inspirées par la musique des groupes dits Congotronics, réalisées par 26 artistes indie-rock et électro, dont notamment Deerhoof, Animal Collective, Andrew Bird, Juana Molina, Shackleton, Megafaun, Aksak Maboul, Mark Ernestus etc.",
      "status": "settled"
     }
    ]

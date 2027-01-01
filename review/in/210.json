@@ -1,30 +1,30 @@
 {
- "key": "Q236370|link|influenced_by|wd:Q1276",
- "musician": "Souad Massi",
- "musician_qid": "Q236370",
+ "key": "Q61059|fact|lived|wd:Q1043326|",
+ "musician": "Ira Gershwin",
+ "musician_qid": "Q61059",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q1276",
-  "reason": "Claude's stage check: database check: She is only said to be a fan of Leonard Cohen, while the stated influences are AC/DC and INXS.",
+  "role": "lived",
+  "place": "wd:Q1043326",
+  "reason": "Claude's stage check: database check: The sentence gives the home's address, 91 Second Avenue, and the fact only the neighbourhood.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1276",
+ "matched_to": "Q1043326",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "lived",
    "names_as_read": [
-    "Leonard Cohen"
+    "East Village"
    ],
-   "matched_label": "Leonard Cohen",
+   "matched_label": "East Village",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390603444",
-     "n": 16,
-     "sentence": "She is a fan of Leonard Cohen and has listed the music from AC/DC and INXS as having been among her formative influences.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392193588",
+     "n": 13,
+     "sentence": "The childhood home of Ira and George Gershwin was in the center of the Yiddish Theatre District in the East Village, on the second floor at 91 Second Avenue, between East 5th and 6th streets.",
      "status": "settled"
     }
    ]

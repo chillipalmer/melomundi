@@ -1,30 +1,32 @@
 {
- "key": "Q7506880|link|work_arranged_by|wd:Q5964546",
- "musician": "Siavash Ghomayshi",
- "musician_qid": "Q7506880",
+ "key": "Q182665|link|played_with|wd:Q1479074",
+ "musician": "Iggy Pop",
+ "musician_qid": "Q182665",
  "mark": {
-  "type": "work_arranged_by",
-  "artist": "wd:Q5964546",
-  "reason": "Claude's stage check: database check: The sentence says Yamini arranged an album supervised by Siavash, not that the works were written by him.",
+  "type": "played_with",
+  "artist": "wd:Q1479074",
+  "reason": "Claude's stage check: database check: The sentence names the bassist Alvin Gibbs, not the band U.K. Subs.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q5964546",
+ "matched_to": "Q1479074",
  "facts": [
   {
-   "role": "work_arranged_by",
+   "role": "played_with",
    "names_as_read": [
-    "عبدی یمینی"
+    "Alvin Gibbs"
    ],
-   "matched_label": "Abdi Yamini",
+   "matched_label": "U.K. Subs",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1988"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=45046122",
-     "n": 126,
-     "sentence": "آلبوم ستاره‌های سربی که تماماً تحت نظر سیاوش با تنظیم استیو مک‌کرام، عبدی یمینی و کاظم عالمی ضبط و تولید شد، به قدری محبوب شد که بسیاری از مردم از جمله خود ابی این آلبوم را موفق‌ترین آلبوم ابی در طول تمام سال‌های فعالیت خوانندگیش می‌دانند.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393033938",
+     "n": 125,
+     "sentence": "His record label dropped him, but the King Biscuit Flower Hour radio show recorded the Instinct tour (featuring guitarist Andy McCoy and Alvin Gibbs on bass) in Boston on July 19, 1988.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q211965|fact|performed|wd:Q5385291|",
+ "musician": "The Moody Blues",
+ "musician_qid": "Q211965",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q5385291",
+  "reason": "Claude's stage check: database check: The sentence names Erdington High Street, and the fact gives only the wider district of Erdington.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5385291",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Erdington High Street"
+   ],
+   "matched_label": "Erdington",
+   "how": "link",
+   "dates": [
+    "1964"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390917065",
+     "n": 28,
+     "sentence": "The M&B5 played their first live show a few days after their formation, at the Carlton Ballroom (later to become rock music venue Mothers) on Erdington High Street, where they became the resident band.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

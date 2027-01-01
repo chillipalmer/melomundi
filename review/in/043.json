@@ -1,32 +1,32 @@
 {
- "key": "Q552511|fact|born|wd:Q1204|",
- "musician": "Bill Laswell",
- "musician_qid": "Q552511",
+ "key": "Q804260|fact|performed|wd:Q210891|",
+ "musician": "Black Uhuru",
+ "musician_qid": "Q804260",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1204",
-  "reason": "Claude's stage check: database check: The sentence gives Salem, Illinois, and the fact keeps only the state.",
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury Festival, held at Pilton, not the town of Glastonbury.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1204",
+ "matched_to": "Q210891",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Illinois"
+    "Glastonbury"
    ],
-   "matched_label": "Illinois",
+   "matched_label": "Glastonbury",
    "how": "searched",
    "dates": [
-    "February 12, 1955"
+    "29 June 2025"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 6,
-     "sentence": "Bill Laswell was born on February 12, 1955, in Salem, Illinois.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337168672",
+     "n": 54,
+     "sentence": "On 29 June 2025, the band played at the Glastonbury Festival for the first time since 1989, on the West Holts stage, with the set being available via BBC iPlayer.",
      "status": "settled"
     }
    ]

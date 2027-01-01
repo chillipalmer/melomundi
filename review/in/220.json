@@ -1,30 +1,30 @@
 {
- "key": "Q4348940|link|collaborated|wd:Q2414027",
- "musician": "Thandiswa Mazwai",
- "musician_qid": "Q4348940",
+ "key": "Q6193271|fact|lived|wd:Q1035968|",
+ "musician": "Jim & Jesse",
+ "musician_qid": "Q6193271",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2414027",
-  "reason": "Claude's stage check: database check: The sentence names Chris Bruce, but the item is the duo Wendy & Lisa.",
+  "role": "lived",
+  "place": "wd:Q1035968",
+  "reason": "Claude's stage check: database check: The match is Carfax in Oxford, England, not the community near Coeburn, Virginia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2414027",
+ "matched_to": "Q1035968",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Chris Bruce"
+    "Carfax"
    ],
-   "matched_label": "Wendy & Lisa",
+   "matched_label": "Carfax",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390859648",
-     "n": 8,
-     "sentence": "It includes songs produced by Meshell Ndegeocello, Chris Bruce, Nduduzo Makhathini, and Thandiswa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393144097",
+     "n": 1,
+     "sentence": "They were born and raised in Carfax, a community near Coeburn, Virginia, United States.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,39 @@
 {
- "key": "Q10990291|fact|performed|wd:Q7267045|",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q1811215|link|related|wd:Q28501690",
+ "musician": "El Lebrijano",
+ "musician_qid": "Q1811215",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7267045",
-  "reason": "Claude's stage check: database check: The sentence means the Qasr el-Nil cinema, not the street.",
+  "type": "related",
+  "artist": "wd:Q28501690",
+  "reason": "Claude's stage check: database check: The sentences only credit Pedro Peña on a record and state no family tie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q7267045",
+ "matched_to": "Q28501690",
  "facts": [
   {
-   "role": "performed",
+   "role": "family",
    "names_as_read": [
-    "قصر النيل"
+    "Pedro Peña"
    ],
-   "matched_label": "Qasr el-Nil Street",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Pedro Peña Fernández",
+   "how": "correction",
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 27,
-     "sentence": "وكانت لور دكاش، نجمة دائمة في الحفلات التي تقيمها الإذاعة المصرية منذ منتصف أربعينات القرن الماضي في دور سينما قصر النيل وريفولي وراديو وفي الباخرة سودان.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175802960",
+     "n": 31,
+     "sentence": "* El Lebrijano con Manolo Sanlúcar y Pedro Peña, 1973",
      "status": "settled"
     }
    ]

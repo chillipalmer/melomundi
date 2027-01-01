@@ -1,32 +1,30 @@
 {
- "key": "Q7508836|fact|performed|wd:Q3148|",
- "musician": "Sidiki Diabaté",
- "musician_qid": "Q7508836",
+ "key": "Q182665|link|played_with|wd:Q16145932",
+ "musician": "Iggy Pop",
+ "musician_qid": "Q182665",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q3148",
-  "reason": "Claude's stage check: database check: The sentence names the theatre in Privas, so the department Ardèche is less specific than stated.",
+  "type": "played_with",
+  "artist": "wd:Q16145932",
+  "reason": "Claude's stage check: database check: The sentence is about an album ranking and does not mention Kevin Armstrong.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3148",
+ "matched_to": "Q16145932",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Ardèche"
+    "Kevin Armstrong"
    ],
-   "matched_label": "Ardèche",
-   "how": "link",
-   "dates": [
-    "2006"
-   ],
+   "matched_label": "Kevin Armstrong",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241026323",
-     "n": 3,
-     "sentence": "En 2006, alors qu'il n’est âgé que de 14 ans, il enflamme le théâtre de Privas par son jeu de kora lors de sa première sortie au festival Images et Paroles d'Afrique, en Ardèche.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393033938",
+     "n": 342,
+     "sentence": "Fun House was placed the highest, at 16.",
      "status": "settled"
     }
    ]

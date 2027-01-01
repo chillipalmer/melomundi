@@ -1,0 +1,35 @@
+{
+ "key": "Q1478617|fact|performed|wd:Q15850240|",
+ "musician": "Maldita Vecindad",
+ "musician_qid": "Q1478617",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q15850240",
+  "reason": "Claude's stage check: database check: The sentence puts this Teatro Ángela Peralta in Mexico City, but the item is the theatre in Mazatlán, Sinaloa.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q15850240",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teatro Ángela Peralta"
+   ],
+   "matched_label": "Ángela Peralta Theatre",
+   "how": "link",
+   "dates": [
+    "1992"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175634590",
+     "n": 17,
+     "sentence": "En 1992 alternaron con Mano Negra y Los Fabulosos Cadillacs en Ciudad de México, en el Deportivo Cuauhtémoc y el Teatro Ángela Peralta.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

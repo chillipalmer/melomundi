@@ -1,59 +1,32 @@
 {
- "key": "Q2821365|link|collaborated|wd:Q13633882",
- "musician": "Abdoulaye Diabaté",
- "musician_qid": "Q2821365",
+ "key": "Q12223291|fact|born|wd:Q817|",
+ "musician": "Abdullatif Al Kuwaiti",
+ "musician_qid": "Q12223291",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q13633882",
-  "reason": "Claude's stage check: database check: Source here is the African jazz band that recorded with Diabaté, not the Norwegian jazz band The Source.",
+  "role": "born",
+  "place": "wd:Q817",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, Darwazat Al-Abdul Razzaq, but the fact says only Kuwait.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q13633882",
+ "matched_to": "Q817",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Source"
+    "الكويت"
    ],
-   "matched_label": "The Source",
+   "matched_label": "Kuwait",
    "how": "link",
    "dates": [
-    "2006"
+    "1901"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 14,
-     "sentence": "He has since taken part in many cultural events as leader of the re-formed Super Mande group and with many collaborations with artists such as jazzman Don Byron, Peter Apfelbaum, Sean Noonan, and the groups Source and Fula Flute Ensemble.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 25,
-     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Source"
-   ],
-   "matched_label": "The Source",
-   "how": "same name",
-   "dates": [
-    "2006"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 25,
-     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75960171",
+     "n": 3,
+     "sentence": "اسمه الكامل عبد اللطيف عبد الرحمن العبيد، ولد في الكويت سنة 1901 في دروازه العبد الرزاق، وهناك بعض المصادر تشير أنه ولد في سنة 1904، كما ورد في كتاب صالح الغريب «عبد اللطيف الكويتي مطرب الكويت الأول» ، أصيب عبد اللطيف بالشلل النصفي في الـ 18، ولازمه طيلة حياته، لم يتزوج ولم يرزق بأبناء.",
      "status": "settled"
     }
    ]

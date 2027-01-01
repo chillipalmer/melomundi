@@ -1,32 +1,30 @@
 {
- "key": "Q3291250|fact|performed|wd:Q49262|",
- "musician": "Mariana Ramos",
- "musician_qid": "Q3291250",
+ "key": "Q2080533|fact|active|wd:Q7757455|",
+ "musician": "Farley \"Jackmaster\" Funk",
+ "musician_qid": "Q2080533",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q49262",
-  "reason": "Claude's stage check: database check: The sentence means the Alhambra in Paris, not the London theatre.",
+  "role": "active",
+  "place": "wd:Q7757455",
+  "reason": "Claude's stage check: database check: The matched item is a Chicago theater company, not the nightclub The Playground.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q49262",
+ "matched_to": "Q7757455",
  "facts": [
   {
-   "role": "performed",
+   "role": "active",
    "names_as_read": [
-    "théâtre Alhambra"
+    "The Playground"
    ],
-   "matched_label": "Alhambra Theatre",
+   "matched_label": "The Playground",
    "how": "searched",
-   "dates": [
-    "2009"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236296270",
-     "n": 14,
-     "sentence": "Le public grandissant la plébiscite davantage. Début 2009 elle entame une série de concerts en France (le premier ayant eu lieu le à Paris, au théâtre Alhambra).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1375419472",
+     "n": 4,
+     "sentence": "He was a guest DJ at the Warehouse nightclub, and was a resident DJ at The Playground, which later became the Candy Store",
      "status": "settled"
     }
    ]

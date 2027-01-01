@@ -1,30 +1,32 @@
 {
- "key": "Q4801952|fact|born|wd:Q41066|",
- "musician": "Park Yeon",
- "musician_qid": "Q4801952",
+ "key": "Q585972|fact|performed|wd:Q51108|",
+ "musician": "Gigi D'Alessio",
+ "musician_qid": "Q585972",
  "mark": {
-  "role": "born",
-  "place": "wd:Q41066",
-  "reason": "Claude's stage check: database check: The sentence names the village of Godang-ri in Yeongdong, but the match is only a province.",
+  "role": "performed",
+  "place": "wd:Q51108",
+  "reason": "Claude's stage check: database check: The sentence means piazza Duomo in Catania, but the match is the square in Milan.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q41066",
+ "matched_to": "Q51108",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Yanggwang Province"
+    "piazza Duomo"
    ],
-   "matched_label": "North Chungcheong",
-   "how": "link",
-   "dates": [],
+   "matched_label": "piazza del Duomo",
+   "how": "searched",
+   "dates": [
+    "31 dicembre 2024"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369850699",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Godang-ri, Simcheon, Yeongdong, Yanggwang Province, Goryeo",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153959536",
+     "n": 142,
+     "sentence": "Il 31 dicembre 2024, in piazza Duomo a Catania interviene come Super ospite nella trasmissione \"Capodanno in musica\" su Canale 5, presenziando al brindisi di fine anno e successivamente, intrattenendo il pubblico cantando alcuni dei suoi successi.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q1351730|fact|studied|wd:Q3967641|",
- "musician": "Eric Wainaina",
- "musician_qid": "Q1351730",
+ "key": "Q107432|link|played_with|wd:Q317161",
+ "musician": "Charles Mingus",
+ "musician_qid": "Q107432",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3967641",
-  "reason": "Claude's stage check: database check: The item is a girls' school in Ascot, England, not St. Mary's School in Nairobi.",
+  "type": "played_with",
+  "artist": "wd:Q317161",
+  "reason": "Claude's stage check: database check: The sentence only lists players featured on an album and does not say Mingus played with them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3967641",
+ "matched_to": "Q317161",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "St. Mary's School"
+    "Wayne Shorter"
    ],
-   "matched_label": "St Mary's School",
-   "how": "searched",
+   "matched_label": "Wayne Shorter",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391159795",
-     "n": 6,
-     "sentence": "He actively participated in the choir throughout elementary and high school at St. Mary's School, Nairobi, save for a short stint in basketball.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393913516",
+     "n": 117,
+     "sentence": "The album featured Wayne Shorter, Herbie Hancock, and bassist and composer Jaco Pastorius.",
      "status": "settled"
     }
    ]

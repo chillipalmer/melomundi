@@ -1,32 +1,30 @@
 {
- "key": "Q3567269|fact|performed|wd:Q9005|",
- "musician": "Wenge Musica",
- "musician_qid": "Q3567269",
+ "key": "Q44857|link|collaborated|wd:Q2873506",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The concert was in a hall in the city of Brussels, but the item is the Brussels metropolitan area.",
+  "type": "collaborated",
+  "artist": "wd:Q2873506",
+  "reason": "Claude's stage check: database check: The sentence means a record producer called Avenue, but the match is a boy band from The X Factor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q2873506",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Bruxelles"
+    "Avenue"
    ],
-   "matched_label": "Brussels metropolitan area",
-   "how": "searched",
-   "dates": [
-    "1992"
-   ],
+   "matched_label": "Avenue",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235325501",
-     "n": 22,
-     "sentence": "Lors de ce voyage belge, Wenge Musica livre un concert dans la salle bruxelloise de la Madeleine.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 61,
+     "sentence": "Legend co-wrote and co-produced the bulk of the album, which saw him returning to work with West, will.i.am and Tozer, as well as other producers including Raphael Saadiq, Craig Street, Sa-Ra, Eric Hudson, Devo Springsteen, and Avenue.",
      "status": "settled"
     }
    ]

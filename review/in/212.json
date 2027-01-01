@@ -1,30 +1,66 @@
 {
- "key": "Q3038893|fact|studied|wd:Q209842|",
- "musician": "Talip Özkan",
- "musician_qid": "Q3038893",
+ "key": "Q11684146|link|collaborated|wd:Q5727345",
+ "musician": "Iván Villazón",
+ "musician_qid": "Q11684146",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q209842",
-  "reason": "Claude's stage check: database check: The sentence specifies Université de Paris VIII, but the item is the old University of Paris dissolved in 1970.",
+  "type": "collaborated",
+  "artist": "wd:Q5727345",
+  "reason": "Claude's stage check: database check: The item is the singer and actor Beto Villa Jr., not the accordionist Beto Villa who made the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q209842",
+ "matched_to": "Q5727345",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Paris Üniversitesi"
+    "Beto Villa"
    ],
-   "matched_label": "University of Paris",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Beto Villa Jr.",
+   "how": "same name",
+   "dates": [
+    "1990"
+   ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38392583",
-     "n": 5,
-     "sentence": "Paris Konservatuvarı'ndaki eğitmenliğinin yanı sıra Paris Üniversitesi'nde (Université de Paris, VIII, Nanterre 19) etnomüzikoloji alanında doktora çalışmasını yürüttü.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343988376",
+     "n": 18,
+     "sentence": "This same year Villazón and Molina decided to go their different ways and Villazón teamed up with accordion player Beto Villa to record the album La Compañía under the recording label EMI.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=161882743",
+     "n": 26,
+     "sentence": "Este mismo año, Villazón y Molina decidieron seguir caminos diferentes y Villazón se asoció con el acordeonista Beto Villa para grabar el álbum La Compañía bajo el sello de grabación EMI.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Beto Villa"
+   ],
+   "matched_label": "Beto Villa Jr.",
+   "how": "same name",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343988376",
+     "n": 18,
+     "sentence": "This same year Villazón and Molina decided to go their different ways and Villazón teamed up with accordion player Beto Villa to record the album La Compañía under the recording label EMI.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=161882743",
+     "n": 26,
+     "sentence": "Este mismo año, Villazón y Molina decidieron seguir caminos diferentes y Villazón se asoció con el acordeonista Beto Villa para grabar el álbum La Compañía bajo el sello de grabación EMI.",
      "status": "settled"
     }
    ]

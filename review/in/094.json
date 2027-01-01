@@ -1,30 +1,63 @@
 {
- "key": "Q739740|link|influenced_by|wd:Q7387465",
- "musician": "Gabin Dabiré",
- "musician_qid": "Q739740",
+ "key": "Q88943|link|collaborated|wd:Q110579",
+ "musician": "Cosmic Baby",
+ "musician_qid": "Q88943",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q7387465",
-  "reason": "Claude's stage check: database check: The sentence says his style reflects traditions associated with such musicians, not that Rogie influenced him.",
+  "type": "collaborated",
+  "artist": "wd:Q110579",
+  "reason": "Claude's stage check: database check: The sentences name Paul Schmitz-Moormann (Kid Paul), but the item is the duo Energy 52.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q7387465",
+ "matched_to": "Q110579",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "collaborated",
    "names_as_read": [
-    "S.E. Rogie"
+    "Paul Schmitz-Moormann",
+    "Kid Paul"
    ],
-   "matched_label": "S. E. Rogie",
-   "how": "searched",
+   "matched_label": "Energy 52",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
-     "n": 22,
-     "sentence": "His acoustic guitar style reflects traditions associated prominent African musicians such as Jean Bosco Mwenda, S.E. Rogie and Ali Farka Toure.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1304909192",
+     "n": 1,
+     "sentence": "Blüchel is also well known for his participation in dance acts such as Energy 52 with Paul Schmitz-Moormann and the Visions of Shiva with Paul van Dyk.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1304909192",
+     "n": 17,
+     "sentence": "At the beginning of the 1990s, Blüchel formed Energy 52 with Kid Paul.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Energy 52"
+   ],
+   "matched_label": "Energy 52",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1304909192",
+     "n": 1,
+     "sentence": "Blüchel is also well known for his participation in dance acts such as Energy 52 with Paul Schmitz-Moormann and the Visions of Shiva with Paul van Dyk.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1304909192",
+     "n": 17,
+     "sentence": "At the beginning of the 1990s, Blüchel formed Energy 52 with Kid Paul.",
      "status": "settled"
     }
    ]

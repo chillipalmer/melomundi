@@ -1,30 +1,32 @@
 {
- "key": "Q4348940|fact|lived|wd:Q34647|",
- "musician": "Thandiswa Mazwai",
- "musician_qid": "Q4348940",
+ "key": "Q313270|link|student_of|wd:Q7328421",
+ "musician": "Jerome Kern",
+ "musician_qid": "Q313270",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q34647",
-  "reason": "Claude's stage check: database check: The sentence says she grew up in Soweto, Johannesburg, so Johannesburg alone is less specific than stated.",
+  "type": "student_of",
+  "artist": "wd:Q7328421",
+  "reason": "Claude's stage check: database check: The item is an American historian born in 1918, not the harmony teacher Austin Pierce.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q34647",
+ "matched_to": "Q7328421",
  "facts": [
   {
-   "role": "lived",
+   "role": "student_of",
    "names_as_read": [
-    "Johannesburg"
+    "Austin Pierce"
    ],
-   "matched_label": "Johannesburg",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Richard Pierce",
+   "how": "searched",
+   "dates": [
+    "1902"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390859648",
-     "n": 10,
-     "sentence": "Thandiswa Mazwai was born in Eastern Cape, South Africa, in 1976 – the year of the Soweto uprising – and grew up almost entirely in Soweto, Johannesburg, amidst the heavy apartheid township violence of the 1980s.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393783918",
+     "n": 19,
+     "sentence": "His father relented, and later in 1902, Kern became a student at the New York College of Music, studying the piano under Alexander Lambert and Paolo Gallico, and harmony under Austin Pierce.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,39 @@
 {
- "key": "Q147186|link|collaborated|wd:Q315417",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q3193658|link|work_performed_by|wd:Q547272",
+ "musician": "Kasai Allstars",
+ "musician_qid": "Q3193658",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q315417",
-  "reason": "Claude's stage check: database check: The credit is to an artist called Scratch, and nothing in it points to Lee \"Scratch\" Perry.",
+  "type": "work_performed_by",
+  "artist": "wd:Q547272",
+  "reason": "Claude's stage check: database check: The album covers several bands' music and the sentences do not say Animal Collective performed a Kasai Allstars work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q315417",
+ "matched_to": "Q547272",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Scratch"
+    "Animal Collective"
    ],
-   "matched_label": "Lee \"Scratch\" Perry",
-   "how": "searched",
+   "matched_label": "Animal Collective",
+   "how": "link",
    "dates": [
-    "2004"
+    "2010"
    ],
    "sentences": [
     {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368517986",
+     "n": 10,
+     "sentence": "Rockers: Alternative Takes on Congotronics, a multi-artist album containing interpretations, covers and tributes to the music of Kasai Allstars, Konono Nº1 and other Congotronics bands, recorded by 26 indie rock and electronic musicians, including Deerhoof, Animal Collective, Andrew Bird, Juana Molina, Shackleton, Megafaun, and Aksak Maboul.",
+     "status": "settled"
+    },
+    {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239324263",
-     "n": 125,
-     "sentence": "* 2004 : Scratch, Wadidyusay? sur Ancestry in Progress",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236281901",
+     "n": 16,
+     "sentence": "Rockers, un double CD contenant des reprises, relectures et pièces inspirées par la musique des groupes dits Congotronics, réalisées par 26 artistes indie-rock et électro, dont notamment Deerhoof, Animal Collective, Andrew Bird, Juana Molina, Shackleton, Megafaun, Aksak Maboul, Mark Ernestus etc.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q273502|link|played_with|wd:Q452166",
- "musician": "Anne Dudley",
- "musician_qid": "Q273502",
+ "key": "Q109871|link|has_member|wd:Q19285632",
+ "musician": "Anthrax",
+ "musician_qid": "Q109871",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q452166",
-  "reason": "Claude's stage check: database check: The sentence only says Dudley worked with Almond, not that they performed music together.",
+  "type": "has_member",
+  "artist": "wd:Q19285632",
+  "reason": "Claude's stage check: database check: The sentence names the person Dirk Kennedy, but the item is the band Hittman.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q452166",
+ "matched_to": "Q19285632",
  "facts": [
   {
-   "role": "played_with",
+   "role": "has_member",
    "names_as_read": [
-    "Marc Almond"
+    "Dirk Kennedy"
    ],
-   "matched_label": "Marc Almond",
-   "how": "link",
+   "matched_label": "Hittman",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
-     "n": 26,
-     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394126314",
+     "n": 27,
+     "sentence": "Future Hittman singer Dirk Kennedy replaced Connelly for a few months and the band brought in lead guitarist Greg Walls.",
      "status": "settled"
     }
    ]

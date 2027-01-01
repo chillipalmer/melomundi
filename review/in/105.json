@@ -1,30 +1,30 @@
 {
- "key": "Q5639818|link|student_of|wd:Q951081",
- "musician": "Haj Qorban Soleimani",
- "musician_qid": "Q5639818",
+ "key": "Q104372|link|influenced_by|wd:Q1768",
+ "musician": "Doris Day",
+ "musician_qid": "Q104372",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q951081",
-  "reason": "Claude's stage check: database check: The teacher is a bakhshi named Gholamhossein, but the item is the politician Gholamhossein Karbaschi.",
+  "type": "influenced_by",
+  "artist": "wd:Q1768",
+  "reason": "Claude's stage check: database check: The sentence only says she listened to Fitzgerald on the radio, not that her music was influenced.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q951081",
+ "matched_to": "Q1768",
  "facts": [
   {
-   "role": "student_of",
+   "role": "influenced_by",
    "names_as_read": [
-    "غلامحسین"
+    "Ella Fitzgerald"
    ],
-   "matched_label": "Gholamhossein Karbaschi",
-   "how": "searched",
+   "matched_label": "Ella Fitzgerald",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44780655",
-     "n": 3,
-     "sentence": "پس از مرگ پدرش از بخشی‌های شمال خراسان همچون خان‌محمد، عِوَض (عیوض) و غلامحسین تعلیم گرفت.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394174513",
+     "n": 30,
+     "sentence": "But the one radio voice I listened to above others belonged to Ella Fitzgerald.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q866698|link|collaborated|wd:Q7444142",
- "musician": "Bisso Na Bisso",
- "musician_qid": "Q866698",
+ "key": "Q5730048|fact|performed|wd:Q9004642|",
+ "musician": "Blas Durán",
+ "musician_qid": "Q5730048",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7444142",
-  "reason": "Claude's stage check: database check: The guest was Jérome Prister, but the match is the group Secret Weapon.",
+  "role": "performed",
+  "place": "wd:Q9004642",
+  "reason": "Claude's stage check: database check: 'Hondura' in the list of countries is Honduras, not a village in Spain.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7444142",
+ "matched_to": "Q9004642",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Jérome Prister"
+    "Hondura"
    ],
-   "matched_label": "Secret Weapon",
-   "how": "link",
-   "dates": [
-    "2009"
-   ],
+   "matched_label": "Hondura de Huebra",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344426005",
-     "n": 11,
-     "sentence": "It featured guest appearances by Manu Dibango, Cheb Khaled, Angélique Kidjo, Papa Wemba, Sizzla, Mayra Andrade, Jocelyne Labylle, Christophe Maé, Billy Dikossa's, Bengani Fassie, Chaba Fadela, Cheb Houcine, Guy Waku, Ishmael Morabe, Ismaël Lô, Jacob Desvarieux, Jérome Prister, Les Choeurs Zulu De Soweto, Les Nubians, Meiway, Queen Etémé, and Zola 7.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=158594347",
+     "n": 29,
+     "sentence": "Al principio de diciembre del mismo año sale su cuarta gira, actuando para varios países como, Bahamas, Costa Rica, El salvador, Granada, Curazao, Guatemala, Hondura, Bonaire, San Thomas, Jamaica, Panamá, Aruba, Chile, y Ecuador.",
      "status": "settled"
     }
    ]

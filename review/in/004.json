@@ -1,59 +1,30 @@
 {
- "key": "Q2821365|link|played_with|wd:Q13633882",
- "musician": "Abdoulaye Diabaté",
- "musician_qid": "Q2821365",
+ "key": "Q316872|fact|performed|wd:Q928157|",
+ "musician": "Afrika Bambaataa",
+ "musician_qid": "Q316872",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q13633882",
-  "reason": "Claude's stage check: database check: The item is a Norwegian jazz band, not the group Source that recorded this African jazz album with Diabaté.",
+  "role": "performed",
+  "place": "wd:Q928157",
+  "reason": "Claude's stage check: database check: The sentence means the Bronx River Organization, a community venue, not the river.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q13633882",
+ "matched_to": "Q928157",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Source"
+    "Bronx River Organization"
    ],
-   "matched_label": "The Source",
-   "how": "link",
-   "dates": [
-    "2006"
-   ],
+   "matched_label": "Bronx River",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 14,
-     "sentence": "He has since taken part in many cultural events as leader of the re-formed Super Mande group and with many collaborations with artists such as jazzman Don Byron, Peter Apfelbaum, Sean Noonan, and the groups Source and Fula Flute Ensemble.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 25,
-     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Source"
-   ],
-   "matched_label": "The Source",
-   "how": "same name",
-   "dates": [
-    "2006"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 25,
-     "sentence": "\"Tonight's African Jazz Band\" (2006) by Source w/ Abdoulaye Diabate",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394105175",
+     "n": 24,
+     "sentence": "Bambaataa began hosting block parties throughout the South Bronx, including at the Bronx River Organization.",
      "status": "settled"
     }
    ]

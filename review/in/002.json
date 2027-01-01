@@ -1,30 +1,30 @@
 {
- "key": "Q2821365|fact|lived|wd:Q3703|",
- "musician": "Abdoulaye Diabaté",
- "musician_qid": "Q2821365",
+ "key": "Q3595270|link|related|wd:Q13122061",
+ "musician": "Abdul Karim Khan",
+ "musician_qid": "Q3595270",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3703",
-  "reason": "Claude's stage check: database check: The sentence only says he joined a band in Bamako, not that he lived there.",
+  "type": "related",
+  "artist": "wd:Q13122061",
+  "reason": "Claude's stage check: database check: The sentence names Mane only as a disciple and states no family tie.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3703",
+ "matched_to": "Q13122061",
  "facts": [
   {
-   "role": "lived",
+   "role": "family",
    "names_as_read": [
-    "Bamako"
+    "Sureshbabu Mane"
    ],
-   "matched_label": "Bamako",
-   "how": "searched",
+   "matched_label": "Sureshbabu Mane",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382130712",
-     "n": 6,
-     "sentence": "He joined Tenetemba Jazz in Bamako, the capital of Mali.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391512186",
+     "n": 43,
+     "sentence": "Abdul Karim's disciples include Pandit Balkrishnabuwa Kapileshwari, Ganapat Rao Gurav, Roshan Ara Begum, Sureshbabu Mane, Vishwanathbuwa Jadhav and Sawai Gandharva who was the Guru of Bhimsen Joshi.",
      "status": "settled"
     }
    ]

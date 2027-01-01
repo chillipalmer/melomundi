@@ -1,32 +1,32 @@
 {
- "key": "Q3217752|fact|recorded|wd:Q1009|",
- "musician": "Lambo Sandjo Pierre Roger",
- "musician_qid": "Q3217752",
+ "key": "Q913059|link|has_member|wd:Q16301923",
+ "musician": "El Gran Combo de Puerto Rico",
+ "musician_qid": "Q913059",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1009",
-  "reason": "Claude's stage check: database check: The sentence is about a song on Cameroon's constitution and says nothing of where it was recorded.",
+  "type": "has_member",
+  "artist": "wd:Q16301923",
+  "reason": "Claude's stage check: database check: The item is a Spanish classical pianist, not the group's bass guitarist.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1009",
+ "matched_to": "Q16301923",
  "facts": [
   {
-   "role": "recorded",
+   "role": "has_member",
    "names_as_read": [
-    "Cameroon"
+    "Fernando Perez"
    ],
-   "matched_label": "Cameroon",
+   "matched_label": "Luis Fernando Pérez",
    "how": "searched",
    "dates": [
-    "1985"
+    "1975–1989"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1354339213",
-     "n": 6,
-     "sentence": "The song denounced the proposed amendment of Cameroon's constitutional clause, which limited presidents to two seven-year terms.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388895678",
+     "n": 151,
+     "sentence": "* Fernando Perez - bass guitar (1975–1989)",
      "status": "settled"
     }
    ]

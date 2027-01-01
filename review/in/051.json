@@ -1,32 +1,30 @@
 {
- "key": "Q866698|link|has_member|wd:Q3577106",
- "musician": "Bisso Na Bisso",
- "musician_qid": "Q866698",
+ "key": "Q223167|link|collaborated|wd:Q216899",
+ "musician": "Bob Sinclar",
+ "musician_qid": "Q223167",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q3577106",
-  "reason": "Claude's stage check: database check: The sentence means the rapper Calbo (Calboni M'Bani), but the item is his duo Ärsenik.",
+  "type": "collaborated",
+  "artist": "wd:Q216899",
+  "reason": "Claude's stage check: database check: The sentence only says he appears alongside her in a list of artists, not that they worked together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3577106",
+ "matched_to": "Q216899",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Calboni M'Bani"
+    "Sophie Ellis Bextor"
    ],
-   "matched_label": "Ärsenik",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "Sophie Ellis-Bextor",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240925931",
-     "n": 4,
-     "sentence": "Il s'entoure alors de sa cousine M'Passi, du groupe Melgroove, Gaëlino M'Bani (Lino), Calboni M'Bani (Calbo) d’Ärsenik, Fabien Loubayi (Ben-J) des Neg' Marrons, Gyslain Loussingui (Mystik), Frédéric Mahoukou (G-Kill) des 2 Bal, et Landry Mahoukou (D.O.C. TMC) des 2 Bal, jusqu'à son incarcération en 1999, et fonde Bisso Na Bisso.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242696038",
+     "n": 54,
+     "sentence": "Il y figure aux côtés des artistes Sean Paul, Snoop Dogg, Sophie Ellis Bextor et Pitbull.",
      "status": "settled"
     }
    ]

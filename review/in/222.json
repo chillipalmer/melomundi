@@ -1,30 +1,30 @@
 {
- "key": "Q62024030|fact|performed|wd:Q1033|",
- "musician": "Tohon Stan",
- "musician_qid": "Q62024030",
+ "key": "Q6193271|link|played_with|wd:Q1849355",
+ "musician": "Jim & Jesse",
+ "musician_qid": "Q6193271",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1033",
-  "reason": "Claude's stage check: database check: The sentence only says he travelled through countries like Nigeria, not that he performed there.",
+  "type": "played_with",
+  "artist": "wd:Q1849355",
+  "reason": "Claude's stage check: database check: The item is the British musician Mike Scott, not the American bluegrass banjo player in the Virginia Boys.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1033",
+ "matched_to": "Q1849355",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Nigeria"
+    "Mike Scott"
    ],
-   "matched_label": "Nigeria",
+   "matched_label": "Mike Scott",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241627084",
-     "n": 14,
-     "sentence": "Il n’avait pas un grand niveau en anglais mais interprétait les chansons de James Brown et a parcouru beaucoup de pays anglophones de l’Afrique de l’Ouest comme le Ghana et le Nigeria.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393144097",
+     "n": 4,
+     "sentence": "The Virginia Boys have included musicians such as fiddler Vassar Clements, banjo player Allen Shelton, Mike Scott, Vic Jordan, Bobby Thompson, Carl Jackson, fiddler Jimmy Buchanan, Glen Duncan, Jesse's oldest son, the late Keith McReynolds, Randall Franks, and many more.",
      "status": "settled"
     }
    ]

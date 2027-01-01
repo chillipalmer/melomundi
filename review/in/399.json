@@ -1,0 +1,35 @@
+{
+ "key": "Q1188776|fact|active|wd:Q2933758|",
+ "musician": "Pyotr Leshchenko",
+ "musician_qid": "Q1188776",
+ "mark": {
+  "role": "active",
+  "place": "wd:Q2933758",
+  "reason": "Claude's stage check: database check: The sentence gives the address as Calea Victoriei no. 2, but the match is only the long street as a whole.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2933758",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "улице Каля Виктория, дом 2"
+   ],
+   "matched_label": "Calea Victoriei",
+   "how": "searched",
+   "dates": [
+    "1935 году"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154903815",
+     "n": 61,
+     "sentence": "В 1935 году с Кавурой и Геруцким на улице Каля Виктория, дом 2, он открыл ресторан «Лещенко», который просуществовал до 1942 года.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

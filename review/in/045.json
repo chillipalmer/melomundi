@@ -1,30 +1,30 @@
 {
- "key": "Q552511|link|member_of|wd:Q3504788",
- "musician": "Bill Laswell",
- "musician_qid": "Q552511",
+ "key": "Q804260|link|has_member|wd:Q103343",
+ "musician": "Black Uhuru",
+ "musician_qid": "Q804260",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3504788",
-  "reason": "Claude's stage check: database check: The sentence only says albums by Tabla Beat Science were released under Palm's umbrella, not that Laswell was a member.",
+  "type": "has_member",
+  "artist": "wd:Q103343",
+  "reason": "Claude's stage check: database check: The member is the singer Jennifer Connolly, not the actress Jennifer Connelly.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3504788",
+ "matched_to": "Q103343",
  "facts": [
   {
-   "role": "member_of",
+   "role": "has_member",
    "names_as_read": [
-    "Tabla Beat Science"
+    "Jennifer Connolly"
    ],
-   "matched_label": "Tabla Beat Science",
-   "how": "link",
+   "matched_label": "Jennifer Connelly",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 67,
-     "sentence": "Under Palm's umbrella, though, four albums and a DVD set were released, including a studio album and a live 2-disc set from Tabla Beat Science centered on tabla virtuoso Zakir Hussain, son of Alla Rakha.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337168672",
+     "n": 25,
+     "sentence": "Carlos resumed his solo career, while Simpson formed a new line-up of Black Uhuru with Andrew Bees and Jennifer Connolly.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,32 @@
 {
- "key": "Q3257631|fact|born|wd:Q912|",
- "musician": "Lobi Traoré",
- "musician_qid": "Q3257631",
+ "key": "Q48187|fact|performed|wd:Q182625|",
+ "musician": "Eric Clapton",
+ "musician_qid": "Q48187",
  "mark": {
-  "role": "born",
-  "place": "wd:Q912",
-  "reason": "Claude's stage check: database check: The infobox gives the more specific Bakaridianna, and the fact says only Mali.",
+  "role": "performed",
+  "place": "wd:Q182625",
+  "reason": "Claude's stage check: database check: The sentence means Windsor in Berkshire, England, not Windsor, Ontario.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q912",
+ "matched_to": "Q182625",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Mali"
+    "Windsor"
    ],
-   "matched_label": "Mali",
+   "matched_label": "Windsor",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "16 January 1992"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1330236493",
-     "n": -1,
-     "sentence": "Infobox of the article. Birth place: Bakaridianna, Mali",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393763633",
+     "n": 231,
+     "sentence": "At the 35th Annual Grammy Awards, Clapton received six Grammys for the single \"Tears in Heaven\" and his Unplugged album, for which Clapton performed live in front of a small audience on 16 January 1992 at Bray Film Studios in Windsor, Berkshire, England.",
      "status": "settled"
     }
    ]

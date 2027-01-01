@@ -1,30 +1,30 @@
 {
- "key": "Q6655901|link|has_member|wd:Q131324",
- "musician": "Janet & Jak Esim",
- "musician_qid": "Q6655901",
+ "key": "Q354883|link|played_with|wd:Q137042",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q131324",
-  "reason": "Claude's stage check: database check: Janet is Janet Esim, the Sephardic singer from Istanbul, not Janet Jackson.",
+  "type": "played_with",
+  "artist": "wd:Q137042",
+  "reason": "Claude's stage check: database check: The sentence only names Cole in a list and does not say he played with Hines.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q131324",
+ "matched_to": "Q137042",
  "facts": [
   {
-   "role": "has_member",
+   "role": "played_with",
    "names_as_read": [
-    "Janet"
+    "Nat \"King\" Cole"
    ],
-   "matched_label": "Janet Jackson",
-   "how": "searched",
+   "matched_label": "Nat King Cole",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=37135513",
-     "n": 0,
-     "sentence": "Janet ve Jak Esim, İstanbul'da yaşayan Sefarad şarkıcıları.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 77,
+     "sentence": "Jess Stacy was one, Nat \"King\" Cole and Teddy Wilson were others, but Cliff Smalls was his favorite.",
      "status": "settled"
     }
    ]

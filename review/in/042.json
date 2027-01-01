@@ -1,48 +1,30 @@
 {
- "key": "Q854935|link|collaborated|wd:Q357179",
- "musician": "Bheki Mseleku",
- "musician_qid": "Q854935",
+ "key": "Q6049941|link|student_of|wd:Q6091963",
+ "musician": "Bimen Şen",
+ "musician_qid": "Q6049941",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q357179",
-  "reason": "Claude's stage check: database check: Elvin Jones is only named among the players on Mseleku's album, which is played_with, not a shared credit.",
+  "type": "student_of",
+  "artist": "wd:Q6091963",
+  "reason": "Claude's stage check: database check: The item is a Turkish statesperson, not the composer Rahmi Bey (Q6080483).",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q357179",
+ "matched_to": "Q6091963",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "student_of",
    "names_as_read": [
-    "Elvin Jones"
+    "Rahmi Bey"
    ],
-   "matched_label": "Elvin Jones",
-   "how": "link",
+   "matched_label": "Rahmi Arslan",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1337763428",
-     "n": 11,
-     "sentence": "The first of these featured a number of American players, including Joe Henderson, Abbey Lincoln and Elvin Jones.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Elvin Jones"
-   ],
-   "matched_label": "Elvin Jones",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1337763428",
-     "n": 11,
-     "sentence": "The first of these featured a number of American players, including Joe Henderson, Abbey Lincoln and Elvin Jones.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373861793",
+     "n": 6,
+     "sentence": "He studied with some of the most influential musical figures of the day, including Hacı Arif Bey, Cemil Bey, Neyzen Aziz Dede, Şevki Dede, Rahmi Bey, Hanende Nedim Bey, and Hacı Kirami Efendi.",
      "status": "settled"
     }
    ]

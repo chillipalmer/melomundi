@@ -1,32 +1,50 @@
 {
- "key": "Q10342130|fact|formed|wd:Q2887|",
- "musician": "Os Tubarões",
- "musician_qid": "Q10342130",
+ "key": "Q508202|link|played_with|wd:Q42775",
+ "musician": "George Jones",
+ "musician_qid": "Q508202",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q2887",
-  "reason": "Claude's stage check: database check: The sentence means the island of Santiago in Cape Verde, and the item is Santiago in Chile.",
+  "type": "played_with",
+  "artist": "wd:Q42775",
+  "reason": "Claude's stage check: database check: The sentence states only a friendship with Cash, not playing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2887",
+ "matched_to": "Q42775",
  "facts": [
   {
-   "role": "formed",
+   "role": "played_with",
    "names_as_read": [
-    "Santiago"
+    "Johnny Cash"
    ],
-   "matched_label": "Santiago",
+   "matched_label": "Johnny Cash",
    "how": "searched",
    "dates": [
-    "1969"
+    "1955"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374497908",
-     "n": 2,
-     "sentence": "The band was founded in 1969 in Praia, the newly established national capital in the island of Santiago, Cape Verde and sang funaná, tabanka, morna and coladeira.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396346",
+     "n": 55,
+     "sentence": "Jones remained a lifelong friend of Johnny Cash, and was invited to sing at the Grand Ole Opry in 1956. With Presley's explosion in popularity in 1956, pressure was put on Jones to cut some rockabilly sides.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Johnny Cash"
+   ],
+   "matched_label": "Johnny Cash",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396346",
+     "n": 67,
+     "sentence": "He wrote or co-wrote many of his biggest hits during this period, several of which became standards, such as \"Window Up Above\" (later a hit for Mickey Gilley in 1975) and \"Seasons of My Heart\" (a hit for Johnny Cash, and also recorded by Willie Nelson and Jerry Lee Lewis).",
      "status": "settled"
     }
    ]

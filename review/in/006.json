@@ -1,52 +1,30 @@
 {
- "key": "Q176707|link|played_with|wd:Q4572636",
- "musician": "Africando",
- "musician_qid": "Q176707",
+ "key": "Q316872|fact|performed|wd:Q24041312|",
+ "musician": "Afrika Bambaataa",
+ "musician_qid": "Q316872",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4572636",
-  "reason": "Claude's stage check: database check: The sentence means a singer of Latin music, and the item is an American rock guitarist of the same name.",
+  "role": "performed",
+  "place": "wd:Q24041312",
+  "reason": "Claude's stage check: database check: The sentence means a New York downtown club called The Jefferson, not the hotel in Washington, D.C.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4572636",
+ "matched_to": "Q24041312",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Joe King"
+    "The Jefferson"
    ],
-   "matched_label": "Joe King",
+   "matched_label": "The Jefferson Hotel",
    "how": "searched",
-   "dates": [
-    "2006"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372951167",
-     "n": 15,
-     "sentence": "With the emphasis on the links between Cuba and Africa, Ketukuba includes a Latinized version of Franco's \"Mario\", sung by Madilu System, and Joe King singing \"Nina Nina\", previously made famous by the Fania All Stars.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Joe King"
-   ],
-   "matched_label": "Joe King",
-   "how": "searched",
-   "dates": [
-    "2006"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372951167",
-     "n": 15,
-     "sentence": "With the emphasis on the links between Cuba and Africa, Ketukuba includes a Latinized version of Franco's \"Mario\", sung by Madilu System, and Joe King singing \"Nina Nina\", previously made famous by the Fania All Stars.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394105175",
+     "n": 74,
+     "sentence": "Attendance for his parties downtown became so large that he had to move to larger venues, first to the Ritz, in a show organized by hip hop pioneer Michael Holman, with Malcolm McLaren's group Bow Wow Wow, then to the Peppermint Lounge, The Jefferson, Negril, Danceteria, and the Roxy.",
      "status": "settled"
     }
    ]

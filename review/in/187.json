@@ -1,32 +1,30 @@
 {
- "key": "Q124340453|link|teacher_of|wd:Q6697476",
- "musician": "Paul Banda",
- "musician_qid": "Q124340453",
+ "key": "Q3567300|link|work_performed_by|wd:Q44480191",
+ "musician": "Giorgos Zampetas",
+ "musician_qid": "Q3567300",
  "mark": {
-  "type": "teacher_of",
-  "artist": "wd:Q6697476",
-  "reason": "Claude's stage check: database check: The sentence only lists artists and says nothing of teaching or mentoring.",
+  "type": "work_performed_by",
+  "artist": "wd:Q44480191",
+  "reason": "Claude's stage check: database check: The item is a contemporary cellist and composer, not the singer who recorded Zampetas's song with Bemba Blanche.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6697476",
+ "matched_to": "Q44480191",
  "facts": [
   {
-   "role": "teacher_of",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Lucius Banda"
+    "Νίκος Βελιώτης"
    ],
-   "matched_label": "Lucius Banda",
-   "how": "link",
-   "dates": [
-    "1990s"
-   ],
+   "matched_label": "Nikos Veliotis",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363648413",
-     "n": 5,
-     "sentence": "These artists include Malume Bokosi, Lucius Banda, Paul Chaphuka and many more.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11827297",
+     "n": 200,
+     "sentence": "* Το καράβι - Μπέμπα Μπλανς & Νίκος Βελιώτης",
      "status": "settled"
     }
    ]

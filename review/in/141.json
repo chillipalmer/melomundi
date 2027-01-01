@@ -1,48 +1,32 @@
 {
- "key": "Q10990291|link|student_of|wd:Q16121952",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q467057|fact|performed|wd:Q2473106|",
+ "musician": "Eleftheria Arvanitaki",
+ "musician_qid": "Q467057",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q16121952",
-  "reason": "Claude's stage check: database check: The sentence means Muhammad Mahmoud Sobh, but the item is the composer Mahmoud Sobh (1898-1941), his father.",
+  "role": "performed",
+  "place": "wd:Q2473106",
+  "reason": "Claude's stage check: database check: The concerts were at Queen Elisabeth Hall in London, but the item is the hall in Antwerp.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q16121952",
+ "matched_to": "Q2473106",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "محمود صبح"
+    "Queen Elisabeth Hall"
    ],
-   "matched_label": "Maḥmūd Ṣubḥ",
+   "matched_label": "Koningin Elisabethzaal",
    "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 20,
-     "sentence": "ومن فصلية مقام البياتي أدخل من فروعه مقام المحير ومنه غنت لور موشح من ألحان الشيخ محمود صبح.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "student_of",
-   "names_as_read": [
-    "محمد محمود صبح"
+   "dates": [
+    "Δεκέμβριο 1998"
    ],
-   "matched_label": "Maḥmūd Ṣubḥ",
-   "how": "link",
-   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 15,
-     "sentence": "ولما كانت لور مطربة طموحة فقد واصلت في مصر دراستها رغم تمكنها من أصول الموسيقى في لبنان، فتلقت دروسا في الموشحات والأدوار المصرية على أيدي فنانين مصريين كبار، منهم مرسي الحريري أحد كبار أساتذة الموشحات والأدوار في معهد الموسيقى العربية وهو من أكبر حفظة هذا التراث ومنهم محمد محمود صبح وهو أيضا أستاذ في هذا المجال تلقى دروسه على يد والده الشيخ محمود صبح أحد جهابذة فن الموسيقى، والموسيقار عبد العزيز محمد وهو أستاذ في المقامات العربية وكان صاحب فرقة موسيقية كبيرة يحيي بها الحفلات الكري ويصاحب كبار المطربين والمطربات في حفلاتهم كما كانت له مؤلفات موسيقية في شتى القوالب العربية لا تزال تذاع في الإذاعة المصرية حتى الآن، كما كان فهمي عوض وهو حجة في الموسيقى أحد أساتذتها.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11892494",
+     "n": 14,
+     "sentence": "Τέλος, τον Δεκέμβριο της ίδιας χρονιάς δίνει 2 συναυλίες στο θέατρο Queen Elisabeth Hall, στο Λονδίνο.",
      "status": "settled"
     }
    ]

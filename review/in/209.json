@@ -1,30 +1,40 @@
 {
- "key": "Q236370|fact|lived|wd:Q3561|",
- "musician": "Souad Massi",
- "musician_qid": "Q236370",
+ "key": "Q613838|link|has_member|wd:Q1816034",
+ "musician": "Inner Circle",
+ "musician_qid": "Q613838",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3561",
-  "reason": "Claude's stage check: database check: The sentence names the Bab El Oued neighbourhood where she grew up, so Algiers is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q1816034",
+  "reason": "Claude's stage check: database check: The sentences name the person Stephen \"Cat\" Coore, but the item is the band Third World.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3561",
+ "matched_to": "Q1816034",
  "facts": [
   {
-   "role": "lived",
+   "role": "has_member",
    "names_as_read": [
-    "Algiers"
+    "Stephen \"Cat\" Coore"
    ],
-   "matched_label": "Algiers",
+   "matched_label": "Third World",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1968",
+    "1968–1973"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390603444",
-     "n": 6,
-     "sentence": "She grew up in the working-class Bab El Oued neighborhood of Algiers and took up singing and playing the guitar at an early age.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394097656",
+     "n": 9,
+     "sentence": "Inner Circle was formed in Kingston, Jamaica, in 1968, by the brothers Ian Lewis and Roger Lewis with then 12-year-old Stephen \"Cat\" Coore and Michael Cooper.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394097656",
+     "n": 67,
+     "sentence": "* Stephen \"Cat\" Coore – guitar (1968–1973; died 2026)",
      "status": "settled"
     }
    ]

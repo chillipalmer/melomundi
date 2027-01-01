@@ -1,32 +1,32 @@
 {
- "key": "Q7422067|fact|performed|wd:Q727|",
- "musician": "Sarah Aroeste",
- "musician_qid": "Q7422067",
+ "key": "Q16172730|link|teacher_of|wd:Q4132779",
+ "musician": "Han Il-seop",
+ "musician_qid": "Q16172730",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q727",
-  "reason": "Claude's stage check: database check: The sentence only says she won a prize at the festival in Amsterdam, and receiving an award is not performing.",
+  "type": "teacher_of",
+  "artist": "wd:Q4132779",
+  "reason": "Claude's stage check: database check: The sentence names the ajaeng player Yun Yun-seok, but the item is the actor Kim Yun-seok.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q727",
+ "matched_to": "Q4132779",
  "facts": [
   {
-   "role": "performed",
+   "role": "teacher_of",
    "names_as_read": [
-    "Amsterdam"
+    "윤윤석"
    ],
-   "matched_label": "Amsterdam",
+   "matched_label": "Kim Yun-seok",
    "how": "searched",
    "dates": [
-    "2014"
+    "1960년 이래"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390199088",
-     "n": 35,
-     "sentence": "In 2014, Aroeste won the Sephardic Prize at the International Jewish Music Festival in Amsterdam, and in 2015 she represented the US in the International Sephardic Music Festival in Cordoba, Spain.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=42440368",
+     "n": 29,
+     "sentence": "1960년 이래 한일섭은 후학 양성에 힘썼는데, 이 시기에 그에게서 배운 사람으로는 아쟁의 박대성, 박종선, 윤윤석, 관악기의 이생강, 아쟁과 고법의 김청만 등이 있다.",
      "status": "settled"
     }
    ]

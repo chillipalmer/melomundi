@@ -1,30 +1,30 @@
 {
- "key": "Q448917|fact|studied|wd:Q534643|",
- "musician": "Simphiwe Dana",
- "musician_qid": "Q448917",
+ "key": "Q182665|link|influenced|wd:Q180598",
+ "musician": "Iggy Pop",
+ "musician_qid": "Q182665",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q534643",
-  "reason": "Claude's stage check: database check: Wits Technikon was a separate institution from the University of the Witwatersrand.",
+  "type": "influenced",
+  "artist": "wd:Q180598",
+  "reason": "Claude's stage check: database check: The sentence credits the influence to the Stooges' album Raw Power, so to the group and not to Iggy Pop.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q534643",
+ "matched_to": "Q180598",
  "facts": [
   {
-   "role": "studied",
+   "role": "influenced",
    "names_as_read": [
-    "Wits Technikon"
+    "Smiths"
    ],
-   "matched_label": "University of the Witwatersrand",
+   "matched_label": "The Smiths",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391028157",
-     "n": 7,
-     "sentence": "Her tertiary education pursued her interests in graphic design, and she successfully studied for her National Diploma in IT at the Wits Technikon, Johannesburg.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393033938",
+     "n": 15,
+     "sentence": "The Stooges' album Raw Power has proved an influence on artists such as Sex Pistols, the Smiths, and Nirvana.",
      "status": "settled"
     }
    ]

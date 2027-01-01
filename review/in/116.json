@@ -1,30 +1,30 @@
 {
- "key": "Q1361323|fact|recorded|wd:Q618958|",
- "musician": "Jaz Coleman",
- "musician_qid": "Q1361323",
+ "key": "Q354883|link|played_with|wd:Q1688123",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q618958",
-  "reason": "Claude's stage check: database check: The sentence means the York Street recording studio, and the item is a football stadium in Boston, England.",
+  "type": "played_with",
+  "artist": "wd:Q1688123",
+  "reason": "Claude's stage check: database check: The sentence only says Stacy 'was one' of an unstated group and does not say they played with Hines.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q618958",
+ "matched_to": "Q1688123",
  "facts": [
   {
-   "role": "recorded",
+   "role": "played_with",
    "names_as_read": [
-    "York Street"
+    "Jess Stacy"
    ],
-   "matched_label": "York Street",
-   "how": "searched",
+   "matched_label": "Jess Stacy",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390976529",
-     "n": 70,
-     "sentence": "Coleman produced Shihad's debut album, Churn—also recorded at York Street—but a disagreement with the band occurred after the release of the album.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 77,
+     "sentence": "Jess Stacy was one, Nat \"King\" Cole and Teddy Wilson were others, but Cliff Smalls was his favorite.",
      "status": "settled"
     }
    ]

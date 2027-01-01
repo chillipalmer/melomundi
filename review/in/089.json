@@ -1,32 +1,30 @@
 {
- "key": "Q5274683|fact|performed|wd:Q131454|",
- "musician": "Flory Jagoda",
- "musician_qid": "Q5274683",
+ "key": "Q177824|link|played_with|wd:Q18418991",
+ "musician": "Chico O'Farrill",
+ "musician_qid": "Q177824",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q131454",
-  "reason": "Claude's stage check: database check: The concert was held in her honour; the sentence does not say she performed.",
+  "type": "played_with",
+  "artist": "wd:Q18418991",
+  "reason": "Claude's stage check: database check: The player in Machito's rhythm section was José Mangual Sr., not his son.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q131454",
+ "matched_to": "Q18418991",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Library of Congress"
+    "José Mangual"
    ],
-   "matched_label": "Library of Congress",
-   "how": "link",
-   "dates": [
-    "fall of 2013"
-   ],
+   "matched_label": "José Mangual Jr.",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389588600",
-     "n": 28,
-     "sentence": "In the fall of 2013, a gala celebration concert honoring Flory's 90th birthday was held in Coolidge Auditorium at the Library of Congress.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169287547",
+     "n": 13,
+     "sentence": "Utilizando la sección rítmica de los Afro-Cubans de Machito (René Hernández, Bobby Rodríguez, Uba Nieto, Luis Miranda y José Mangual), la formación graba para Norman Granz y se presenta en Birdland.",
      "status": "settled"
     }
    ]

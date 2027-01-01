@@ -1,52 +1,32 @@
 {
- "key": "Q3106820|link|collaborated|wd:Q235650",
- "musician": "Gino Sitson",
- "musician_qid": "Q3106820",
+ "key": "Q108597|fact|recorded|wd:Q616591|",
+ "musician": "Dave Brubeck",
+ "musician_qid": "Q108597",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q235650",
-  "reason": "Claude's stage check: database check: The guest vocalist is the singer Maria João, but the item is the classical pianist Maria João Pires.",
+  "role": "recorded",
+  "place": "wd:Q616591",
+  "reason": "Claude's stage check: database check: The sentence names the more specific Finney Chapel at Oberlin College, not just the college.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q235650",
+ "matched_to": "Q616591",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "Maria João"
+    "Oberlin College"
    ],
-   "matched_label": "Maria João Pires",
-   "how": "searched",
+   "matched_label": "Oberlin College",
+   "how": "link",
    "dates": [
-    "2019"
+    "March 1953"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242185342",
-     "n": 42,
-     "sentence": "* 2019 : Echo Chamber, accompagné de Jody Redhage au violoncelle, Mike McGinnis à la clarinette et Lev ‘Ljova’ Zhurbin à l'alto ; avec en invitée Maria João à la voix, Manu Dibango au marimba, Sara Caswell au violon et René Geoffroy à la voix (bouladjel)",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Maria João"
-   ],
-   "matched_label": "Maria João Pires",
-   "how": "searched",
-   "dates": [
-    "2019"
-   ],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242185342",
-     "n": 42,
-     "sentence": "* 2019 : Echo Chamber, accompagné de Jody Redhage au violoncelle, Mike McGinnis à la clarinette et Lev ‘Ljova’ Zhurbin à l'alto ; avec en invitée Maria João à la voix, Manu Dibango au marimba, Sara Caswell au violon et René Geoffroy à la voix (bouladjel)",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392320900",
+     "n": 55,
+     "sentence": "The first of these live albums, Jazz at Oberlin, was recorded in March 1953 in the Finney Chapel at Oberlin College.",
      "status": "settled"
     }
    ]

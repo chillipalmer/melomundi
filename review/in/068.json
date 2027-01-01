@@ -1,57 +1,32 @@
 {
- "key": "Q555162|fact|performed|wd:Q176|",
- "musician": "Dissidenten",
- "musician_qid": "Q555162",
+ "key": "Q65231869|link|has_member|wd:Q458510",
+ "musician": "Bulimundo",
+ "musician_qid": "Q65231869",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q176",
-  "reason": "Claude's stage check: database check: The sentences mean the city of Quebec, but the item is the province.",
+  "type": "has_member",
+  "artist": "wd:Q458510",
+  "reason": "Claude's stage check: database check: Tony here is a Cape Verdean member from Opus 7, not the Portuguese singer Tony Carreira.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q176",
+ "matched_to": "Q458510",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Quebec",
-    "Québec"
+    "Tony"
    ],
-   "matched_label": "Quebec",
+   "matched_label": "Tony Carreira",
    "how": "searched",
    "dates": [
-    "1982 bis 1988",
-    "6. Mai 1988",
-    "1982 to 1988",
-    "6 May 1988"
+    "1978"
    ],
    "sentences": [
     {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273201282",
-     "n": 61,
-     "sentence": "Diese umfasst bislang (Stand 2026) Mitschnitte legendärer Konzerte von 1982 bis 1988 aus Städten wie Zürich, Berlin, Amsterdam, Rom, Göttingen, Bari, Barcelona, New York und Quebec sowie vom Festival San Pedro de Alcantara und weiteren Stationen ihrer Karriere.",
-     "status": "settled"
-    },
-    {
-     "lang": "de",
-     "url": "https://de.wikipedia.org/w/index.php?oldid=273201282",
-     "n": 66,
-     "sentence": "Im Februar 2026 folgte Live Series – Québec, Salle Albert-Rousseau (05/1988), eine Aufnahme vom 6. Mai 1988.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392480202",
-     "n": 38,
-     "sentence": "The series documents legendary concerts from 1982 to 1988, recorded in cities including Zürich, Berlin, Amsterdam, Rome, Göttingen, Bari, Barcelona, New York and Québec, as well as at various festivals.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392480202",
-     "n": 43,
-     "sentence": "In February 2026, Live Series – Québec, Salle Albert-Rousseau (05/1988) followed, documenting a concert recorded on 6 May 1988.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73553361",
+     "n": 5,
+     "sentence": "Ainda no mesmo ano, Santos, Tony, Zé Carabedja, Zé Augusto e Zeca di Nha Reinalda (todos saídos do coletivo Opus 7) integravam os Bulimundo.",
      "status": "settled"
     }
    ]

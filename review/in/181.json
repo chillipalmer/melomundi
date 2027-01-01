@@ -1,32 +1,30 @@
 {
- "key": "Q2050499|fact|studied|wd:Q1468648|",
- "musician": "Papa Susso",
- "musician_qid": "Q2050499",
+ "key": "Q39296596|fact|born|wd:Q691052|",
+ "musician": "Ghanbar Rastgoo",
+ "musician_qid": "Q39296596",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1468648",
-  "reason": "Claude's stage check: database check: The item is Georgetown in Washington, D.C., not Georgetown in The Gambia.",
+  "role": "born",
+  "place": "wd:Q691052",
+  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, the village of Sarrigan in Minab.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1468648",
+ "matched_to": "Q691052",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Georgetown"
+    "میناب"
    ],
-   "matched_label": "Georgetown",
-   "how": "searched",
-   "dates": [
-    "1960–1965"
-   ],
+   "matched_label": "Minab",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384926962",
-     "n": 5,
-     "sentence": "Susso attended Bakadaji Primary School from 1953 to 1960 and enrolled at the Armitage High School, Georgetown, The Gambia, from 1960–1965, where he graduated with honors.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44501864",
+     "n": 0,
+     "sentence": "قنبر راستگو (زادهٔ در روستای سرریگان، میناب) که با نام خالو قنبر نیز شناخته می‌شود، موسیقی‌دان، خوانندهٔ جنوبی و نوازندهٔ ساز جفتی اهل هرمزگان و یکی از نوازندگان شناخته‌شدهٔ ساز جفتی در ایران و جهان است.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q455974|fact|formed|wd:Q2964401|",
- "musician": "Amayenge",
- "musician_qid": "Q455974",
+ "key": "Q473945|link|has_member|wd:Q2440913",
+ "musician": "Amon Düül",
+ "musician_qid": "Q473945",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q2964401",
-  "reason": "Claude's stage check: database check: The item is a Byzantine fort in Turkey, not Choma in Zambia.",
+  "type": "has_member",
+  "artist": "wd:Q2440913",
+  "reason": "Claude's stage check: database check: The sentence is about Amon Düül II, a separate band with its own item, not Amon Düül.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2964401",
+ "matched_to": "Q2440913",
  "facts": [
   {
-   "role": "formed",
+   "role": "has_member",
    "names_as_read": [
-    "Choma"
+    "Tommi Piper"
    ],
-   "matched_label": "Choma",
-   "how": "searched",
-   "dates": [
-    "1978"
-   ],
+   "matched_label": "Tommi Piper",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1301042259",
-     "n": 1,
-     "sentence": "Started by Chris Chali in 1978 in Choma, the band was originally called Crossbones, one of many Zambian acts that had sprung up to do gigs based on rock.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273159205",
+     "n": 51,
+     "sentence": "In der zweiten Hälfte der 1970er Jahre war Amon Düül II nur noch ein reines Studioprojekt, bei dem nun Stefan Zauner (der spätere Sänger der Popband Münchener Freiheit) und Tommi Piper (die deutsche Stimme des Fernsehaußerirdischen Alf) mitwirkten.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q976882|fact|performed|wd:Q482993|",
+ "musician": "Social Distortion",
+ "musician_qid": "Q976882",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q482993",
+  "reason": "Claude's stage check: database check: The sentence means City Park in New Orleans, not Park City, Utah.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q482993",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "City Park"
+   ],
+   "matched_label": "Park City",
+   "how": "searched",
+   "dates": [
+    "October 28–30, 2011"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390875608",
+     "n": 141,
+     "sentence": "Social Distortion joined the ritual at The Voodoo Experience 2011 in City Park in New Orleans, Louisiana on October 28–30, 2011.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,32 +1,117 @@
 {
- "key": "Q6825905|fact|born|wd:Q1530|",
- "musician": "Filfel Gourgy",
- "musician_qid": "Q6825905",
+ "key": "Q683886|link|work_performed_by|wd:Q474980",
+ "musician": "Cheo Feliciano",
+ "musician_qid": "Q683886",
  "mark": {
-  "role": "born",
-  "place": "wd:Q1530",
-  "reason": "Claude's stage check: database check: The sentence names the Souq Hannoun area in central Baghdad, but the fact gives only Baghdad.",
+  "type": "work_performed_by",
+  "artist": "wd:Q474980",
+  "reason": "Claude's stage check: database check: They sang each other's previously recorded songs; nothing says Feliciano wrote them.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1530",
+ "matched_to": "Q474980",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "بغداد"
+    "Ruben Blades"
    ],
-   "matched_label": "Baghdad",
+   "matched_label": "Rubén Blades",
    "how": "link",
    "dates": [
-    "1935"
+    "2012"
    ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77359520",
-     "n": 0,
-     "sentence": "ولد قاريء المقام العراقي فلفل كرجي عام 1935 م في منطقة سوق حنون الشعبي وسط بغداد، واسمه الحقيقي «إلياس جورجي».",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 51,
+     "sentence": "In 2012, Feliciano and Ruben Blades released a collaboration album titled Eba Say Aja where both artists performed each other's previously recorded songs.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "Ruben Blades"
+   ],
+   "matched_label": "Rubén Blades",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 75,
+     "sentence": "Gilberto Santa Rosa, Ruben Blades, Alex D'Castro, Jerry Rivas (of El Gran Combo) and his friend Gerardo (of NG2) are among some of the singers that mentioned Feliciano as an influence.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 76,
+     "sentence": "Rivas referred to him as \"my inspiration\", while Blades has admitted that he began his career copying Feliciano's style and tone.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Ruben Blades"
+   ],
+   "matched_label": "Rubén Blades",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 51,
+     "sentence": "In 2012, Feliciano and Ruben Blades released a collaboration album titled Eba Say Aja where both artists performed each other's previously recorded songs.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Ruben Blades"
+   ],
+   "matched_label": "Rubén Blades",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 51,
+     "sentence": "In 2012, Feliciano and Ruben Blades released a collaboration album titled Eba Say Aja where both artists performed each other's previously recorded songs.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Ruben Blades"
+   ],
+   "matched_label": "Rubén Blades",
+   "how": "link",
+   "dates": [
+    "2012"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373987051",
+     "n": 51,
+     "sentence": "In 2012, Feliciano and Ruben Blades released a collaboration album titled Eba Say Aja where both artists performed each other's previously recorded songs.",
      "status": "settled"
     }
    ]

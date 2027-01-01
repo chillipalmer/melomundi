@@ -1,0 +1,35 @@
+{
+ "key": "Q2357659|fact|performed|wd:Q996591|",
+ "musician": "Lo Ta-yu",
+ "musician_qid": "Q2357659",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q996591",
+  "reason": "Claude's stage check: database check: The sentence means a concert at the Hung Hom venue, the Hong Kong Coliseum, not the railway station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q996591",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "香港紅磡"
+   ],
+   "matched_label": "Hung Hom station",
+   "how": "searched",
+   "dates": [
+    "12年"
+   ],
+   "sentences": [
+    {
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96256872",
+     "n": 96,
+     "sentence": "期間11年台北場是羅大佑首次小巨蛋個唱，12年香港紅磡場是新歌《戀曲2100·家》首唱，13年合肥新年場是《同學會》首唱。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

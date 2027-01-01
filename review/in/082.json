@@ -1,30 +1,30 @@
 {
- "key": "Q286616|fact|lived|osm:node:841916795|",
- "musician": "Émile Waldteufel",
- "musician_qid": "Q286616",
+ "key": "Q107432|link|played_with|wd:Q105875",
+ "musician": "Charles Mingus",
+ "musician_qid": "Q107432",
  "mark": {
-  "role": "lived",
-  "place": "osm:node:841916795",
-  "reason": "Claude's stage check: database check: The coordinates are about 800 m west of rue Saint-Georges in Paris, so the address is placed on the wrong spot.",
+  "type": "played_with",
+  "artist": "wd:Q105875",
+  "reason": "Claude's stage check: database check: The sentence only lists who featured on an album and does not say Mingus played with Hancock.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "osm:node:841916795",
+ "matched_to": "Q105875",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "37 rue Saint-Georges"
+    "Herbie Hancock"
    ],
-   "matched_label": "37 rue Saint-Georges",
-   "how": "address",
+   "matched_label": "Herbie Hancock",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
-     "n": 31,
-     "sentence": "Waldteufel died at his home, 37 rue Saint-Georges in Paris, at the age of 77.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393913516",
+     "n": 117,
+     "sentence": "The album featured Wayne Shorter, Herbie Hancock, and bassist and composer Jaco Pastorius.",
      "status": "settled"
     }
    ]

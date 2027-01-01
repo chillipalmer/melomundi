@@ -1,30 +1,32 @@
 {
- "key": "Q2091045|fact|studied|wd:Q2918294|",
- "musician": "Yehoram Gaon",
- "musician_qid": "Q2091045",
+ "key": "Q698537|fact|performed|wd:Q15570|",
+ "musician": "Joseph Koo",
+ "musician_qid": "Q698537",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2918294",
-  "reason": "Claude's stage check: database check: The sentence names schools called Beit HaKerem, but the match is the neighbourhood.",
+  "role": "performed",
+  "place": "wd:Q15570",
+  "reason": "Claude's stage check: database check: The university gave him a degree and its choir staged the concert; the sentence does not say he performed at the university.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2918294",
+ "matched_to": "Q15570",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "בית הכרם"
+    "香港中文大學"
    ],
-   "matched_label": "Beit HaKerem",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "The Chinese University of Hong Kong",
+   "how": "link",
+   "dates": [
+    "2014年"
+   ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44467941",
-     "n": 6,
-     "sentence": "בילדותו למד גאון בבית הספר העממי \"בית הכרם\", ואחר כך בתיכון בית הכרם (לימים התיכון ליד האוניברסיטה).",
+     "lang": "zh",
+     "url": "https://zh.wikipedia.org/w/index.php?oldid=96104480",
+     "n": 36,
+     "sentence": "2014年，顧嘉煇因獲香港中文大學頒授榮譽博士學位返港，香港中文大學合唱團為此舉辦《不朽香江名句－向顧嘉煇致敬》音樂會，並聯同徐小鳳及張敬軒演唱多首經典作品，顧嘉煇親自指揮《摘星》及《隨想曲》，返場時更與一眾嘉賓領唱《獅子山下》。",
      "status": "settled"
     }
    ]

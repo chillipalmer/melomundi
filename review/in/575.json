@@ -1,0 +1,35 @@
+{
+ "key": "Q2291|fact|died|osm:way:23920509|",
+ "musician": "Totò",
+ "musician_qid": "Q2291",
+ "mark": {
+  "role": "died",
+  "place": "osm:way:23920509",
+  "reason": "Claude's stage check: database check: The sentence gives the house at number 4, while the fact has only the street.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "osm:way:23920509",
+ "facts": [
+  {
+   "role": "died",
+   "names_as_read": [
+    "via dei Monti Parioli"
+   ],
+   "matched_label": "via dei Monti Parioli",
+   "how": "address",
+   "dates": [
+    "15 aprile 1967"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153770232",
+     "n": 270,
+     "sentence": "Totò si spense nella sua casa di Roma, al civico 4 di via dei Monti Parioli, alle 3:35 del mattino del 15 aprile 1967.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

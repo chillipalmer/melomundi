@@ -1,30 +1,59 @@
 {
- "key": "Q1523129|fact|studied|wd:Q1013|",
- "musician": "Gideon Nxumalo",
- "musician_qid": "Q1523129",
+ "key": "Q310796|link|played_with|wd:Q128121",
+ "musician": "Damian Marley",
+ "musician_qid": "Q310796",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1013",
-  "reason": "Claude's stage check: database check: The sentence names the University of Roma in Lesotho, and the fact keeps only the country.",
+  "type": "played_with",
+  "artist": "wd:Q128121",
+  "reason": "Claude's stage check: database check: The sentence only says Jagger announced a formation and does not say Marley played with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1013",
+ "matched_to": "Q128121",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "Lesotho"
+    "Mick Jagger"
    ],
-   "matched_label": "Lesotho",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mick Jagger",
+   "how": "link",
+   "dates": [
+    "7 July 2011"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353279265",
-     "n": 5,
-     "sentence": "He received formal training in classical music at the University of Roma in Lesotho.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393649038",
+     "n": 58,
+     "sentence": "Mick Jagger, English musician and the lead vocalist of rock band The Rolling Stones, announced its formation on 20 May 2011.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393649038",
+     "n": 73,
+     "sentence": "Composed by Rahman to have an Indian feel, Jagger sings in Sanskrit on the song, which also features Stewart, Stone and Marley.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mick Jagger"
+   ],
+   "matched_label": "Mick Jagger",
+   "how": "link",
+   "dates": [
+    "7 July 2011"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393649038",
+     "n": 58,
+     "sentence": "Mick Jagger, English musician and the lead vocalist of rock band The Rolling Stones, announced its formation on 20 May 2011.",
      "status": "settled"
     }
    ]

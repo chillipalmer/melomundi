@@ -1,32 +1,32 @@
 {
- "key": "Q895775|link|member_of|wd:Q17231723",
- "musician": "Kélétigui Diabaté",
- "musician_qid": "Q895775",
+ "key": "Q5349194|fact|lived|wd:Q6884770|",
+ "musician": "Eiichi Ohtaki",
+ "musician_qid": "Q5349194",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q17231723",
-  "reason": "Claude's stage check: database check: The sentence means a West African orchestra he helped form in the late 1950s, but the item is the French Republican Guard's orchestra.",
+  "role": "lived",
+  "place": "wd:Q6884770",
+  "reason": "Claude's stage check: database check: The item is a former town in Kyoto prefecture, not Mizuho in Tokyo.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q17231723",
+ "matched_to": "Q6884770",
  "facts": [
   {
-   "role": "member_of",
+   "role": "lived",
    "names_as_read": [
-    "Orchestre de la Garde Républicaine"
+    "Mizuho"
    ],
-   "matched_label": "Republican Guard Orchestra",
+   "matched_label": "Mizuho",
    "how": "searched",
    "dates": [
-    "late 1950s"
+    "December 30, 2013"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369136433",
-     "n": 2,
-     "sentence": "In the late 1950s, he helped form the Orchestre de la Garde Républicaine (Première Formation), which toured West Africa.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1373690932",
+     "n": 29,
+     "sentence": "After choking on an apple and collapsing in his Mizuho, Tokyo home at 5 p.m. on December 30, 2013, Ohtaki was rushed to a hospital but died shortly afterwards.",
      "status": "settled"
     }
    ]

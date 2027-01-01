@@ -1,32 +1,32 @@
 {
- "key": "Q1638859|link|collaborated|wd:Q100741876",
- "musician": "Lokua Kanza",
- "musician_qid": "Q1638859",
+ "key": "Q963142|link|performed_work_by|wd:Q4912690",
+ "musician": "Ernest Tubb",
+ "musician_qid": "Q963142",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q100741876",
-  "reason": "Claude's stage check: database check: The Tamy of the 2012 album Caeira is the Brazilian singer, not Tamy Moyo of Zimbabwe.",
+  "type": "performed_work_by",
+  "artist": "wd:Q4912690",
+  "reason": "Claude's stage check: database check: The item is a drummer; the \"Blue Christmas\" writer is the songwriter Billy Hayes, a separate item.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q100741876",
+ "matched_to": "Q4912690",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Tamy"
+    "Billy Hayes"
    ],
-   "matched_label": "Tamy Moyo",
+   "matched_label": "Billy Hayes",
    "how": "searched",
    "dates": [
-    "2012"
+    "1948"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=235406898",
-     "n": 120,
-     "sentence": "* 2012 : featuring avec Tamy, sur l'album Caeira, titre Mae Africa",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388179012",
+     "n": 2,
+     "sentence": "In 1948, he was the first singer to record a hit version of Billy Hayes and Jay W. Johnson's \"Blue Christmas\", a song more commonly associated with Elvis Presley and his late-1950s version.",
      "status": "settled"
     }
    ]

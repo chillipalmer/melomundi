@@ -1,32 +1,30 @@
 {
- "key": "Q83887562|fact|studied|wd:Q16123483|",
- "musician": "Adel Salameh",
- "musician_qid": "Q83887562",
+ "key": "Q316872|fact|performed|wd:Q974239|",
+ "musician": "Afrika Bambaataa",
+ "musician_qid": "Q316872",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q16123483",
-  "reason": "Claude's stage check: database check: The sentence means the Institute of Fine Arts in Baghdad (Q12244320), not the University of Baghdad's College of Fine Arts.",
+  "role": "performed",
+  "place": "wd:Q974239",
+  "reason": "Claude's stage check: database check: Negril here is a New York club listed with the Roxy and Danceteria, not the town in Jamaica.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q16123483",
+ "matched_to": "Q974239",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "معهد الفنون الجميلة"
+    "Negril"
    ],
-   "matched_label": "University of Baghdad College of Fine Arts",
+   "matched_label": "Negril",
    "how": "searched",
-   "dates": [
-    "1990"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73764683",
-     "n": 2,
-     "sentence": "درس في جامعة اليرموك في المملكة الأردنية، وتعلم الموسيقى وعزف العود في معهد الفنون الجميلة ببغداد حتى عام 1990 حيث غادر العراق قبل عدة أيام من الغزو العراقي للكويت.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394105175",
+     "n": 74,
+     "sentence": "Attendance for his parties downtown became so large that he had to move to larger venues, first to the Ritz, in a show organized by hip hop pioneer Michael Holman, with Malcolm McLaren's group Bow Wow Wow, then to the Peppermint Lounge, The Jefferson, Negril, Danceteria, and the Roxy.",
      "status": "settled"
     }
    ]

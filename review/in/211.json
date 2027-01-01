@@ -1,30 +1,66 @@
 {
- "key": "Q6802060|fact|studied|wd:Q1781094|",
- "musician": "Suhail Khoury",
- "musician_qid": "Q6802060",
+ "key": "Q11684146|link|played_with|wd:Q5727345",
+ "musician": "Iván Villazón",
+ "musician_qid": "Q11684146",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1781094",
-  "reason": "Claude's stage check: database check: The sentence names the University of Iowa, which is a different university from Northern Iowa.",
+  "type": "played_with",
+  "artist": "wd:Q5727345",
+  "reason": "Claude's stage check: database check: The sentence means accordionist Beto Villa, but the item is Beto Villa Jr., a singer and actor.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1781094",
+ "matched_to": "Q5727345",
  "facts": [
   {
-   "role": "studied",
+   "role": "collaborated",
    "names_as_read": [
-    "جامعة \"ايوا\""
+    "Beto Villa"
    ],
-   "matched_label": "University of Northern Iowa",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Beto Villa Jr.",
+   "how": "same name",
+   "dates": [
+    "1990"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73431626",
-     "n": 1,
-     "sentence": "درس سهيل خوري الموسيقى في جامعة \"ايوا\" الأمريكية وحصل على درجة الماجستير في التربية الموسيقية من جامعة \"كينجزتون\" البريطانية.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343988376",
+     "n": 18,
+     "sentence": "This same year Villazón and Molina decided to go their different ways and Villazón teamed up with accordion player Beto Villa to record the album La Compañía under the recording label EMI.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=161882743",
+     "n": 26,
+     "sentence": "Este mismo año, Villazón y Molina decidieron seguir caminos diferentes y Villazón se asoció con el acordeonista Beto Villa para grabar el álbum La Compañía bajo el sello de grabación EMI.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Beto Villa"
+   ],
+   "matched_label": "Beto Villa Jr.",
+   "how": "same name",
+   "dates": [
+    "1990"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1343988376",
+     "n": 18,
+     "sentence": "This same year Villazón and Molina decided to go their different ways and Villazón teamed up with accordion player Beto Villa to record the album La Compañía under the recording label EMI.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=161882743",
+     "n": 26,
+     "sentence": "Este mismo año, Villazón y Molina decidieron seguir caminos diferentes y Villazón se asoció con el acordeonista Beto Villa para grabar el álbum La Compañía bajo el sello de grabación EMI.",
      "status": "settled"
     }
    ]

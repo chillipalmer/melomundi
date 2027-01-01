@@ -1,32 +1,30 @@
 {
- "key": "Q5274683|fact|performed|wd:Q2615945|",
- "musician": "Flory Jagoda",
- "musician_qid": "Q5274683",
+ "key": "Q177824|link|student_of|wd:Q4886450",
+ "musician": "Chico O'Farrill",
+ "musician_qid": "Q177824",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2615945",
-  "reason": "Claude's stage check: database check: The sentence says a concert honouring her was held there, not that she performed.",
+  "type": "student_of",
+  "artist": "wd:Q4886450",
+  "reason": "Claude's stage check: database check: The item is a Spanish footballer, not the Cuban music teacher Félix Guerrero.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2615945",
+ "matched_to": "Q4886450",
  "facts": [
   {
-   "role": "performed",
+   "role": "student_of",
    "names_as_read": [
-    "Coolidge Auditorium"
+    "Felix Guerrero"
    ],
-   "matched_label": "Thomas Jefferson Building",
+   "matched_label": "José Félix Guerrero",
    "how": "searched",
-   "dates": [
-    "fall of 2013"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389588600",
-     "n": 28,
-     "sentence": "In the fall of 2013, a gala celebration concert honoring Flory's 90th birthday was held in Coolidge Auditorium at the Library of Congress.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385472765",
+     "n": 7,
+     "sentence": "He discovered big band jazz when he attended military boarding school in Florida, where he first learned to play the trumpet, and after returning to Havana began studying classical music under Felix Guerrero at the Havana Conservatory and playing in local nightclubs alongside figures like Isidro Perez and Armando Romeu.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q6051329|fact|performed|wd:Q6670872|",
+ "musician": "Yorgo Bacanos",
+ "musician_qid": "Q6051329",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6670872",
+  "reason": "Claude's stage check: database check: The sentence means radio in Turkey in 1927, not the London Turkish Radio station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6670872",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Turkish Radio"
+   ],
+   "matched_label": "London Turkish Radio",
+   "how": "searched",
+   "dates": [
+    "1927"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1317782251",
+     "n": 7,
+     "sentence": "He started performing on Turkish Radio in 1927, and went on continued to perform there for 51 years, until his death.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

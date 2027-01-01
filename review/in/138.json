@@ -1,30 +1,30 @@
 {
- "key": "Q10990291|fact|lived|wd:Q3820|",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q3050287|fact|performed|wd:Q5409509|",
+ "musician": "El Tri",
+ "musician_qid": "Q3050287",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3820",
-  "reason": "Claude's stage check: database check: The sentence names the Haret Hreik quarter where she lived, so Beirut is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q5409509",
+  "reason": "Claude's stage check: database check: The sentence means the Comuna de San Roque in Argentina, but the item is a hermitage in Vallanca, Spain.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3820",
+ "matched_to": "Q5409509",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "بيروت"
+    "Comuna de San Roque"
    ],
-   "matched_label": "Beirut",
+   "matched_label": "Hermitage of Saint Roch",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 3,
-     "sentence": "سكنت في حارة حريك في بيروت وهو حي تكثر فيه الفرق الشعبية، فتعلقت بالسماع وأجادت وهي صغيرة الكثير من الأهازيج الشامية وبرعت في أداء ألحان الميجانا والعتابا.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176016492",
+     "n": 118,
+     "sentence": "Esta vez se presentan en Buenos Aires, los Festivales \"Gesell Rock\" y \"Cosquín Rock\", y nuevamente con La Renga (acaso la banda más popular de la Argentina) en la Comuna de San Roque, ante unas 20 mil personas.",
      "status": "settled"
     }
    ]

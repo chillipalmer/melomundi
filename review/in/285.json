@@ -1,0 +1,35 @@
+{
+ "key": "Q233718|fact|performed|wd:Q8022753|",
+ "musician": "Leontyne Price",
+ "musician_qid": "Q233718",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q8022753",
+  "reason": "Claude's stage check: database check: The sentence places the campus in Delaware, but the item is Wilmington College in Ohio.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q8022753",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Wilmington College"
+   ],
+   "matched_label": "Wilmington College",
+   "how": "searched",
+   "dates": [
+    "1948"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394079486",
+     "n": 90,
+     "sentence": "In 1948 she starred in Wilberforce's production of Millard Lampell's ballad opera The Lonesome Train which they toured to Delaware for performances at a folk festival held on the campus of Wilmington College.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

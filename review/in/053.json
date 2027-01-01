@@ -1,30 +1,30 @@
 {
- "key": "Q608646|link|student_of|wd:Q3860086",
- "musician": "Blaoui Houari",
- "musician_qid": "Q608646",
+ "key": "Q223167|link|collaborated|wd:Q200577",
+ "musician": "Bob Sinclar",
+ "musician_qid": "Q223167",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q3860086",
-  "reason": "Claude's stage check: database check: The sentence means his father, a kuitra player, but the item is a Moroccan film director.",
+  "type": "collaborated",
+  "artist": "wd:Q200577",
+  "reason": "Claude's stage check: database check: The sentence only says he appears alongside Sean Paul among other artists, not that they worked together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3860086",
+ "matched_to": "Q200577",
  "facts": [
   {
-   "role": "student_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Mohamed Tazi"
+    "Sean Paul"
    ],
-   "matched_label": "Mohamed Abderrahman Tazi",
-   "how": "searched",
+   "matched_label": "Sean Paul",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=232114789",
-     "n": 2,
-     "sentence": "Blaoui Houari est né à Sidi Blel dans le quartier de Médina Jdida d'Oran, il fera son apprentissage musical grâce à son père Mohamed Tazi mélomane et joueur de kuitra (sorte de guitare) ainsi que son frère Kouider Blaoui qui lui fera découvrir et aimer les sonorités du banjo et de la mandoline.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242696038",
+     "n": 54,
+     "sentence": "Il y figure aux côtés des artistes Sean Paul, Snoop Dogg, Sophie Ellis Bextor et Pitbull.",
      "status": "settled"
     }
    ]

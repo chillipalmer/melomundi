@@ -1,32 +1,32 @@
 {
- "key": "Q286616|fact|died|osm:node:841916795|",
- "musician": "Émile Waldteufel",
- "musician_qid": "Q286616",
+ "key": "Q29514434|fact|born|wd:Q1969671|",
+ "musician": "Chama Zaz",
+ "musician_qid": "Q29514434",
  "mark": {
-  "role": "died",
-  "place": "osm:node:841916795",
-  "reason": "Claude's stage check: database check: The matched point lies well west of rue Saint-Georges in the 9th arrondissement, so it is a different spot.",
+  "role": "born",
+  "place": "wd:Q1969671",
+  "reason": "Claude's stage check: database check: The sentence names a more specific birthplace, the village of Rouf in the commune of Sidi El Mokhfi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "osm:node:841916795",
+ "matched_to": "Q1969671",
  "facts": [
   {
-   "role": "died",
+   "role": "born",
    "names_as_read": [
-    "37 rue Saint-Georges"
+    "إقليم تاونات"
    ],
-   "matched_label": "37 rue Saint-Georges",
-   "how": "address",
+   "matched_label": "Taounate Province",
+   "how": "searched",
    "dates": [
-    "12 February 1915"
+    "1953"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1353917900",
-     "n": 31,
-     "sentence": "Waldteufel died at his home, 37 rue Saint-Georges in Paris, at the age of 77.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=76493996",
+     "n": 2,
+     "sentence": "ولدت شامة الزاز عام 1953 في دوار روف التابع لجماعة سيدي المخفي بإقليم تاونات.",
      "status": "settled"
     }
    ]

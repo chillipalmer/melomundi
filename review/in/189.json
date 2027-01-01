@@ -1,30 +1,32 @@
 {
- "key": "Q123734391|link|student_of|wd:Q138808592",
- "musician": "Petit Yéro",
- "musician_qid": "Q123734391",
+ "key": "Q47871|fact|performed|wd:Q176|",
+ "musician": "Green Day",
+ "musician_qid": "Q47871",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q138808592",
-  "reason": "Claude's stage check: database check: The sentence means his accordionist father, but the item is a Nigerien academic and politician.",
+  "role": "performed",
+  "place": "wd:Q176",
+  "reason": "Claude's stage check: database check: The festival is in Quebec City, not merely the province.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q138808592",
+ "matched_to": "Q176",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "Mamadou Saidou"
+    "Québec"
    ],
-   "matched_label": "Mamadou Saidou",
+   "matched_label": "Quebec",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "July 16, 2023"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=224971111",
-     "n": 8,
-     "sentence": "C'est pendant ses interruption scolaire à Conakry que petit Yero commence la musique. son père Mamadou Saidou, accordéoniste, devient son mentor.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394183869",
+     "n": 212,
+     "sentence": "Prior to the album's release, the band played a new song titled \"1981\" during their live performance at Festival d'été de Québec on July 16, 2023.",
      "status": "settled"
     }
    ]

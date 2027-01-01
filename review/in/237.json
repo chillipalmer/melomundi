@@ -1,32 +1,30 @@
 {
- "key": "Q4021694|link|has_member|wd:Q218992",
- "musician": "X Plastaz",
- "musician_qid": "Q4021694",
+ "key": "Q2707438|link|influenced_by|wd:Q216341",
+ "musician": "José Luis Perales",
+ "musician_qid": "Q2707438",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q218992",
-  "reason": "Claude's stage check: database check: The item is the American rapper Nelly, not the X Plastaz member who died in 2006.",
+  "type": "influenced_by",
+  "artist": "wd:Q216341",
+  "reason": "Claude's stage check: database check: The sentence only says he listened to her records, not that she influenced his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q218992",
+ "matched_to": "Q216341",
  "facts": [
   {
-   "role": "has_member",
+   "role": "influenced_by",
    "names_as_read": [
-    "Nelly"
+    "Connie Francis"
    ],
-   "matched_label": "Nelly",
-   "how": "searched",
-   "dates": [
-    "2006"
-   ],
+   "matched_label": "Connie Francis",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391162076",
-     "n": 20,
-     "sentence": "In 2006, X Plastaz suffered the sudden death of Nelly, died of injuries on 29 March after being stabbed.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176876405",
+     "n": 93,
+     "sentence": "Mientras, escuchaba los discos de Bécaud, Aznavour, Tony Dallara y Connie Francis.",
      "status": "settled"
     }
    ]

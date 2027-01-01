@@ -1,0 +1,37 @@
+{
+ "key": "Q854590|fact|performed|wd:Q34600|",
+ "musician": "Yellow Magic Orchestra",
+ "musician_qid": "Q854590",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q34600",
+  "reason": "Claude's stage check: database check: The sentence only reports a single release and mentions no performance in Kyoto.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q34600",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Kyoto",
+    "京都市"
+   ],
+   "matched_label": "Kyoto",
+   "how": "link",
+   "dates": [
+    "July 7, 2007",
+    "7月7日"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390736275",
+     "n": 69,
+     "sentence": "They released a new two song single titled \"The City of Light/Tokyo Town Pages\" on August 6, 2008.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

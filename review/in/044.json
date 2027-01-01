@@ -1,30 +1,32 @@
 {
- "key": "Q552511|link|collaborated|wd:Q1547934",
- "musician": "Bill Laswell",
- "musician_qid": "Q552511",
+ "key": "Q804260|fact|formed|wd:Q34692|",
+ "musician": "Black Uhuru",
+ "musician_qid": "Q804260",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1547934",
-  "reason": "Claude's stage check: database check: The sentence means the band Shango, but the item is the Yoruba deity.",
+  "role": "formed",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Waterhouse district of Kingston.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q1547934",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "formed",
    "names_as_read": [
-    "Shango"
+    "Kingston"
    ],
-   "matched_label": "Shango",
+   "matched_label": "Kingston",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1972"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 25,
-     "sentence": "Recordings with the Golden Palominos and production on albums by Shango, Toure Kunda, and Fela Kuti appeared on the label.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1337168672",
+     "n": 3,
+     "sentence": "The group formed in the Waterhouse district of Kingston in 1972, initially called “Uhuru\" (the Swahili word for freedom), with a line-up of Garth Dennis, Don Carlos, and Derrick \"Duckie\" Simpson.",
      "status": "settled"
     }
    ]

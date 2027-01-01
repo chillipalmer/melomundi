@@ -1,30 +1,72 @@
 {
- "key": "Q1264998|link|related|wd:Q525842",
- "musician": "Dumisani Maraire",
- "musician_qid": "Q1264998",
+ "key": "Q242535|link|performed_work_by|wd:Q2914477",
+ "musician": "Caterina Valente",
+ "musician_qid": "Q242535",
  "mark": {
-  "type": "related",
-  "artist": "wd:Q525842",
-  "reason": "Claude's stage check: database check: The sentence only describes Chiwoniso Maraire and states no family tie to Dumisani.",
+  "type": "performed_work_by",
+  "artist": "wd:Q2914477",
+  "reason": "Claude's stage check: database check: The sentence means Bill Haley himself, but the item is his band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q525842",
+ "matched_to": "Q2914477",
  "facts": [
   {
-   "role": "family",
+   "role": "collaborated",
    "names_as_read": [
-    "Chiwoniso Maraire"
+    "Bill Haley"
    ],
-   "matched_label": "Chiwoniso Maraire",
+   "matched_label": "Bill Haley & His Comets",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1958"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383834901",
-     "n": 16,
-     "sentence": "The late Chiwoniso Maraire was described as the \"Zimbabwe mbira queen\" and \"a true ambassador of the Zimbabwean culture\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Bill Haley"
+   ],
+   "matched_label": "Bill Haley & His Comets",
+   "how": "link",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bill Haley"
+   ],
+   "matched_label": "Bill Haley & His Comets",
+   "how": "link",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
      "status": "settled"
     }
    ]

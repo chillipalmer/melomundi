@@ -1,32 +1,87 @@
 {
- "key": "Q1157673|fact|performed|wd:Q377066|",
- "musician": "Françoise Atlan",
- "musician_qid": "Q1157673",
+ "key": "Q232750|link|collaborated|wd:Q18286510",
+ "musician": "Consuelo Velázquez",
+ "musician_qid": "Q232750",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q377066",
-  "reason": "Claude's stage check: database check: The sentence means the French Institute in Marrakesh, not the Institut de France in Paris.",
+  "type": "collaborated",
+  "artist": "wd:Q18286510",
+  "reason": "Claude's stage check: database check: She only played piano on Toussaint's album, which is session work (played_with), not a shared credit.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q377066",
+ "matched_to": "Q18286510",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "French Institute"
+    "Cecilia Toussaint"
    ],
-   "matched_label": "Institut de France",
-   "how": "searched",
-   "dates": [
-    "October 2007"
-   ],
+   "matched_label": "Cecilia Toussaint",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390249902",
-     "n": 37,
-     "sentence": "In October 2007, she introduced at the French Institute in Marrakesh the show \"Andalussyiat, l'esprit de Grenade\" (Andalusia, the spirit of Granada) where accompanying by Youssef Kassimi Jamal to the oud and Abdelmounaïm Jairi to the drums, she conveyed listeners in subtle poetic and musical travel through the three monotheist Andalusia: Jew, Christian and Muslim.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376019695",
+     "n": 30,
+     "sentence": "As her last artistic contribution, she performed piano in the most recent album of the Mexican singer Cecilia Toussaint titled Para mi...",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176062869",
+     "n": 69,
+     "sentence": "Su última participación artística la realizó como pianista en el más reciente álbum de la cantante mexicana Cecilia Toussaint titulado Para mí...",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Cecilia Toussaint"
+   ],
+   "matched_label": "Cecilia Toussaint",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376019695",
+     "n": 30,
+     "sentence": "As her last artistic contribution, she performed piano in the most recent album of the Mexican singer Cecilia Toussaint titled Para mi...",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176062869",
+     "n": 69,
+     "sentence": "Su última participación artística la realizó como pianista en el más reciente álbum de la cantante mexicana Cecilia Toussaint titulado Para mí...",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Cecilia Toussaint"
+   ],
+   "matched_label": "Cecilia Toussaint",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376019695",
+     "n": 30,
+     "sentence": "As her last artistic contribution, she performed piano in the most recent album of the Mexican singer Cecilia Toussaint titled Para mi...",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176062869",
+     "n": 69,
+     "sentence": "Su última participación artística la realizó como pianista en el más reciente álbum de la cantante mexicana Cecilia Toussaint titulado Para mí... Consuelo, el cual contiene canciones de Velázquez.",
      "status": "settled"
     }
    ]

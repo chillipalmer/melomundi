@@ -1,37 +1,30 @@
 {
- "key": "Q4726804|link|played_with|wd:Q2876207",
- "musician": "Alioune Mbaye Nder",
- "musician_qid": "Q4726804",
+ "key": "Q516281|fact|performed|wd:Q534536|",
+ "musician": "Alexander Vertinsky",
+ "musician_qid": "Q516281",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2876207",
-  "reason": "Claude's stage check: database check: The sentence means a backing vocalist on his record, but the item, matched by name alone, is the Ivorian star singer.",
+  "role": "performed",
+  "place": "wd:Q534536",
+  "reason": "Claude's stage check: database check: \"Arkadia\" is a summer garden venue from his emigre years, not the city in California.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2876207",
+ "matched_to": "Q534536",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Aïcha Koné"
+    "Аркадия"
    ],
-   "matched_label": "Aïcha Koné",
-   "how": "same name",
+   "matched_label": "Arcadia",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368544746",
-     "n": 16,
-     "sentence": "*Aïcha Koné, Mbene Seck - backing vocals",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=240698111",
-     "n": 19,
-     "sentence": "* Aïcha Koné, Mbene Seck - chœurs",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156347314",
+     "n": 184,
+     "sentence": "Артист выступал в кабаре «Ренессанс», в летнем саду «Аркадия», в кафешантане «Мари-Роуз», но концерты не приносили ему больших гонораров: именно в эти годы впервые в эмиграции он познал нужду.",
      "status": "settled"
     }
    ]

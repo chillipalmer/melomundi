@@ -1,30 +1,32 @@
 {
- "key": "Q597761|link|collaborated|wd:Q41131810",
- "musician": "Teapacks",
- "musician_qid": "Q597761",
+ "key": "Q1383575|fact|lived|wd:Q6343|",
+ "musician": "James Scott",
+ "musician_qid": "Q1383575",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q41131810",
-  "reason": "Claude's stage check: database check: The sentence only makes Recht the band's manager and artistic adviser, not a credited co-worker on a work.",
+  "role": "lived",
+  "place": "wd:Q6343",
+  "reason": "Claude's stage check: database check: The sentence means Carthage, Missouri, but the item is Carthage in Tunisia.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q41131810",
+ "matched_to": "Q6343",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "דני רכט"
+    "Carthage"
    ],
-   "matched_label": "Danni Recht",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Carthage",
+   "how": "searched",
+   "dates": [
+    "1901"
+   ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44373053",
-     "n": 15,
-     "sentence": "המפיק דני רכט התמנה לתפקיד מנהל הלהקה ויועצה האמנותי, ובשנת 1992 הוציאה הלהקה אלבום ראשון בחברת \"הד ארצי\", בשם \"שביל קליפות הגרעינים\" (השם הוא פרפרזה על הספר \"שביל קליפות התפוזים\").",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1361457116",
+     "n": 3,
+     "sentence": "In 1901, his family moved to Carthage, Missouri, where he attended Lincoln High School.",
      "status": "settled"
     }
    ]

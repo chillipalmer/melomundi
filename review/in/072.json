@@ -1,52 +1,32 @@
 {
- "key": "Q1263803|link|collaborated|wd:Q6259097",
- "musician": "Dudu Pukwana",
- "musician_qid": "Q1263803",
+ "key": "Q242535|fact|performed|wd:Q1726|",
+ "musician": "Caterina Valente",
+ "musician_qid": "Q242535",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q6259097",
-  "reason": "Claude's stage check: database check: The item is an American pop singer, not the British free-jazz drummer John Stevens.",
+  "role": "performed",
+  "place": "wd:Q1726",
+  "reason": "Claude's stage check: database check: The sentence describes a public appearance at the Bambi award ceremony, not a musical performance.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6259097",
+ "matched_to": "Q1726",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "John Stevens"
+    "München"
    ],
-   "matched_label": "John Stevens",
+   "matched_label": "Munich",
    "how": "searched",
    "dates": [
-    "1987"
+    "1. Dezember 2005"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
-     "n": 27,
-     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "John Stevens"
-   ],
-   "matched_label": "John Stevens",
-   "how": "searched",
-   "dates": [
-    "1987"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
-     "n": 27,
-     "sentence": "In duo with John Stevens, he recorded the free session Radebe:They Shoot to Kill (Affinity, 1987), dedicated to Johnny Dyani.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=267838517",
+     "n": 75,
+     "sentence": "„Bambi“-Verleihung hatte Valente am 1. Dezember 2005 in München ihren letzten öffentlichen Auftritt vor einem Millionenpublikum.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q7877223|fact|performed|wd:Q828|",
- "musician": "Udi Hrant Kenkülyan",
- "musician_qid": "Q7877223",
+ "key": "Q2324713|link|played_with|wd:Q4959939",
+ "musician": "Joe Falcon",
+ "musician_qid": "Q2324713",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: \"Amerika\" beside Europe and Armenia means the United States, not the Americas as a whole.",
+  "type": "played_with",
+  "artist": "wd:Q4959939",
+  "reason": "Claude's stage check: database check: The sentence means Amédée Breaux himself, but the item is the group Breaux Brothers.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q828",
+ "matched_to": "Q4959939",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Amerika"
+    "Amédée Breaux"
    ],
-   "matched_label": "Americas",
+   "matched_label": "Breaux Brothers",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38856222",
-     "n": 3,
-     "sentence": "Göz hastalığına çare bulmak maksadıyla Avrupa, Amerika ve Ermenistan'a seyahat eden Udi Hrant, gittiği bu yerlerde de müziğini de icra etti.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390801946",
+     "n": 9,
+     "sentence": "As a young man, Joe was friends with accordionist Amédée Breaux of the legendary Breaux family and sometimes accompanied him on triangle.",
      "status": "settled"
     }
    ]

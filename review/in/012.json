@@ -1,30 +1,30 @@
 {
- "key": "Q25691862|fact|lived|wd:Q46178|",
- "musician": "Akli D",
- "musician_qid": "Q25691862",
+ "key": "Q380045|link|played_with|wd:Q3441772",
+ "musician": "Alain Bashung",
+ "musician_qid": "Q380045",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q46178",
-  "reason": "Claude's stage check: database check: The sentence names the more specific region of Tizi Ouzou, and the fact gives only Kabylia.",
+  "type": "played_with",
+  "artist": "wd:Q3441772",
+  "reason": "Claude's stage check: database check: They only shared the opening part of a festival bill; playing together is not stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q46178",
+ "matched_to": "Q3441772",
  "facts": [
   {
-   "role": "lived",
+   "role": "played_with",
    "names_as_read": [
-    "Kabylie"
+    "Ronnie Bird"
    ],
-   "matched_label": "Kabylia",
+   "matched_label": "Ronnie Bird",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=242402806",
-     "n": 2,
-     "sentence": "Originaire de la région de Tizi Ouzou en Kabylie, Akli D grandit dans un environnement où la musique berbère traditionnelle occupe une place centrale.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241723745",
+     "n": 28,
+     "sentence": "En , lors d’un festival pop au Palais des Sports de Paris, il joue en première partie avec Ronnie Bird et Noël Deschamps - devant les , des Pretty Things, des Troggs et Cream.",
      "status": "settled"
     }
    ]

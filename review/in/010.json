@@ -1,30 +1,32 @@
 {
- "key": "Q401893|link|member_of|wd:Q56273285",
- "musician": "Ahmet Kaya",
- "musician_qid": "Q401893",
+ "key": "Q380045|fact|performed|wd:Q42735|",
+ "musician": "Alain Bashung",
+ "musician_qid": "Q380045",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q56273285",
-  "reason": "Claude's stage check: database check: The sentence means a Turkish army orchestra in Gelibolu, not a United States Army orchestra.",
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The Olympia here is a concert venue, but the item is the city of Olympia, Washington.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q56273285",
+ "matched_to": "Q42735",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Army orchestra"
+    "Olympia"
    ],
-   "matched_label": "Seventh Army Symphony Orchestra",
+   "matched_label": "Olympia",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "10 and 15 June 2008"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1372354675",
-     "n": 13,
-     "sentence": "He served in the Turkish army as a musician in the Army orchestra in Gelibolu and after he married in 1979 he and his wife settled into an apartment in Sarıyer, Istanbul.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379383824",
+     "n": 89,
+     "sentence": "That same day, a live video recorded at the Olympia 10 and 15 June 2008 was released.",
      "status": "settled"
     }
    ]

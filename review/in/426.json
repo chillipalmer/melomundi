@@ -1,0 +1,35 @@
+{
+ "key": "Q465191|fact|performed|wd:Q188901|",
+ "musician": "Roberto Carlos",
+ "musician_qid": "Q465191",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q188901",
+  "reason": "Claude's stage check: database check: The sentence says only that his car broke down on the way to a show in Sorocaba, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q188901",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Sorocaba"
+   ],
+   "matched_label": "Sorocaba",
+   "how": "searched",
+   "dates": [
+    "1964"
+   ],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175668763",
+     "n": 81,
+     "sentence": "No había bajista en la banda, lo cual se resolvió hacia 1964, casualmente, cuando Roberto Carlos se dirigía en su auto a ofrecer un espectáculo en Sorocaba, su auto falló; de pronto se acerca una persona que se presenta a Roberto diciendo que se llamaba Bruno, que era mecánico y que si tenía problemas con su auto podía ayudarlo.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,30 +1,39 @@
 {
- "key": "Q6450213|link|has_member|wd:Q20740678",
- "musician": "Kwanza Unit",
- "musician_qid": "Q6450213",
+ "key": "Q913059|fact|performed|wd:Q753529|",
+ "musician": "El Gran Combo de Puerto Rico",
+ "musician_qid": "Q913059",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q20740678",
-  "reason": "Claude's stage check: database check: The item is a British rapper, not Edward Margat of the Tanzanian group Kwanza Unit.",
+  "role": "performed",
+  "place": "wd:Q753529",
+  "reason": "Claude's stage check: database check: The 1973 concert was at the original Yankee Stadium, but the item's location is the new stadium opened in 2009.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q20740678",
+ "matched_to": "Q753529",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Bugzy Malone"
+    "Yankee Stadium"
    ],
-   "matched_label": "Bugzy Malone",
+   "matched_label": "Yankee Stadium",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1973"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368930786",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388895678",
+     "n": 54,
+     "sentence": "In 1973, El Gran Combo sang in front of 50,000 fans at the famous Yankee Stadium in New York City as the opening act for the Fania All-Stars' sold-out concert.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175418839",
      "n": 43,
-     "sentence": "* Bugzy Malone (Edward Margat)",
+     "sentence": "En 1973, El Gran Combo cantó frente a 50 000 fanáticos en el Yankee Stadium de Nueva York como la actuación que abrió el espectáculo del concierto vendido a capacidad de Fania All Stars.",
      "status": "settled"
     }
    ]

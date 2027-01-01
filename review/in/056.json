@@ -1,30 +1,30 @@
 {
- "key": "Q117067946|fact|performed|wd:Q43595|",
- "musician": "Cella Stella",
- "musician_qid": "Q117067946",
+ "key": "Q888326|fact|performed|wd:Q23768|",
+ "musician": "Bob Wills",
+ "musician_qid": "Q888326",
  "mark": {
   "role": "performed",
-  "place": "wd:Q43595",
-  "reason": "Claude's stage check: database check: The sentence says S befriended Makeba during a show in Cotonou, not that S performed there.",
+  "place": "wd:Q23768",
+  "reason": "Claude's stage check: database check: The sentence says only that he did well in Las Vegas, which is success there and not a stated performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q43595",
+ "matched_to": "Q23768",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Cotonou"
+    "Las Vegas"
    ],
-   "matched_label": "Cotonou",
-   "how": "link",
+   "matched_label": "Las Vegas",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=232342526",
-     "n": 4,
-     "sentence": "L'année suivante, elle commence sa carrière solo avec un album intitulé \"Jale\" composé par le poète camérounais Eboa Lotin; liée d'amitié avec la chanteuse Myriam Makeba lors d'un spectacle à Cotonou, elles décident de faire une tournée commune sur le Libéria et le Togo.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393580441",
+     "n": 123,
+     "sentence": "While he did well in Las Vegas and other areas, and made records for the Kapp Records label, he was largely a forgotten figure—even though inducted into the Country Music Hall of Fame in 1968.",
      "status": "settled"
     }
    ]

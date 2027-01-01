@@ -1,30 +1,32 @@
 {
- "key": "Q273502|link|played_with|wd:Q218091",
- "musician": "Anne Dudley",
- "musician_qid": "Q273502",
+ "key": "Q109871|link|performed_work_by|wd:Q846373",
+ "musician": "Anthrax",
+ "musician_qid": "Q109871",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q218091",
-  "reason": "Claude's stage check: database check: The sentence only says she worked with Seal, not that they performed music together.",
+  "type": "performed_work_by",
+  "artist": "wd:Q846373",
+  "reason": "Claude's stage check: database check: The sentence only calls it a Temptations song; the group recorded it but did not write it.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q218091",
+ "matched_to": "Q846373",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Seal"
+    "The Temptations"
    ],
-   "matched_label": "Seal",
+   "matched_label": "The Temptations",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1999"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
-     "n": 26,
-     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394126314",
+     "n": 116,
+     "sentence": "During this period a two-vocalist tour with Belladonna and Bush was planned, but Belladonna decided not to participate at the last minute; however, on the mentioned Return of the Killer A's compilation, a cover of The Temptations song \"Ball of Confusion\" was recorded with the then-current lineup of the band (Ian/Benante/Bello/Bush/Crook), in addition to former vocalist Belladonna and former bassist Lilker.",
      "status": "settled"
     }
    ]

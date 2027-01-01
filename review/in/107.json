@@ -1,30 +1,32 @@
 {
- "key": "Q3125812|link|student_of|wd:Q2413767",
- "musician": "Hajj Ahmed Piro",
- "musician_qid": "Q3125812",
+ "key": "Q2755859|fact|born|wd:Q2634|",
+ "musician": "E. A. Mario",
+ "musician_qid": "Q2755859",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q2413767",
-  "reason": "Claude's stage check: database check: The item is a Moroccan politician, not the musician who taught him.",
+  "role": "born",
+  "place": "wd:Q2634",
+  "reason": "Claude's stage check: database check: The sentence gives the street and the Borgo S. Antonio Abate quarter, so Naples is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2413767",
+ "matched_to": "Q2634",
  "facts": [
   {
-   "role": "student_of",
+   "role": "born",
    "names_as_read": [
-    "أحمد بناني"
+    "Napoli"
    ],
-   "matched_label": "Ahmed Bennani",
+   "matched_label": "Naples",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "5 maggio 1884"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=77598250",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152210218",
      "n": 4,
-     "sentence": "فتخصص في الطرب الغرناطي بعد أن تتلمذ على يد كبار الموسيقيين آنذاك منهم المغاربة أحمد بناني الحسين بلمكي الحجام الفقيه السبيع المصطفى المعروفي الملقب باللوز عبد السلام بن يوسف الملقب بالزعوق.",
+     "sentence": "Nacque a Napoli da una modesta famiglia di Pellezzano il 5 maggio 1884, in un basso di Vico Tutti i Santi, a ridosso della Parrocchia S. Maria di Tutti i Santi, in uno dei quartieri più popolari della città (Borgo S. Antonio Abate).",
      "status": "settled"
     }
    ]

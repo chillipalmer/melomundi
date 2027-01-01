@@ -1,48 +1,32 @@
 {
- "key": "Q3054837|link|played_with|wd:Q1646724",
- "musician": "Dastan Ensemble",
- "musician_qid": "Q3054837",
+ "key": "Q1225|link|influenced_by|wd:Q1299",
+ "musician": "Bruce Springsteen",
+ "musician_qid": "Q1225",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q1646724",
-  "reason": "Claude's stage check: database check: The sentence names Bijan Kamkar, the individual singer, but the match is the group The Kamkars.",
+  "type": "influenced_by",
+  "artist": "wd:Q1299",
+  "reason": "Claude's stage check: database check: The sentence only says he saw the Beatles on television and states no influence on his music.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1646724",
+ "matched_to": "Q1299",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "influenced_by",
    "names_as_read": [
-    "Bijan Kamkar"
+    "the Beatles"
    ],
-   "matched_label": "The Kamkars",
+   "matched_label": "The Beatles",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1964"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
-     "n": 4,
-     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Bijan Kamkar"
-   ],
-   "matched_label": "The Kamkars",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
-     "n": 4,
-     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394127615",
+     "n": 58,
+     "sentence": "In 1964, Springsteen saw the Beatles' performances on The Ed Sullivan Show.",
      "status": "settled"
     }
    ]

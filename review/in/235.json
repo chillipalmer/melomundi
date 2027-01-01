@@ -1,32 +1,30 @@
 {
- "key": "Q4021694|fact|performed|wd:Q4301|",
- "musician": "X Plastaz",
- "musician_qid": "Q4021694",
+ "key": "Q2707438|link|influenced_by|wd:Q731513",
+ "musician": "José Luis Perales",
+ "musician_qid": "Q2707438",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q4301",
-  "reason": "Claude's stage check: database check: The sentence says they performed in the surroundings of Arusha and Moshi, not in Arusha.",
+  "type": "influenced_by",
+  "artist": "wd:Q731513",
+  "reason": "Claude's stage check: database check: Listening to Dallara's records is not a stated influence on his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q4301",
+ "matched_to": "Q731513",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Arusha"
+    "Tony Dallara"
    ],
-   "matched_label": "Arusha",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "Tony Dallara",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391162076",
-     "n": 13,
-     "sentence": "They thus invited Merege to join them when they were performing in the surroundings of Arusha and Moshi.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176876405",
+     "n": 93,
+     "sentence": "Mientras, escuchaba los discos de Bécaud, Aznavour, Tony Dallara y Connie Francis.",
      "status": "settled"
     }
    ]

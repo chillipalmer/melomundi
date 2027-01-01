@@ -1,30 +1,32 @@
 {
- "key": "Q7980319|link|member_of|wd:Q3523343",
- "musician": "Weird MC",
- "musician_qid": "Q7980319",
+ "key": "Q44857|fact|performed|wd:Q1397|",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q3523343",
-  "reason": "Claude's stage check: database check: The item is a US band, not the hip-hop group Weirdos formed by schoolgirls in Lagos.",
+  "role": "performed",
+  "place": "wd:Q1397",
+  "reason": "Claude's stage check: database check: The sentence says Springfield, Ohio, so Ohio alone is less specific than stated.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3523343",
+ "matched_to": "Q1397",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Weirdos"
+    "Ohio"
    ],
-   "matched_label": "The Weirdos",
+   "matched_label": "Ohio",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2005"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1377216773",
-     "n": 3,
-     "sentence": "She attended Maryland Comprehensive Secondary School, Lagos, where she made friends with four other girls with whom she formed the hip-hop group Weirdos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 178,
+     "sentence": "Legend performed a benefit concert in Springfield, Ohio, in 2005 in support of a tax levy for the Springfield City School District.",
      "status": "settled"
     }
    ]

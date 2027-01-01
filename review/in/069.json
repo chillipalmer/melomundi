@@ -1,64 +1,30 @@
 {
- "key": "Q290512|link|played_with|wd:Q551576",
- "musician": "Djeli Moussa Diawara",
- "musician_qid": "Q290512",
+ "key": "Q922528|link|has_member|wd:Q3807789",
+ "musician": "Cameo",
+ "musician_qid": "Q922528",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q551576",
-  "reason": "Claude's stage check: database check: The sentences only say Mory Kanté was his half-brother, not that they played together.",
+  "type": "has_member",
+  "artist": "wd:Q3807789",
+  "reason": "Claude's stage check: database check: The item is the Minor Threat drummer, not the Jeff Nelson who tours with Cameo.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q551576",
+ "matched_to": "Q3807789",
  "facts": [
   {
-   "role": "family",
+   "role": "has_member",
    "names_as_read": [
-    "Mory Kanté"
+    "Jeff Nelson"
    ],
-   "matched_label": "Mory Kanté",
-   "how": "link",
+   "matched_label": "Jeff Nelson",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381595380",
-     "n": 3,
-     "sentence": "His half-brother, sharing the same mother, was Mory Kanté.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=202988198",
-     "n": 3,
-     "sentence": "Son demi-frère maternel n'est autre que Mory Kanté.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Mory Kanté"
-   ],
-   "matched_label": "Mory Kanté",
-   "how": "link",
-   "dates": [
-    "fin des années 1970"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381595380",
-     "n": 3,
-     "sentence": "His half-brother, sharing the same mother, was Mory Kanté.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=202988198",
-     "n": 3,
-     "sentence": "Son demi-frère maternel n'est autre que Mory Kanté.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392119884",
+     "n": 42,
+     "sentence": "Kevin Kendrick, Jeff Nelson, Willie Morris, Anthony Lockett and Aaron Mills continue to tour with Cameo as well as other artists.",
      "status": "settled"
     }
    ]

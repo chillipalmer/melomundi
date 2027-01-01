@@ -1,0 +1,35 @@
+{
+ "key": "Q922445|fact|performed|wd:Q1439|",
+ "musician": "Pavement",
+ "musician_qid": "Q922445",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1439",
+  "reason": "Claude's stage check: database check: The sentence places the concert at Austin City Limits, Texas, so Texas alone is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1439",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Texas"
+   ],
+   "matched_label": "Texas",
+   "how": "searched",
+   "dates": [
+    "October 11"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380835719",
+     "n": 127,
+     "sentence": "The band began their North American tour at the Balboa Theatre on September 7, 2022, followed by concerts across 12 US states and Canada, ending at Austin City Limits, Texas on October 11.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

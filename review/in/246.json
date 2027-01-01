@@ -1,39 +1,39 @@
 {
- "key": "Q147186|link|collaborated|wd:Q60458248",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q3193658|link|work_performed_by|wd:Q18162802",
+ "musician": "Kasai Allstars",
+ "musician_qid": "Q3193658",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q60458248",
-  "reason": "Claude's stage check: database check: The Bilal meant is the American neo-soul singer of Love for Sale, not the French singer Bilal Hassani.",
+  "type": "work_performed_by",
+  "artist": "wd:Q18162802",
+  "reason": "Claude's stage check: database check: The album covers several Congotronics bands, and the sentences do not say Shackleton performed a Kasai Allstars work.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q60458248",
+ "matched_to": "Q18162802",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Bilal"
+    "Shackleton"
    ],
-   "matched_label": "Bilal Hassani",
-   "how": "searched",
+   "matched_label": "Shackleton",
+   "how": "link",
    "dates": [
-    "2007"
+    "2010"
    ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239324263",
-     "n": 33,
-     "sentence": "Marie compose à Philadelphie avec la scène Rap et Nu-Soul (Questlove, Bilal, Common, Talib Kweli).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368517986",
+     "n": 10,
+     "sentence": "Rockers: Alternative Takes on Congotronics, a multi-artist album containing interpretations, covers and tributes to the music of Kasai Allstars, Konono Nº1 and other Congotronics bands, recorded by 26 indie rock and electronic musicians, including Deerhoof, Animal Collective, Andrew Bird, Juana Molina, Shackleton, Megafaun, and Aksak Maboul.",
      "status": "settled"
     },
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239324263",
-     "n": 137,
-     "sentence": "* 2007 : Bilal, Sorrow, Tears and Blood sur Love for Sale (2001–2003)",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=236281901",
+     "n": 16,
+     "sentence": "Rockers, un double CD contenant des reprises, relectures et pièces inspirées par la musique des groupes dits Congotronics, réalisées par 26 artistes indie-rock et électro, dont notamment Deerhoof, Animal Collective, Andrew Bird, Juana Molina, Shackleton, Megafaun, Aksak Maboul, Mark Ernestus etc.",
      "status": "settled"
     }
    ]

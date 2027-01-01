@@ -1,30 +1,30 @@
 {
- "key": "Q5639818|link|student_of|wd:Q310247",
- "musician": "Haj Qorban Soleimani",
- "musician_qid": "Q5639818",
+ "key": "Q104372|link|played_with|wd:Q808485",
+ "musician": "Doris Day",
+ "musician_qid": "Q104372",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q310247",
-  "reason": "Claude's stage check: database check: The item is a president of Afghanistan, not the bakhshi Khan-Mohammad of northern Khorasan.",
+  "type": "played_with",
+  "artist": "wd:Q808485",
+  "reason": "Claude's stage check: database check: The sentence only says Rapp asked her to audition, not that they performed together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q310247",
+ "matched_to": "Q808485",
  "facts": [
   {
-   "role": "student_of",
+   "role": "played_with",
    "names_as_read": [
-    "خان‌محمد"
+    "Barney Rapp"
    ],
-   "matched_label": "Mohammed Daoud Khan",
-   "how": "searched",
+   "matched_label": "Barney Rapp",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44780655",
-     "n": 3,
-     "sentence": "پس از مرگ پدرش از بخشی‌های شمال خراسان همچون خان‌محمد، عِوَض (عیوض) و غلامحسین تعلیم گرفت.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394174513",
+     "n": 36,
+     "sentence": "During her radio performances, she first caught the attention of Barney Rapp, who was seeking a female vocalist and asked her to audition for the job.",
      "status": "settled"
     }
    ]

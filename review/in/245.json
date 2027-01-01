@@ -1,30 +1,30 @@
 {
- "key": "Q147186|fact|born|wd:Q847368|",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q6076260|link|student_of|wd:Q7689266",
+ "musician": "Kadri Şençalar",
+ "musician_qid": "Q6076260",
  "mark": {
-  "role": "born",
-  "place": "wd:Q847368",
-  "reason": "Claude's stage check: database check: The item is a group, which cannot be born; the quoted birth is that of its singer.",
+  "type": "student_of",
+  "artist": "wd:Q7689266",
+  "reason": "Claude's stage check: database check: The item is a Syrian politician, not the oud teacher Tevfik Bey in Bursa.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q847368",
+ "matched_to": "Q7689266",
  "facts": [
   {
-   "role": "born",
+   "role": "student_of",
    "names_as_read": [
-    "Ituri forest"
+    "Tevfik Bey"
    ],
-   "matched_label": "Ituri rainforest",
-   "how": "link",
+   "matched_label": "Tawfiq Bay",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390376006",
-     "n": 52,
-     "sentence": "But I still needed something, and that's when I decided to go to Africa, to the deep Ituri forest where I was born.\"",
+     "lang": "tr",
+     "url": "https://tr.wikipedia.org/w/index.php?oldid=35512234",
+     "n": 6,
+     "sentence": "Daha sonraları Bursa'da ud hocası olan Tevfik Beyden nota ve usul dersleri alan sanatçı, İstanbul'un İşgali nedeniyle ailesinin Bursa'ya yerleşmesinin ardından, keman ve ud çalarak ailesinin geçimine katkıda bulunmuş, Bursa Setbaşı Gazinosunda çalışırken keman üstadı Bülbülî Salih Beyle tanışması, hayatında uda yönelme noktası olmuştur.",
      "status": "settled"
     }
    ]

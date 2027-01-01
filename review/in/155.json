@@ -1,90 +1,32 @@
 {
- "key": "Q1760208|link|has_member|wd:Q1886342",
- "musician": "Mahotella Queens",
- "musician_qid": "Q1760208",
+ "key": "Q289556|link|performed_work_by|wd:Q1631",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q1886342",
-  "reason": "Claude's stage check: database check: The sentence names the bassist Joseph Makwela, and the item is the Makgona Tsohle Band.",
+  "type": "performed_work_by",
+  "artist": "wd:Q1631",
+  "reason": "Claude's stage check: database check: Mon manège à moi was sung by Piaf but not written by them; the sentence calls it only a cover of Piaf.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1886342",
+ "matched_to": "Q1631",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "Makgona Tsohle Band"
+    "Édith Piaf"
    ],
-   "matched_label": "Makgona Tsohle Band",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 42,
-     "sentence": "Under Nkosi’s production, Mahlathini, three of the original Queens – Hilda Tloubatla, Nobesuthu Mbadu and Mildred Mangxola – and the Makgona Tsohle Band recorded a comeback album, Thokozile, followed by a full-length tour of Europe that was so well received that it was extended until the end of the year.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Joseph Makwela"
-   ],
-   "matched_label": "Makgona Tsohle Band",
-   "how": "searched",
-   "dates": [
-    "1996"
-   ],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 49,
-     "sentence": "In 1996, bassist Joseph Makwela retired from the group.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Makgona Tsohle Band",
-    "Makgona Tsohle"
-   ],
-   "matched_label": "Makgona Tsohle Band",
+   "matched_label": "Édith Piaf",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1993"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 2,
-     "sentence": "The Queens developed an upbeat and distinct identity which combined multi-part girl group harmonies with energetic stage choreography, the baritone male vocals of Simon 'Mahlathini' Nkabinde and intense backup from the Makgona Tsohle Band, offering listeners happy respite during the oppressive era of apartheid.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 7,
-     "sentence": "His first group was a revolving line-up of female session singers that would record under various pseudonyms to compete with established girl groups such as the Sweet Sixteens and the Dark City Sisters and featuring Bopape’s ‘discovery’ Simon ‘Mahlathini’ Nkabinde as a male soloist and backed by a house band later christened Makgona Tsohle.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 41,
-     "sentence": "The appearance was a major success, but promoters quickly convinced Nkosi to bring along the original Mahotella Queens, with whom Mahlathini and the Makgona Tsohle Band had appeared on several tracks on The Indestructible Beat of Soweto.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 42,
-     "sentence": "Under Nkosi’s production, Mahlathini, three of the original Queens – Hilda Tloubatla, Nobesuthu Mbadu and Mildred Mangxola – and the Makgona Tsohle Band recorded a comeback album, Thokozile, followed by a full-length tour of Europe that was so well received that it was extended until the end of the year.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 56,
+     "sentence": "En 1993, il se classe du Top 50 avec une reprise d'Édith Piaf, Mon manège à moi, enregistrée originellement pour la compilation Piaf-Fréhel, ma grand-mère est une rockeuse.",
      "status": "settled"
     }
    ]

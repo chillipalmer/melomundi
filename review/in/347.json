@@ -1,0 +1,41 @@
+{
+ "key": "Q3560821|fact|studied|wd:Q6707480|",
+ "musician": "Mimis Plessas",
+ "musician_qid": "Q3560821",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q6707480",
+  "reason": "Claude's stage check: database check: The sentence places the school in Nea Smyrni, but the matched item lies in northern Athens.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6707480",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Λεόντειο Λύκειο",
+    "Lycée Léonin school"
+   ],
+   "matched_label": "Lycée Léonin",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11903099",
+     "n": 2,
+     "sentence": "Φοίτησε στο Λεόντειο Λύκειο και στη συνέχεια σπούδασε Χημεία στη Φυσικομαθηματική Σχολή του Πανεπιστημίου Αθηνών.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394128038",
+     "n": 2,
+     "sentence": "He attended the Lycée Léonin school in the Athens suburb of Nea Smyrni, and subsequently obtained a degree in chemistry at the University of Athens.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

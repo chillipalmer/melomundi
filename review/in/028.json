@@ -1,30 +1,30 @@
 {
- "key": "Q273502|link|played_with|wd:Q47875",
- "musician": "Anne Dudley",
- "musician_qid": "Q273502",
+ "key": "Q4792720|fact|performed|wd:Q10378952|",
+ "musician": "Armandinho",
+ "musician_qid": "Q4792720",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q47875",
-  "reason": "Claude's stage check: database check: The sentence only says Dudley worked with Robbie Williams, not that they performed music together.",
+  "role": "performed",
+  "place": "wd:Q10378952",
+  "reason": "Claude's stage check: database check: The sentence means the Olímpia Club on the street Rua dos Condes, not the theatre of that name.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q47875",
+ "matched_to": "Q10378952",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Robbie Williams"
+    "Rua dos Condes"
    ],
-   "matched_label": "Robbie Williams",
-   "how": "link",
+   "matched_label": "Teatro da Rua dos Condes",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
-     "n": 26,
-     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72044773",
+     "n": 10,
+     "sentence": "Estreia-se como guitarrista profissional acompanhado à viola por João da Mata Gonçalves, no Olímpia Club, na Rua dos Condes, como Duo Guitarra de Portugal.",
      "status": "settled"
     }
    ]

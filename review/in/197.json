@@ -1,32 +1,30 @@
 {
- "key": "Q2741016|fact|active|wd:Q1435187|",
- "musician": "Samy Elmaghribi",
- "musician_qid": "Q2741016",
+ "key": "Q3056892|fact|died|wd:Q16869|",
+ "musician": "Hampartsoum Limondjian",
+ "musician_qid": "Q3056892",
  "mark": {
-  "role": "active",
-  "place": "wd:Q1435187",
-  "reason": "Claude's stage check: database check: The sentence means the synagogue in Montreal, not the one in New York.",
+  "role": "died",
+  "place": "wd:Q16869",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Hasköy district, and the fact gives only Constantinople.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1435187",
+ "matched_to": "Q16869",
  "facts": [
   {
-   "role": "active",
+   "role": "died",
    "names_as_read": [
-    "Shearith Israel"
+    "Constantinople"
    ],
-   "matched_label": "Congregation Shearith Israel",
+   "matched_label": "Constantinople",
    "how": "searched",
-   "dates": [
-    "1967"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392653675",
-     "n": 16,
-     "sentence": "In 1967, he became the first cantor of Shearith Israel, the Spanish and Portuguese Synagogue of Montreal.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1376475569",
+     "n": 35,
+     "sentence": "Hampartsoum Limondjian died at the age of 71 in his house in the Hasköy district of Constantinople.",
      "status": "settled"
     }
    ]

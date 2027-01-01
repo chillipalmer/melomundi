@@ -1,52 +1,32 @@
 {
- "key": "Q597761|link|collaborated|wd:Q7459710",
- "musician": "Teapacks",
- "musician_qid": "Q597761",
+ "key": "Q313270|fact|studied|wd:Q7016763|",
+ "musician": "Jerome Kern",
+ "musician_qid": "Q313270",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q7459710",
-  "reason": "Claude's stage check: database check: The sentence only says Sfatayim guested with the band's line-up, which is playing together, with no jointly credited work stated.",
+  "role": "studied",
+  "place": "wd:Q7016763",
+  "reason": "Claude's stage check: database check: The sentence means the school that became Barringer High School, not Newark Tech High School.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q7459710",
+ "matched_to": "Q7016763",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "studied",
    "names_as_read": [
-    "שפתיים"
+    "Newark High School"
    ],
-   "matched_label": "Sfatayim",
-   "how": "link",
+   "matched_label": "Newark Tech High School",
+   "how": "searched",
    "dates": [
-    "1993"
+    "1897"
    ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44373053",
-     "n": 22,
-     "sentence": "הרכב הלהקה כלל אז את אוז, פרמן, יוסיפוב, ימיני, רונית שפי ואבינועם מרטון, והתארחו בו חיים אוליאל ולהקת שפתיים.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "שפתיים"
-   ],
-   "matched_label": "Sfatayim",
-   "how": "link",
-   "dates": [
-    "1993"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44373053",
-     "n": 22,
-     "sentence": "הרכב הלהקה כלל אז את אוז, פרמן, יוסיפוב, ימיני, רונית שפי ואבינועם מרטון, והתארחו בו חיים אוליאל ולהקת שפתיים.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393783918",
+     "n": 14,
+     "sentence": "In 1897, the family moved to Newark, New Jersey, where Kern attended Newark High School (which became Barringer High School in 1907).",
      "status": "settled"
     }
    ]

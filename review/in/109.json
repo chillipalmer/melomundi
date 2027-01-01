@@ -1,32 +1,32 @@
 {
- "key": "Q1573580|fact|performed|wd:Q199723|",
- "musician": "Hamiyet Yüceses",
- "musician_qid": "Q1573580",
+ "key": "Q2755859|link|collaborated|wd:Q3719635",
+ "musician": "E. A. Mario",
+ "musician_qid": "Q2755859",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q199723",
-  "reason": "Claude's stage check: database check: The sentence says Burhaniye, Balıkesir, so the fact is less specific than the town named.",
+  "type": "collaborated",
+  "artist": "wd:Q3719635",
+  "reason": "Claude's stage check: database check: The sentence only tells of Nicolardi, a friend, seeing a commotion in a hospital; it states no joint work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q199723",
+ "matched_to": "Q3719635",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Balıkesir"
+    "Edoardo Nicolardi"
    ],
-   "matched_label": "Balıkesir",
-   "how": "searched",
+   "matched_label": "Edoardo Nicolardi",
+   "how": "link",
    "dates": [
-    "1927"
+    "1944"
    ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369614630",
-     "n": 10,
-     "sentence": "Encouraged by people around her, she took the stage in Burhaniye Balıkesir in 1927, at the age of eleven.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152210218",
+     "n": 68,
+     "sentence": "Edoardo Nicolardi, amico di E. A. Mario, nonché dirigente amministrativo dell'ospedale napoletano Loreto Mare, un giorno vide un particolare trambusto nel reparto maternità, dovuto al fatto che una ragazza napoletana aveva partorito un bambino di colore.",
      "status": "settled"
     }
    ]

@@ -1,48 +1,32 @@
 {
- "key": "Q2193534|link|work_performed_by|wd:Q6066430",
- "musician": "Parviz Meshkatian",
- "musician_qid": "Q2193534",
+ "key": "Q585972|link|played_with|wd:Q982694",
+ "musician": "Gigi D'Alessio",
+ "musician_qid": "Q585972",
  "mark": {
-  "type": "work_performed_by",
-  "artist": "wd:Q6066430",
-  "reason": "Claude's stage check: database check: The sentence says only that Iraj sang the song, not that Meshkatian wrote it.",
+  "type": "played_with",
+  "artist": "wd:Q982694",
+  "reason": "Claude's stage check: database check: The sentence only says Fiorello was invited as a guest to the television evening, not that they made music together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6066430",
+ "matched_to": "Q982694",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "ایرج بسطامی"
+    "Fiorello"
    ],
-   "matched_label": "Iraj Bastami",
+   "matched_label": "Rosario Fiorello",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2022"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44786183",
-     "n": 23,
-     "sentence": "پس از قطع همکاری با محمدرضا شجریان، وی با خوانندگانی چون علی جهاندار، ایرج بسطامی، علیرضا افتخاری، حمیدرضا نوربخش، علی رستمیان و شهرام ناظری همکاری کرد.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "work_performed_by",
-   "names_as_read": [
-    "ایرج بسطامی"
-   ],
-   "matched_label": "Iraj Bastami",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44786183",
-     "n": 112,
-     "sentence": "زمانی که ایرج وطن من را خواند اشک مرا درآورد.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153959536",
+     "n": 118,
+     "sentence": "La prima serata è stata trasmessa su Rai 1 ed ha avuto lo scopo di ripercorrere la propria storia (ricordando Mario Merola, Maradona e dove tutto ebbe inizio), invitando anche amici e colleghi che ne hanno fatto parte come Fiorello, Alessandra Amoroso, Amadeus, Vanessa Incontrada, Alessandro Siani, Eros Ramazzotti, Mara Venier e suo figlio Luca, in arte LDA.",
      "status": "settled"
     }
    ]

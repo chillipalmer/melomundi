@@ -1,30 +1,37 @@
 {
- "key": "Q188377|link|played_with|wd:Q4315001",
- "musician": "Mustapha Tettey Addy",
- "musician_qid": "Q188377",
+ "key": "Q3082337|fact|performed|wd:Q42735|",
+ "musician": "Francky Vincent",
+ "musician_qid": "Q3082337",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q4315001",
-  "reason": "Claude's stage check: database check: The sentence means Ghana's National Dance Ensemble, not a Ukrainian dance company.",
+  "role": "performed",
+  "place": "wd:Q42735",
+  "reason": "Claude's stage check: database check: The sentence means the Olympia hall in Paris, not the city of Olympia in Washington State.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q4315001",
+ "matched_to": "Q42735",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "National Dance Ensemble"
+    "Olympia"
    ],
-   "matched_label": "Pavlo Virsky Ukrainian National Academic Dance Ensemble",
+   "matched_label": "Olympia",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365326948",
-     "n": 32,
-     "sentence": "Addy toured with Ghana's National Dance Ensemble.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391563102",
+     "n": 15,
+     "sentence": "At this time, he appeared for the first time on stage in Paris Olympia.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391563102",
+     "n": 21,
+     "sentence": "He played Olympia once again and began touring with international success.",
      "status": "settled"
     }
    ]

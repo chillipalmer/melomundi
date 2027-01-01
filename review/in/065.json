@@ -1,48 +1,30 @@
 {
- "key": "Q3054837|link|collaborated|wd:Q1646724",
- "musician": "Dastan Ensemble",
- "musician_qid": "Q3054837",
+ "key": "Q1225|link|played_with|wd:Q272270",
+ "musician": "Bruce Springsteen",
+ "musician_qid": "Q1225",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1646724",
-  "reason": "Claude's stage check: database check: The sentence names Bijan Kamkar, one person, but the match is the group The Kamkars.",
+  "type": "played_with",
+  "artist": "wd:Q272270",
+  "reason": "Claude's stage check: database check: The sentence only says she stayed at home and missed the performance.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1646724",
+ "matched_to": "Q272270",
  "facts": [
-  {
-   "role": "collaborated",
-   "names_as_read": [
-    "Bijan Kamkar"
-   ],
-   "matched_label": "The Kamkars",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
-     "n": 4,
-     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
-     "status": "settled"
-    }
-   ]
-  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Bijan Kamkar"
+    "Soozie Tyrell"
    ],
-   "matched_label": "The Kamkars",
+   "matched_label": "Soozie Tyrell",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1355194334",
-     "n": 4,
-     "sentence": "They often collaborate with various Iranian artists in their recordings and concerts, such as Parisa, Homayoun Shadjarian, Sima Bina, Iraj Bastami, Bijan Kamkar or Shahram Nazeri.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394127615",
+     "n": 296,
+     "sentence": "Garry Tallent and Soozie Tyrell opted to remain at home due to COVID-19 concerns; this was the first time Tallent had missed a performance with the band.",
      "status": "settled"
     }
    ]

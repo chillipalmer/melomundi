@@ -1,30 +1,52 @@
 {
- "key": "Q254457|fact|performed|wd:Q828|",
- "musician": "Okay Temiz",
- "musician_qid": "Q254457",
+ "key": "Q1494958|link|played_with|wd:Q105179052",
+ "musician": "Gary Stewart",
+ "musician_qid": "Q1494958",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q828",
-  "reason": "Claude's stage check: database check: \"Amerika turları\" beside Europe and India means tours of the United States, not the whole Americas.",
+  "type": "played_with",
+  "artist": "wd:Q105179052",
+  "reason": "Claude's stage check: database check: The item is an American politician, not the musician Mike Lawler who played on the album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q828",
+ "matched_to": "Q105179052",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Amerika"
+    "Mike Lawler"
    ],
-   "matched_label": "Americas",
+   "matched_label": "Mike Lawler",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=36673614",
-     "n": 23,
-     "sentence": "Avrupa, Hindistan ve Amerika turları, konserler, albüm çalışmaları yaptı, seminerler verdi.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392727355",
+     "n": 30,
+     "sentence": "In 1980, he released the Chips Moman-produced Cactus and a Rose, which featured Southern rockers Gregg Allman, Dickey Betts, Mike Lawler, and Bonnie Bramlett.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mike Lawler"
+   ],
+   "matched_label": "Mike Lawler",
+   "how": "same name",
+   "dates": [
+    "1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392727355",
+     "n": 30,
+     "sentence": "In 1980, he released the Chips Moman-produced Cactus and a Rose, which featured Southern rockers Gregg Allman, Dickey Betts, Mike Lawler, and Bonnie Bramlett.",
      "status": "settled"
     }
    ]

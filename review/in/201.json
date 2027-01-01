@@ -1,30 +1,32 @@
 {
- "key": "Q3481001|fact|lived|wd:Q3718|",
- "musician": "Seydina Insa Wade",
- "musician_qid": "Q3481001",
+ "key": "Q182665|fact|performed|wd:Q1123997|",
+ "musician": "Iggy Pop",
+ "musician_qid": "Q182665",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3718",
-  "reason": "Claude's stage check: database check: The sentence says he grew up in the Médina quarter, and the fact gives only Dakar.",
+  "role": "performed",
+  "place": "wd:Q1123997",
+  "reason": "Claude's stage check: database check: The sentence only says Pop appeared at Madonna's induction at the hotel, not that Pop performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3718",
+ "matched_to": "Q1123997",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Dakar"
+    "Waldorf Astoria Hotel"
    ],
-   "matched_label": "Dakar",
+   "matched_label": "Waldorf-Astoria Hotel (New York, N.Y.)",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "March 10, 2008"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=230321366",
-     "n": 1,
-     "sentence": "Seydina Insa Wade est né et a grandi dans le quartier populaire de la Médina, à Dakar.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393033938",
+     "n": 184,
+     "sentence": "On March 10, 2008, Pop appeared at Madonna's induction into the Rock and Roll Hall of Fame at the Waldorf Astoria Hotel in New York.",
      "status": "settled"
     }
    ]

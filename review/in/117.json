@@ -1,30 +1,30 @@
 {
- "key": "Q1361323|fact|studied|wd:Q467269|",
- "musician": "Jaz Coleman",
- "musician_qid": "Q1361323",
+ "key": "Q5962607|link|work_performed_by|wd:Q74829151",
+ "musician": "Ebrahim Monsefi",
+ "musician_qid": "Q5962607",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q467269",
-  "reason": "Claude's stage check: database check: He took lessons from the College's head of music, but the sentence does not say he studied at the College.",
+  "type": "work_performed_by",
+  "artist": "wd:Q74829151",
+  "reason": "Claude's stage check: database check: The sentence only lists Mehdi Saki among other people and does not say what they did with Monsefi's work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q467269",
+ "matched_to": "Q74829151",
  "facts": [
   {
-   "role": "studied",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Cheltenham College"
+    "مهدی ساکی"
    ],
-   "matched_label": "Cheltenham College",
+   "matched_label": "Mehdi Saki",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390976529",
-     "n": 12,
-     "sentence": "He studied piano and violin under Eric Coleridge, head of music for Cheltenham College, until the age of 17, and was a member of several cathedral choirs in England.",
+     "lang": "fa",
+     "url": "https://fa.wikipedia.org/w/index.php?oldid=44699201",
+     "n": 48,
+     "sentence": "از جمله افراد دیگر می‌توان به رضا صادقی، ماکان اشگواری، داماهی، مهدی ساکی از گروه کماکان و محسن نامجو را نام برد.",
      "status": "settled"
     }
    ]

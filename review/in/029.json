@@ -1,30 +1,32 @@
 {
- "key": "Q273502|link|played_with|wd:Q73597",
- "musician": "Anne Dudley",
- "musician_qid": "Q273502",
+ "key": "Q4792720|fact|born|wd:Q597|",
+ "musician": "Armandinho",
+ "musician_qid": "Q4792720",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q73597",
-  "reason": "Claude's stage check: database check: The sentence only says she worked with them through Trevor Horn's circle, not that they played together.",
+  "role": "born",
+  "place": "wd:Q597",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Santo André, Lisbon, but the fact says only Lisbon.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q73597",
+ "matched_to": "Q597",
  "facts": [
   {
-   "role": "played_with",
+   "role": "born",
    "names_as_read": [
-    "Frankie Goes to Hollywood"
+    "Lisboa"
    ],
-   "matched_label": "Frankie Goes to Hollywood",
+   "matched_label": "Lisbon",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "11 de outubro de 1891"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393056808",
-     "n": 26,
-     "sentence": "Dudley's association with Trevor Horn and Art of Noise led on to working with artists such as Frankie Goes to Hollywood, Seal, Marc Almond, Rod Stewart, Robbie Williams and, more recently, Siphiwo.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72044773",
+     "n": 0,
+     "sentence": "Armando Augusto Freire, mais conhecido por Armandinho (Santo André, Lisboa, 11 de outubro de 1891 — Monte Pedral, Lisboa, 21 de dezembro de 1946), foi um guitarrista e compositor de fado português.",
      "status": "settled"
     }
    ]

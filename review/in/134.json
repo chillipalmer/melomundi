@@ -1,30 +1,32 @@
 {
- "key": "Q3217752|fact|recorded|wd:Q1033|",
- "musician": "Lambo Sandjo Pierre Roger",
- "musician_qid": "Q3217752",
+ "key": "Q913059|link|has_member|wd:Q5368662",
+ "musician": "El Gran Combo de Puerto Rico",
+ "musician_qid": "Q913059",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q1033",
-  "reason": "Claude's stage check: database check: The sentence ties the recording of the single to Benin or leaves the place unclear, so recording in Nigeria is not supported.",
+  "type": "has_member",
+  "artist": "wd:Q5368662",
+  "reason": "Claude's stage check: database check: The band's trumpeter Elias Lopez is not the Puerto Rican musician Elías López-Sobá.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1033",
+ "matched_to": "Q5368662",
  "facts": [
   {
-   "role": "recorded",
+   "role": "has_member",
    "names_as_read": [
-    "Nigeria"
+    "Elias Lopez"
    ],
-   "matched_label": "Nigeria",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Elías López-Sobá",
+   "how": "searched",
+   "dates": [
+    "1964–1969"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1354339213",
-     "n": 1,
-     "sentence": "For several years, Lapiro's music career took him to West African countries like Nigeria and Benin where he recorded his first single that made no headway.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388895678",
+     "n": 160,
+     "sentence": "* Elias Lopez - trumpet (1964–1969) (deceased)",
      "status": "settled"
     }
    ]

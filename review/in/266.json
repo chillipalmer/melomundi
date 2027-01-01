@@ -1,0 +1,35 @@
+{
+ "key": "Q57374|fact|performed|wd:Q200794|",
+ "musician": "Lale Andersen",
+ "musician_qid": "Q57374",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q200794",
+  "reason": "Claude's stage check: database check: The sentence names the city of Cannes, but the item is the Eurovision Song Contest 1961, an event.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q200794",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Cannes"
+   ],
+   "matched_label": "Eurovision Song Contest 1961",
+   "how": "link",
+   "dates": [
+    "1961"
+   ],
+   "sentences": [
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=272419122",
+     "n": 38,
+     "sentence": "1961 trat sie mit dem Lied Einmal sehen wir uns wieder erneut in der deutschen Vorentscheidung zum Grand Prix an, gewann und vertrat Deutschland im Wettbewerb in Cannes.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

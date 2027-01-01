@@ -1,32 +1,44 @@
 {
- "key": "Q272113|fact|performed|wd:Q2983443|",
- "musician": "Amina Annabi",
- "musician_qid": "Q272113",
+ "key": "Q473945|link|has_member|wd:Q2094661",
+ "musician": "Amon Düül",
+ "musician_qid": "Q473945",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2983443",
-  "reason": "Claude's stage check: database check: She sang at the theatre of Carthage, which has its own item (Q18008299); this item is the Odeon hill archaeological park.",
+  "type": "has_member",
+  "artist": "wd:Q2094661",
+  "reason": "Claude's stage check: database check: The sentence names her as a member of Amon Düül II, which it contrasts with the original Amon Düül matched here.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q2983443",
+ "matched_to": "Q2094661",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "théâtre de Carthage"
+    "Renate Knaup"
    ],
-   "matched_label": "Odeon hill and park of the Roman villas of Carthage",
+   "matched_label": "Renate Knaup",
    "how": "link",
-   "dates": [
-    "2011"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241885491",
-     "n": 60,
-     "sentence": "Fière et émue, Amina chante ce titre pour la première fois sur la scène du théâtre de Carthage.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273159205",
+     "n": 18,
+     "sentence": "Amon Düül II, bestehend aus Chris Karrer, Peter Leopold und Ulrich Leopold, Falk Rogner, John Weinzierl und Renate Knaup, legten dagegen Wert auf ein Mindestmaß an Musikalität.",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273159205",
+     "n": 35,
+     "sentence": "* Renate Knaup (Gesang, * 1. Juli 1948)",
+     "status": "settled"
+    },
+    {
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=273159205",
+     "n": 61,
+     "sentence": "Nach dem Tod des ehemaligen Hawkwind-Sängers Robert Calvert im Jahr 1988 organisierte Chris Karrer, der mit ihm gerade an Aufnahmen gearbeitet hatte, ein Memorialkonzert, zu dem sich entgegen der ursprünglichen Planung einer Soloshow auch Renate Knaup und Peter Leopold einfanden.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q2741016|fact|studied|wd:Q1316546|",
- "musician": "Samy Elmaghribi",
- "musician_qid": "Q2741016",
+ "key": "Q373520|link|teacher_of|wd:Q4394275",
+ "musician": "Hajibaba Huseynov",
+ "musician_qid": "Q373520",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1316546",
-  "reason": "Claude's stage check: database check: He studied at the Alliance school in Rabat, but the item is the organisation's seat in Paris.",
+  "type": "teacher_of",
+  "artist": "wd:Q4394275",
+  "reason": "Claude's stage check: database check: The item is a military officer, not the singer who was Huseynov's student.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1316546",
+ "matched_to": "Q4394275",
  "facts": [
   {
-   "role": "studied",
+   "role": "teacher_of",
    "names_as_read": [
-    "Alliance Israelite"
+    "Zaur Rzayev"
    ],
-   "matched_label": "Alliance Israélite Universelle",
-   "how": "link",
+   "matched_label": "Zaur Rzayev",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392653675",
-     "n": 6,
-     "sentence": "In Rabat, he studied at the Alliance Israelite and started to familiarize himself with Arab-Andalusian music.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1315076495",
+     "n": 7,
+     "sentence": "Nazakat Mammadova, Gadir Rustamov, Sakhavat Mammadov, Zaur Rzayev, Teymur Mustafayev, Sabir Aliyev, Bilal Aliyev, Zabit Nabizade and others were his students.",
      "status": "settled"
     }
    ]

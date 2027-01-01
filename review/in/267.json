@@ -1,0 +1,42 @@
+{
+ "key": "Q57374|fact|born|wd:Q2706|",
+ "musician": "Lale Andersen",
+ "musician_qid": "Q57374",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q2706",
+  "reason": "Claude's stage check: database check: The sentence says she was born in Lehe, but the fact gives only the wider city of Bremerhaven.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2706",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Lehe"
+   ],
+   "matched_label": "Bremerhaven",
+   "how": "link",
+   "dates": [
+    "23 March 1905"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378270166",
+     "n": 0,
+     "sentence": "Lale Andersen (23 March 1905 – 29 August 1972) was a German chanson singer-songwriter born in Lehe (now part of Bremerhaven).",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378270166",
+     "n": 3,
+     "sentence": "Andersen was born in Lehe and baptized Elisabeth Carlotta Helena Berta Bunnenberg, but known informally as \"Liese-Lotte\"—a diminutive of her first two names—to friends and family; this continued after her first marriage when she was known as \"Liselotte Wilke\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,37 +1,30 @@
 {
- "key": "Q552511|link|collaborated|wd:Q130235359",
- "musician": "Bill Laswell",
- "musician_qid": "Q552511",
+ "key": "Q5730048|fact|performed|wd:Q102911|",
+ "musician": "Blas Durán",
+ "musician_qid": "Q5730048",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q130235359",
-  "reason": "Claude's stage check: database check: The Gigi meant is the Ethiopian singer (Q465211), not Gigi Perez.",
+  "role": "performed",
+  "place": "wd:Q102911",
+  "reason": "Claude's stage check: database check: Holanda in a list of countries means the Netherlands, not the region of Holland.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q130235359",
+ "matched_to": "Q102911",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Gigi"
+    "Holanda"
    ],
-   "matched_label": "Gigi Perez",
+   "matched_label": "Holland",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 72,
-     "sentence": "At the request of Blackwell, Laswell oversaw the debut album by Ethiopian singer Gigi for Palm Pictures with Wayne Shorter, Herbie Hancock, and Laswell.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 83,
-     "sentence": "Its first releases were the albums Jahbulon and Incunabula by Method of Defiance and Mesgana Ethiopia by Material with Gigi.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=158594347",
+     "n": 26,
+     "sentence": "A mediados del mismo año lo contratan para hacer la tercera gira por toda Europa, actuando en lugares como, Alemania, Austria, Bélgica, España, Finlandia, Francia, Grecia, Holanda, Italia, Rusia y Suiza, logrando ganar la atención del público por su divertida forma de cantar.",
      "status": "settled"
     }
    ]

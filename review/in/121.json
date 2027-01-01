@@ -1,32 +1,52 @@
 {
- "key": "Q13123138|fact|performed|wd:Q278978|",
- "musician": "Jean Bosco Mwenda",
- "musician_qid": "Q13123138",
+ "key": "Q721943|link|collaborated|wd:Q4765563",
+ "musician": "Eddy Arnold",
+ "musician_qid": "Q721943",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q278978",
-  "reason": "Claude's stage check: database check: The concert was at the museum in Berlin, not the one in Dresden.",
+  "type": "collaborated",
+  "artist": "wd:Q4765563",
+  "reason": "Claude's stage check: database check: The sentence names the Anita Kerr Singers, a group, but the item is Anita Kerr herself.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q278978",
+ "matched_to": "Q4765563",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Museum für Völkerkunde"
+    "Anita Kerr Singers"
    ],
-   "matched_label": "Dresden Museum of Ethnology",
-   "how": "searched",
+   "matched_label": "Anita Kerr",
+   "how": "link",
    "dates": [
-    "June 30, 1982"
+    "1965"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391775894",
-     "n": 13,
-     "sentence": "The recordings include the complete concert Bosco gave at June 30, 1982, at the Museum für Völkerkunde, Berlin.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377949170",
+     "n": 39,
+     "sentence": "In the summer of 1965, he had his first number-one country song in 10 years, \"What's He Doing in My World\" and struck gold again six months later with the song that became his most well-known, \"Make the World Go Away\", accompanied by pianist Floyd Cramer on piano and featuring the Anita Kerr Singers.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Anita Kerr Singers"
+   ],
+   "matched_label": "Anita Kerr",
+   "how": "link",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377949170",
+     "n": 39,
+     "sentence": "In the summer of 1965, he had his first number-one country song in 10 years, \"What's He Doing in My World\" and struck gold again six months later with the song that became his most well-known, \"Make the World Go Away\", accompanied by pianist Floyd Cramer on piano and featuring the Anita Kerr Singers.",
      "status": "settled"
     }
    ]

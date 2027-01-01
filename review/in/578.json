@@ -1,0 +1,43 @@
+{
+ "key": "Q192983|fact|performed|wd:Q1142992|",
+ "musician": "TVXQ",
+ "musician_qid": "Q192983",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1142992",
+  "reason": "Claude's stage check: database check: The sentences mean Nissan Stadium in Japan, but the item is the one in Nashville.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1142992",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "닛산 스타디움"
+   ],
+   "matched_label": "Nissan Stadium",
+   "how": "searched",
+   "dates": [
+    "2013년 8월 17일~18일",
+    "2013"
+   ],
+   "sentences": [
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=43030716",
+     "n": 29,
+     "sentence": "파이널 공연은 2013년 8월 17일~18일 이틀간 해외 아티스트 최초이자 일본 아티스트 포함 역대 13번째로 일본 최대 공연장인 닛산 스타디움에서 대성황리에 마쳤다 .",
+     "status": "settled"
+    },
+    {
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=43030716",
+     "n": 36,
+     "sentence": "일본 골드디스크 대상 2년 연속 5관왕, 해외 가수 최초 4년 연속 도쿄돔 공연(2012년~2015년), 해외 가수 최초이자 역대 13번째 닛산 스타디움 공연(2013) 개최 등의 대기록을 세웠다.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

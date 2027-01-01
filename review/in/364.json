@@ -1,0 +1,33 @@
+{
+ "key": "Q55641280|fact|performed|wd:Q1183|",
+ "musician": "Noriel",
+ "musician_qid": "Q55641280",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence names the Coliseo Mario Quijote, but the fact gives only Puerto Rico.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1183",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Puerto Rico"
+   ],
+   "matched_label": "Puerto Rico",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176444458",
+     "n": 7,
+     "sentence": "Su primer show se dio en el Coliseo Mario Quijote en Puerto Rico en el marco de un festival reconocido llamado Trap Capos, compartió tarima con Darkiel, Brytiago, Anonimus, Maluma, entre otros.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

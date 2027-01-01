@@ -1,0 +1,35 @@
+{
+ "key": "Q3643256|fact|born|wd:Q5465|",
+ "musician": "Taliep Petersen",
+ "musician_qid": "Q3643256",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q5465",
+  "reason": "Claude's stage check: database check: The sentence names the neighbourhood District Six, so Cape Town is less specific than stated.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q5465",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Cape Town"
+   ],
+   "matched_label": "Cape Town",
+   "how": "link",
+   "dates": [
+    "15 April 1950"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1363804645",
+     "n": 2,
+     "sentence": "One of \"South Africa's best known theatre personalities\", Petersen was born in the multi-cultural neighbourhood of Cape Town, District Six.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

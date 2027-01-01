@@ -1,0 +1,35 @@
+{
+ "key": "Q211965|link|work_performed_by|wd:Q25094992",
+ "musician": "The Moody Blues",
+ "musician_qid": "Q211965",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q25094992",
+  "reason": "Claude's stage check: database check: The sentence names the person Emma Harvey, but the item is the album Moody Bluegrass.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q25094992",
+ "facts": [
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Emma Harvey"
+   ],
+   "matched_label": "Moody Bluegrass",
+   "how": "searched",
+   "dates": [
+    "2004"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390917065",
+     "n": 327,
+     "sentence": "Those involved included Alison Krauss, Harley Allen, Tim O'Brien, John Cowan, Larry Cordle, Jan Harvey, Emma Harvey, Sam Bush and Jon Randall.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

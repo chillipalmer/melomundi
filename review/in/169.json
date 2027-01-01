@@ -1,38 +1,30 @@
 {
- "key": "Q517254|fact|based|wd:Q275491|",
- "musician": "Master Musicians of Joujouka",
- "musician_qid": "Q517254",
+ "key": "Q3067247|link|related|wd:Q29514440",
+ "musician": "Fatna Bent Lhoucine",
+ "musician_qid": "Q3067247",
  "mark": {
-  "role": "based",
-  "place": "wd:Q275491",
-  "reason": "Claude's stage check: database check: The sentence names the village of Jajouka as their home, so the Rif region is less specific than stated.",
+  "type": "related",
+  "artist": "wd:Q29514440",
+  "reason": "Claude's stage check: database check: The sentence names the group Oulad Ben Aguida and states no family relation to this singer.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q275491",
+ "matched_to": "Q29514440",
  "facts": [
   {
-   "role": "based",
+   "role": "family",
    "names_as_read": [
-    "جبال الريف",
-    "Rif Mountains"
+    "فرقة أولاد بنعكيدة"
    ],
-   "matched_label": "Rif",
-   "how": "link",
+   "matched_label": "Hafida El Hassnaoui",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=75437385",
-     "n": 3,
-     "sentence": "تضم الجماعة أكثر من 50 موسيقياً من قرية جاجوكة الواقعة في جبال الريف شمال المغرب.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1381072339",
-     "n": 3,
-     "sentence": "The collective includes more than 50 musicians from the village of Jajouka (sometimes spelled as Joujouka or Zahjouka), in the Rif Mountains of northern Morocco.",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=76668113",
+     "n": 4,
+     "sentence": "انتقلت فاطنة بعد شهرتها إلى الغناء مع فرقة أولاد بنعكيدة و سجلت معهم أكثر من 200 أغنية من الثرات المغربي سواء قصائد و براول العيطة , أو غناء شعبي.",
      "status": "settled"
     }
    ]

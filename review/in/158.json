@@ -1,30 +1,32 @@
 {
- "key": "Q6305532|fact|performed|wd:Q148|",
- "musician": "Maria Alice",
- "musician_qid": "Q6305532",
+ "key": "Q289556|link|played_with|wd:Q1114588",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q148",
-  "reason": "Claude's stage check: database check: The sentence specifies the Shanghai Expo, so China alone is less specific.",
+  "type": "played_with",
+  "artist": "wd:Q1114588",
+  "reason": "Claude's stage check: database check: He only made a brief appearance in the band's video clip; no music made together is stated.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q148",
+ "matched_to": "Q1114588",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "China"
+    "Coming Soon"
    ],
-   "matched_label": "People's Republic of China",
+   "matched_label": "Coming Soon",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2009"
+   ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71456704",
-     "n": 6,
-     "sentence": "Participa no espectáculo de homenagem \"Cesária Évora and Friends\", em digressão por países como Inglaterra, Suiça, Suécia, Alemanha, França, China (Expo de Shangai), etc.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 94,
+     "sentence": "En 2010, il fait une brève apparition dans le clip School Trip bus Crash de Coming Soon, écrit La Prisonnière pour l'album Soleil bleu de Sylvie Vartan, donne la réplique à Vanessa Paradis sur la reprise de Week end à Rome, et reprend Heathen (the rays) de David Bowie sur l'album-hommage We were so turned on.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,48 @@
 {
- "key": "Q20684056|link|played_with|wd:Q2130454",
- "musician": "El Tanbura",
- "musician_qid": "Q20684056",
+ "key": "Q444179|link|collaborated|wd:Q141981127",
+ "musician": "Chaba Zahouania",
+ "musician_qid": "Q444179",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2130454",
-  "reason": "Claude's stage check: database check: The sentence only puts them in the same curated show, which is sharing a bill, not playing together.",
+  "type": "collaborated",
+  "artist": "wd:Q141981127",
+  "reason": "Claude's stage check: database check: The sentence credits the group TLF, but the item is the individual rapper Ikbal Vockal.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q2130454",
+ "matched_to": "Q141981127",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Ramy Essam"
+    "TLF"
    ],
-   "matched_label": "Ramy Essam",
+   "matched_label": "Ikbal Vockal",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1273524094",
-     "n": 10,
-     "sentence": "Following the Revolution El Tanbura performed at WOMAD Abu Dhabi and returned to London in a show curated for the Barbican featuring the band alongside fellow musical revolutionaries Azza Balba, Mustafa Said and Ramy Essam.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242679569",
+     "n": 28,
+     "sentence": "* Amitiés Sacrée (Feat, TLF).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "TLF"
+   ],
+   "matched_label": "Ikbal Vockal",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242679569",
+     "n": 28,
+     "sentence": "* Amitiés Sacrée (Feat, TLF).",
      "status": "settled"
     }
    ]

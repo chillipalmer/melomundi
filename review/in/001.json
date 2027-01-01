@@ -1,30 +1,30 @@
 {
- "key": "Q307767|fact|recorded|wd:Q867052|",
- "musician": "Abd El Gadir Salim",
- "musician_qid": "Q307767",
+ "key": "Q16872|link|influenced_by|wd:Q2831",
+ "musician": "Aaron Kwok",
+ "musician_qid": "Q16872",
  "mark": {
-  "role": "recorded",
-  "place": "wd:Q867052",
-  "reason": "Claude's stage check: database check: Video clips were filmed in Kordofan; the songs were recorded at Sudanese radio.",
+  "type": "influenced_by",
+  "artist": "wd:Q2831",
+  "reason": "Claude's stage check: database check: The sentence states an influence on his dancing and stage displays, not on his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q867052",
+ "matched_to": "Q2831",
  "facts": [
   {
-   "role": "recorded",
+   "role": "influenced_by",
    "names_as_read": [
-    "كردفان"
+    "Michael Jackson"
    ],
-   "matched_label": "Kordofan",
+   "matched_label": "Michael Jackson",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78190493",
-     "n": 2,
-     "sentence": "عُرف واشتَهَر على مستوى السودان وخارج السودان منذ عام 1971، و له من الإنتاج الفني ما يزيد على أربعين أغنيَّة مسجَّلة بالإذاعة السودانية، وعشر أغنيات مسجلة على طريقة (فيديو كليب)، صوِّرت بمنطقة كردفان وغيرها محفوظة بالتلفزيون القومي.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394213252",
+     "n": 20,
+     "sentence": "Kwok's onstage dancing and displays has been known to be influenced by Michael Jackson.",
      "status": "settled"
     }
    ]

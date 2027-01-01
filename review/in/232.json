@@ -1,32 +1,32 @@
 {
- "key": "Q3567269|fact|performed|wd:Q42735|",
- "musician": "Wenge Musica",
- "musician_qid": "Q3567269",
+ "key": "Q44857|fact|born|wd:Q1397|",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The Olympia here is a bar where the Congolese band played early on, not the city of Olympia in Washington State.",
+  "role": "born",
+  "place": "wd:Q1397",
+  "reason": "Claude's stage check: database check: The sentence gives Springfield, Ohio; only Ohio is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q1397",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "Olympia"
+    "Ohio"
    ],
-   "matched_label": "Olympia",
+   "matched_label": "Ohio",
    "how": "searched",
    "dates": [
-    "1984"
+    "December 28, 1978"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393122466",
-     "n": 20,
-     "sentence": "Following their early performances at the Moto Na Moto and Olympia bars around 1984 and an unreleased 1986 recording session at Verckys Kiamuangana Mateta's Studio Vévé, which featured \"Kin É Bougé\", \"Bébé\", \"Laura\", \"Sylvie\", and \"Césarine\", Wenge Musica experienced several lineup changes, with the departure of Pandu, Koka, Zitu, Masolo, Buanga, and Mwanga.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 22,
+     "sentence": "John Roger Stephens was born on December 28, 1978, in Springfield, Ohio.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q313639|fact|born|wd:Q801480|",
+ "musician": "Michael Nyman",
+ "musician_qid": "Q313639",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q801480",
+  "reason": "Claude's stage check: database check: He was born in the Stratford district of London, not in its railway station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q801480",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Stratford"
+   ],
+   "matched_label": "Stratford railway station",
+   "how": "searched",
+   "dates": [
+    "23 March 1944"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1378377172",
+     "n": 6,
+     "sentence": "Nyman was born in Stratford, London, to a family of secular Jewish furriers who immigrated from Poland.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

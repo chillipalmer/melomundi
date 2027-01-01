@@ -1,30 +1,32 @@
 {
- "key": "Q3509611|link|has_member|wd:Q315826",
- "musician": "Baka Beyond",
- "musician_qid": "Q3509611",
+ "key": "Q12875898|fact|performed|wd:Q216907|",
+ "musician": "Bayianteras",
+ "musician_qid": "Q12875898",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q315826",
-  "reason": "Claude's stage check: database check: The member is a keyboardist formerly of the Orb, but the item is the Canadian comedian Tom Green.",
+  "role": "performed",
+  "place": "wd:Q216907",
+  "reason": "Claude's stage check: database check: The cinema is in Kallipoli, the Piraeus neighbourhood in Greece, but the item is Gelibolu in Turkey.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q315826",
+ "matched_to": "Q216907",
  "facts": [
   {
-   "role": "has_member",
+   "role": "performed",
    "names_as_read": [
-    "Tom Green"
+    "Καλλίπολη"
    ],
-   "matched_label": "Tom Green",
+   "matched_label": "Gelibolu",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "Μάιο του 1972"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389588770",
-     "n": 8,
-     "sentence": "The group continued to evolve into a touring ensemble with the addition of Senegalese percussionist Sagar N'Gom, an ex-member of Outback; keyboardist Tom Green, formerly of the Orb; drummer Sam Pope; bassist Marcus Pinto; and vocalist Kate (Budd) Hardy.",
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11879507",
+     "n": 146,
+     "sentence": "Συγκεκριμένα τον Μάιο του 1972 εμφανίζεται στις Χάντρες σε μια τιμητική βραδιά , και σε δύο συναυλίες στο θέατρο Διάνα και στον κινηματογράφο της Καλλίπολης Γαρδένια, που οργάνωσε το Ελληνικό Κέντρο Γραμμάτων.",
      "status": "settled"
     }
    ]

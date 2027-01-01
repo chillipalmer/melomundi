@@ -1,55 +1,30 @@
 {
- "key": "Q552511|link|played_with|wd:Q3298452",
- "musician": "Bill Laswell",
- "musician_qid": "Q552511",
+ "key": "Q5730048|fact|performed|wd:Q146246|",
+ "musician": "Blas Durán",
+ "musician_qid": "Q5730048",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q3298452",
-  "reason": "Claude's stage check: database check: The name read is New York Gong, a different group from the matched Material, which is Laswell's own band.",
+  "role": "performed",
+  "place": "wd:Q146246",
+  "reason": "Claude's stage check: database check: The sentence means modern France, but the item is the Frankish Kingdom of 481-843.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q3298452",
+ "matched_to": "Q146246",
  "facts": [
   {
-   "role": "member_of",
+   "role": "performed",
    "names_as_read": [
-    "Material"
+    "Francia"
    ],
-   "matched_label": "Material",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 16,
-     "sentence": "He moved into producer Giorgio Gomelsky's loft and became part of a group of musicians that would become the first version of Material.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 84,
-     "sentence": "Along with live dates around the world with Massacre, Material, Method of Defiance, and Painkiller, Laswell travels to Japan every year for recordings and live dates, including with Tokyo Rotation.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "New York Gong"
-   ],
-   "matched_label": "Material",
+   "matched_label": "Francia",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384445702",
-     "n": 17,
-     "sentence": "Material became the backing band for Daevid Allen and New York Gong.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=158594347",
+     "n": 26,
+     "sentence": "A mediados del mismo año lo contratan para hacer la tercera gira por toda Europa, actuando en lugares como, Alemania, Austria, Bélgica, España, Finlandia, Francia, Grecia, Holanda, Italia, Rusia y Suiza, logrando ganar la atención del público por su divertida forma de cantar.",
      "status": "settled"
     }
    ]

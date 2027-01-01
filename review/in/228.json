@@ -1,30 +1,32 @@
 {
- "key": "Q3565366|fact|lived|wd:Q3820|",
- "musician": "Walid Toufic",
- "musician_qid": "Q3565366",
+ "key": "Q44857|fact|performed|wd:Q49158|",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q3820",
-  "reason": "Claude's stage check: database check: The sentence names western Beirut and Ibn Rashd Street, so Beirut is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q49158",
+  "reason": "Claude's stage check: database check: The concert was in Springfield, Ohio, but the item's coordinates are those of Springfield, Massachusetts.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3820",
+ "matched_to": "Q49158",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "western Beirut"
+    "Springfield"
    ],
-   "matched_label": "Beirut",
+   "matched_label": "Springfield",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2005"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1389838712",
-     "n": 2,
-     "sentence": "He later relocated to western Beirut and lived in the residential area of Ibn Rashd Street.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 178,
+     "sentence": "Legend performed a benefit concert in Springfield, Ohio, in 2005 in support of a tax levy for the Springfield City School District.",
      "status": "settled"
     }
    ]

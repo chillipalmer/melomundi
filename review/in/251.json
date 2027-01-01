@@ -1,40 +1,32 @@
 {
- "key": "Q2920291|link|performed_work_by|wd:Q1110560",
- "musician": "Zehava Ben",
- "musician_qid": "Q2920291",
+ "key": "Q504487|link|played_with|wd:Q16873307",
+ "musician": "Kinito Méndez",
+ "musician_qid": "Q504487",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1110560",
-  "reason": "Claude's stage check: database check: The sentences call Umm Kulthum the original singer of Enta Omri, not its writer.",
+  "type": "played_with",
+  "artist": "wd:Q16873307",
+  "reason": "Claude's stage check: database check: The sentence names the person Pochy Familia, but the item is his band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1110560",
+ "matched_to": "Q16873307",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Umm Kulthum",
-    "אום כולתום"
+    "Alfonzo \"Pochy Familia\" Vásquez"
    ],
-   "matched_label": "Umm Kulthum",
+   "matched_label": "Pochy y su Cocoband",
    "how": "link",
    "dates": [
-    "1991"
+    "1988"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392418057",
-     "n": 11,
-     "sentence": "Among her repertoire are re-makes of traditional Arabic hits, including \"Enta Omri\" (You Are My Life) by legendary Egyptian singer Umm Kulthum.",
-     "status": "settled"
-    },
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44260759",
-     "n": 17,
-     "sentence": "ב-1991 הוציאה סינגל נוסף בשם \"אינתה עומרי\", בו ביצעה את שירה המקורי של הזמרת המצרית אום כולתום.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1278263119",
+     "n": 1,
+     "sentence": "Mendez started his career in 1988 as one of the co-founders of the merengue band La Cocoband, along with Alfonzo \"Pochy Familia\" Vásquez and Bobby Rafael.",
      "status": "settled"
     }
    ]

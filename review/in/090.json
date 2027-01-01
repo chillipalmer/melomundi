@@ -1,30 +1,30 @@
 {
- "key": "Q529942|fact|performed|wd:Q7621209|",
- "musician": "Francis Bebey",
- "musician_qid": "Q529942",
+ "key": "Q18244464|fact|lived|wd:Q142148|",
+ "musician": "Codé di Dona",
+ "musician_qid": "Q18244464",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q7621209",
-  "reason": "Claude's stage check: database check: The sentence means the Masonic Auditorium in San Francisco, but the item is a theatre in Toledo, Ohio.",
+  "role": "lived",
+  "place": "wd:Q142148",
+  "reason": "Claude's stage check: database check: The sentence means the locality of São Francisco on Santiago, Cape Verde, not the river in Brazil.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q7621209",
+ "matched_to": "Q142148",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Masonic Auditorium"
+    "São Francisco"
    ],
-   "matched_label": "Stranahan Theater",
+   "matched_label": "São Francisco River",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241694783",
-     "n": 22,
-     "sentence": "Il se produit dans plus de 75 pays du monde, et dans des salles prestigieuses telles que la Maison de Radio-France à Paris, le Carnegie Hall à New York, la Radio Deutschland à Berlin, le Musée Munch à Oslo ou le Masonic Auditorium à San Francisco.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72680225",
+     "n": 1,
+     "sentence": "Considerado como uma das figuras incontornáveis do funaná, género musical outrora confinado à ilha de Santiago e hoje com ressonância universal, Codé di Dona nasceu em Porto Madeira Baixo, atual Concelho de Santa Cruz(ex-concelho da Praia, de Cabo Verde) e viveu em Chaminé São Domingos, Rocha Lama, Santa Cruz, e viveu parte da sua vida na localidade de São Francisco,onde veio a falecer no mesmo concelho onde nasceu e viveu outro expoente da música cabo-verdiana, Ano Nobo.",
      "status": "settled"
     }
    ]

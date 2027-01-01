@@ -1,32 +1,32 @@
 {
- "key": "Q188377|fact|born|wd:Q3761|",
- "musician": "Mustapha Tettey Addy",
- "musician_qid": "Q188377",
+ "key": "Q3082337|fact|lived|wd:Q734|",
+ "musician": "Francky Vincent",
+ "musician_qid": "Q3082337",
  "mark": {
-  "role": "born",
-  "place": "wd:Q3761",
-  "reason": "Claude's stage check: database check: The sentence says Avenor, Accra, but the fact says only Accra.",
+  "role": "lived",
+  "place": "wd:Q734",
+  "reason": "Claude's stage check: database check: The sentence means French Guiana, where French military service was done, not the country Guyana.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3761",
+ "matched_to": "Q734",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Accra"
+    "Guyana"
    ],
-   "matched_label": "Accra",
-   "how": "link",
+   "matched_label": "Guyana",
+   "how": "searched",
    "dates": [
-    "1942"
+    "1976"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1365326948",
-     "n": 0,
-     "sentence": "Mustapha Tettey Addy (born 1942 in Avenor, Accra, Ghana) is a Ghanaian master drummer and ethnomusicologist.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391563102",
+     "n": 5,
+     "sentence": "In 1976 he left to do his military service in Guyana and came home the following year and became head of a store selling spare parts for light aircraft in Raizet.",
      "status": "settled"
     }
    ]

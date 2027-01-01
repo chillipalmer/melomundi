@@ -1,30 +1,32 @@
 {
- "key": "Q10990291|link|student_of|wd:Q889126",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q3050287|fact|performed|wd:Q6826206|",
+ "musician": "El Tri",
+ "musician_qid": "Q3050287",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q889126",
-  "reason": "Claude's stage check: database check: The item is a President of Lebanon (1876-1947), not the musician who taught her the oud.",
+  "role": "performed",
+  "place": "wd:Q6826206",
+  "reason": "Claude's stage check: database check: The quoted sentence only says a festival was held at the arena and does not say El Tri performed.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q889126",
+ "matched_to": "Q6826206",
  "facts": [
   {
-   "role": "student_of",
+   "role": "performed",
    "names_as_read": [
-    "بترو طراد"
+    "Arena Ciudad de México"
    ],
-   "matched_label": "Petro Trad",
+   "matched_label": "Mexico City Arena",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "6 de agosto de 2014"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 5,
-     "sentence": "أراد والدها أن تكون على دراية كاملة بالموسيقى فعهد بها إلى الموسيقار اللبناني «بترو طراد» الذي قام بتعليمها العزف على العود، ثم كانت الخطوة الثانية اتقانها التدوين الموسيقي وحفظ الموشحات على يد الموسيقار اللبناني الكبير «سليم الحلو»، وذاع صيتها في بيروت كمطربة صغيرة ذات صوت أخاذ تغني لأم كلثوم حتى أطلقوا عليها في بلدها «أم كلثوم الصغيرة»، وكانت تحيي الأفراح وتشترك في بعض حفلات بيروت الصغيرة نسبيا.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176016492",
+     "n": 165,
+     "sentence": "El día del barrendero es una festividad que se realiza año con año y en esta ocasión se cumplían los 80 aniversarios del Sindicato de limpia Sección 1 del gobierno del D.F y del festival artístico que se llevó a cabo en la Arena Cd.",
      "status": "settled"
     }
    ]

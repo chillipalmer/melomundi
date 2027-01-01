@@ -1,30 +1,32 @@
 {
- "key": "Q147186|fact|studied|wd:Q3578109|",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q72820520|fact|born|wd:Q84|",
+ "musician": "Jumpin Jack Frost",
+ "musician_qid": "Q72820520",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3578109",
-  "reason": "Claude's stage check: database check: The item is a circus school in Montreal, which nothing in the sentence points to for this Belgian singer.",
+  "role": "born",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says Brixton, London, so London alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q3578109",
+ "matched_to": "Q84",
  "facts": [
   {
-   "role": "studied",
+   "role": "born",
    "names_as_read": [
-    "Ecole du Cirque"
+    "London"
    ],
-   "matched_label": "École nationale de cirque",
+   "matched_label": "London",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "29 May 1967"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390376006",
-     "n": 23,
-     "sentence": "Daulne also trained in modern dance, choreography and acrobatics at the Ecole du Cirque, and briefly attended the Antwerp School of Jazz.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383728802",
+     "n": 1,
+     "sentence": "Frost was born in Brixton, London and, after a troubled youth, started to discover music through local sound system 'dances' and then nights such as Soul II Soul at the Africa Centre.",
      "status": "settled"
     }
    ]

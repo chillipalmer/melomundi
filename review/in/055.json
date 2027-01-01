@@ -1,30 +1,32 @@
 {
- "key": "Q467067|fact|performed|wd:Q42735|",
- "musician": "Bülent Ersoy",
- "musician_qid": "Q467067",
+ "key": "Q888326|fact|performed|wd:Q7089414|",
+ "musician": "Bob Wills",
+ "musician_qid": "Q888326",
  "mark": {
   "role": "performed",
-  "place": "wd:Q42735",
-  "reason": "Claude's stage check: database check: The Olympia meant is the Paris concert hall, not the city of Olympia in Washington State.",
+  "place": "wd:Q7089414",
+  "reason": "Claude's stage check: database check: The sentence means the Civic Auditorium in Oakland, California, not the one in Omaha.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q42735",
+ "matched_to": "Q7089414",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Olympia"
+    "Civic Auditorium"
    ],
-   "matched_label": "Olympia",
+   "matched_label": "Omaha Civic Auditorium",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "January 1944"
+   ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38817228",
-     "n": 59,
-     "sentence": "Bülent Ersoy ayrıca Ajda Pekkan ve Dario Moreno'dan sonra Olympia'da konser veren ilk Türk sanatçısı olmuş, sahnede elli kişiden oluşan orkestrasıyla dört saat süren bir program sunmuştur.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393580441",
+     "n": 77,
+     "sentence": "Billboard reported that Wills out-grossed Harry James, Benny Goodman, \"both Dorsey brothers bands, et al.\" at Civic Auditorium in Oakland, California, in January 1944.",
      "status": "settled"
     }
    ]

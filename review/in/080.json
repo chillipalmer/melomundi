@@ -1,32 +1,48 @@
 {
- "key": "Q16866345|fact|performed|wd:Q124646925|",
- "musician": "Emahoy Tsegué-Maryam Guèbrou",
- "musician_qid": "Q16866345",
+ "key": "Q444179|link|played_with|wd:Q141981127",
+ "musician": "Chaba Zahouania",
+ "musician_qid": "Q444179",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q124646925",
-  "reason": "Claude's stage check: database check: She performed at the Jewish Community Center in Washington, but the item is the YMHA movement located in New York.",
+  "type": "played_with",
+  "artist": "wd:Q141981127",
+  "reason": "Claude's stage check: database check: The sentence means the rap group TLF, but the match is Ikbal Vockal, an individual rapper.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q124646925",
+ "matched_to": "Q141981127",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Jewish Community Center"
+    "TLF"
    ],
-   "matched_label": "Young Men’s Hebrew Association movement",
-   "how": "searched",
-   "dates": [
-    "12 July 2008"
-   ],
+   "matched_label": "Ikbal Vockal",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1394099053",
-     "n": 33,
-     "sentence": "For three decades, she lived a reclusive life with only rare performances, including one at the Jewish Community Center in Washington, D.C., on 12 July 2008.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242679569",
+     "n": 28,
+     "sentence": "* Amitiés Sacrée (Feat, TLF).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "TLF"
+   ],
+   "matched_label": "Ikbal Vockal",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242679569",
+     "n": 28,
+     "sentence": "* Amitiés Sacrée (Feat, TLF).",
      "status": "settled"
     }
    ]

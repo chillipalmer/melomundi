@@ -1,0 +1,43 @@
+{
+ "key": "Q3421408|fact|performed|wd:Q176|",
+ "musician": "Raïna Raï",
+ "musician_qid": "Q3421408",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q176",
+  "reason": "Claude's stage check: database check: The French sentence says \"à Québec\", the city, but the item is the province.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q176",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Quebec",
+    "Québec"
+   ],
+   "matched_label": "Quebec",
+   "how": "link",
+   "dates": [
+    "1987"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390060124",
+     "n": 18,
+     "sentence": "* Live in Quebec, 1987 with Manu Dibango.",
+     "status": "settled"
+    },
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241742813",
+     "n": 55,
+     "sentence": "* Concert à Québec, 1987 avec Manu Dibango.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

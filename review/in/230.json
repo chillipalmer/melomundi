@@ -1,40 +1,30 @@
 {
- "key": "Q3566530|fact|studied|wd:Q90|",
- "musician": "Wasis Diop",
- "musician_qid": "Q3566530",
+ "key": "Q44857|fact|studied|wd:Q49158|",
+ "musician": "John Legend",
+ "musician_qid": "Q44857",
  "mark": {
   "role": "studied",
-  "place": "wd:Q90",
-  "reason": "Claude's stage check: database check: He went to Paris for engineering or photography, not music, and no school is named.",
+  "place": "wd:Q49158",
+  "reason": "Claude's stage check: database check: The school is in Springfield, Ohio, but the item's coordinates are those of Springfield, Massachusetts.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q90",
+ "matched_to": "Q49158",
  "facts": [
   {
    "role": "studied",
    "names_as_read": [
-    "Paris"
+    "Springfield"
    ],
-   "matched_label": "Paris",
-   "how": "link",
-   "dates": [
-    "1970s",
-    "1974"
-   ],
+   "matched_label": "Springfield",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1321513866",
-     "n": 1,
-     "sentence": "Born in Dakar, Senegal, the son of a Senegalese high official and member of the Lebou ethnic group, Diop left Senegal in the 1970s to study engineering in Paris, but once there turned to music, joining a fellow Senegalese musician, Umbañ U Kset, in forming the band West African Cosmos.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241674128",
-     "n": 8,
-     "sentence": "Wasis Diop est à Paris pour approfondir ses connaissances en matière de photographie quand, en 1974, il fait la rencontre de Umbañ U Kset et forme un groupe, le West African Cosmos.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394142203",
+     "n": 30,
+     "sentence": "At the age of 12, Legend attended North High School in Springfield, Ohio, and graduated salutatorian.",
      "status": "settled"
     }
    ]

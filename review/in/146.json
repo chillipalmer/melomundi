@@ -1,50 +1,32 @@
 {
- "key": "Q2183365|link|has_member|wd:Q445829",
- "musician": "Le Grand Kallé et l'African Jazz",
- "musician_qid": "Q2183365",
+ "key": "Q356598|fact|born|wd:Q1494|",
+ "musician": "Elmore James",
+ "musician_qid": "Q356598",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q445829",
-  "reason": "Claude's stage check: database check: The sentence states a recording collaboration with Kabasele, not membership of the group.",
+  "role": "born",
+  "place": "wd:Q1494",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Richland, Holmes County, Mississippi.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q445829",
+ "matched_to": "Q1494",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "born",
    "names_as_read": [
-    "Manu Dibango"
+    "Mississippi"
    ],
-   "matched_label": "Manu Dibango",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393806928",
-     "n": 67,
-     "sentence": "The label was officially inaugurated in Brussels, where Kabasele re-recorded and produced several works in collaboration with Cameroonian musician Manu Dibango, such as \"Indépendance Cha Cha\" and \"Table Ronde\".",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "has_member",
-   "names_as_read": [
-    "Manu Dibango"
-   ],
-   "matched_label": "Manu Dibango",
-   "how": "link",
+   "matched_label": "Mississippi",
+   "how": "searched",
    "dates": [
-    "1961"
+    "January 27, 1918"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393806928",
-     "n": 67,
-     "sentence": "The label was officially inaugurated in Brussels, where Kabasele re-recorded and produced several works in collaboration with Cameroonian musician Manu Dibango, such as \"Indépendance Cha Cha\" and \"Table Ronde\".",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389212861",
+     "n": 3,
+     "sentence": "Elmore James was born Elmore Brooks in Richland, Holmes County, Mississippi, the son of 15-year-old Leola Brooks, a field hand.",
      "status": "settled"
     }
    ]

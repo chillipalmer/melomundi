@@ -1,32 +1,37 @@
 {
- "key": "Q6443176|fact|formed|wd:Q12236059|",
- "musician": "Kulna Sawa",
- "musician_qid": "Q6443176",
+ "key": "Q913059|fact|based|wd:Q1183|",
+ "musician": "El Gran Combo de Puerto Rico",
+ "musician_qid": "Q913059",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q12236059",
-  "reason": "Claude's stage check: database check: The sentence means the faculty at Damascus University, not the one in Alexandria.",
+  "role": "based",
+  "place": "wd:Q1183",
+  "reason": "Claude's stage check: database check: The sentence says the orchestra is based in San Juan, so Puerto Rico alone is less specific.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q12236059",
+ "matched_to": "Q1183",
  "facts": [
   {
-   "role": "formed",
+   "role": "based",
    "names_as_read": [
-    "كلية الفنون الجميلة"
+    "Puerto Rico"
    ],
-   "matched_label": "Faculty of Fine Arts, Alexandria University",
-   "how": "searched",
-   "dates": [
-    "1995"
-   ],
+   "matched_label": "Puerto Rico",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73485792",
-     "n": 5,
-     "sentence": "بدأت فرقة كلنا سوا عام 1995 عبر مجموعة من الشباب والصبايا في كلية الفنون الجميلة في جامعة دمشق والذين كانوا مهتمين بالموسيقا والغناء وبأغاني الروك البريطاني خصوصاً، واستمر التواصل فيما بينهم حتى تكونت روح الفرقة",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388895678",
+     "n": 0,
+     "sentence": "El Gran Combo de Puerto Rico, commonly known as El Gran Combo, is a Puerto Rican salsa orchestra based in San Juan, Puerto Rico.",
+     "status": "settled"
+    },
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175418839",
+     "n": 0,
+     "sentence": "El Gran Combo de Puerto Rico es un grupo de salsa de Puerto Rico, uno de las más reconocidos de América Latina.",
      "status": "settled"
     }
    ]

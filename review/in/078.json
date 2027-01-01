@@ -1,30 +1,72 @@
 {
- "key": "Q20684056|link|played_with|wd:Q6943322",
- "musician": "El Tanbura",
- "musician_qid": "Q20684056",
+ "key": "Q242535|link|played_with|wd:Q2914477",
+ "musician": "Caterina Valente",
+ "musician_qid": "Q242535",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q6943322",
-  "reason": "Claude's stage check: database check: They only appeared in the same show, with no statement that they played together.",
+  "artist": "wd:Q2914477",
+  "reason": "Claude's stage check: database check: She sang the duet with Bill Haley himself, but the item is his group Bill Haley & His Comets.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q6943322",
+ "matched_to": "Q2914477",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Mustafa Said"
+    "Bill Haley"
    ],
-   "matched_label": "Mustafa Said",
+   "matched_label": "Bill Haley & His Comets",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1958"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1273524094",
-     "n": 10,
-     "sentence": "Following the Revolution El Tanbura performed at WOMAD Abu Dhabi and returned to London in a show curated for the Barbican featuring the band alongside fellow musical revolutionaries Azza Balba, Mustafa Said and Ramy Essam.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Bill Haley"
+   ],
+   "matched_label": "Bill Haley & His Comets",
+   "how": "link",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Bill Haley"
+   ],
+   "matched_label": "Bill Haley & His Comets",
+   "how": "link",
+   "dates": [
+    "1958"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388217254",
+     "n": 34,
+     "sentence": "In 1958, she filmed the musical comedy Hier bin ich – hier bleib ich (Here I Am, Here I Stay), which featured a guest appearance by Bill Haley & His Comets. During Haley's segment Valente sang a duet with him on a newly recorded version of his song \"Vive la Rock and Roll\".",
      "status": "settled"
     }
    ]

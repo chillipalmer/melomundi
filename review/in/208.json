@@ -1,32 +1,30 @@
 {
- "key": "Q448917|fact|born|wd:Q258|",
- "musician": "Simphiwe Dana",
- "musician_qid": "Q448917",
+ "key": "Q613838|link|has_member|wd:Q4892868",
+ "musician": "Inner Circle",
+ "musician_qid": "Q613838",
  "mark": {
-  "role": "born",
-  "place": "wd:Q258",
-  "reason": "Claude's stage check: database check: The sentence names Butterworth, Transkei, so South Africa alone is less specific than stated.",
+  "type": "has_member",
+  "artist": "wd:Q4892868",
+  "reason": "Claude's stage check: database check: The item is an American record producer from Kansas, not the Jamaican keyboardist Bernard \"Touter\" Harvey.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q258",
+ "matched_to": "Q4892868",
  "facts": [
   {
-   "role": "born",
+   "role": "has_member",
    "names_as_read": [
-    "South Africa"
+    "Bernard Harvey"
    ],
-   "matched_label": "South Africa",
+   "matched_label": "Bernard \"BHarv\" Harvey",
    "how": "searched",
-   "dates": [
-    "23 January 1980"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1391028157",
-     "n": 4,
-     "sentence": "Simphiwe was born on 23 January 1980 in Butterworth, Transkei, South Africa and raised in the town of Lusikisiki.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394097656",
+     "n": 17,
+     "sentence": "Meanwhile, Inner Circle re-tooled the lineup by recruiting keyboard players Charles Farquharson and Bernard Harvey (aka \"Touter\"), as well as drummer Calvin McKenzie as a replacement for Stewart (who would also go on to play with Third World).",
      "status": "settled"
     }
    ]

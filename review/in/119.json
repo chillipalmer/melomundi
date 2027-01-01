@@ -1,30 +1,32 @@
 {
- "key": "Q3156867|fact|performed|wd:Q29999|",
- "musician": "JB Mpiana",
- "musician_qid": "Q3156867",
+ "key": "Q326768|fact|performed|wd:Q210891|",
+ "musician": "Ed Rush & Optical",
+ "musician_qid": "Q326768",
  "mark": {
   "role": "performed",
-  "place": "wd:Q29999",
-  "reason": "Claude's stage check: database check: The tour stop is the country of the Netherlands, but the item is the Kingdom of the Netherlands, a different entity.",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means the Glastonbury festival, but the item is the town of Glastonbury.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q29999",
+ "matched_to": "Q210891",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Pays-Bas"
+    "Glastonbury"
    ],
-   "matched_label": "Kingdom of the Netherlands",
+   "matched_label": "Glastonbury",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1999 and 2014"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239815797",
-     "n": 75,
-     "sentence": "D' à , JB Mpiana et Wenge BCBG effectuent une série de concerts à Kinshasa, puis partent en tournée à l'étranger avec plus de trente spectacles : France, Belgique, Pays-Bas, Italie, Allemagne, Suisse, Irlande, UK et Canada et trois spectacles au Tchad.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369100364",
+     "n": 29,
+     "sentence": "In addition to many club appearances, Rush and Optical have appeared at festivals, including Glastonbury in 1999 and 2014, and Bestival in 2013.",
      "status": "settled"
     }
    ]

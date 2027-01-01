@@ -1,32 +1,97 @@
 {
- "key": "Q2878315|fact|performed|wd:Q102911|",
- "musician": "Bachir Attar",
- "musician_qid": "Q2878315",
+ "key": "Q213647|link|played_with|wd:Q3184492",
+ "musician": "Barry White",
+ "musician_qid": "Q213647",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q102911",
-  "reason": "Claude's stage check: database check: The sentence says Rotterdam, Holland, so Holland alone is less specific, and the item is the historical region, not the Netherlands.",
+  "type": "played_with",
+  "artist": "wd:Q3184492",
+  "reason": "Claude's stage check: database check: The sentence is only about contracts and production, not about performing together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q102911",
+ "matched_to": "Q3184492",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Holland"
+    "Love Unlimited"
    ],
-   "matched_label": "Holland",
-   "how": "searched",
+   "matched_label": "Love Unlimited",
+   "how": "link",
    "dates": [
-    "July 2010"
+    "1972"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390342827",
-     "n": 23,
-     "sentence": "In July 2010 Bachir and his master musicians group performed again with Ornette Coleman at The North Sea Jazz Festival in Rotterdam, Holland.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 38,
+     "sentence": "In 1972, White got his big break producing a girl group he had discovered called Love Unlimited.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 42,
+     "sentence": "The album, 1972's From A Girl's Point of View We Give to You... Love Unlimited, became the first of White's string of long-titled albums and singles. White produced, wrote and arranged their classic soul ballad \"Walkin' in the Rain with the One I Love\", which climbed to No. 14 in the Billboard Hot 100 Pop chart and No. 6 on the Billboard R&B chart in late 1972.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Love Unlimited"
+   ],
+   "matched_label": "Love Unlimited",
+   "how": "searched",
+   "dates": [
+    "1972"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 49,
+     "sentence": "With his relationship with Uni over and Love Unlimited contract-bound with the label, White was able to switch both his production deal and the group to 20th Century Records.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "teacher_of",
+   "names_as_read": [
+    "Love Unlimited"
+   ],
+   "matched_label": "Love Unlimited",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 38,
+     "sentence": "In 1972, White got his big break producing a girl group he had discovered called Love Unlimited. Formed in imitative style of the Motown girl group the Supremes, the group members had gradually honed their talents with White for two years until they signed contracts with Uni Records.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Love Unlimited"
+   ],
+   "matched_label": "Love Unlimited",
+   "how": "searched",
+   "dates": [
+    "1972"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 42,
+     "sentence": "The album, 1972's From A Girl's Point of View We Give to You... Love Unlimited, became the first of White's string of long-titled albums and singles. White produced, wrote and arranged their classic soul ballad \"Walkin' in the Rain with the One I Love\", which climbed to No. 14 in the Billboard Hot 100 Pop chart and No. 6 on the Billboard R&B chart in late 1972.",
      "status": "settled"
     }
    ]

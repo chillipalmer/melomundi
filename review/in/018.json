@@ -1,30 +1,32 @@
 {
- "key": "Q124565080|fact|formed|wd:Q804607|",
- "musician": "Alleluya Band",
- "musician_qid": "Q124565080",
+ "key": "Q12227879|fact|born|wd:Q4119291|",
+ "musician": "Ali Deek",
+ "musician_qid": "Q12227879",
  "mark": {
-  "role": "formed",
-  "place": "wd:Q804607",
-  "reason": "Claude's stage check: database check: The sentence says the group or its founders are from Balaka, not that the group was founded there.",
+  "role": "born",
+  "place": "wd:Q4119291",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific village of al-Zaytouna within the Ras al-Bassit area.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q804607",
+ "matched_to": "Q4119291",
  "facts": [
   {
-   "role": "formed",
+   "role": "born",
    "names_as_read": [
-    "Balaka"
+    "رأس البسيط"
    ],
-   "matched_label": "Balaka Township",
+   "matched_label": "Ras al-Bassit",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "1971"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1321298305",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=70050390",
      "n": 0,
-     "sentence": "Alleluya Band is a Malawian music group founded by Paul Banda and his brother Lucius Banda from Balaka.",
+     "sentence": "علي الديك (مواليد 1971)، مغني شعبي سوري، ولدَ في منطقة رأس البسيط في قرية الزيتونة في محافظة اللاذقية، لعائلة فنية، فأخويه الفنانين عمار الديك وحسين الديك، واسم علي الديك الحقيقي علي هرمز.",
      "status": "settled"
     }
    ]

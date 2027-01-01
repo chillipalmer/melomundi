@@ -1,32 +1,32 @@
 {
- "key": "Q7705984|fact|died|wd:Q142|",
- "musician": "Teta Lando",
- "musician_qid": "Q7705984",
+ "key": "Q313270|link|work_performed_by|wd:Q554610",
+ "musician": "Jerome Kern",
+ "musician_qid": "Q313270",
  "mark": {
-  "role": "died",
-  "place": "wd:Q142",
-  "reason": "Claude's stage check: database check: The sentence says he died in Paris, but the fact gives only France.",
+  "type": "work_performed_by",
+  "artist": "wd:Q554610",
+  "reason": "Claude's stage check: database check: Rodziński only wished to commission a suite; the sentence does not say he performed a work by Kern.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q142",
+ "matched_to": "Q554610",
  "facts": [
   {
-   "role": "died",
+   "role": "work_performed_by",
    "names_as_read": [
-    "France"
+    "Artur Rodziński"
    ],
-   "matched_label": "France",
+   "matched_label": "Artur Rodziński",
    "how": "link",
    "dates": [
-    "July 14, 2008"
+    "1941"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1285669930",
-     "n": 7,
-     "sentence": "He died in Paris, France, after battling cancer.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393783918",
+     "n": 103,
+     "sentence": "In 1941, the conductor Artur Rodziński wished to commission a symphonic suite from the score, but Kern considered himself a songwriter and not a symphonist.",
      "status": "settled"
     }
    ]

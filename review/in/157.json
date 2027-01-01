@@ -1,37 +1,72 @@
 {
- "key": "Q6305532|fact|performed|wd:Q1481002|",
- "musician": "Maria Alice",
- "musician_qid": "Q6305532",
+ "key": "Q289556|link|performed_work_by|wd:Q293270",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1481002",
-  "reason": "Claude's stage check: database check: The sentences mean the Ritz Club in Lisbon, not the London hotel.",
+  "type": "performed_work_by",
+  "artist": "wd:Q293270",
+  "reason": "Claude's stage check: database check: Daho's song is an adaptation of hers under a new title, which the instructions count as his own work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1481002",
+ "matched_to": "Q293270",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Ritz Club"
+    "Sarah Cracknell"
    ],
-   "matched_label": "The Ritz London",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Sarah Cracknell",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1311711683",
-     "n": 6,
-     "sentence": "She first sang at several Lisbon clubs including Ritz Club and B.Leza.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372833102",
+     "n": 13,
+     "sentence": "Backing vocals on several songs were provided by Lyn Byrd of the Comateens, Sarah Cracknell (who co-wrote \"Les passagers\"), and Elli Medeiros.",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Sarah Cracknell"
+   ],
+   "matched_label": "Sarah Cracknell",
+   "how": "link",
+   "dates": [
+    "1998"
+   ],
+   "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=71456704",
-     "n": 1,
-     "sentence": "Mudou-se para cidade de Lisboa, em 1981, apresentando-se em espectáculos com outros músicos da Diáspora, sendo desde logo presença habitual nos programas das salas lisboetas Ritz Club e B.Leza, entre outros.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 72,
+     "sentence": "En 1998, il publie sa première compilation Singles, qui s'écoule à plus de , incluant l'inédit Le Premier Jour (Du reste de ta vie) (adaptation du titre Ready or Not de Sarah Cracknell).",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Sarah Cracknell"
+   ],
+   "matched_label": "Sarah Cracknell",
+   "how": "link",
+   "dates": [
+    "1996"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372833102",
+     "n": 13,
+     "sentence": "Backing vocals on several songs were provided by Lyn Byrd of the Comateens, Sarah Cracknell (who co-wrote \"Les passagers\"), and Elli Medeiros.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,32 @@
 {
- "key": "Q13016417|fact|born|wd:Q806447|",
- "musician": "Boonyong Ketkhong",
- "musician_qid": "Q13016417",
+ "key": "Q888326|fact|performed|wd:Q14704450|",
+ "musician": "Bob Wills",
+ "musician_qid": "Q888326",
  "mark": {
-  "role": "born",
-  "place": "wd:Q806447",
-  "reason": "Claude's stage check: database check: The sentence names the subdistrict (tambon Wan Sing) within Bang Khun Thian, so the district is less specific than stated.",
+  "role": "performed",
+  "place": "wd:Q14704450",
+  "reason": "Claude's stage check: database check: The sentence means the Municipal Auditorium in Shreveport, Louisiana, but the match is the one in Kansas City.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q806447",
+ "matched_to": "Q14704450",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "จังหวัดพระนคร"
+    "Municipal Auditorium"
    ],
-   "matched_label": "Bang Khun Thian",
-   "how": "correction",
+   "matched_label": "Municipal Auditorium",
+   "how": "searched",
    "dates": [
-    "28 มีนาคม พ.ศ. 2463"
+    "April 3, 1948"
    ],
    "sentences": [
     {
-     "lang": "th",
-     "url": "https://th.wikipedia.org/w/index.php?oldid=13142120",
-     "n": 4,
-     "sentence": "2463 ที่ตำบลวันสิงห์ อำเภอบางขุนเทียน จังหวัดพระนคร เป็นบุตรชายคนโตของนายเที่ยง และนางเขียน เกตุคง บิดามารดามีอาชีพเป็นนักแสดง ซึ่งต้องย้ายสถานที่ประกอบอาชีพบ่อย ๆ เมื่อยังเยาว์จึงอาศัยอยู่กับตาและยายที่จังหวัดสมุทรสาคร ได้รับการศึกษาชั้นต้นที่วัดช่องลม และเริ่มหัดเรียนดนตรีไทยกับละม้าย (หรือทองหล่อ) ซึ่งเป็นครูสอนดนตรี อยู่บ้านข้างวัดหัวแหลม จังหวัดสมุทรสาคร",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393580441",
+     "n": 94,
+     "sentence": "On April 3, 1948, Wills and the Texas Playboys appeared for the inaugural broadcast of the Louisiana Hayride on KWKH, broadcasting from the Municipal Auditorium in Shreveport, Louisiana.",
      "status": "settled"
     }
    ]

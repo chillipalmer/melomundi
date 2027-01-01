@@ -1,30 +1,32 @@
 {
- "key": "Q2209390|link|collaborated|wd:Q1531410",
- "musician": "Sabahat Akkiraz",
- "musician_qid": "Q2209390",
+ "key": "Q47871|link|played_with|wd:Q7243006",
+ "musician": "Green Day",
+ "musician_qid": "Q47871",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1531410",
-  "reason": "Claude's stage check: database check: Mercan Dede is only credited with arrangements, which do not count as collaboration.",
+  "type": "played_with",
+  "artist": "wd:Q7243006",
+  "reason": "Claude's stage check: database check: The sentence names Kevin Preston, a person, not the band Prima Donna.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1531410",
+ "matched_to": "Q7243006",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "played_with",
    "names_as_read": [
-    "Mercan Dede"
+    "Kevin Preston"
    ],
-   "matched_label": "Mercan Dede",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Prima Donna",
+   "how": "searched",
+   "dates": [
+    "2019–present"
+   ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38714362",
-     "n": 24,
-     "sentence": "Mercan Dede'nin düzenlemeleri ile “Tevhid”, “Kerbela” gibi parçaları yeniden yorumladı.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394183869",
+     "n": 382,
+     "sentence": "* Kevin Preston&nbsp;– guitar, backing vocals (2019–present)",
      "status": "settled"
     }
    ]

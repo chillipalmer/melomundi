@@ -1,0 +1,36 @@
+{
+ "key": "Q233718|fact|performed|wd:Q220|",
+ "musician": "Leontyne Price",
+ "musician_qid": "Q233718",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q220",
+  "reason": "Claude's stage check: database check: The sentence only says \"that festival\" and never names Rome.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q220",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Rome"
+   ],
+   "matched_label": "Rome",
+   "how": "searched",
+   "dates": [
+    "1954",
+    "April 14, 1954"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394079486",
+     "n": 214,
+     "sentence": "At that festival she notably performed Lou Harrison's \"Air\" from his 1952 opera Rapunzel with a chamber orchestra led by Carlos Surinach.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

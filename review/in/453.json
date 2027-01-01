@@ -1,0 +1,35 @@
+{
+ "key": "Q640008|link|has_member|wd:Q475075",
+ "musician": "Sleeper",
+ "musician_qid": "Q640008",
+ "mark": {
+  "type": "has_member",
+  "artist": "wd:Q475075",
+  "reason": "Claude's stage check: database check: The sentence names the person Chris Giammalvo, but the item is a band, Eve's Plum.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q475075",
+ "facts": [
+  {
+   "role": "has_member",
+   "names_as_read": [
+    "Chris Giammalvo"
+   ],
+   "matched_label": "Eve's Plum",
+   "how": "searched",
+   "dates": [
+    "1997"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387655430",
+     "n": 56,
+     "sentence": "* Chris Giammalvo – bass guitar (1997)",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

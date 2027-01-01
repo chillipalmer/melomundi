@@ -1,32 +1,30 @@
 {
- "key": "Q554299|fact|born|wd:Q201101|",
- "musician": "Birol Topaloğlu",
- "musician_qid": "Q554299",
+ "key": "Q5730048|fact|performed|wd:Q8810|",
+ "musician": "Blas Durán",
+ "musician_qid": "Q5730048",
  "mark": {
-  "role": "born",
-  "place": "wd:Q201101",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Pazar, in Rize.",
+  "role": "performed",
+  "place": "wd:Q8810",
+  "reason": "Claude's stage check: database check: The item is the city in Spain, but the list of countries means the Caribbean nation of Grenada.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q201101",
+ "matched_to": "Q8810",
  "facts": [
   {
-   "role": "born",
+   "role": "performed",
    "names_as_read": [
-    "Rize"
+    "Granada"
    ],
-   "matched_label": "Rize",
+   "matched_label": "Granada",
    "how": "searched",
-   "dates": [
-    "1965"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390675880",
-     "n": 0,
-     "sentence": "Birol Topaloğlu (b.1965, Pazar, Rize) is a Turkish folk musician and activist of Laz ancestry.",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=158594347",
+     "n": 29,
+     "sentence": "Al principio de diciembre del mismo año sale su cuarta gira, actuando para varios países como, Bahamas, Costa Rica, El salvador, Granada, Curazao, Guatemala, Hondura, Bonaire, San Thomas, Jamaica, Panamá, Aruba, Chile, y Ecuador.",
      "status": "settled"
     }
    ]

@@ -1,72 +1,32 @@
 {
- "key": "Q2091045|link|played_with|wd:Q2920263",
- "musician": "Yehoram Gaon",
- "musician_qid": "Q2091045",
+ "key": "Q698537|fact|died|wd:Q16|",
+ "musician": "Joseph Koo",
+ "musician_qid": "Q698537",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q2920263",
-  "reason": "Claude's stage check: database check: Benayoun wrote and composed the album's songs; the sentence does not say they performed together.",
+  "role": "died",
+  "place": "wd:Q16",
+  "reason": "Claude's stage check: database check: The sentence gives Richmond, but the fact says only Canada.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2920263",
+ "matched_to": "Q16",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "עמיר בניון"
+    "Canada"
    ],
-   "matched_label": "Amir Benayoun",
-   "how": "link",
+   "matched_label": "Canada",
+   "how": "searched",
    "dates": [
-    "2013"
+    "3 January 2023"
    ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44467941",
-     "n": 92,
-     "sentence": "באותה שנה יצא אלבומו \"כביום היוולדי\", שאת כל שיריו כתב והלחין עמיר בניון.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "performed_work_by",
-   "names_as_read": [
-    "עמיר בניון"
-   ],
-   "matched_label": "Amir Benayoun",
-   "how": "link",
-   "dates": [
-    "2013"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44467941",
-     "n": 92,
-     "sentence": "באותה שנה יצא אלבומו \"כביום היוולדי\", שאת כל שיריו כתב והלחין עמיר בניון.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "עמיר בניון"
-   ],
-   "matched_label": "Amir Benayoun",
-   "how": "link",
-   "dates": [
-    "2013"
-   ],
-   "sentences": [
-    {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44467941",
-     "n": 92,
-     "sentence": "באותה שנה יצא אלבומו \"כביום היוולדי\", שאת כל שיריו כתב והלחין עמיר בניון.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1383386711",
+     "n": 23,
+     "sentence": "Koo died in Richmond, Canada on 3 January 2023, at age 91.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,33 @@
+{
+ "key": "Q848873|link|performed_work_by|wd:Q1041744",
+ "musician": "Takuro Yoshida",
+ "musician_qid": "Q848873",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q1041744",
+  "reason": "Claude's stage check: database check: The sentence only says Imawano disliked Takuro and left early, not that Takuro performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q1041744",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "忌野清志郎"
+   ],
+   "matched_label": "Kiyoshiro Imawano",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112361148",
+     "n": 1100,
+     "sentence": "忌野清志郎は当時、拓郎が嫌いで出番が終わると顔も見ないで帰っていたという。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

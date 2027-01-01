@@ -1,0 +1,43 @@
+{
+ "key": "Q11307978|fact|performed|wd:Q3280212|",
+ "musician": "Sugar Babe",
+ "musician_qid": "Q11307978",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q3280212",
+  "reason": "Claude's stage check: database check: The sentence means the hall in Ochanomizu, while the matched item is placed at the later building in Ebisu.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q3280212",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "日仏会館"
+   ],
+   "matched_label": "Maison franco-japonaise",
+   "how": "link",
+   "dates": [
+    "6月21日",
+    "10月31日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=109997116",
+     "n": 222,
+     "sentence": "* 6月21日、“7TH ステッチ・コンサート イシバシ・オン・ザ・ロック”にゲスト出演（御茶ノ水・日仏会館 共演：スモーキー・メディスン、他アマチュア・バンド）。",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=109997116",
+     "n": 556,
+     "sentence": "* 10月31日、石橋楽器“ステッチコンテスト・グランプリ”にゲスト出演（御茶ノ水・日仏会館）。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

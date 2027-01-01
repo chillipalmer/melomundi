@@ -1,40 +1,32 @@
 {
- "key": "Q5908962|link|performed_work_by|wd:Q307786",
- "musician": "Hossam Ramzy",
- "musician_qid": "Q5908962",
+ "key": "Q354883|fact|performed|wd:Q4930444|",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q307786",
-  "reason": "Claude's stage check: database check: Hafez is known as the singer of the song, and the sentences do not say he wrote it.",
+  "role": "performed",
+  "place": "wd:Q4930444",
+  "reason": "Claude's stage check: database check: The sentence only says a documentary about Hines was filmed at Blues Alley, not that he performed there.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q307786",
+ "matched_to": "Q4930444",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "Abdel Halim Hafez",
-    "Abdul Halim Hafiz"
+    "Blues Alley"
    ],
-   "matched_label": "Abdelhalim Hafez",
+   "matched_label": "Blues Alley",
    "how": "link",
    "dates": [
-    "1994"
+    "1975"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
-     "n": 14,
-     "sentence": "In 2000, Timbaland sampled his version of \"Khosara\", an Egyptian song by Abdel Halim Hafez, for the Jay-Z song \"Big Pimpin'\".",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
-     "n": 27,
-     "sentence": "*1994 - Best of Abdul Halim Hafiz (ARC Music)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 142,
+     "sentence": "In 1975, Hines was the subject of an hour-long television documentary film made by ATV (for Britain's commercial ITV channel), out-of-hours at the Blues Alley nightclub in Washington, DC.",
      "status": "settled"
     }
    ]

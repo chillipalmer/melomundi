@@ -1,0 +1,33 @@
+{
+ "key": "Q730158|fact|recorded|wd:Q36091|",
+ "musician": "The Human League",
+ "musician_qid": "Q730158",
+ "mark": {
+  "role": "recorded",
+  "place": "wd:Q36091",
+  "reason": "Claude's stage check: database check: The sentence only says the band was flown to Minneapolis, not that they recorded there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q36091",
+ "facts": [
+  {
+   "role": "recorded",
+   "names_as_read": [
+    "Minneapolis"
+   ],
+   "matched_label": "Minneapolis",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394061154",
+     "n": 164,
+     "sentence": "Virgin flew the entire band to Minneapolis.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,30 +1,48 @@
 {
- "key": "Q25695055|link|played_with|wd:Q28497874",
- "musician": "Alain Makaba",
- "musician_qid": "Q25695055",
+ "key": "Q3195885|fact|performed|wd:Q159|",
+ "musician": "Alexander Novikov",
+ "musician_qid": "Q3195885",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q28497874",
-  "reason": "Claude's stage check: database check: The sentence only says Watanabe later joined a group as a reserve musician, not that Makaba played with him.",
+  "role": "performed",
+  "place": "wd:Q159",
+  "reason": "Claude's stage check: database check: РОССИЯ here is the name of a concert hall (ГЦКЗ «Россия»), not the country.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q28497874",
+ "matched_to": "Q159",
  "facts": [
   {
-   "role": "played_with",
+   "role": "performed",
    "names_as_read": [
-    "Héritier Watanabe"
+    "Россия"
    ],
-   "matched_label": "Héritier Watanabe",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Russia",
+   "how": "searched",
+   "dates": [
+    "30 октября 2003",
+    "31 октября 2004",
+    "31 октября 2005"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234297509",
-     "n": 24,
-     "sentence": "Par la suite, de nouveaux musiciens de réserve sont intégrés au groupe comme Jules Kibens, Rio Kazadi, Héritier Watanabe, Chai Ngenge, Alba Accompagnero et Sunda Bass.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155283673",
+     "n": 128,
+     "sentence": "* 2004 — Юбилейный (Концерт в ГЦКЗ «РОССИЯ» 30 октября 2003 г., 2 CD)",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155283673",
+     "n": 130,
+     "sentence": "20 лет (Концерт в ГЦКЗ «РОССИЯ» 31 октября 2004 г., 2 CD",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155283673",
+     "n": 131,
+     "sentence": "* 2006 — Сергей Есенин — 110 лет (Концерт в ГЦКЗ «РОССИЯ» 31 октября 2005 г., 2 CD)",
      "status": "settled"
     }
    ]

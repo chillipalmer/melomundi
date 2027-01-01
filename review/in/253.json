@@ -1,32 +1,30 @@
 {
- "key": "Q2920291|link|performed_work_by|wd:Q258991",
- "musician": "Zehava Ben",
- "musician_qid": "Q2920291",
+ "key": "Q272913|link|played_with|wd:Q6266037",
+ "musician": "Kitty Wells",
+ "musician_qid": "Q272913",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q258991",
-  "reason": "Claude's stage check: database check: The sentence says she covered songs known from the singer Argov, not that he wrote them.",
+  "type": "played_with",
+  "artist": "wd:Q6266037",
+  "reason": "Claude's stage check: database check: The sentence only says how the duo was formed, not that Wells performed with them.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q258991",
+ "matched_to": "Q6266037",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "זוהר ארגוב"
+    "Johnnie & Jack"
    ],
-   "matched_label": "Zohar Argov",
-   "how": "link",
-   "dates": [
-    "1998"
-   ],
+   "matched_label": "Johnnie & Jack",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44260759",
-     "n": 39,
-     "sentence": "ב-1998 הוציאה אלבום משולש, \"זהבה בן שרה זהר ארגוב\", בו חידשה את שיריו של זוהר ארגוב.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379519205",
+     "n": 15,
+     "sentence": "Soon, Wright met Jack Anglin (who married Johnnie's sister Louise), and they became the duo Johnnie & Jack.",
      "status": "settled"
     }
    ]

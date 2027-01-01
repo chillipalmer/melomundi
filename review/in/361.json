@@ -1,0 +1,35 @@
+{
+ "key": "Q3445841|fact|performed|wd:Q597948|",
+ "musician": "Nedžad Salković",
+ "musician_qid": "Q3445841",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q597948",
+  "reason": "Claude's stage check: database check: The concert was in the National Theatre in Tuzla, not Sarajevo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q597948",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Narodno pozorište"
+   ],
+   "matched_label": "Sarajevo National Theatre",
+   "how": "searched",
+   "dates": [
+    "1. oktobra 2018"
+   ],
+   "sentences": [
+    {
+     "lang": "bs",
+     "url": "https://bs.wikipedia.org/w/index.php?oldid=3946628",
+     "n": 44,
+     "sentence": "Povodom 60 godina umjetničkog rada, 1. oktobra 2018. održao je svečani koncert u Narodnom pozorištu u Tuzli.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

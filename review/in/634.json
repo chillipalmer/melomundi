@@ -1,0 +1,43 @@
+{
+ "key": "Q4459467|fact|active|wd:Q1874|",
+ "musician": "Willi Tokarev",
+ "musician_qid": "Q4459467",
+ "mark": {
+  "role": "active",
+  "place": "wd:Q1874",
+  "reason": "Claude's stage check: database check: The sentence means a restaurant called Odessa in Brighton Beach, not the city in Ukraine.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1874",
+ "facts": [
+  {
+   "role": "active",
+   "names_as_read": [
+    "Odessa",
+    "Одесса"
+   ],
+   "matched_label": "Odesa",
+   "how": "searched",
+   "dates": [
+    "1980-х годах"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387341913",
+     "n": 29,
+     "sentence": "Tokarev worked as a singer in three big Russian-speaking restaurants on Brighton Beach: Sadko, Primorsky, and Odessa.",
+     "status": "settled"
+    },
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154645557",
+     "n": 22,
+     "sentence": "В 1980-х годах работал в русском ресторане «Садко», а потом в ресторанах «Приморский» и «Одесса», ему аккомпанировала Ирина Ола.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

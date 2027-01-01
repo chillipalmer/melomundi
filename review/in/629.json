@@ -1,0 +1,33 @@
+{
+ "key": "Q251287|fact|performed|wd:Q6326461|",
+ "musician": "Waylon Jennings",
+ "musician_qid": "Q251287",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q6326461",
+  "reason": "Claude's stage check: database check: The sentence means the station KDAV, but the match is KBZO, a different Lubbock station.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q6326461",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "KDAV"
+   ],
+   "matched_label": "KBZO",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393729679",
+     "n": 64,
+     "sentence": "Jennings, and other local musicians, often performed at country radio station KDAV.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

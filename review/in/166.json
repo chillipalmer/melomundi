@@ -1,30 +1,30 @@
 {
- "key": "Q3291250|fact|lived|wd:Q1011|",
- "musician": "Mariana Ramos",
- "musician_qid": "Q3291250",
+ "key": "Q3066833|fact|performed|wd:Q810|",
+ "musician": "Fares Karam",
+ "musician_qid": "Q3066833",
  "mark": {
-  "role": "lived",
-  "place": "wd:Q1011",
-  "reason": "Claude's stage check: database check: The sentence names the neighbourhood of Monte Sossego, and the fact gives only Cape Verde.",
+  "role": "performed",
+  "place": "wd:Q810",
+  "reason": "Claude's stage check: database check: The entry names the Fuheis festival in Jordan, so Jordan alone is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1011",
+ "matched_to": "Q810",
  "facts": [
   {
-   "role": "lived",
+   "role": "performed",
    "names_as_read": [
-    "Cap-Vert"
+    "الأردن"
    ],
-   "matched_label": "Cape Verde",
+   "matched_label": "Jordan",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236296270",
-     "n": 1,
-     "sentence": "Née à Dakar, elle vit au Cap-Vert dans le quartier populaire de Monte Sossego, élevée par sa grand-mère, à qui elle dédiera d’ailleurs son album, « Bibia ».",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75579942",
+     "n": 9,
+     "sentence": "* مهرجان الفحيص الأردن",
      "status": "settled"
     }
    ]

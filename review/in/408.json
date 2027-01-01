@@ -1,0 +1,35 @@
+{
+ "key": "Q4165372|fact|performed|wd:Q200959|",
+ "musician": "Rahbani brothers",
+ "musician_qid": "Q4165372",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q200959",
+  "reason": "Claude's stage check: database check: The sentence credits only Fairuz at the Carnegie Hall concert and does not say the brothers performed.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q200959",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Carnegie Hall"
+   ],
+   "matched_label": "Carnegie Hall",
+   "how": "link",
+   "dates": [
+    "June 6, 1971"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392200306",
+     "n": 24,
+     "sentence": "However, after a concert of June 6, 1971 at Carnegie Hall, Fairuz proved that she could be a viable artist abroad.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

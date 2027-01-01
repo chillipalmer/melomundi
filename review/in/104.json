@@ -1,30 +1,52 @@
 {
- "key": "Q5639818|fact|born|wd:Q765793|",
- "musician": "Haj Qorban Soleimani",
- "musician_qid": "Q5639818",
+ "key": "Q324346|link|collaborated|wd:Q1154114",
+ "musician": "DJ Zinc",
+ "musician_qid": "Q324346",
  "mark": {
-  "role": "born",
-  "place": "wd:Q765793",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace, the village of Aliabad near Quchan.",
+  "type": "collaborated",
+  "artist": "wd:Q1154114",
+  "reason": "Claude's stage check: database check: The single pairs two separate tracks, one by each DJ, not a joint work.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q765793",
+ "matched_to": "Q1154114",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "قوچان"
+    "DJ Hype"
    ],
-   "matched_label": "Quchan",
+   "matched_label": "DJ Hype",
    "how": "link",
-   "dates": [],
+   "dates": [
+    "2001"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44780655",
-     "n": 1,
-     "sentence": "حاج قربان در قوچان و در روستای علی‌آباد قوچان زاده شد.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368374162",
+     "n": 23,
+     "sentence": "* \"Casino Royale\" (DJ Zinc) / \"Dead A's\" (DJ Hype) (2001) – UK No. 58 †",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "DJ Hype"
+   ],
+   "matched_label": "DJ Hype",
+   "how": "link",
+   "dates": [
+    "1996 to 2002"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1368374162",
+     "n": 8,
+     "sentence": "Zinc produced and DJ'd as part of the Ganja Kru and True Playaz collectives, often in association with DJ Hype from 1996 to 2002.",
      "status": "settled"
     }
    ]

@@ -1,0 +1,35 @@
+{
+ "key": "Q319693|fact|born|wd:Q189074|",
+ "musician": "Oscar Hammerstein II",
+ "musician_qid": "Q319693",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q189074",
+  "reason": "Claude's stage check: database check: The sentence states West 125th Street in Harlem, but the fact says only Harlem.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q189074",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Harlem"
+   ],
+   "matched_label": "Harlem",
+   "how": "searched",
+   "dates": [
+    "July 12, 1895"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389383798",
+     "n": 7,
+     "sentence": "Oscar Greeley Clendenning Hammerstein II was born on West 125th Street in Harlem, New York, the son of theatrical manager William Hammerstein and his wife Alice ( Nimmo).",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

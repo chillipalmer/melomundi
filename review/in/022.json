@@ -1,30 +1,30 @@
 {
- "key": "Q2847091|fact|performed|wd:Q1009|",
- "musician": "André-Marie Tala",
- "musician_qid": "Q2847091",
+ "key": "Q473945|link|has_member|wd:Q7572476",
+ "musician": "Amon Düül",
+ "musician_qid": "Q473945",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1009",
-  "reason": "Claude's stage check: database check: The sentence gives the more specific place Douala, but the fact says only Cameroon.",
+  "type": "has_member",
+  "artist": "wd:Q7572476",
+  "reason": "Claude's stage check: database check: The sentence means the bassist Dave Anderson, but the match is the band Space Ritual.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1009",
+ "matched_to": "Q7572476",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Cameroun"
+    "Dave Anderson"
    ],
-   "matched_label": "Cameroon",
-   "how": "searched",
+   "matched_label": "Space Ritual",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234331658",
-     "n": 41,
-     "sentence": "La célébration commence avec la sortie de son album Trajectoire et se poursuit avec une série de spectacles : le à Douala Bercy au Cameroun, le à l'Olympia Bruno Coquatrix à Paris en France, le à Montréal au Canada, le à Washington aux Etats-Unis et le au centre culturel d'Uccle à Bruxelles en Belgique.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392478929",
+     "n": 50,
+     "sentence": "After a spell with Hawkwind, Amon Düül II's original bassist Dave Anderson formed a short-lived band called Amon Din with drummer John Lingwood, ex-Hawkwind guitarist Huw Lloyd-Langton and John Butler in 1971–2.",
      "status": "settled"
     }
    ]

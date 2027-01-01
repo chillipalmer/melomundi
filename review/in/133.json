@@ -1,32 +1,30 @@
 {
- "key": "Q3217752|fact|composed|wd:Q1009|",
- "musician": "Lambo Sandjo Pierre Roger",
- "musician_qid": "Q3217752",
+ "key": "Q913059|link|has_member|wd:Q5336399",
+ "musician": "El Gran Combo de Puerto Rico",
+ "musician_qid": "Q913059",
  "mark": {
-  "role": "composed",
-  "place": "wd:Q1009",
-  "reason": "Claude's stage check: database check: The sentence says the song was about Cameroon's constitution, not that it was written there.",
+  "type": "has_member",
+  "artist": "wd:Q5336399",
+  "reason": "Claude's stage check: database check: The item is a country guitarist born in 1968, not the founding member of El Gran Combo.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1009",
+ "matched_to": "Q5336399",
  "facts": [
   {
-   "role": "composed",
+   "role": "has_member",
    "names_as_read": [
-    "Cameroon"
+    "Eddie Pérez"
    ],
-   "matched_label": "Cameroon",
+   "matched_label": "Eddie Perez",
    "how": "searched",
-   "dates": [
-    "1985"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1354339213",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=175418839",
      "n": 6,
-     "sentence": "The song denounced the proposed amendment of Cameroon's constitutional clause, which limited presidents to two seven-year terms.",
+     "sentence": "Los miembros iniciales eran Joseíto Mateo, Rafael Ithier, Eddie Pérez, Héctor Santos, Rogelio \"Kito\" Vélez, Víctor Pérez, Martín Quiñones, Miguel Cruz, Milton Correa y Roberto Roena.",
      "status": "settled"
     }
    ]

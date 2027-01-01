@@ -1,30 +1,30 @@
 {
- "key": "Q2183365|fact|performed|wd:Q2968476|",
- "musician": "Le Grand Kallé et l'African Jazz",
- "musician_qid": "Q2183365",
+ "key": "Q11182488|fact|lived|wd:Q12496653|",
+ "musician": "Ellya Khadam",
+ "musician_qid": "Q11182488",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q2968476",
-  "reason": "Claude's stage check: database check: The sentence means the Château de Beaulieu in Mons, Belgium, but the item is a castle in Lausanne, Switzerland.",
+  "role": "lived",
+  "place": "wd:Q12496653",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific Kampung Kawikawi within Manggarai as the childhood home.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2968476",
+ "matched_to": "Q12496653",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "Château de Beaulieu"
+    "Manggarai"
    ],
-   "matched_label": "Beaulieu Castle",
-   "how": "searched",
+   "matched_label": "Manggarai",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393806928",
-     "n": 59,
-     "sentence": "The band continued to perform widely in Belgium, including at Les Anges Noirs, the Eden dance hall, and the Château de Beaulieu in Mons, and gave a concert in Hilversum, the Netherlands.",
+     "lang": "id",
+     "url": "https://id.wikipedia.org/w/index.php?oldid=30326222",
+     "n": 14,
+     "sentence": "Ellya menjalani masa kecil di Kampung Kawikawi, Manggarai, Jakarta Selatan.",
      "status": "settled"
     }
    ]

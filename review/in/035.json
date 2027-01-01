@@ -1,32 +1,30 @@
 {
- "key": "Q660599|link|played_with|wd:Q174961",
- "musician": "Arif Sağ",
- "musician_qid": "Q660599",
+ "key": "Q213647|fact|lived|wd:Q587064|",
+ "musician": "Barry White",
+ "musician_qid": "Q213647",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q174961",
-  "reason": "Claude's stage check: database check: He only arranged a track on her album; arranging is not playing together.",
+  "role": "lived",
+  "place": "wd:Q587064",
+  "reason": "Claude's stage check: database check: The sentence states the more specific Watts neighborhood, but the fact says only South Los Angeles.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q174961",
+ "matched_to": "Q587064",
  "facts": [
   {
-   "role": "played_with",
+   "role": "lived",
    "names_as_read": [
-    "Şevval Sam"
+    "South Los Angeles"
    ],
-   "matched_label": "Şevval Sam",
+   "matched_label": "South Los Angeles",
    "how": "link",
-   "dates": [
-    "2015"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38570412",
-     "n": 187,
-     "sentence": "2015 yılında Şevval Sam'ın Toprak Kokusu adlı yedinci albümünde \"O Yar Gelir\" adlı parçanın düzenlemelerini yaptı.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388024475",
+     "n": 9,
+     "sentence": "White grew up in the Watts neighborhood of South Los Angeles, California, listening to his mother's classical music collection.",
      "status": "settled"
     }
    ]

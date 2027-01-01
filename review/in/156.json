@@ -1,30 +1,30 @@
 {
- "key": "Q1760208|link|collaborated|wd:Q1280506",
- "musician": "Mahotella Queens",
- "musician_qid": "Q1760208",
+ "key": "Q289556|link|performed_work_by|wd:Q44634",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q1280506",
-  "reason": "Claude's stage check: database check: The sentence only says Nkosi secured a festival appearance for other acts and does not mention the Mahotella Queens.",
+  "type": "performed_work_by",
+  "artist": "wd:Q44634",
+  "reason": "Claude's stage check: database check: Nico sang Chelsea Girls but did not write it, so it is not a work written by her.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1280506",
+ "matched_to": "Q44634",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed_work_by",
    "names_as_read": [
-    "West Nkosi"
+    "Nico"
    ],
-   "matched_label": "West Nkosi",
-   "how": "searched",
+   "matched_label": "Nico",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1368396561",
-     "n": 40,
-     "sentence": "Hoping to build on the recent success experienced by Ladysmith Black Mambazo through their work in the Graceland project, West Nkosi was able to secure an appearance at a French music festival for Mahlathini, Amaswazi Emvelo and the Makgona Tsohle Band in March 1987.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 112,
+     "sentence": "Cette tournée, qui se joue à guichets fermés, passe par l'Olympia du 3 au et au Koko de Londres le , avant de se terminer à Rennes où il est rejoint sur scène par Philippe Pascal (du groupe Marquis de Sade) pour interpréter Chelsea Girls de Nico.",
      "status": "settled"
     }
    ]

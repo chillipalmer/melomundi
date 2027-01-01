@@ -1,30 +1,30 @@
 {
- "key": "Q3291250|fact|performed|wd:Q29999|",
- "musician": "Mariana Ramos",
- "musician_qid": "Q3291250",
+ "key": "Q3066833|fact|performed|wd:Q858|",
+ "musician": "Fares Karam",
+ "musician_qid": "Q3066833",
  "mark": {
   "role": "performed",
-  "place": "wd:Q29999",
-  "reason": "Claude's stage check: database check: The tour was in the Netherlands, the country in Europe, not the transcontinental Kingdom.",
+  "place": "wd:Q858",
+  "reason": "Claude's stage check: database check: The line is a bare title-like phrase naming Syria and does not say he performed there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q29999",
+ "matched_to": "Q858",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "Pays Bas"
+    "سوريا"
    ],
-   "matched_label": "Kingdom of the Netherlands",
-   "how": "searched",
+   "matched_label": "Syria",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236296270",
-     "n": 12,
-     "sentence": "S’ensuit avec son troisième album «Mornador» sorti en , une tournée remarquée par la presse, en France, en Belgique, en Italie, aux Pays Bas et en Allemagne.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75579942",
+     "n": 10,
+     "sentence": "* المحبة و السلام سوريا",
      "status": "settled"
     }
    ]

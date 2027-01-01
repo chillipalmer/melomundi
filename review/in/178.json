@@ -1,30 +1,37 @@
 {
- "key": "Q254457|fact|studied|wd:Q1936057|",
- "musician": "Okay Temiz",
- "musician_qid": "Q254457",
+ "key": "Q508202|fact|performed|wd:Q1857178|",
+ "musician": "George Jones",
+ "musician_qid": "Q508202",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1936057",
-  "reason": "Claude's stage check: database check: The Tophane Art Institute was a trade school, not the Mimar Sinan Fine Arts University.",
+  "role": "performed",
+  "place": "wd:Q1857178",
+  "reason": "Claude's stage check: database check: KRIC is a radio station in Beaumont, Texas, not the airport in Virginia.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1936057",
+ "matched_to": "Q1857178",
  "facts": [
   {
-   "role": "studied",
+   "role": "performed",
    "names_as_read": [
-    "Tophane Art Institute"
+    "KRIC"
    ],
-   "matched_label": "Mimar Sinan Fine Arts University",
-   "how": "link",
+   "matched_label": "Richmond International Airport",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1374241890",
-     "n": 2,
-     "sentence": "Temiz, who began playing professionally in 1955, studied at the Ankara Conservatory and at the Tophane Art Institute.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396346",
+     "n": 3,
+     "sentence": "Born in the Big Thicket region of East Texas, Jones began learning the guitar at the age of nine and by the age of 16 began performing on KTXJ in Jasper, moving to KRIC in Beaumont the following year.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396346",
+     "n": 38,
+     "sentence": "He moved to the KRIC radio station, and during an afternoon show there met his idol, Hank Williams (\"I just stared,\" he later wrote).",
      "status": "settled"
     }
    ]

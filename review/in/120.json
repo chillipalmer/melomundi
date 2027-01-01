@@ -1,73 +1,30 @@
 {
- "key": "Q3156867|link|influenced_by|wd:Q736274",
- "musician": "JB Mpiana",
- "musician_qid": "Q3156867",
+ "key": "Q721943|fact|performed|wd:Q1018680|",
+ "musician": "Eddy Arnold",
+ "musician_qid": "Q721943",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q736274",
-  "reason": "Claude's stage check: database check: Papa Wemba is called his idol, but no influence on his music is stated.",
+  "role": "performed",
+  "place": "wd:Q1018680",
+  "reason": "Claude's stage check: database check: The sentence means the Coconut Grove in Los Angeles, but the item is the Miami neighbourhood.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q736274",
+ "matched_to": "Q1018680",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "performed",
    "names_as_read": [
-    "Papa Wemba"
+    "Coconut Grove"
    ],
-   "matched_label": "Papa Wemba",
-   "how": "link",
+   "matched_label": "Coconut Grove",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239815797",
-     "n": 45,
-     "sentence": "Il est composé de 10 titres au beat très festif tels que « Ndombolo », « I love you », « Recto verso », « Masuwa », « Bana Lunda » ainsi qu'un featuring avec, son idole de toujours, Papa Wemba, sur le titre Cavalier solitaire.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "influenced_by",
-   "names_as_read": [
-    "Papa Wemba"
-   ],
-   "matched_label": "Papa Wemba",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239815797",
-     "n": 45,
-     "sentence": "Il est composé de 10 titres au beat très festif tels que « Ndombolo », « I love you », « Recto verso », « Masuwa », « Bana Lunda » ainsi qu'un featuring avec, son idole de toujours, Papa Wemba, sur le titre Cavalier solitaire.",
-     "status": "settled"
-    },
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239815797",
-     "n": 85,
-     "sentence": "À cette occasion, JB Mpiana reçoit pour la cinquième fois le prix de meilleur chanteur de la RD Congo, égalant le record détenu par son idole Papa Wemba.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Papa Wemba"
-   ],
-   "matched_label": "Papa Wemba",
-   "how": "link",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239815797",
-     "n": 45,
-     "sentence": "Il est composé de 10 titres au beat très festif tels que « Ndombolo », « I love you », « Recto verso », « Masuwa », « Bana Lunda » ainsi qu'un featuring avec, son idole de toujours, Papa Wemba, sur le titre Cavalier solitaire.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377949170",
+     "n": 44,
+     "sentence": "He performed in Carnegie Hall for two concerts, and in the Coconut Grove in Los Angeles.",
      "status": "settled"
     }
    ]

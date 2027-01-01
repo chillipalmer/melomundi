@@ -1,37 +1,32 @@
 {
- "key": "Q1368257|fact|lived|wd:Q5465|",
- "musician": "Madosini",
- "musician_qid": "Q1368257",
+ "key": "Q289556|fact|lived|wd:Q94477|",
+ "musician": "Étienne Daho",
+ "musician_qid": "Q289556",
  "mark": {
   "role": "lived",
-  "place": "wd:Q5465",
-  "reason": "Claude's stage check: database check: The sentences name the more specific Langa, Cape Town, and the fact gives only Cape Town.",
+  "place": "wd:Q94477",
+  "reason": "Claude's stage check: database check: Maurepas here is a district of Rennes, not the commune in Yvelines.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q5465",
+ "matched_to": "Q94477",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Cape Town"
+    "Maurepas"
    ],
-   "matched_label": "Cape Town",
+   "matched_label": "Maurepas",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1964"
+   ],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379483021",
-     "n": 11,
-     "sentence": "Though she spent nearly two decades in Langa, Cape Town, Madosini maintained strong ties to her cultural roots in the village of Mkhankatho, Libode district.",
-     "status": "settled"
-    },
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1379483021",
-     "n": 21,
-     "sentence": "Despite her success, Madosini remained committed to her cultural roots, dividing her time between her home in Langa, Cape Town, and Mkhankatho, where she supported her large extended family.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242040142",
+     "n": 14,
+     "sentence": "À la fin de l'année 1964, le mari de sa tante est muté à Rennes, ville dans laquelle sa mère et ses deux sœurs le retrouvent et s'installent (dans une cité du quartier de Maurepas).",
      "status": "settled"
     }
    ]

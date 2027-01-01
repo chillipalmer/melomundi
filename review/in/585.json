@@ -1,0 +1,33 @@
+{
+ "key": "Q51023|fact|performed|wd:Q2946|",
+ "musician": "Vanessa Paradis",
+ "musician_qid": "Q51023",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2946",
+  "reason": "Claude's stage check: database check: The sentence names the more specific opera house (L'Opéra) of the palace.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2946",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Palace of Versailles"
+   ],
+   "matched_label": "Palace of Versailles",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393129977",
+     "n": 49,
+     "sentence": "The album was recorded at L'Opéra of the Palace of Versailles during her Vanessa Paradis Concert Acoustique Tour.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

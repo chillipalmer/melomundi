@@ -1,30 +1,30 @@
 {
- "key": "Q739740|link|influenced_by|wd:Q334947",
- "musician": "Gabin Dabiré",
- "musician_qid": "Q739740",
+ "key": "Q3011956|fact|performed|wd:Q3561|",
+ "musician": "Dahmane Ben Achour",
+ "musician_qid": "Q3011956",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q334947",
-  "reason": "Claude's stage check: database check: The sentence only says his style reflects traditions associated with such musicians, not that Touré influenced him.",
+  "role": "performed",
+  "place": "wd:Q3561",
+  "reason": "Claude's stage check: database check: The sentence gives El-Achour as the place, so Algiers is less specific.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q334947",
+ "matched_to": "Q3561",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Ali Farka Toure"
+    "Alger"
    ],
-   "matched_label": "Ali Farka Touré",
+   "matched_label": "Algiers",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1384860491",
-     "n": 22,
-     "sentence": "His acoustic guitar style reflects traditions associated prominent African musicians such as Jean Bosco Mwenda, S.E. Rogie and Ali Farka Toure.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=223793860",
+     "n": 17,
+     "sentence": "Cet artiste apprécié par les connaisseurs, donna son dernier spectacle en à El-Achour (Alger).",
      "status": "settled"
     }
    ]

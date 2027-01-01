@@ -1,0 +1,33 @@
+{
+ "key": "Q4413381|fact|born|wd:Q10741620|",
+ "musician": "Saida Karoli",
+ "musician_qid": "Q4413381",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q10741620",
+  "reason": "Claude's stage check: database check: The sentence gives the village Rwongwe, so the district alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q10741620",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Bukoba Rural"
+   ],
+   "matched_label": "Bukoba District",
+   "how": "correction",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390301569",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Rwongwe, Bukoba Rural district, Kagera Region, Tanzania",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

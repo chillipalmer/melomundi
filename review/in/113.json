@@ -1,32 +1,30 @@
 {
- "key": "Q5908962|link|performed_work_by|wd:Q1110560",
- "musician": "Hossam Ramzy",
- "musician_qid": "Q5908962",
+ "key": "Q354883|link|played_with|wd:Q21031632",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q1110560",
-  "reason": "Claude's stage check: database check: The album title only honours Oum Kalthoum, a singer, and does not say he performed works written by her.",
+  "type": "played_with",
+  "artist": "wd:Q21031632",
+  "reason": "Claude's stage check: database check: The item is the guitarist born in 1895; Hines's band member was the saxophonist Leroy Harris junior.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q1110560",
+ "matched_to": "Q21031632",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "played_with",
    "names_as_read": [
-    "Oum Kalthoum"
+    "Leroy Harris"
    ],
-   "matched_label": "Umm Kulthum",
+   "matched_label": "Leroy Harris senior",
    "how": "searched",
-   "dates": [
-    "1994"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
-     "n": 28,
-     "sentence": "*1994 - Best of Oum Kalthoum (ARC Music)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 75,
+     "sentence": "Among the band's many members were Wallace Bishop, Alvin Burroughs, Scoops Carry, Oliver Coleman, Bob Crowder, Thomas Crump, George Dixon, Julian Draper, Streamline Ewing, Ed Fant, Milton Fletcher, Walter Fuller, Dizzy Gillespie, Leroy Harris, Woogy Harris, Darnell Howard, Cecil Irwin, Harry 'Pee Wee' Jackson, Warren Jefferson, Budd Johnson, Jimmy Mundy, Ray Nance, Charlie Parker, Willie Randall, Omer Simeon, Cliff Smalls, Leon Washington, Freddie Webster, Quinn Wilson and Trummy Young.",
      "status": "settled"
     }
    ]

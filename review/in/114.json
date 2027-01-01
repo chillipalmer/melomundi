@@ -1,32 +1,66 @@
 {
- "key": "Q779410|link|played_with|wd:Q137916526",
- "musician": "Ismaël Isaac",
- "musician_qid": "Q779410",
+ "key": "Q354883|link|collaborated|wd:Q487027",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q137916526",
-  "reason": "Claude's stage check: database check: \"Sam\" is an Abidjan musician from the 1990s, not the French singer Sam Sauvage.",
+  "type": "collaborated",
+  "artist": "wd:Q487027",
+  "reason": "Claude's stage check: database check: The name read is Louis Armstrong the person, but the match is his band.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q137916526",
+ "matched_to": "Q487027",
  "facts": [
+  {
+   "role": "collaborated",
+   "names_as_read": [
+    "Louis Armstrong"
+   ],
+   "matched_label": "Louis Armstrong and His Hot Five",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 36,
+     "sentence": "Later that year, Armstrong revamped his Okeh Records recording-only band, Louis Armstrong and His Hot Five, and hired Hines as the pianist, replacing his wife, Lil Hardin Armstrong, on the instrument. Armstrong and Hines then recorded what are often regarded as some of the most important jazz records ever made.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "member_of",
+   "names_as_read": [
+    "Louis Armstrong and His Hot Five"
+   ],
+   "matched_label": "Louis Armstrong and His Hot Five",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 36,
+     "sentence": "Later that year, Armstrong revamped his Okeh Records recording-only band, Louis Armstrong and His Hot Five, and hired Hines as the pianist, replacing his wife, Lil Hardin Armstrong, on the instrument.",
+     "status": "settled"
+    }
+   ]
+  },
   {
    "role": "played_with",
    "names_as_read": [
-    "Sam"
+    "Louis Armstrong"
    ],
-   "matched_label": "Sam Sauvage",
-   "how": "searched",
-   "dates": [
-    "1997"
-   ],
+   "matched_label": "Louis Armstrong and His Hot Five",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=238775048",
-     "n": 25,
-     "sentence": "La majorité des musiciens est constituée par les \"Vieux\" d'Abidjan : Camus, Mao, Sam, Ibis, Christian Polloni et Amy Bamba (qui ont joué avec Alpha Blondy), Étienne M'Bappé et les cuivres (musiciens de Salif Keita).",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 36,
+     "sentence": "Later that year, Armstrong revamped his Okeh Records recording-only band, Louis Armstrong and His Hot Five, and hired Hines as the pianist, replacing his wife, Lil Hardin Armstrong, on the instrument.",
      "status": "settled"
     }
    ]

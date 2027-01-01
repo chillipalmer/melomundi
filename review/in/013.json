@@ -1,30 +1,50 @@
 {
- "key": "Q25695055|fact|studied|wd:Q1043494|",
- "musician": "Alain Makaba",
- "musician_qid": "Q25695055",
+ "key": "Q380045|link|work_performed_by|wd:Q3345805",
+ "musician": "Alain Bashung",
+ "musician_qid": "Q380045",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q1043494",
-  "reason": "Claude's stage check: database check: The sentence names the school at Mbanza-Boma, and the fact gives only the region.",
+  "type": "work_performed_by",
+  "artist": "wd:Q3345805",
+  "reason": "Claude's stage check: database check: The sentence only says they shared a bill, not that Deschamps performed a work by Bashung.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1043494",
+ "matched_to": "Q3345805",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "Bas-Congo"
+    "Noël Deschamps"
    ],
-   "matched_label": "Kongo Central",
+   "matched_label": "Noël Deschamps",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=234297509",
-     "n": 3,
-     "sentence": "Il fait ses classes à l'internat catholique de Notre-Dame de Mbanza-Boma dans la région du Bas-Congo où il apprend la guitare auprès de ses amis de Wenge Musica, à savoir Didier Masela, Zing Zong, Aime Bwanga, Dédé Masolo, et Werrason.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241723745",
+     "n": 28,
+     "sentence": "En , lors d’un festival pop au Palais des Sports de Paris, il joue en première partie avec Ronnie Bird et Noël Deschamps - devant les , des Pretty Things, des Troggs et Cream.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "Noël Deschamps"
+   ],
+   "matched_label": "Noël Deschamps",
+   "how": "searched",
+   "dates": [
+    "1966"
+   ],
+   "sentences": [
+    {
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=241723745",
+     "n": 28,
+     "sentence": "En , lors d’un festival pop au Palais des Sports de Paris, il joue en première partie avec Ronnie Bird et Noël Deschamps - devant les , des Pretty Things, des Troggs et Cream.",
      "status": "settled"
     }
    ]

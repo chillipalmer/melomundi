@@ -1,30 +1,30 @@
 {
- "key": "Q736281|link|performed_work_by|wd:Q212015",
- "musician": "Sam Mangwana",
- "musician_qid": "Q736281",
+ "key": "Q678142|fact|based|wd:Q32752267|",
+ "musician": "Guru Guru",
+ "musician_qid": "Q678142",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q212015",
-  "reason": "Claude's stage check: database check: The band covered hits by Hallyday as a singer, and the sentence does not say he wrote them.",
+  "role": "based",
+  "place": "wd:Q32752267",
+  "reason": "Claude's stage check: database check: The item is the river Finkenbach, while the sentence means the village where the band lived.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q212015",
+ "matched_to": "Q32752267",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "based",
    "names_as_read": [
-    "Johnny Hallyday"
+    "Finkenbach"
    ],
-   "matched_label": "Johnny Hallyday",
-   "how": "link",
+   "matched_label": "Finkenbach",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396358",
-     "n": 141,
-     "sentence": "Festival des Maquisards also performed Caribbean music, including biguines and Cape Verdean ballads, and covered international hits by artists like Michel Sardou, Johnny Hallyday, and Alain Barrière.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271711962",
+     "n": 38,
+     "sentence": "Ihre Liveshows galten (und gelten) als extravagant und anarchisch, die Besetzung der Band wechselte häufig, man lebte zeitweise kommunenartig in den Dörfern Langenthal und Finkenbach im Odenwald zusammen und experimentierte mit halluzinogenen Drogen (eines ihrer Stücke heißt bezeichnenderweise Der LSD-Marsch).",
      "status": "settled"
     }
    ]

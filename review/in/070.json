@@ -1,30 +1,32 @@
 {
- "key": "Q3032872|link|member_of|wd:Q686537",
- "musician": "Djelimady Tounkara",
- "musician_qid": "Q3032872",
+ "key": "Q536588|link|collaborated|wd:Q7395773",
+ "musician": "Capleton",
+ "musician_qid": "Q536588",
  "mark": {
-  "type": "member_of",
-  "artist": "wd:Q686537",
-  "reason": "Claude's stage check: database check: The guitarist joined a Malian national dance orchestra, not the French symphony orchestra.",
+  "type": "collaborated",
+  "artist": "wd:Q7395773",
+  "reason": "Claude's stage check: database check: AZAD on a 2009 reggae track is not shown to be the Indian actress and singer Saba Azad; the match is only a name resemblance.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q686537",
+ "matched_to": "Q7395773",
  "facts": [
   {
-   "role": "member_of",
+   "role": "collaborated",
    "names_as_read": [
-    "Orchestre National"
+    "AZAD"
    ],
-   "matched_label": "Orchestre National de France",
+   "matched_label": "Saba Azad",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2009"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1378778416",
-     "n": 6,
-     "sentence": "Voted the best guitarist in the band, Djelimady was selected to join the Orchestre National as rhythm guitarist, a great honor for the young player.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391476924",
+     "n": 57,
+     "sentence": "*Liberation Time (featured with AZAD) (2009)",
      "status": "settled"
     }
    ]

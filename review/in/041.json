@@ -1,40 +1,32 @@
 {
- "key": "Q463818|fact|born|wd:Q406|",
- "musician": "Belkıs Akkale",
- "musician_qid": "Q463818",
+ "key": "Q16336873|link|collaborated|wd:Q19710361",
+ "musician": "Belo",
+ "musician_qid": "Q16336873",
  "mark": {
-  "role": "born",
-  "place": "wd:Q406",
-  "reason": "Claude's stage check: database check: The sentence gives Edirnekapı, Istanbul, as her birthplace, so Istanbul alone is less specific.",
+  "type": "collaborated",
+  "artist": "wd:Q19710361",
+  "reason": "Claude's stage check: database check: Jota Moraes only wrote arrangements for the album, which is arranging, not collaboration.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q406",
+ "matched_to": "Q19710361",
  "facts": [
   {
-   "role": "born",
+   "role": "collaborated",
    "names_as_read": [
-    "İstanbul"
+    "Jota Moraes"
    ],
-   "matched_label": "Istanbul",
-   "how": "link",
+   "matched_label": "Jota Moraes",
+   "how": "searched",
    "dates": [
-    "17 Mayıs 1954",
-    "1954"
+    "2009"
    ],
    "sentences": [
     {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38043415",
-     "n": 1,
-     "sentence": "17 Mayıs 1954, Edirnekapı, İstanbul), Türk halk müziği sanatçısı.",
-     "status": "settled"
-    },
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=38043415",
-     "n": 2,
-     "sentence": "Aslen Malatyalı olan Belkıs Akkale, İstanbul'da 1954 yılında 4 kardeşli ailede bir gecekondu'da doğmuştur.",
+     "lang": "pt",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=73521866",
+     "n": 30,
+     "sentence": "Em 2009, lançou o CD “Primavera”, com arranjos de Jota Moraes e Serginho Trombone e produção de Prateado.",
      "status": "settled"
     }
    ]

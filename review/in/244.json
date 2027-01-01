@@ -1,30 +1,38 @@
 {
- "key": "Q147186|fact|born|wd:Q899873|",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q11436643|link|played_with|wd:Q11465246",
+ "musician": "Junko Ohashi",
+ "musician_qid": "Q11436643",
  "mark": {
-  "role": "born",
-  "place": "wd:Q899873",
-  "reason": "Claude's stage check: database check: The birth is that of Marie Daulne, while S is matched as the group Zap Mama.",
+  "type": "played_with",
+  "artist": "wd:Q11465246",
+  "reason": "Claude's stage check: database check: The Japanese sentence shows she travelled on his tour as the support act between sets, which is not playing with him.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q899873",
+ "matched_to": "Q11465246",
  "facts": [
   {
-   "role": "born",
+   "role": "played_with",
    "names_as_read": [
-    "Isiro"
+    "Kiyohiko Ozaki",
+    "尾崎紀世彦"
    ],
-   "matched_label": "Isiro",
+   "matched_label": "Kiyohiko Ozaki",
    "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390376006",
-     "n": 10,
-     "sentence": "Marie Daulne was born in the city of Isiro in east Zaire (now the Democratic Republic of the Congo).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1372545205",
+     "n": 11,
+     "sentence": "She accompanied Kiyohiko Ozaki on a live tour, and later served as a supporting act.",
+     "status": "settled"
+    },
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111905175",
+     "n": 26,
+     "sentence": "レコード会社と所属事務所が同じ尾崎紀世彦のライブツアーに1年間同行、幕間のサポートアクトを務めた。",
      "status": "settled"
     }
    ]

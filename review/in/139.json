@@ -1,30 +1,32 @@
 {
- "key": "Q10990291|link|performed_work_by|wd:Q6822196",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q3050287|fact|performed|wd:Q6078521|",
+ "musician": "El Tri",
+ "musician_qid": "Q3050287",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q6822196",
-  "reason": "Claude's stage check: database check: The sentence means the Egyptian poet of al-Karnak, not the Yemeni singer.",
+  "role": "performed",
+  "place": "wd:Q6078521",
+  "reason": "Claude's stage check: database check: The beach is El Silencio south of Lima, Peru, but the item is a beach in Spain.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q6822196",
+ "matched_to": "Q6078521",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "performed",
    "names_as_read": [
-    "أحمد فتحي"
+    "playa El Silencio"
    ],
-   "matched_label": "Ahmed Fathi",
+   "matched_label": "Playa Silencio",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "2 de noviembre"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 12,
-     "sentence": "في سنة 1945 قررت الإذاعة المصرية أن تكون لور دكاش إحدى نجمات حفلها الساهر، فأرسلت خطابا إلى سفارة مصر في بيروت التي أبلغت لور دكاش التي فرحت بالقاهرة وسافرت إليها واستقرت هناك حتى يوم رحيلها في يوم 11 تشرين الأول (أكتوبر) سنة 2005، وفي القاهرة كانت إحدى مطربات مصر المعدودات، وشدت في الإذاعة على الهواء لأول مرة بقصيدة لشاعر الكرنك أحمد فتحي يقول مطلعها:",
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=176016492",
+     "n": 71,
+     "sentence": "En 1997, El Tri volvió a \"conquistar\" el Perú, al ser parte del Rock Beach realizado en playa El Silencio ubicada al sur de Lima, donde congrega a 200 mil personas el 2 de noviembre, todo un récord de asistencia.",
      "status": "settled"
     }
    ]

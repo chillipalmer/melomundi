@@ -1,39 +1,32 @@
 {
- "key": "Q7690647|link|played_with|wd:Q136632617",
- "musician": "Tcheka",
- "musician_qid": "Q7690647",
+ "key": "Q1383575|fact|studied|wd:Q14704944|",
+ "musician": "James Scott",
+ "musician_qid": "Q1383575",
  "mark": {
-  "type": "played_with",
-  "artist": "wd:Q136632617",
-  "reason": "Claude's stage check: database check: The sentence means the South African guitarist, but the item is described as a British pianist born in 1946.",
+  "role": "studied",
+  "place": "wd:Q14704944",
+  "reason": "Claude's stage check: database check: The school was in Carthage, Missouri, but the item is a high school in Lincoln, Nebraska.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q136632617",
+ "matched_to": "Q14704944",
  "facts": [
   {
-   "role": "played_with",
+   "role": "studied",
    "names_as_read": [
-    "Derek Gripper"
+    "Lincoln High School"
    ],
-   "matched_label": "Derek Gripper",
+   "matched_label": "Lincoln East High School",
    "how": "searched",
    "dates": [
-    "2015"
+    "1901"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1285034062",
-     "n": 10,
-     "sentence": "In 2015 he started a cooperation with South African guitarist Derek Gripper that they brought to Busara Festival (Zanzibar), HIFA (Zimbabwe) and Cape Town World Music Festival (South Africa).",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=69908151",
-     "n": 10,
-     "sentence": "Em 2015 começou uma parceria com o guitarrista sul-africano Derek Gripper que levaram para o Festival Busara (Zanzibar), HIFA (Zimbábue) e Cape Town World Music Festival (África do Sul).",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1361457116",
+     "n": 3,
+     "sentence": "In 1901, his family moved to Carthage, Missouri, where he attended Lincoln High School.",
      "status": "settled"
     }
    ]

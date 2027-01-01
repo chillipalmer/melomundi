@@ -1,32 +1,52 @@
 {
- "key": "Q1689349|link|played_with|wd:Q3538581",
- "musician": "Jimmy Dludlu",
- "musician_qid": "Q1689349",
+ "key": "Q721943|link|played_with|wd:Q4765563",
+ "musician": "Eddy Arnold",
+ "musician_qid": "Q721943",
  "mark": {
   "type": "played_with",
-  "artist": "wd:Q3538581",
-  "reason": "Claude's stage check: database check: The singer meant is from Jamaica and active in the mid-1980s, but the item is an American singer.",
+  "artist": "wd:Q4765563",
+  "reason": "Claude's stage check: database check: The sentence names the vocal group the Anita Kerr Singers, but the match is Anita Kerr the person.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q3538581",
+ "matched_to": "Q4765563",
  "facts": [
   {
-   "role": "played_with",
+   "role": "collaborated",
    "names_as_read": [
-    "Trevor Hall"
+    "Anita Kerr Singers"
    ],
-   "matched_label": "Trevor Hall",
-   "how": "searched",
+   "matched_label": "Anita Kerr",
+   "how": "link",
    "dates": [
-    "meados dos anos 80"
+    "1965"
    ],
    "sentences": [
     {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73487946",
-     "n": 7,
-     "sentence": "Em meados dos anos 80, já na África do Sul, Jimmy Dludlu iniciou sua carreira musical, tendo trabalhado com cantores como o Trevor Hall da Jamaica, Kalahari e Satari do Botswana, assim como o saxofonista ganês, George Lee.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377949170",
+     "n": 39,
+     "sentence": "In the summer of 1965, he had his first number-one country song in 10 years, \"What's He Doing in My World\" and struck gold again six months later with the song that became his most well-known, \"Make the World Go Away\", accompanied by pianist Floyd Cramer on piano and featuring the Anita Kerr Singers.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Anita Kerr Singers"
+   ],
+   "matched_label": "Anita Kerr",
+   "how": "link",
+   "dates": [
+    "1965"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377949170",
+     "n": 39,
+     "sentence": "In the summer of 1965, he had his first number-one country song in 10 years, \"What's He Doing in My World\" and struck gold again six months later with the song that became his most well-known, \"Make the World Go Away\", accompanied by pianist Floyd Cramer on piano and featuring the Anita Kerr Singers.",
      "status": "settled"
     }
    ]

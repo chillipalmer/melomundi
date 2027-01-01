@@ -1,0 +1,35 @@
+{
+ "key": "Q211965|fact|performed|wd:Q210891|",
+ "musician": "The Moody Blues",
+ "musician_qid": "Q211965",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q210891",
+  "reason": "Claude's stage check: database check: The sentence means Glastonbury Festival, which is held at Pilton, not in the town of Glastonbury that was matched.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q210891",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Glastonbury"
+   ],
+   "matched_label": "Glastonbury",
+   "how": "searched",
+   "dates": [
+    "27 June 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390917065",
+     "n": 300,
+     "sentence": "The Moody Blues toured the UK and US in 2015, culminating in a debut appearance at Glastonbury Festival on 27 June.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

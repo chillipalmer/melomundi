@@ -1,30 +1,39 @@
 {
- "key": "Q1263803|fact|performed|wd:Q8027919|",
- "musician": "Dudu Pukwana",
- "musician_qid": "Q1263803",
+ "key": "Q780072|link|has_member|wd:Q1860769",
+ "musician": "Cast",
+ "musician_qid": "Q780072",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q8027919",
-  "reason": "Claude's stage check: database check: The item is an ice-filled basin in Antarctica, not the venue in Belsize Park, London.",
+  "type": "has_member",
+  "artist": "wd:Q1860769",
+  "reason": "Claude's stage check: database check: The member named is Barry Sutton, not his former band The La's.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q8027919",
+ "matched_to": "Q1860769",
  "facts": [
   {
-   "role": "performed",
+   "role": "has_member",
    "names_as_read": [
-    "Witches Cauldron"
+    "Barry Sutton"
    ],
-   "matched_label": "Witches Cauldron",
+   "matched_label": "The La's",
    "how": "searched",
-   "dates": [],
+   "dates": [
+    "1992"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393186068",
-     "n": 13,
-     "sentence": "As a quartet, the band also had a regular session at the Witches Cauldron in Belsize Park.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388359894",
+     "n": 16,
+     "sentence": "Embryonic lineups of the band, featuring several guitarists including Ged Malley, ex-La's members Barry Sutton and Cammy and drummer Russell Brady started gigging in mid 1992 and supported the likes of Pele and The Stairs.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388359894",
+     "n": 122,
+     "sentence": "* Barry Sutton – guitar (1992)",
      "status": "settled"
     }
    ]

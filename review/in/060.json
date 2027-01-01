@@ -1,32 +1,30 @@
 {
- "key": "Q2109963|link|collaborated|wd:Q2821889",
- "musician": "Cheikh Sidi Bémol",
- "musician_qid": "Q2109963",
+ "key": "Q1225|fact|recorded|wd:Q113988026|",
+ "musician": "Bruce Springsteen",
+ "musician_qid": "Q1225",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q2821889",
-  "reason": "Claude's stage check: database check: The duet was with the singer Karim Abranis, but the match is the band Abranis.",
+  "role": "recorded",
+  "place": "wd:Q113988026",
+  "reason": "Claude's stage check: database check: The studio meant is Pacific Recording in San Mateo, not Pacific High Recording in San Francisco.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q2821889",
+ "matched_to": "Q113988026",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "recorded",
    "names_as_read": [
-    "Karim Abranis"
+    "Pacific Recording"
    ],
-   "matched_label": "Abranis",
-   "how": "link",
-   "dates": [
-    "2010"
-   ],
+   "matched_label": "Pacific High Recording",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=236715429",
-     "n": 8,
-     "sentence": "En 2010 sort Paris Alger Bouzeguène, un mélange de musiques de styles berbères et celtes dont le titre Boudjeghlellou, en duo avec Karim Abranis, reste deux mois premier au top 50 Kabyle.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394127615",
+     "n": 73,
+     "sentence": "In San Mateo, Steel Mill recorded three original Springsteen songs at Pacific Recording.",
      "status": "settled"
     }
    ]

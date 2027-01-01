@@ -1,30 +1,30 @@
 {
- "key": "Q6442584|fact|studied|wd:Q28221035|",
- "musician": "Kuku Sebsebe",
- "musician_qid": "Q6442584",
+ "key": "Q5349194|link|played_with|wd:Q11649225",
+ "musician": "Eiichi Ohtaki",
+ "musician_qid": "Q5349194",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q28221035",
-  "reason": "Claude's stage check: database check: The sentence means a school she graduated from, not a hospital in Bahrain.",
+  "type": "played_with",
+  "artist": "wd:Q11649225",
+  "reason": "Claude's stage check: database check: The sentence only says Suzuki helped carry his coffin, not that they played together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q28221035",
+ "matched_to": "Q11649225",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "American Mission"
+    "鈴木茂"
    ],
-   "matched_label": "American Mission Hospital",
-   "how": "searched",
+   "matched_label": "Shigeru Suzuki",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367405141",
-     "n": 4,
-     "sentence": "She spent a majority of her education at Nazareth school and graduated from American Mission.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112316610",
+     "n": 131,
+     "sentence": "式場には未発表である自身の声による「夢で逢えたら」が流され、遺体を納めた柩ははっぴいえんどメンバーだった松本隆、鈴木茂、細野晴臣の3人らによって抱えられた。",
      "status": "settled"
     }
    ]

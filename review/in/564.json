@@ -1,0 +1,35 @@
+{
+ "key": "Q1431711|link|performed_work_by|wd:Q5224630",
+ "musician": "The Orioles",
+ "musician_qid": "Q1431711",
+ "mark": {
+  "type": "performed_work_by",
+  "artist": "wd:Q5224630",
+  "reason": "Claude's stage check: database check: The sentence names Glenn as the singer of the song they covered and does not say he wrote it.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q5224630",
+ "facts": [
+  {
+   "role": "performed_work_by",
+   "names_as_read": [
+    "Darrell Glenn"
+   ],
+   "matched_label": "Darrell Glenn",
+   "how": "link",
+   "dates": [
+    "June 1953"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1364253869",
+     "n": 34,
+     "sentence": "In June 1953, they recorded a version of Darrell Glenn's country song \"Crying in the Chapel\".",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "Q1188776|fact|performed|wd:Q18677875|",
+ "musician": "Pyotr Leshchenko",
+ "musician_qid": "Q1188776",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q18677875",
+  "reason": "Claude's stage check: database check: \"Normandie\" is a restaurant where he was offered a dancer's job, not the French region.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q18677875",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Норманди"
+   ],
+   "matched_label": "Normandy",
+   "how": "searched",
+   "dates": [
+    "1926"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154903815",
+     "n": 34,
+     "sentence": "Тот собирался уезжать в Швецию и предложил Лещенко своё место танцора в ресторане «Норманди».",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

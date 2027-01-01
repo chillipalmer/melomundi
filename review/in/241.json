@@ -1,30 +1,37 @@
 {
- "key": "Q147186|fact|studied|wd:Q2822455|",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q11637|fact|lived|wd:Q909993|",
+ "musician": "Judy Garland",
+ "musician_qid": "Q11637",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q2822455",
-  "reason": "Claude's stage check: database check: The sentence is about Marie's own degree, while the musician here is the group Zap Mama.",
+  "role": "lived",
+  "place": "wd:Q909993",
+  "reason": "Claude's stage check: database check: Her home was in Brentwood, Los Angeles, but the item is Brentwood in Essex, England.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q2822455",
+ "matched_to": "Q909993",
  "facts": [
   {
-   "role": "studied",
+   "role": "lived",
    "names_as_read": [
-    "Academie Royale des Beaux Arts de Bruxelles"
+    "Brentwood"
    ],
-   "matched_label": "Royal Academy of Fine Arts of Brussels",
-   "how": "link",
+   "matched_label": "Brentwood",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1390376006",
-     "n": 22,
-     "sentence": "Marie graduated from the Academie Royale des Beaux Arts de Bruxelles and the Nationale Superieure des Arts Visuales de La Cambre.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394233237",
+     "n": 297,
+     "sentence": "The IRS placed tax liens on her home in Brentwood, Los Angeles, her recording contract with Capitol Records, and any other business deals from which she could derive an income.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394233237",
+     "n": 298,
+     "sentence": "She was left in a desperate financial situation that saw her sell her Brentwood home at a price far below its value.",
      "status": "settled"
     }
    ]

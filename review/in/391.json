@@ -1,0 +1,35 @@
+{
+ "key": "Q213923|fact|performed|wd:Q2170757|",
+ "musician": "Porcupine Tree",
+ "musician_qid": "Q213923",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q2170757",
+  "reason": "Claude's stage check: database check: The sentence means the Roxy in Atlanta, but the item is at New York coordinates.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q2170757",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Roxy theatre"
+   ],
+   "matched_label": "Roxy Theatre",
+   "how": "searched",
+   "dates": [
+    "29 October 2007"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387871369",
+     "n": 157,
+     "sentence": "The performance was actually recorded during the tour of Fear of a Blank Planet at the Roxy theatre, Atlanta, on 29 October 2007.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

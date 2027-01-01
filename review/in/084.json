@@ -1,32 +1,30 @@
 {
- "key": "Q3056675|fact|studied|wd:Q12808513|",
- "musician": "Erkan Oğur",
- "musician_qid": "Q3056675",
+ "key": "Q107432|link|played_with|wd:Q211136",
+ "musician": "Charles Mingus",
+ "musician_qid": "Q107432",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q12808513",
-  "reason": "Claude's stage check: database check: The sentence says the Faculty of Science, where he studied physics, not the Faculty of Political Science.",
+  "type": "played_with",
+  "artist": "wd:Q211136",
+  "reason": "Claude's stage check: database check: The sentence lists players on an album, without saying Mingus played with Pastorius.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q12808513",
+ "matched_to": "Q211136",
  "facts": [
   {
-   "role": "studied",
+   "role": "played_with",
    "names_as_read": [
-    "Ankara University Faculty of Science"
+    "Jaco Pastorius"
    ],
-   "matched_label": "Ankara University Faculty of Political Science",
-   "how": "searched",
-   "dates": [
-    "1970 to 1973"
-   ],
+   "matched_label": "Jaco Pastorius",
+   "how": "link",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383025354",
-     "n": 9,
-     "sentence": "He graduated from high school in Elazığ, then moved to study physics at the Ankara University Faculty of Science from 1970 to 1973.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393913516",
+     "n": 117,
+     "sentence": "The album featured Wayne Shorter, Herbie Hancock, and bassist and composer Jaco Pastorius.",
      "status": "settled"
     }
    ]

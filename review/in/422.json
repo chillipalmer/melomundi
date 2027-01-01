@@ -1,0 +1,35 @@
+{
+ "key": "Q1312821|fact|performed|wd:Q159|",
+ "musician": "Renzo Arbore",
+ "musician_qid": "Q1312821",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q159",
+  "reason": "Claude's stage check: database check: The sentence names the Kremlin's Palace of Congresses, but the fact says only Russia.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q159",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Russia"
+   ],
+   "matched_label": "Russia",
+   "how": "link",
+   "dates": [
+    "24 giugno 2015"
+   ],
+   "sentences": [
+    {
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=153697618",
+     "n": 67,
+     "sentence": "Il 24 giugno 2015 si esibisce al Palazzo dei Congressi del Cremlino in Russia e, oltre a fare spettacolo in diretta tv nazionale, si presenta come ambasciatore Expo 2015.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

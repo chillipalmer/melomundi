@@ -1,30 +1,32 @@
 {
- "key": "Q982423|fact|performed|wd:Q794|",
- "musician": "Ali Akbar Moradi",
- "musician_qid": "Q982423",
+ "key": "Q3195885|fact|born|wd:Q215727|",
+ "musician": "Alexander Novikov",
+ "musician_qid": "Q3195885",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q794",
-  "reason": "Claude's stage check: database check: The sentence only says they went to other cities of Iran, not that he performed.",
+  "role": "born",
+  "place": "wd:Q215727",
+  "reason": "Claude's stage check: database check: The sentence names the village of Burevestnik, more specific than the island of Iturup.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q794",
+ "matched_to": "Q215727",
  "facts": [
   {
-   "role": "performed",
+   "role": "born",
    "names_as_read": [
-    "ایران"
+    "Итуруп"
    ],
-   "matched_label": "Iran",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Iturup",
+   "how": "link",
+   "dates": [
+    "31 октября 1953 года"
+   ],
    "sentences": [
     {
-     "lang": "fa",
-     "url": "https://fa.wikipedia.org/w/index.php?oldid=44834273",
-     "n": 21,
-     "sentence": "بعد هم به بعضی از شهرهای دیگر ایران رفتیم.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=155283673",
+     "n": 5,
+     "sentence": "Родился 31 октября 1953 года на острове Итуруп Курильского архипелага, в селе Буревестник.",
      "status": "settled"
     }
    ]

@@ -1,30 +1,30 @@
 {
- "key": "Q6442584|fact|performed|wd:Q805|",
- "musician": "Kuku Sebsebe",
- "musician_qid": "Q6442584",
+ "key": "Q5349194|link|work_performed_by|wd:Q8977002",
+ "musician": "Eiichi Ohtaki",
+ "musician_qid": "Q5349194",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q805",
-  "reason": "Claude's stage check: database check: The sentence names the Sana Sheraton, so Yemen alone is less specific than stated.",
+  "type": "work_performed_by",
+  "artist": "wd:Q8977002",
+  "reason": "Claude's stage check: database check: The sentence says Ohtaki produced Kadokawa's song, not that he wrote it.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q805",
+ "matched_to": "Q8977002",
  "facts": [
   {
-   "role": "performed",
+   "role": "work_performed_by",
    "names_as_read": [
-    "Yemen"
+    "角川博"
    ],
-   "matched_label": "Yemen",
-   "how": "searched",
+   "matched_label": "Hiroshi Kadokawa",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367405141",
-     "n": 22,
-     "sentence": "Shortly after, she put a show at the Sana Sheraton in Yemen, with Ethio Star Band.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112316610",
+     "n": 270,
+     "sentence": "代表的なものに「ナイアガラ音頭」（アルバム『NIAGARA TRIANGLE Vol.1』収録）、「クリスマス音頭」（アルバム『NIAGARA CALENDAR』収録）、「ビックリハウス音頭」、片岡鶴太郎の『スリラー音頭』と『ビート・イット音頭』や角川博の「うさぎ温泉音頭」、更に金沢明子の「イエロー・サブマリン音頭」（編曲: 萩原哲晶）のプロデュース等がある。",
      "status": "settled"
     }
    ]

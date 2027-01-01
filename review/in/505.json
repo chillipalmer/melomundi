@@ -1,0 +1,53 @@
+{
+ "key": "Q848873|link|work_performed_by|wd:Q3544624",
+ "musician": "Takuro Yoshida",
+ "musician_qid": "Q848873",
+ "mark": {
+  "type": "work_performed_by",
+  "artist": "wd:Q3544624",
+  "reason": "Claude's stage check: database check: The sentence only says Tokoro admired him and was a guest on a show, not that he performed his work.",
+  "review": true,
+  "kind": "link"
+ },
+ "matched_to": "Q3544624",
+ "facts": [
+  {
+   "role": "influenced",
+   "names_as_read": [
+    "所ジョージ"
+   ],
+   "matched_label": "George Tokoro",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112361148",
+     "n": 1383,
+     "sentence": "拓郎に憧れ多大なる影響を受けたと語る所ジョージは、『LOVE LOVEあいしてる』に三度ゲスト出演した。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "所ジョージ"
+   ],
+   "matched_label": "George Tokoro",
+   "how": "link",
+   "dates": [
+    "1999年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112361148",
+     "n": 1383,
+     "sentence": "拓郎に憧れ多大なる影響を受けたと語る所ジョージは、『LOVE LOVEあいしてる』に三度ゲスト出演した。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

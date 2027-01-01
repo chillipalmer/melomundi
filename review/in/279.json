@@ -1,0 +1,42 @@
+{
+ "key": "Q233718|fact|born|wd:Q1494|",
+ "musician": "Leontyne Price",
+ "musician_qid": "Q233718",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q1494",
+  "reason": "Claude's stage check: database check: The sentences say Laurel, Mississippi, and the fact gives only the state.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1494",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Mississippi"
+   ],
+   "matched_label": "Mississippi",
+   "how": "searched",
+   "dates": [
+    "February 10, 1927"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394079486",
+     "n": 4,
+     "sentence": "Born in Laurel, Mississippi, Price studied at Wilberforce University and the Juilliard School with Florence Kimball.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394079486",
+     "n": 23,
+     "sentence": "Mary Violet Leontine Price was born in Laurel, Mississippi, on February 10, 1927.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

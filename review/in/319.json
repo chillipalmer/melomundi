@@ -1,0 +1,33 @@
+{
+ "key": "Q1891055|fact|studied|wd:Q1524|",
+ "musician": "Manos Loïzos",
+ "musician_qid": "Q1891055",
+ "mark": {
+  "role": "studied",
+  "place": "wd:Q1524",
+  "reason": "Claude's stage check: database check: The sentence only says he moved to Athens for pharmacology and then trade, not that he studied music in the city.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q1524",
+ "facts": [
+  {
+   "role": "studied",
+   "names_as_read": [
+    "Athens"
+   ],
+   "matched_label": "Athens",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388882339",
+     "n": 4,
+     "sentence": "Loizos moved to Athens at the age of 17 intending to study pharmacology but a year later, he abandoned his school to study trade.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

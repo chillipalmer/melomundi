@@ -1,0 +1,33 @@
+{
+ "key": "Q469818|fact|born|wd:Q100139|",
+ "musician": "Udit Narayan",
+ "musician_qid": "Q469818",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q100139",
+  "reason": "Claude's stage check: database check: The sentence gives the more specific birthplace Baisi, while the fact gives only the district.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q100139",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Supaul district"
+   ],
+   "matched_label": "Supaul district",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390700754",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Baisi, Supaul district, Bihar, India",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

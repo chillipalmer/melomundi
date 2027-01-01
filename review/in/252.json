@@ -1,32 +1,32 @@
 {
- "key": "Q2920291|link|collaborated|wd:Q246677",
- "musician": "Zehava Ben",
- "musician_qid": "Q2920291",
+ "key": "Q272913|fact|died|wd:Q1509|",
+ "musician": "Kitty Wells",
+ "musician_qid": "Q272913",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q246677",
-  "reason": "Claude's stage check: database check: The sentence means the Israeli trance group Astral Projection, not the jazz group Astral Project.",
+  "role": "died",
+  "place": "wd:Q1509",
+  "reason": "Claude's stage check: database check: The sentence names Madison, Tennessee, which is more specific than the state.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q246677",
+ "matched_to": "Q1509",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "died",
    "names_as_read": [
-    "Astral Projection"
+    "Tennessee"
    ],
-   "matched_label": "Astral Project",
-   "how": "link",
+   "matched_label": "Tennessee",
+   "how": "searched",
    "dates": [
-    "2004"
+    "July 16, 2012"
    ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44260759",
-     "n": 53,
-     "sentence": "עוד באותה שנה שיתפה פעולה עם Astral Projection בשיר שהוציאו בשם \"Mahamudra\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1379519205",
+     "n": 112,
+     "sentence": "Kitty Wells died on July 16, 2012, in Madison, Tennessee, from complications of a stroke.",
      "status": "settled"
     }
    ]

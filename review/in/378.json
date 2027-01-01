@@ -1,0 +1,35 @@
+{
+ "key": "Q57244|fact|performed|wd:Q84|",
+ "musician": "Paul Hindemith",
+ "musician_qid": "Q57244",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q84",
+  "reason": "Claude's stage check: database check: The sentence says only that he was preparing a premiere in London, not that he performed there.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q84",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "London"
+   ],
+   "matched_label": "London",
+   "how": "searched",
+   "dates": [
+    "January 1936"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393728139",
+     "n": 82,
+     "sentence": "He was preparing the London premiere of his viola concerto Der Schwanendreher when he heard news of the death of George V.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

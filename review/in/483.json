@@ -1,0 +1,35 @@
+{
+ "key": "Q11307978|fact|performed|wd:Q11305545|",
+ "musician": "Sugar Babe",
+ "musician_qid": "Q11307978",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q11305545",
+  "reason": "Claude's stage check: database check: The sentence means the Sankei Hall in Osaka, but the item is the one in Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q11305545",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "大阪サンケイ・ホール"
+   ],
+   "matched_label": "Sankei hall",
+   "how": "searched",
+   "dates": [
+    "4月4日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=109997116",
+     "n": 343,
+     "sentence": "* 4月4日、“ベイエリア・コンサート スーパーロックジェネレーション”に出演（大阪サンケイ・ホール）。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

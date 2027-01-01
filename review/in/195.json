@@ -1,30 +1,40 @@
 {
- "key": "Q2741016|fact|performed|wd:Q6411006|",
- "musician": "Samy Elmaghribi",
- "musician_qid": "Q2741016",
+ "key": "Q373520|fact|performed|wd:Q796|",
+ "musician": "Hajibaba Huseynov",
+ "musician_qid": "Q373520",
  "mark": {
   "role": "performed",
-  "place": "wd:Q6411006",
-  "reason": "Claude's stage check: database check: The sentence means the palace of the king, not King's Manor in York, England.",
+  "place": "wd:Q796",
+  "reason": "Claude's stage check: database check: The sentence only says his first visit was to Iraq with a delegation and does not state a performance.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q6411006",
+ "matched_to": "Q796",
  "facts": [
   {
    "role": "performed",
    "names_as_read": [
-    "قصر الملك"
+    "İraq",
+    "Iraq"
    ],
-   "matched_label": "King's Manor",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Iraq",
+   "how": "link",
+   "dates": [
+    "1989"
+   ],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78150545",
-     "n": 28,
-     "sentence": "ومنذ تلك اللحظة بات سامي مدعوا في كل مناسبة بقصر الملك.",
+     "lang": "az",
+     "url": "https://az.wikipedia.org/w/index.php?oldid=9103599",
+     "n": 14,
+     "sentence": "İlk səfəri böyük bir musiqiçi və ziyalı heyəti ilə İraqa olmuşdur.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1315076495",
+     "n": 11,
+     "sentence": "His first visit was to Iraq with a great musician staff.",
      "status": "settled"
     }
    ]

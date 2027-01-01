@@ -1,0 +1,33 @@
+{
+ "key": "Q390590|fact|based|wd:Q232264|",
+ "musician": "Rancid",
+ "musician_qid": "Q390590",
+ "mark": {
+  "role": "based",
+  "place": "wd:Q232264",
+  "reason": "Claude's stage check: database check: The sentence means the San Francisco Bay Area, but the item is the body of water.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q232264",
+ "facts": [
+  {
+   "role": "based",
+   "names_as_read": [
+    "Bahía de San Francisco"
+   ],
+   "matched_label": "San Francisco Bay",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=174135953",
+     "n": 5,
+     "sentence": "El cuarteto de la Bahía de San Francisco se hizo famoso en los días en que prosperaban grupos como Green Day y The Offspring, que era la tercera oleada del punk.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

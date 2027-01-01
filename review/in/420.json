@@ -1,0 +1,35 @@
+{
+ "key": "Q10708|fact|performed|wd:Q824|",
+ "musician": "Red Hot Chili Peppers",
+ "musician_qid": "Q10708",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q824",
+  "reason": "Claude's stage check: database check: The sentence says Portland, Oregon, so the state alone is less specific.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q824",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Oregon"
+   ],
+   "matched_label": "Oregon",
+   "how": "searched",
+   "dates": [
+    "May 2013"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391539783",
+     "n": 372,
+     "sentence": "In May 2013, the band performed a concert in Portland, Oregon for the Dalai Lama as part of the Dalai Lama Environmental Summit.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

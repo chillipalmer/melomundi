@@ -1,37 +1,30 @@
 {
- "key": "Q2481755|link|influenced_by|wd:Q714",
- "musician": "Maria de Barros",
- "musician_qid": "Q2481755",
+ "key": "Q3066833|fact|performed|wd:Q79|",
+ "musician": "Fares Karam",
+ "musician_qid": "Q3066833",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q714",
-  "reason": "Claude's stage check: database check: She is only said to be a fan of Stevie Wonder, with no influence on her music stated.",
+  "role": "performed",
+  "place": "wd:Q79",
+  "reason": "Claude's stage check: database check: The sentence names the Taba festivals, but the fact says only Egypt.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q714",
+ "matched_to": "Q79",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "performed",
    "names_as_read": [
-    "Stevie Wonder"
+    "مصر"
    ],
-   "matched_label": "Stevie Wonder",
+   "matched_label": "Egypt",
    "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382544032",
-     "n": 5,
-     "sentence": "Besides Évora she is a fan of Stevie Wonder, Whitney Houston, Willy Chirino, and Sting.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=61548430",
-     "n": 3,
-     "sentence": "É também uma fã assumida de Stevie Wonder, Whitney Houston, Willy Chirino, e de Sting.",
+     "lang": "ar",
+     "url": "https://ar.wikipedia.org/w/index.php?oldid=75579942",
+     "n": 14,
+     "sentence": "* مهرجانات طابا بمصر",
      "status": "settled"
     }
    ]

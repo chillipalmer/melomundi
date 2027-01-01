@@ -1,30 +1,32 @@
 {
- "key": "Q7877223|link|student_of|wd:Q724894",
- "musician": "Udi Hrant Kenkülyan",
- "musician_qid": "Q7877223",
+ "key": "Q111074|fact|lived|wd:Q3477026|",
+ "musician": "John Barry",
+ "musician_qid": "Q111074",
  "mark": {
-  "type": "student_of",
-  "artist": "wd:Q724894",
-  "reason": "Claude's stage check: database check: The oud teacher Garabed in Konya is not this French painter.",
+  "role": "lived",
+  "place": "wd:Q3477026",
+  "reason": "Claude's stage check: database check: The sentence names Centre Island as where he lived, which is more specific than Oyster Bay.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q724894",
+ "matched_to": "Q3477026",
  "facts": [
   {
-   "role": "student_of",
+   "role": "lived",
    "names_as_read": [
-    "Garabed"
+    "Oyster Bay"
    ],
-   "matched_label": "Charles Garabed Atamian",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Oyster Bay",
+   "how": "link",
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1383151835",
-     "n": 8,
-     "sentence": "His family fled to Konya in 1915 to escape the Armenian genocide; there Hrant first studied the oud, with a teacher named Garabed.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1394219141",
+     "n": 93,
+     "sentence": "He subsequently lived for many years in the United States, mainly in Oyster Bay, New York, in Centre Island on Long Island, from 1980.",
      "status": "settled"
     }
    ]

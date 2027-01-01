@@ -1,30 +1,32 @@
 {
- "key": "Q3576542|fact|studied|wd:Q3268995|",
- "musician": "Zêdess",
- "musician_qid": "Q3576542",
+ "key": "Q16177602|link|student_of|wd:Q625517",
+ "musician": "Kim Yun-deok",
+ "musician_qid": "Q16177602",
  "mark": {
-  "role": "studied",
-  "place": "wd:Q3268995",
-  "reason": "Claude's stage check: database check: The sentence says the lycée technique d'Abidjan, while the item is the lycée classique, a different school.",
+  "type": "student_of",
+  "artist": "wd:Q625517",
+  "reason": "Claude's stage check: database check: The teacher in 1932 was the traditional musician 金光錫, not the singer Kim Kwang-seok born in 1964.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q3268995",
+ "matched_to": "Q625517",
  "facts": [
   {
-   "role": "studied",
+   "role": "student_of",
    "names_as_read": [
-    "lycée technique d'Abidjan"
+    "김광석"
    ],
-   "matched_label": "Lycée classique d'Abidjan",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Kim Kwang-seok",
+   "how": "link",
+   "dates": [
+    "1932년"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=241570828",
-     "n": 5,
-     "sentence": "Scolarisé au lycée technique d'Abidjan (LTA), il est percussionniste et choriste au sein du groupe LTA Vibrations.",
+     "lang": "ko",
+     "url": "https://ko.wikipedia.org/w/index.php?oldid=39180286",
+     "n": 3,
+     "sentence": "1931년 정자선(鄭慈善)에게 양금을, 1932년 김광석(金光錫)에게 풍류가야금을, 김용근(金容根)에게 풍류거문고를 배워 지방 풍류를 두루 익혔다.",
      "status": "settled"
     }
    ]

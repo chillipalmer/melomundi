@@ -1,32 +1,30 @@
 {
- "key": "Q11852019|fact|born|wd:Q466526|",
- "musician": "António Marcos",
- "musician_qid": "Q11852019",
+ "key": "Q4792720|fact|born|wd:Q985517|",
+ "musician": "Armandinho",
+ "musician_qid": "Q4792720",
  "mark": {
   "role": "born",
-  "place": "wd:Q466526",
-  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Xiconela, Gaza, and the fact keeps only the province.",
+  "place": "wd:Q985517",
+  "reason": "Claude's stage check: database check: The sentence gives Pátio dos Quintalinhos as the birthplace, and the fact says only Alfama.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q466526",
+ "matched_to": "Q985517",
  "facts": [
   {
    "role": "born",
    "names_as_read": [
-    "Gaza"
+    "Alfama"
    ],
-   "matched_label": "Gaza Province",
+   "matched_label": "Alfama",
    "how": "link",
-   "dates": [
-    "10 de junho de 1951"
-   ],
+   "dates": [],
    "sentences": [
     {
      "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=73877931",
-     "n": 0,
-     "sentence": "António Marcos, de seu nome António Lodingue Matusse (Xiconela, Gaza, 10 de junho de 1951) é um músico moçambicano que se tornou famoso compondo e interpretando temas no género músical marrabenta, originário do sul do país.",
+     "url": "https://pt.wikipedia.org/w/index.php?oldid=72044773",
+     "n": 1,
+     "sentence": "Nasceu no Pátio dos Quintalinhos, perto das Escolas Gerais, freguesia de Santo André (posteriormente Graça), em Alfama.",
      "status": "settled"
     }
    ]

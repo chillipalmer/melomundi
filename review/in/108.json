@@ -1,30 +1,30 @@
 {
- "key": "Q1573580|fact|lived|wd:Q1049525|",
- "musician": "Hamiyet Yüceses",
- "musician_qid": "Q1573580",
+ "key": "Q2755859|fact|lived|osm:way:490414195|",
+ "musician": "E. A. Mario",
+ "musician_qid": "Q2755859",
  "mark": {
   "role": "lived",
-  "place": "wd:Q1049525",
-  "reason": "Claude's stage check: database check: The sentence names the more specific Datça district of Muğla, not just the Turkish Riviera.",
+  "place": "osm:way:490414195",
+  "reason": "Claude's stage check: database check: The street is today's viale Antonio Gramsci in Naples, but the coordinates fall well north of there, on another viale Elena.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q1049525",
+ "matched_to": "osm:way:490414195",
  "facts": [
   {
    "role": "lived",
    "names_as_read": [
-    "Turkish Riviera"
+    "viale Elena"
    ],
-   "matched_label": "Turkish Riviera",
-   "how": "link",
+   "matched_label": "viale Elena",
+   "how": "address",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1369614630",
-     "n": 43,
-     "sentence": "She spent her last years in Datça district of Muğla Province at the Turkish Riviera.",
+     "lang": "it",
+     "url": "https://it.wikipedia.org/w/index.php?oldid=152210218",
+     "n": 80,
+     "sentence": "L'ultima sua abitazione, in affitto, fu in viale Elena, oggi viale Antonio Gramsci, dove poi morì.",
      "status": "settled"
     }
    ]

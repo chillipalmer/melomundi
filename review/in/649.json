@@ -1,0 +1,35 @@
+{
+ "key": "Q854590|fact|performed|wd:Q7473516|",
+ "musician": "Yellow Magic Orchestra",
+ "musician_qid": "Q854590",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q7473516",
+  "reason": "Claude's stage check: database check: The sentence places the festival at Yumenoshima, a Tokyo neighbourhood, and the fact gives only Tokyo.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q7473516",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "東京"
+   ],
+   "matched_label": "Tokyo",
+   "how": "searched",
+   "dates": [
+    "8月9日"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111923372",
+     "n": 294,
+     "sentence": "8月9日、東京・夢の島で開催された夏フェス「WORLD HAPPINESS 2009」に出演（なお、前年の同イベントにはHASYMO名義で出演している）。",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

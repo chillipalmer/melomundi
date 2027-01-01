@@ -1,50 +1,32 @@
 {
- "key": "Q443143|link|collaborated|wd:Q81154287",
- "musician": "Patience Dabany",
- "musician_qid": "Q443143",
+ "key": "Q3567300|fact|lived|wd:Q1524|",
+ "musician": "Giorgos Zampetas",
+ "musician_qid": "Q3567300",
  "mark": {
-  "type": "collaborated",
-  "artist": "wd:Q81154287",
-  "reason": "Claude's stage check: database check: The sentence means a Los Angeles vocalist of the trio Harmony, but the item is an English musician.",
+  "role": "lived",
+  "place": "wd:Q1524",
+  "reason": "Claude's stage check: database check: The sentence says he moved to the Egaleo neighborhood, and the fact gives only Athens.",
   "review": true,
-  "kind": "link"
+  "kind": "fact"
  },
- "matched_to": "Q81154287",
+ "matched_to": "Q1524",
  "facts": [
   {
-   "role": "collaborated",
+   "role": "lived",
    "names_as_read": [
-    "Wendy Smith"
+    "Athens"
    ],
-   "matched_label": "Wendy Smith",
+   "matched_label": "Athens",
    "how": "searched",
    "dates": [
-    "1994"
+    "1940"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363012910",
-     "n": 18,
-     "sentence": "Her acclaimed self titled album, Patience Dabany, in 1994 was produced and mixed by Grammy winning engineer Reggie Dozier and background vocals were sung by Los Angeles based vocal trio, HARMONY, consisting of Cydney Davis, Wendy Smith and Theresa Walker who also toured with Patience during her concerts in Gabon and in California.",
-     "status": "settled"
-    }
-   ]
-  },
-  {
-   "role": "played_with",
-   "names_as_read": [
-    "Wendy Smith"
-   ],
-   "matched_label": "Wendy Smith",
-   "how": "searched",
-   "dates": [],
-   "sentences": [
-    {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1363012910",
-     "n": 18,
-     "sentence": "Her acclaimed self titled album, Patience Dabany, in 1994 was produced and mixed by Grammy winning engineer Reggie Dozier and background vocals were sung by Los Angeles based vocal trio, HARMONY, consisting of Cydney Davis, Wendy Smith and Theresa Walker who also toured with Patience during her concerts in Gabon and in California.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1385046883",
+     "n": 8,
+     "sentence": "During the German occupation of Greece, Zampetas founded his first band in 1942, after having moved to the Egaleo neighborhood of Athens, 2 years prior to that.",
      "status": "settled"
     }
    ]

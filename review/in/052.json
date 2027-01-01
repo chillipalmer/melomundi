@@ -1,30 +1,30 @@
 {
- "key": "Q608646|fact|performed|wd:Q330375|",
- "musician": "Blaoui Houari",
- "musician_qid": "Q608646",
+ "key": "Q223167|link|collaborated|wd:Q6096",
+ "musician": "Bob Sinclar",
+ "musician_qid": "Q223167",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q330375",
-  "reason": "Claude's stage check: database check: The sentence means a hall in Algeria, later Cinéma Pigalle and Salle el-Feth, not the Paris music hall.",
+  "type": "collaborated",
+  "artist": "wd:Q6096",
+  "reason": "Claude's stage check: database check: The sentence says only that he appears alongside Snoop Dogg, not that they made a work together.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q330375",
+ "matched_to": "Q6096",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Folies Bergère"
+    "Snoop Dogg"
    ],
-   "matched_label": "Folies Bergère",
-   "how": "searched",
+   "matched_label": "Snoop Dogg",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
      "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=232114789",
-     "n": 5,
-     "sentence": "Et c'est aux Folies Bergère, devenu plus tard le Cinéma Pigalle puis aujourd'hui Salle el-Feth qu'il remporte un premier prix de Radio-Crochet.",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=242696038",
+     "n": 54,
+     "sentence": "Il y figure aux côtés des artistes Sean Paul, Snoop Dogg, Sophie Ellis Bextor et Pitbull.",
      "status": "settled"
     }
    ]

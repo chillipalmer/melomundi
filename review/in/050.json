@@ -1,39 +1,52 @@
 {
- "key": "Q866698|link|has_member|wd:Q60603733",
- "musician": "Bisso Na Bisso",
- "musician_qid": "Q866698",
+ "key": "Q223167|link|played_with|wd:Q266640",
+ "musician": "Bob Sinclar",
+ "musician_qid": "Q223167",
  "mark": {
-  "type": "has_member",
-  "artist": "wd:Q60603733",
-  "reason": "Claude's stage check: database check: Ben-J is the rapper Fabien Loubayi of Neg' Marrons, not the American actress Miss Benny.",
+  "type": "played_with",
+  "artist": "wd:Q266640",
+  "reason": "Claude's stage check: database check: The sentence describes a remixed version of Carrà's 1976 song, not the two performing together.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q60603733",
+ "matched_to": "Q266640",
  "facts": [
   {
-   "role": "has_member",
+   "role": "collaborated",
    "names_as_read": [
-    "Ben-J"
+    "Raffaella Carrà"
    ],
-   "matched_label": "Miss Benny",
-   "how": "searched",
+   "matched_label": "Raffaella Carrà",
+   "how": "link",
    "dates": [
-    "1999"
+    "2011"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344426005",
-     "n": 1,
-     "sentence": "The group was formed in 1999 and consists of rappers and singers, including Ben-J, a member of Les Neg'Marrons; the duo Lino and Calbo from Ärsenik; Doc and G Kill, renowned members of 2Bal; Mystik; and the only female rapper, M'Passi.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369844297",
+     "n": 13,
+     "sentence": "In 2011, he released a song with Italian showgirl Raffaella Carrà called \"Far l'amore\", a remixed version of Carrà's 1976 song \"A far l'amore comincia tu\".",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Raffaella Carrà"
+   ],
+   "matched_label": "Raffaella Carrà",
+   "how": "link",
+   "dates": [
+    "2011"
+   ],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1344426005",
-     "n": 28,
-     "sentence": "* Ben-J (Fabien Loubayi), Neg' Marrons",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1369844297",
+     "n": 13,
+     "sentence": "In 2011, he released a song with Italian showgirl Raffaella Carrà called \"Far l'amore\", a remixed version of Carrà's 1976 song \"A far l'amore comincia tu\".",
      "status": "settled"
     }
    ]

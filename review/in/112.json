@@ -1,40 +1,48 @@
 {
- "key": "Q5908962|link|arranged_work_by|wd:Q128799",
- "musician": "Hossam Ramzy",
- "musician_qid": "Q5908962",
+ "key": "Q354883|link|collaborated|wd:Q229139",
+ "musician": "Earl Hines",
+ "musician_qid": "Q354883",
  "mark": {
-  "type": "arranged_work_by",
-  "artist": "wd:Q128799",
-  "reason": "Claude's stage check: database check: He arranged songs for Ricky Martin's album; the sentences do not say Martin wrote them.",
+  "type": "collaborated",
+  "artist": "wd:Q229139",
+  "reason": "Claude's stage check: database check: The sentence only lists her name and states no joint work or shared credit with Hines.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q128799",
+ "matched_to": "Q229139",
  "facts": [
   {
-   "role": "arranged_work_by",
+   "role": "collaborated",
    "names_as_read": [
-    "ريكي مارتن",
-    "Ricky Martin"
+    "Peggy Lee"
    ],
-   "matched_label": "Ricky Martin",
+   "matched_label": "Peggy Lee",
    "how": "link",
-   "dates": [
-    "2005"
-   ],
+   "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=78071432",
-     "n": 12,
-     "sentence": "وركز رمزي بعد عام 2000 بشكل متزايد على توزيع الموسيقى لنجوم البوب العالمي؛ فوزع في عام 2005 بعض أغاني ألبوم لايف للفنان ريكي مارتن، وتكامل عمله مع شاكيرا في ألبومها شي وولف.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 125,
+     "sentence": "Possibly more surprising were Alvin Batiste, Tony Bennett, Art Blakey, Teresa Brewer, Barbara Dane, Richard Davis, Elvin Jones, Etta Jones, the Ink Spots, Peggy Lee, Helen Merrill, Charles Mingus, Oscar Pettiford, Vi Redd, Betty Roché, Caterina Valente, Dinah Washington, and Ry Cooder (on the song \"Ditty Wah Ditty\").",
      "status": "settled"
-    },
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Peggy Lee"
+   ],
+   "matched_label": "Peggy Lee",
+   "how": "link",
+   "dates": [],
+   "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1387667664",
-     "n": 16,
-     "sentence": "In 2005 he arranged some songs for Ricky Martin's album Life and he worked with Shakira on her album She Wolf.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390053185",
+     "n": 125,
+     "sentence": "Possibly more surprising were Alvin Batiste, Tony Bennett, Art Blakey, Teresa Brewer, Barbara Dane, Richard Davis, Elvin Jones, Etta Jones, the Ink Spots, Peggy Lee, Helen Merrill, Charles Mingus, Oscar Pettiford, Vi Redd, Betty Roché, Caterina Valente, Dinah Washington, and Ry Cooder (on the song \"Ditty Wah Ditty\").",
      "status": "settled"
     }
    ]

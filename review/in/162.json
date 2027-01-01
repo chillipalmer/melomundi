@@ -1,37 +1,32 @@
 {
- "key": "Q2481755|link|influenced_by|wd:Q483203",
- "musician": "Maria de Barros",
- "musician_qid": "Q2481755",
+ "key": "Q3064804|link|played_with|wd:Q236811",
+ "musician": "Fally Ipupa",
+ "musician_qid": "Q3064804",
  "mark": {
-  "type": "influenced_by",
-  "artist": "wd:Q483203",
-  "reason": "Claude's stage check: database check: She is only called a fan of Sting; no influence on her music is stated.",
+  "type": "played_with",
+  "artist": "wd:Q236811",
+  "reason": "Claude's stage check: database check: Nothing ties the guest Olivia in Abidjan to the Japanese singer Olivia Lufkin.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q483203",
+ "matched_to": "Q236811",
  "facts": [
   {
-   "role": "influenced_by",
+   "role": "played_with",
    "names_as_read": [
-    "Sting"
+    "Olivia"
    ],
-   "matched_label": "Sting",
-   "how": "link",
-   "dates": [],
+   "matched_label": "Olivia Lufkin",
+   "how": "searched",
+   "dates": [
+    "27 December"
+   ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1382544032",
-     "n": 5,
-     "sentence": "Besides Évora she is a fan of Stevie Wonder, Whitney Houston, Willy Chirino, and Sting.",
-     "status": "settled"
-    },
-    {
-     "lang": "pt",
-     "url": "https://pt.wikipedia.org/w/index.php?oldid=61548430",
-     "n": 3,
-     "sentence": "É também uma fã assumida de Stevie Wonder, Whitney Houston, Willy Chirino, e de Sting.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392820533",
+     "n": 92,
+     "sentence": "On 27 December, he performed at the Culture Palace of Abidjan with special guests Olivia, J. Martins, and DJ Arafat.",
      "status": "settled"
     }
    ]

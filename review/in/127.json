@@ -1,30 +1,50 @@
 {
- "key": "Q6442584|fact|performed|wd:Q430776|",
- "musician": "Kuku Sebsebe",
- "musician_qid": "Q6442584",
+ "key": "Q5349194|link|influenced_by|wd:Q1092056",
+ "musician": "Eiichi Ohtaki",
+ "musician_qid": "Q5349194",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q430776",
-  "reason": "Claude's stage check: database check: The sentence means Nazareth in Ethiopia, and the item is the city in Israel.",
+  "type": "influenced_by",
+  "artist": "wd:Q1092056",
+  "reason": "Claude's stage check: database check: The sentence only says Ohtaki was a big fan of Kobayashi and wrote him a song, not that Kobayashi influenced his music.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q430776",
+ "matched_to": "Q1092056",
  "facts": [
   {
-   "role": "performed",
+   "role": "influenced_by",
    "names_as_read": [
-    "Nazareth"
+    "小林旭"
    ],
-   "matched_label": "Nazareth",
-   "how": "searched",
+   "matched_label": "Akira Kobayashi",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1367405141",
-     "n": 19,
-     "sentence": "In Ethiopia, she showed regularly at cinema in Merkato and also in Nazareth, both with Roha band.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112316610",
+     "n": 84,
+     "sentence": "プロデューサー・作曲家としては80年代後半も引き続き活動、1985年には自ら大ファンであると公言する小林旭の「熱き心に」では、ポップス王道楽曲提供により、旧知のリスナーには往年のマイトガイの活躍を再び思い起こさせ、また小林の若かりし頃における銀幕の大スターとしての人気を知らない若いリスナーにも小林という存在を知らしめた。",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "work_performed_by",
+   "names_as_read": [
+    "小林旭"
+   ],
+   "matched_label": "Akira Kobayashi",
+   "how": "link",
+   "dates": [
+    "1985年"
+   ],
+   "sentences": [
+    {
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=112316610",
+     "n": 84,
+     "sentence": "プロデューサー・作曲家としては80年代後半も引き続き活動、1985年には自ら大ファンであると公言する小林旭の「熱き心に」では、ポップス王道楽曲提供により、旧知のリスナーには往年のマイトガイの活躍を再び思い起こさせ、また小林の若かりし頃における銀幕の大スターとしての人気を知らない若いリスナーにも小林という存在を知らしめた。",
      "status": "settled"
     }
    ]

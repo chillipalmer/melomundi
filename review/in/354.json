@@ -1,0 +1,33 @@
+{
+ "key": "Q188377|fact|born|wd:Q117|",
+ "musician": "Mustapha Tettey Addy",
+ "musician_qid": "Q188377",
+ "mark": {
+  "role": "born",
+  "place": "wd:Q117",
+  "reason": "Claude's stage check: database check: The sentence gives the birthplace as Accra, Ghana, but the fact says only Ghana.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q117",
+ "facts": [
+  {
+   "role": "born",
+   "names_as_read": [
+    "Ghana"
+   ],
+   "matched_label": "Ghana",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1365326948",
+     "n": -1,
+     "sentence": "Infobox of the article. Birth place: Accra, Ghana",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

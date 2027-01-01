@@ -1,0 +1,33 @@
+{
+ "key": "Q6701020|fact|performed|wd:Q20286656|",
+ "musician": "Luis Pérez Meza",
+ "musician_qid": "Q6701020",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q20286656",
+  "reason": "Claude's stage check: database check: The sentence means a bar called Teacapán in Guasave, not the town.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q20286656",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Teacapán"
+   ],
+   "matched_label": "Teacapán",
+   "how": "searched",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "es",
+     "url": "https://es.wikipedia.org/w/index.php?oldid=169113949",
+     "n": 26,
+     "sentence": "Luis Pérez Meza cantó por última vez en el bar Teacapán de Guasave.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

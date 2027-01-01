@@ -1,0 +1,35 @@
+{
+ "key": "Q1188776|fact|performed|wd:Q47476|",
+ "musician": "Pyotr Leshchenko",
+ "musician_qid": "Q1188776",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q47476",
+  "reason": "Claude's stage check: database check: The sentence means a theatre in Bucharest, not the Alhambra in Granada, Spain.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q47476",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Альгамбра"
+   ],
+   "matched_label": "Alhambra",
+   "how": "searched",
+   "dates": [
+    "осень 1919 года"
+   ],
+   "sentences": [
+    {
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=154903815",
+     "n": 23,
+     "sentence": "С осени 1919 года в составе танцевальной группы «Елизаров» (Данила Зельцер, Товбис, Антонина Кангизер) четыре месяца выступал в Бухаресте в театре «Алягамбра», затем с ними же весь 1920 год — в кинотеатрах Бухареста.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

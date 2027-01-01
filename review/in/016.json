@@ -1,48 +1,30 @@
 {
- "key": "Q2836205|fact|born|wd:Q136217|",
- "musician": "Ali Ekber Çiçek",
- "musician_qid": "Q2836205",
+ "key": "Q516281|fact|active|wd:Q138908|",
+ "musician": "Alexander Vertinsky",
+ "musician_qid": "Q516281",
  "mark": {
-  "role": "born",
-  "place": "wd:Q136217",
-  "reason": "Claude's stage check: database check: The sentences name Ulalar, Erzincan, so Erzincan alone is less specific.",
+  "role": "active",
+  "place": "wd:Q138908",
+  "reason": "Claude's stage check: database check: The sentence means the small Petrovsky theatre of his variety work, not the Bolshoi.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q136217",
+ "matched_to": "Q138908",
  "facts": [
   {
-   "role": "born",
+   "role": "active",
    "names_as_read": [
-    "Erzincan",
-    "Ulalar"
+    "Петровский театр"
    ],
-   "matched_label": "Erzincan",
-   "how": "link",
-   "dates": [
-    "1935",
-    "5 Haziran 1935"
-   ],
+   "matched_label": "Bolshoi Theatre",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1348599715",
-     "n": 1,
-     "sentence": "Çiçek was born in 1935, in Erzincan, Turkey.",
-     "status": "settled"
-    },
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=37824883",
-     "n": 0,
-     "sentence": "Ali Ekber Çiçek (5 Haziran 1935, Ulalar, Erzincan – 26 Nisan 2006, İstanbul), Türk halk müziği sanatçısı.",
-     "status": "settled"
-    },
-    {
-     "lang": "tr",
-     "url": "https://tr.wikipedia.org/w/index.php?oldid=37824883",
-     "n": 2,
-     "sentence": "1935 yılında Ulalar, Erzincan'da doğan Çiçek, babasını 1939 Erzincan depreminde yitirdi ve küçük yaşlarda rençberlik yapmaya başladı.",
+     "lang": "ru",
+     "url": "https://ru.wikipedia.org/w/index.php?oldid=156347314",
+     "n": 87,
+     "sentence": "Вертинский вернулся к эстрадной деятельности, поступив на работу в театр Петровский, которым руководила ; здесь его гонорар составлял уже сто рублей в месяц.",
      "status": "settled"
     }
    ]

@@ -1,32 +1,30 @@
 {
- "key": "Q1068717|fact|born|wd:Q262|",
- "musician": "Cheb Sahraoui",
- "musician_qid": "Q1068717",
+ "key": "Q888326|fact|lived|wd:Q43|",
+ "musician": "Bob Wills",
+ "musician_qid": "Q888326",
  "mark": {
-  "role": "born",
-  "place": "wd:Q262",
-  "reason": "Claude's stage check: database check: The sentence says Oran, Algeria, so Algeria alone is less specific.",
+  "role": "lived",
+  "place": "wd:Q43",
+  "reason": "Claude's stage check: database check: The sentence means Turkey, Texas, in Hall County, not the country.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q262",
+ "matched_to": "Q43",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Algeria"
+    "Turkey"
    ],
-   "matched_label": "Algeria",
-   "how": "link",
-   "dates": [
-    "1 April 1961"
-   ],
+   "matched_label": "Turkey",
+   "how": "searched",
+   "dates": [],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393315175",
-     "n": 0,
-     "sentence": "Cheb Sahraoui (born Mohamed Sahraoui, Oran, Algeria, 1 April 1961) is an Algerian raï musician, the first raï singer to tour North America and the first to incorporate electronic synthesizers into his arrangements.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393580441",
+     "n": 31,
+     "sentence": "In his 20s, he attended barber school, married his first wife Edna, and moved first to Roy, New Mexico, then returned to Turkey in Hall County (now considered his home town) to work as a barber at Ham's Barber Shop.",
      "status": "settled"
     }
    ]

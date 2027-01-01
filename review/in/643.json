@@ -1,0 +1,33 @@
+{
+ "key": "Q382090|fact|performed|wd:Q145|",
+ "musician": "Yannis Markopoulos",
+ "musician_qid": "Q382090",
+ "mark": {
+  "role": "performed",
+  "place": "wd:Q145",
+  "reason": "Claude's stage check: database check: The sentence says England (Αγγλία), but the fact is matched to the whole United Kingdom.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q145",
+ "facts": [
+  {
+   "role": "performed",
+   "names_as_read": [
+    "Αγγλία"
+   ],
+   "matched_label": "United Kingdom",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "el",
+     "url": "https://el.wikipedia.org/w/index.php?oldid=11935053",
+     "n": 42,
+     "sentence": "Επισκέπτεται διαδοχικά, δίνοντας συναυλίες με τα έργα του, τις ΗΠΑ, τον Καναδά, τη Σουηδία, την Ολλανδία, την Ιταλία, τη Γαλλία, τη Γερμανία, το Βέλγιο, την Αγγλία καθώς και διάφορες πόλεις της Ρωσίας και της Αυστραλίας.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

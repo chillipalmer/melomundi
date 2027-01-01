@@ -1,30 +1,32 @@
 {
- "key": "Q147186|fact|performed|wd:Q9005|",
- "musician": "Zap Mama",
- "musician_qid": "Q147186",
+ "key": "Q11436643|fact|studied|wd:Q11402659|",
+ "musician": "Junko Ohashi",
+ "musician_qid": "Q11436643",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q9005",
-  "reason": "Claude's stage check: database check: The sentence means the city of Brussels, but the item is the wider metropolitan area.",
+  "role": "studied",
+  "place": "wd:Q11402659",
+  "reason": "Claude's stage check: database check: The sentence means Yubari Kita High School, a separate school with its own item (Q11402658).",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q9005",
+ "matched_to": "Q11402659",
  "facts": [
   {
-   "role": "performed",
+   "role": "studied",
    "names_as_read": [
-    "Bruxelles"
+    "北海道夕張北高等学校"
    ],
-   "matched_label": "Brussels metropolitan area",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Yubari High School",
+   "how": "link",
+   "dates": [
+    "1969年"
+   ],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239324263",
-     "n": 88,
-     "sentence": "La même année, Zap Mama célèbre ses 30 ans de carrière avec deux concerts exceptionnels produits par Green House Talent : l'un à l’Ancienne Belgique à Bruxelles, l'autre au Roma d'Anvers, avec des invités prestigieux issus de la diaspora belge, dont Selah Sue, K.Zia, Coely et Fredy Massamba.",
+     "lang": "ja",
+     "url": "https://ja.wikipedia.org/w/index.php?oldid=111905175",
+     "n": 14,
+     "sentence": "1969年、北海道夕張北高等学校に進学。",
      "status": "settled"
     }
    ]

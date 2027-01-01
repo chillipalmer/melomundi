@@ -1,30 +1,30 @@
 {
- "key": "Q736281|fact|performed|wd:Q168787|",
- "musician": "Sam Mangwana",
- "musician_qid": "Q736281",
+ "key": "Q678142|fact|based|wd:Q69726|",
+ "musician": "Guru Guru",
+ "musician_qid": "Q678142",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q168787",
-  "reason": "Claude's stage check: database check: He was deployed to the front in Cabinda; no performance is stated.",
+  "role": "based",
+  "place": "wd:Q69726",
+  "reason": "Claude's stage check: database check: The item is the town in Switzerland, not the German village of Langenthal where the band had its inn.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q168787",
+ "matched_to": "Q69726",
  "facts": [
   {
-   "role": "performed",
+   "role": "based",
    "names_as_read": [
-    "Cabinda"
+    "Langenthal"
    ],
-   "matched_label": "Cabinda Province",
-   "how": "link",
+   "matched_label": "Langenthal",
+   "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1393396358",
-     "n": 77,
-     "sentence": "He was later deployed to the front in Cabinda, but the pressure and harsh conditions caused him to develop asthma, and he was ultimately demobilized.",
+     "lang": "de",
+     "url": "https://de.wikipedia.org/w/index.php?oldid=271711962",
+     "n": 25,
+     "sentence": "Den Gasthof „Zur Krone“ in Langenthal wollte die Band vorerst halten.",
      "status": "settled"
     }
    ]

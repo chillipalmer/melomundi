@@ -1,0 +1,33 @@
+{
+ "key": "Q2723913|fact|lived|wd:Q4852147|",
+ "musician": "S. D. Burman",
+ "musician_qid": "Q2723913",
+ "mark": {
+  "role": "lived",
+  "place": "wd:Q4852147",
+  "reason": "Claude's stage check: database check: The sentence places the house in Southend Park, but the fact says only Ballygunge.",
+  "review": true,
+  "kind": "fact"
+ },
+ "matched_to": "Q4852147",
+ "facts": [
+  {
+   "role": "lived",
+   "names_as_read": [
+    "Ballygunge"
+   ],
+   "matched_label": "Ballygunge",
+   "how": "link",
+   "dates": [],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393860176",
+     "n": 28,
+     "sentence": "He built a house in Southend Park, Ballygunge, Kolkata.",
+     "status": "settled"
+    }
+   ]
+  }
+ ]
+}

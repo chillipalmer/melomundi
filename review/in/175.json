@@ -1,30 +1,52 @@
 {
- "key": "Q6043215|fact|performed|wd:Q11967|",
- "musician": "Nino Galissa",
- "musician_qid": "Q6043215",
+ "key": "Q1494958|link|collaborated|wd:Q105179052",
+ "musician": "Gary Stewart",
+ "musician_qid": "Q1494958",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q11967",
-  "reason": "Claude's stage check: database check: \"Huesca\" here locates the Pirineos Sur festival in the province, in the Pyrenees, but the item is the city of Huesca.",
+  "type": "collaborated",
+  "artist": "wd:Q105179052",
+  "reason": "Claude's stage check: database check: The matched item is an American politician born in 1986, not the musician on the 1980 album.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q11967",
+ "matched_to": "Q105179052",
  "facts": [
   {
-   "role": "performed",
+   "role": "collaborated",
    "names_as_read": [
-    "Huesca"
+    "Mike Lawler"
    ],
-   "matched_label": "Huesca",
-   "how": "searched",
-   "dates": [],
+   "matched_label": "Mike Lawler",
+   "how": "link",
+   "dates": [
+    "1980"
+   ],
    "sentences": [
     {
-     "lang": "es",
-     "url": "https://es.wikipedia.org/w/index.php?oldid=173975564",
-     "n": 39,
-     "sentence": "Nino Galissa ha actuado en innumerables eventos musicales, entre los que destacan: “Festival Pirineos Sur” (Huesca), “El Mercat de Música Viva de Vic”, “Festival de Verano de Barcelona EL GREC”, “Forum Universal de les Cultures” (Barcelona, 2004), “Festival Bilbao Tropical”, “Festival Kesse de Músicas del Mundo”, “Festival Etnohelmántico de Salamanca”, “Fiesta de La Merce”, “Fiesta-Carnaval de Els Comediants”, “Concierto del Rallye Paris-Dakar”, “25º Aniversario de Amnistia Internacional”, “Fiesta de Intermon-Oxfarm”, “Festival Sète de Francia”, “ Fiesta Tropical de Bélgica”, y “Festival Maré de Agosto” (Azores); además de numerosos conciertos en Guinea Bissau, Senegal, Gambia, y Portugal.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392727355",
+     "n": 30,
+     "sentence": "In 1980, he released the Chips Moman-produced Cactus and a Rose, which featured Southern rockers Gregg Allman, Dickey Betts, Mike Lawler, and Bonnie Bramlett.",
+     "status": "settled"
+    }
+   ]
+  },
+  {
+   "role": "played_with",
+   "names_as_read": [
+    "Mike Lawler"
+   ],
+   "matched_label": "Mike Lawler",
+   "how": "same name",
+   "dates": [
+    "1980"
+   ],
+   "sentences": [
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392727355",
+     "n": 30,
+     "sentence": "In 1980, he released the Chips Moman-produced Cactus and a Rose, which featured Southern rockers Gregg Allman, Dickey Betts, Mike Lawler, and Bonnie Bramlett.",
      "status": "settled"
     }
    ]

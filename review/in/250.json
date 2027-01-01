@@ -1,32 +1,41 @@
 {
- "key": "Q2920291|fact|born|wd:Q41843|",
- "musician": "Zehava Ben",
- "musician_qid": "Q2920291",
+ "key": "Q329809|fact|lived|wd:Q34692|",
+ "musician": "King Jammy",
+ "musician_qid": "Q329809",
  "mark": {
-  "role": "born",
-  "place": "wd:Q41843",
-  "reason": "Claude's stage check: database check: The sentence gives a more specific birthplace, the Shikun Dalet neighbourhood of Beersheba.",
+  "role": "lived",
+  "place": "wd:Q34692",
+  "reason": "Claude's stage check: database check: The sentences place the home in Waterhouse, so Kingston is less specific than stated.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q41843",
+ "matched_to": "Q34692",
  "facts": [
   {
-   "role": "born",
+   "role": "lived",
    "names_as_read": [
-    "Beersheba"
+    "Waterhouse",
+    "Kingston"
    ],
-   "matched_label": "Beersheba",
+   "matched_label": "Kingston",
    "how": "link",
    "dates": [
-    "8 November 1968"
+    "late 1960s",
+    "1976"
    ],
    "sentences": [
     {
      "lang": "en",
-     "url": "https://en.wikipedia.org/w/index.php?oldid=1392418057",
-     "n": 2,
-     "sentence": "Ben was born Zehava Benisti in Beersheba, the capital city of the Negev in Southern Israel, in Shikun Dalet (Neighborhood D), a poor neighborhood, to a Moroccan Jewish family.",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380188314",
+     "n": 3,
+     "sentence": "After earning money from building amplifiers and repairing electrical equipment from his mother's house in Waterhouse in the late 1960s, he started his own sound system.",
+     "status": "settled"
+    },
+    {
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1380188314",
+     "n": 5,
+     "sentence": "After leaving Jamaica to work in Canada for a few years in the early 1970s, he returned to Kingston in 1976 and set up his own studio at his in-laws' home in Waterhouse, and released a couple of Yabby You productions.",
      "status": "settled"
     }
    ]

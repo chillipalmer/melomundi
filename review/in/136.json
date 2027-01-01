@@ -1,30 +1,30 @@
 {
- "key": "Q10990291|fact|performed|wd:Q10231|",
- "musician": "Laura Daccache",
- "musician_qid": "Q10990291",
+ "key": "Q3049920|fact|lived|wd:Q2670516|",
+ "musician": "El Hadj Mohamed El Ghaffour",
+ "musician_qid": "Q3049920",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q10231",
-  "reason": "Claude's stage check: database check: The sentence means the Rivoli cinema in Cairo, not the town in Italy.",
+  "role": "lived",
+  "place": "wd:Q2670516",
+  "reason": "Claude's stage check: database check: The sentence only says the blankets he wove were used in Nedroma, not that he lived there.",
   "review": true,
   "kind": "fact"
  },
- "matched_to": "Q10231",
+ "matched_to": "Q2670516",
  "facts": [
   {
-   "role": "performed",
+   "role": "lived",
    "names_as_read": [
-    "ريفولي"
+    "Nedroma"
    ],
-   "matched_label": "Rivoli",
-   "how": "searched",
+   "matched_label": "Nedroma",
+   "how": "link",
    "dates": [],
    "sentences": [
     {
-     "lang": "ar",
-     "url": "https://ar.wikipedia.org/w/index.php?oldid=73167544",
-     "n": 27,
-     "sentence": "وكانت لور دكاش، نجمة دائمة في الحفلات التي تقيمها الإذاعة المصرية منذ منتصف أربعينات القرن الماضي في دور سينما قصر النيل وريفولي وراديو وفي الباخرة سودان.",
+     "lang": "fr",
+     "url": "https://fr.wikipedia.org/w/index.php?oldid=220874447",
+     "n": 12,
+     "sentence": "Comme tout tisserand, il aimait chanter en lançant prestement la navette et en manœuvrant les pédales de son métier à tisser, pour fabriquer couvertures et hambals en laine, en usage à Nedroma.",
      "status": "settled"
     }
    ]

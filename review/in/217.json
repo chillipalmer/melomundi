@@ -1,32 +1,32 @@
 {
- "key": "Q597761|link|performed_work_by|wd:Q12408613",
- "musician": "Teapacks",
- "musician_qid": "Q597761",
+ "key": "Q313270|link|work_arranged_by|wd:Q5080946",
+ "musician": "Jerome Kern",
+ "musician_qid": "Q313270",
  "mark": {
-  "type": "performed_work_by",
-  "artist": "wd:Q12408613",
-  "reason": "Claude's stage check: database check: The song is a cover of one the army band performed; nothing says the band wrote it.",
+  "type": "work_arranged_by",
+  "artist": "wd:Q5080946",
+  "reason": "Claude's stage check: database check: The item is a musician born in 1939, but the sentence means the arranger Charles Miller active in 1941.",
   "review": true,
   "kind": "link"
  },
- "matched_to": "Q12408613",
+ "matched_to": "Q5080946",
  "facts": [
   {
-   "role": "performed_work_by",
+   "role": "work_arranged_by",
    "names_as_read": [
-    "להקת פיקוד מרכז"
+    "Charles Miller"
    ],
-   "matched_label": "Central Command Band",
-   "how": "link",
+   "matched_label": "Charles Miller",
+   "how": "searched",
    "dates": [
-    "2003"
+    "1941"
    ],
    "sentences": [
     {
-     "lang": "he",
-     "url": "https://he.wikipedia.org/w/index.php?oldid=44373053",
-     "n": 65,
-     "sentence": "לצד להיטיה הישנים של הלהקה כלל האלבום גם את השיר החדש \"ריקודי עמבה\", גרסת כיסוי ל\"הימים האחרים\" של להקת פיקוד מרכז שהוקלטה עבור השירותרום וביצוע משותף עם שרית חדד ל\"התקווה\".",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393783918",
+     "n": 105,
+     "sentence": "In response to the commission, Kern oversaw an arrangement by Charles Miller and Emil Gerstenberger of numbers from the show into the orchestral work Scenario for Orchestra: Themes from Show Boat, premiered in 1941 by the Cleveland Orchestra conducted by Rodziński.",
      "status": "settled"
     }
    ]

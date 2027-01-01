@@ -1,30 +1,30 @@
 {
- "key": "Q3535582|fact|performed|wd:Q1683459|",
- "musician": "Touré Kunda",
- "musician_qid": "Q3535582",
+ "key": "Q4442402|link|played_with|wd:Q6396013",
+ "musician": "Jimmy Sturr",
+ "musician_qid": "Q4442402",
  "mark": {
-  "role": "performed",
-  "place": "wd:Q1683459",
-  "reason": "Claude's stage check: database check: The sentence means the Parvis des droits de l'homme at the Trocadéro, a separate place from the gardens.",
+  "type": "played_with",
+  "artist": "wd:Q6396013",
+  "reason": "Claude's stage check: database check: The item is a Canadian country singer-songwriter, not plainly the guitarist of Sturr's polka band.",
   "review": true,
-  "kind": "fact"
+  "kind": "link"
  },
- "matched_to": "Q1683459",
+ "matched_to": "Q6396013",
  "facts": [
   {
-   "role": "performed",
+   "role": "played_with",
    "names_as_read": [
-    "Trocadéro"
+    "Kevin Chase"
    ],
-   "matched_label": "jardins du Trocadéro",
+   "matched_label": "Kevin Chase",
    "how": "searched",
    "dates": [],
    "sentences": [
     {
-     "lang": "fr",
-     "url": "https://fr.wikipedia.org/w/index.php?oldid=239854291",
-     "n": 31,
-     "sentence": "Ainsi, ils sont au Montreux Jazz Festival ; au Festival de Nyon à trois reprises; en Suisse ; au en Belgique ; au Loreleï et au Reggae Sunplash en Allemagne ; à Antibes ; aux Francofolies de La Rochelle, où ils battent tous les records d’affluence ; à Bourges Ils sont invités à célébrer avec leur musique de grands évènements, tels que la réélection du Président François Mitterrand, le sommet France-Afrique à Vittel en 1983, et accueillent Nelson Mandela sur le Parvis des droits de l'homme au Trocadéro, lors de sa visite officielle en France.",
+     "lang": "en",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390549057",
+     "n": 101,
+     "sentence": "*Kevin Chase - Guitar",
      "status": "settled"
     }
    ]
