@@ -1,0 +1,12 @@
+# The countryside of central Chile (Aconcagua to Biobío): the country's own centre lies elsewhere
+place = "mm:central-chile"
+name = "Central Chile"
+precision = "region"
+lat = -34.6
+lon = -71.1
+radius_m = 200000
+sources = [{ url = "https://cini.it/en?p=88420" }]
+
+[[parent]]
+place = "wd:Q298"
+relation = "country"
