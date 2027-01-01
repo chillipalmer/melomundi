@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One YouTube video for each musician without a Deezer player (listen/need.json), a few dozen searches a day.
+"""One YouTube video for each musician in listen/need.json, in its order (listen/order.py), a few dozen searches a day.
 State is kept in state/listen_yt.json, on the branch listen-data, which is replaced at every run: YouTube's terms allow
 keeping its data for 30 days at most, so nothing from it goes into the repository's history, every video is looked up
 again after 20 days, and the titles kept for a look by hand (state/review.json) go after 25.
@@ -52,7 +52,7 @@ def within(name, text):
     return bool(name) and f" {name} " in f" {text} " or (bool(name) and not re.search(r"[a-z0-9]", name) and name in text)
 
 
-def score(v, names):
+def score(v, names, composer=False):
     """How surely the video is a piece of music by (or with) the musician; 0: not at all."""
     s = v["snippet"]; title, chan, desc = key(s["title"]), key(s["channelTitle"]), s.get("description", "")
     n = seconds(v.get("contentDetails", {}).get("duration"))   # missing for a stream to come
@@ -65,6 +65,7 @@ def score(v, names):
         if chan == a + " topic": p = max(p, 9 if auto else 7)
         elif chan == a or chan in (a + " official", a + "vevo", a + " vevo", "official " + a): p = max(p, 7)
         if within(a, credit): p = max(p, 8)
+        if composer and auto and any(within(a, key(x)) for x in re.findall(r"(?im)^(?:composer|music)[^:\n]*: *(.+)$", desc)): p = max(p, 8)
         # a single word counts in a title only as "Perotin: Viderunt omnes"
         if within(a, title): p = max(p, 5 if " " in a or not re.search(r"[a-z]", a) or key(re.split(r"[:–—|-]", s["title"])[0]) == a else 2)
     if p < 5:
@@ -74,13 +75,13 @@ def score(v, names):
 
 def main():
     most = int(sys.argv[1]) if len(sys.argv) > 1 else 90
-    need = json.load(open("listen/need.json"))["need"]; have = json.load(open("app/listen.json"))
+    N = json.load(open("listen/need.json")); need, composers = N["need"], set(N.get("composers", ()))
     hand = json.load(open("listen/by_hand.json"))
     os.makedirs("state", exist_ok=True)
     load = lambda f: json.load(open(f"state/{f}")) if os.path.exists(f"state/{f}") else {}
     S, R = load("listen_yt.json"), load("review.json")
     old = lambda d, days: (TODAY - dt.date.fromisoformat(d)).days >= days
-    want = {q for q, *_ in need if not (have.get("wd:" + q) or [None])[0]}
+    want = {q for q, *_ in need}
     S = {q: x for q, x in S.items() if q in want and x.get("hand") == hand.get(q)}
     # every video again after 20 days
     due = [q for q, x in S.items() if x.get("v") and (old(x["at"], 20) or x.get("r") != 2)]
@@ -107,7 +108,8 @@ def main():
         if d is None: print("the day's requests are used up"); break
         vs = d["items"]
         names = [k for k in dict.fromkeys(key(x) for x in [name, *al]) if len(k) > 1]
-        best = max(vs, key=lambda v: score(v, names), default=None); p = score(best, names) if best else 0
+        sure = lambda v: score(v, names, q in composers)
+        best = max(vs, key=sure, default=None); p = sure(best) if best else 0
         S[q] = {"at": str(TODAY), **({"v": best["id"], "r": 2} if p else {}), **({"hand": h} if h else {})}
         R[q] = {"at": str(TODAY), "name": name, "score": round(p, 1), "title": best["snippet"]["title"] if p else None, "channel": best["snippet"]["channelTitle"] if p else None,
                 "others": [[v["snippet"]["title"][:80], v["snippet"]["channelTitle"], v.get("contentDetails", {}).get("duration")] for v in vs[:4]] if not p else []}
