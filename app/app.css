@@ -117,7 +117,7 @@ body:has(#side[hidden]) #key { left: 12px; }
 .track .ic { color: var(--brass); font-size: 12px; text-align: center; }
 .track .tt, .track .by { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .track .by { font-size: 12px; max-width: 130px; }
-#fly { min-height: 38px; font-size: 14px; }
+#fly { width: 100%; min-height: 38px; font-size: 14px; }
 #fly:disabled { opacity: .5; cursor: default; }
 #flymodes { display: flex; gap: 4px; margin-top: 6px; }
 #flymodes button { flex: 1; min-height: 32px; border-radius: 16px; border: 1px solid transparent; background: none; color: inherit; opacity: .7; font: inherit; font-size: 13px; cursor: pointer; }
