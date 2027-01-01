@@ -1145,7 +1145,7 @@ getJSON("data/core.json", (n, total) => {
   const quiet = u => getJSON(u).catch(() => ({}));
   Promise.all([quiet("listen.json"), quiet("data/listen_yt.json"), quiet("data/listen_ch.json"), quiet("top_artists.json")]).then(([l, y, c, t]) => {
     D.TOP = t.genres || {};
-    for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; if (x.v && !(l[id] || [])[0]) l[id] = ["y", x.v, ...(l[id] || []).slice(2)]; }
+    for (const [q, x] of Object.entries(y)) { const id = "wd:" + q; o = l[id] || []; if (x.v) { l[id] = ["y", x.v, ...o.slice(2)]; if (o[0] && o[0] !== "l") l[id].alt = o.slice(0, 2); } }
     for (const [q, v] of Object.entries(c)) { const id = "wd:" + q, o = l[id] || []; l[id] = ["v", v, ...o.slice(2)]; if (o[0] && o[0] !== "l") l[id].alt = o.slice(0, 2); }
     D.L = l; redraw(); $("#fly").disabled = false;
   });

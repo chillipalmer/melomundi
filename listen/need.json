@@ -1,4258 +1,1886 @@
 {
-"about": "Musicians without a Deezer player, for listen/youtube.py: Wikidata id, name, other names (MusicBrainz). Those who share a name with a better-known act come last.",
-"need": [
-[
-"Q4214",
-"Adam de la Halle"
-],
-[
-"Q8446",
-"Kurt Cobain"
-],
-[
-"Q17575",
-"Luigi Dallapiccola"
-],
-[
-"Q44927",
-"Joseph Lanner",
-"Joseph Franz Karl Lanner",
-"ヨーゼフ・ランナー",
-"ランナー"
-],
-[
-"Q45105",
-"Oswald von Wolkenstein"
-],
-[
-"Q50185",
-"Louis Couperin",
-"L. Couperin"
-],
-[
-"Q51870",
-"Gaspar Fernández",
-"Gaspar Fernandes",
-"ガスパール・フェルナンデス"
-],
-[
-"Q57512",
-"Joseph Michel Martelly"
-],
-[
-"Q57827",
-"Johann Hermann Schein",
-"Johan Hermann Schein"
-],
-[
-"Q62702",
-"Frauenlob",
-"Heinrich von Meissen",
-"Henry of Meissen",
-"Heinrich Frauenlob"
-],
-[
-"Q66163",
-"Hans Bronsart von Schellendorff"
-],
-[
-"Q66565",
-"Conrad Ansorge"
-],
-[
-"Q77480",
-"Konrad von Würzburg"
-],
-[
-"Q78475",
-"Alban Berg"
-],
-[
-"Q80399",
-"Edita Piekha"
-],
-[
-"Q86815",
-"Rumelant von Sachsen",
-"Meister Rumelant",
-"Rumslant",
-"Rumelant"
-],
-[
-"Q89257",
-"Hans von Milde"
-],
-[
-"Q107288",
-"Queen Liliʻuokalani",
-"Lili’uokalani",
-"Lydia Liliʻu Loloku Walania Kamakaʻeha",
-"Queen Liliuokalani",
-"クイーン・リリウオカラニ",
-"リリウオカラニ女王",
-"Liliʻuokalani"
-],
-[
-"Q113349",
-"Caroline Unger"
-],
-[
-"Q153818",
-"Emmerich Kálmán"
-],
-[
-"Q155540",
-"Hans von Bülow"
-],
-[
-"Q156280",
-"Leopold Mozart"
-],
-[
-"Q157672",
-"Daniel Auber",
-"D. F. E. Auber",
-"Daniel Francois Auber",
-"Daniel François Esprit Auber",
-"Daniel-Francois Auber"
-],
-[
-"Q158097",
-"Johann Crüger",
-"Johan Cruger",
-"Johannes Crüger",
-"johann crueger"
-],
-[
-"Q159933",
-"Dimitrie Cantemir",
-"Demetrius Cantemir",
-"Dimitri Kantemiroğlu",
-"Dimitri Cantemir"
-],
-[
-"Q169291",
-"Samuel Scheidt"
-],
-[
-"Q171817",
-"Manija Dawlat"
-],
-[
-"Q180026",
-"Petrus de Cruce",
-"Pierre de la Croix"
-],
-[
-"Q181995",
-"Adolphe Sax"
-],
-[
-"Q206275",
-"Pérotin"
-],
-[
-"Q207817",
-"Amir Khusrow",
-"Ab'ul Hasan Yamīn ud-Dīn Khusrau",
-"Amir Khusro",
-"Amīr Khusrow Dehlavī",
-"ابوالحسن یمین الدین خسرو",
-"ابوالحسن یمین‌الدین خسرو‬‎"
-],
-[
-"Q212890",
-"Denis of Portugal",
-"Dom Denis"
-],
-[
-"Q213834",
-"Norbert Glanzberg"
-],
-[
-"Q215134",
-"John Dunstaple"
-],
-[
-"Q215747",
-"Hugo Wolf"
-],
-[
-"Q231345",
-"Jenny Lind",
-"Johanna Maria Lind",
-"Swedish Nightingale"
-],
-[
-"Q232035",
-"Francesca Caccini"
-],
-[
-"Q235260",
-"Rona Nishliu"
-],
-[
-"Q236070",
-"Chiara Siracusa"
-],
-[
-"Q246818",
-"John Koukouzeles",
-"Ioannis Koukouzeles Papadopoulos",
-"John Koukouzeles Papadopoulos",
-"St. John Koukouzeles",
-"Ιωάννης Κουκουζέλης Παπαδόπουλος"
-],
-[
-"Q260610",
-"Maria Szymanowska"
-],
-[
-"Q266676",
-"Namie Amuro"
-],
-[
-"Q268900",
-"Simon Barere",
-"Симон Барер"
-],
-[
-"Q282719",
-"Pete Sandoval"
-],
-[
-"Q286616",
-"Émile Waldteufel",
-"Charles Waldteufel",
-"Charles Émile Lévy Waldteufel",
-"E. Waldteufel",
-"Emil Waldteufel",
-"Waldteufel",
-"Waldteufel Emil",
-"Wandteufel",
-"ワルトトイフェル"
-],
-[
-"Q293092",
-"Marguerite Monnot"
-],
-[
-"Q311674",
-"Francesco Landini"
-],
-[
-"Q314019",
-"Ignaz Pleyel",
-"イグナツ・プライエル",
-"プライエル",
-"Ignace Joseph Pleyel"
-],
-[
-"Q314562",
-"Theobald I of Navarre",
-"Roi de Navarre",
-"Teobaldo I, King of Navarra",
-"Teobaldo de Navarre",
-"Thibaud IV",
-"Thibault de Navarre",
-"Thibaut de Champagne",
-"Thibaud de Navarre"
-],
-[
-"Q316074",
-"Cipriano de Rore"
-],
-[
-"Q316402",
-"Jacques Arcadelt"
-],
-[
-"Q316820",
-"Ferenc Erkel"
-],
-[
-"Q317267",
-"Jacopone da Todi"
-],
-[
-"Q323416",
-"Veli Mukhatov"
-],
-[
-"Q325526",
-"Michael Tubridy",
-"Mick Tubridy"
-],
-[
-"Q326158",
-"Guillaume Costeley"
-],
-[
-"Q328531",
-"Franz Bendel"
-],
-[
-"Q331437",
-"Roque Cordero"
-],
-[
-"Q335838",
-"Turlough O'Carolan",
-"Carolan",
-"Carolyn",
-"O'Carolan",
-"Turlough Carolan",
-"Toirdhealbhach Ó Cearbhalláin"
-],
-[
-"Q337061",
-"Kippie Moeketsi",
-"Jeremiah Morolong Moeketsi"
-],
-[
-"Q347239",
-"K. P. H. Notoprojo"
-],
-[
-"Q352185",
-"Sol Hoʻopiʻi"
-],
-[
-"Q356953",
-"Antonio de Cabezón"
-],
-[
-"Q360813",
-"Alexander Agricola"
-],
-[
-"Q364020",
-"Étienne Méhul",
-"Etienne Henri Mehul",
-"エティエンヌ＝ニコラ・メユール",
-"メユール",
-"Étienne Nicolas Méhul"
-],
-[
-"Q365805",
-"Gioseffo Zarlino"
-],
-[
-"Q370512",
-"Johannes Tinctoris"
-],
-[
-"Q375024",
-"István Thomán"
-],
-[
-"Q378148",
-"Johannes Ciconia"
-],
-[
-"Q386172",
-"Jacob Senleches",
-"Jacob de Senleches",
-"Jacob de Senlechos",
-"Jacopinus Senlesses"
-],
-[
-"Q429147",
-"Valery Gavrilin",
-"Valeri Gavriline",
-"Valeriy Gawrilin",
-"Waleri Gawrilin",
-"Валерий Александрович Гаврилин",
-"Валерий Гаврилин"
-],
-[
-"Q438141",
-"Thomas Morley",
-"Morley, Thomas (1557-1603"
-],
-[
-"Q439813",
-"Jacobus Gallus",
-"Jacob Handl",
-"Jacob Handl de Gallus",
-"Jacob Handl-Gallus",
-"Jacobus Gallus Carniolus",
-"Jacobus Handl",
-"Jacobus Handl-Gallus",
-"Jakob Handl"
-],
-[
-"Q443436",
-"Ewa Demarczyk"
-],
-[
-"Q444179",
-"Chaba Zahouania"
-],
-[
-"Q454842",
-"Wizlaw III"
-],
-[
-"Q455974",
-"Amayenge",
-"Amayege Band"
-],
-[
-"Q457860",
-"Yasushi Akimoto",
-"Ryosai Takai",
-"TAKAI Ryousai",
-"たかい りょうさい",
-"秋元 康",
-"秋元康",
-"高井 良斉",
-"高井良斉"
-],
-[
-"Q457863",
-"Ingeborg Bronsart von Schellendorf"
-],
-[
-"Q457915",
-"Eustache Deschamps"
-],
-[
-"Q466546",
-"Lyudmila Zykina"
-],
-[
-"Q467624",
-"Orathai Dabkham"
-],
-[
-"Q472729",
-"Monsieur de Sainte-Colombe",
-"M. de Sainte-Colombe le père",
-"Sainte-Colombe le père",
-"Jean de Sainte‐Colombe"
-],
-[
-"Q479615",
-"Abdylas Maldybaev"
-],
-[
-"Q483486",
-"Anacleto de Medeiros",
-"Anacleto Augusto de Medeiros"
-],
-[
-"Q502147",
-"Andrei Eshpai",
-"Andrei Eshpay",
-"Andrei Ešpai",
-"Andrey Eshpai",
-"Andrey Eshpay",
-"Андрей Эшпай",
-"Андрей Яковлевич Эшпай"
-],
-[
-"Q510939",
-"Jacopo da Bologna"
-],
-[
-"Q514391",
-"Paolo da Firenze"
-],
-[
-"Q516640",
-"Haruo Minami"
-],
-[
-"Q517254",
-"Master Musicians of Joujouka",
-"Master Musicians of Jajouka",
-"The Master Musicians of Joujouka"
-],
-[
-"Q521171",
-"Colin Muset"
-],
-[
-"Q525842",
-"Chiwoniso Maraire"
-],
-[
-"Q527143",
-"Nie Er",
-"N. Erh",
-"聶耳",
-"聂耳"
-],
-[
-"Q546057",
-"Ali-Naqi Vaziri"
-],
-[
-"Q557642",
-"Pir Sultan Abdal"
-],
-[
-"Q559894",
-"Roberto De Simone"
-],
-[
-"Q560573",
-"Paul Hofhaimer",
-"Paulus Hofhaimer"
-],
-[
-"Q582152",
-"Yuri Vizbor"
-],
-[
-"Q591939",
-"Giaches de Wert",
-"Giaches de Vuert",
-"Giaches de West",
-"Jaches de Vuert",
-"Jaches de Wert",
-"Jacques de Wert"
-],
-[
-"Q602486",
-"Enric Morera",
-"Enric Morera i Viura"
-],
-[
-"Q611791",
-"Lounis Ait Menguellet"
-],
-[
-"Q612142",
-"Alexey Verstovsky"
-],
-[
-"Q625786",
-"Hwang Byungki"
-],
-[
-"Q631120",
-"Solage"
-],
-[
-"Q641937",
-"August Conradi"
-],
-[
-"Q653491",
-"Ari Babakhanov"
-],
-[
-"Q665044",
-"Jehan Erart",
-"Jean Erart",
-"Jehan Erars"
-],
-[
-"Q665165",
-"Sordello",
-"Sordello di Mantova"
-],
-[
-"Q670717",
-"Conrad Paumann",
-"Konrad Paumann"
-],
-[
-"Q677426",
-"Xian Xinghai",
-"冼星海"
-],
-[
-"Q677573",
-"Heinrich Finck",
-"Heinrick Finck"
-],
-[
-"Q681634",
-"Julián Carrillo"
-],
-[
-"Q690474",
-"Hamza Alaa Eldin"
-],
-[
-"Q695576",
-"Ulrich von Liechtenstein"
-],
-[
-"Q696576",
-"Carl Michael Ziehrer",
-"Karl Michael Ziehrer",
-"カール・ミヒャエル・ツィーラー",
-"ツィーラー"
-],
-[
-"Q698537",
-"Joseph Koo"
-],
-[
-"Q703406",
-"Karl Klindworth"
-],
-[
-"Q705114",
-"Newton Mendonça",
-"Mendonca",
-"Newton Ferreira de Mendonça",
-"Newton Mendoça"
-],
-[
-"Q706223",
-"Rebecca Pan"
-],
-[
-"Q706495",
-"Luis de Milán",
-"Lluís del Mila",
-"Luis Milan",
-"Luis Milán",
-"Luys Milan",
-"Luys de Milan",
-"Milán"
-],
-[
-"Q707366",
-"Changuito"
-],
-[
-"Q709586",
-"Jiang Kui",
-"堯章",
-"姜白石",
-"白石道人",
-"姜夔"
-],
-[
-"Q711052",
-"Walter Piston",
-"Walter Hamor Piston Jr.",
-"ウォルター・ピストン",
-"ピストン"
-],
-[
-"Q715384",
-"Liu Tianhua"
-],
-[
-"Q718370",
-"Louis Chauvin",
-"Chauvin"
-],
-[
-"Q725685",
-"Jacques Champion de Chambonnières",
-"Jacques Champion de Chambonnière"
-],
-[
-"Q729507",
-"Gaspar van Weerbeke"
-],
-[
-"Q735407",
-"Humberto Teixeira"
-],
-[
-"Q736805",
-"Nicolas Isouard"
-],
-[
-"Q739218",
-"Mateo Flecha",
-"Mateo Flecha el viejo",
-"Mateu Fletxa el vell",
-"Mateu Flexta",
-"Matheo Flecha \"l'ancien\"",
-"Mateu Fletxa"
-],
-[
-"Q739740",
-"Gabin Dabiré"
-],
-[
-"Q740461",
-"Grigoraș Dinicu",
-"Gheorghe Dinicu",
-"Grigoras Dinicus",
-"Grigoris Dinicus",
-"グリゴラシュ・ディニク",
-"ディニク"
-],
-[
-"Q746239",
-"Kallós Zoltán"
-],
-[
-"Q750943",
-"Yuliy Kim"
-],
-[
-"Q775883",
-"Solomon Linda"
-],
-[
-"Q777367",
-"Felix Arndt",
-"Felix Ardnt"
-],
-[
-"Q780780",
-"Baude Cordier"
-],
-[
-"Q786521",
-"Volodymyr Ivasyuk"
-],
-[
-"Q794815",
-"János Bihari"
-],
-[
-"Q803691",
-"Bai Konte"
-],
-[
-"Q810016",
-"Basil Coetzee"
-],
-[
-"Q847306",
-"Sarantuya"
-],
-[
-"Q857728",
-"Ri Kyong-suk"
-],
-[
-"Q864596",
-"Jehan de Lescurel",
-"Jehannot de Lescurel"
-],
-[
-"Q895775",
-"Kélétigui Diabaté"
-],
-[
-"Q907554",
-"Mitsuko Mori",
-"村上美津",
-"森光子"
-],
-[
-"Q924686",
-"Hippolyte André Jean Baptiste Chélard"
-],
-[
-"Q933678",
-"Mateo Flecha el Joven",
-"Mateu Fletxa \"El Jove\""
-],
-[
-"Q934043",
-"Félix Lajkó"
-],
-[
-"Q945333",
-"Tang Xianzu",
-"Tang Hsientsu",
-"湯顯祖"
-],
-[
-"Q945349",
-"Luis H. Salgado"
-],
-[
-"Q947908",
-"Kōsaku Yamada",
-"山田耕筰"
-],
-[
-"Q950256",
-"Franchinus Gaffurius",
-"Franchino Gaffurio"
-],
-[
-"Q952902",
-"Michel Emer",
-"Michael Emer",
-"Michel Benjamin Rosenstein"
-],
-[
-"Q955377",
-"Francesco Canova da Milano",
-"Francesco da Milano",
-"Франческо де Милано"
-],
-[
-"Q968913",
-"Nicolas Grenon"
-],
-[
-"Q982300",
-"Vasily Andreyev",
-"Vasily Vasilievich Andreyev",
-"Василий Андреев",
-"Василий Васильевич Андреев"
-],
-[
-"Q983028",
-"Ferhat Mehenni"
-],
-[
-"Q984476",
-"Cerverí de Girona"
-],
-[
-"Q990819",
-"Sándor Erkel"
-],
-[
-"Q998702",
-"Yanka Dyagileva",
-"Janka Diagilewa",
-"Janka Djagileva",
-"Yanka Diagileva",
-"Яна Дзягілева",
-"Яна Станиславовна Дягилева",
-"Яна Станіславівна Дягілєва",
-"Янка",
-"Янка Дягилева",
-"יאנקה דיאגילבה"
-],
-[
-"Q1018453",
-"Byambasuren Sharav"
-],
-[
-"Q1046502",
-"Kurmangazy Sagyrbaev"
-],
-[
-"Q1093533",
-"Ede Reményi"
-],
-[
-"Q1093593",
-"Antonio Zacara da Teramo",
-"Antonio Zacar da Teramo",
-"Antonio Zaccara da Teramo",
-"Antonio Zachara da Teramo",
-"Antonio Zacharie da Teramo"
-],
-[
-"Q1093838",
-"Donato da Cascia"
-],
-[
-"Q1104597",
-"Tang Dynasty"
-],
-[
-"Q1198084",
-"Momoe Yamaguchi",
-"Kei Yokosuka",
-"三浦百恵",
-"山口 百恵",
-"山口 百惠",
-"山口百恵",
-"山口百惠"
-],
-[
-"Q1226603",
-"Dino 7 Cordas"
-],
-[
-"Q1229856",
-"Marie-Louise Damien"
-],
-[
-"Q1274305",
-"Kerry Mills",
-"F.A. Mills",
-"Frederick Allen Mills",
-"Millis"
-],
-[
-"Q1284787",
-"Edino Krieger"
-],
-[
-"Q1290210",
-"Eduard Toldrà",
-"Eduard Toldrà i Soler",
-"Eduardo Toldrá",
-"Eduardo Toldrá Soler"
-],
-[
-"Q1295430",
-"Seán Potts"
-],
-[
-"Q1303359",
-"Houssaine Kili"
-],
-[
-"Q1320703",
-"Bai Guang"
-],
-[
-"Q1328967",
-"Elias and His Zig-Zag Jive Flutes",
-"Elias & His ZigZag Jive Flutes",
-"Elias & His Zig‐Zag Jive Flutes"
-],
-[
-"Q1332251",
-"Ellie Mannette"
-],
-[
-"Q1348460",
-"William Billings"
-],
-[
-"Q1349443",
-"Juan Gutiérrez de Padilla"
-],
-[
-"Q1351126",
-"Naftule Brandwein"
-],
-[
-"Q1354827",
-"Jaromír Vejvoda",
-"Veivods"
-],
-[
-"Q1373897",
-"Zhou Xinfang"
-],
-[
-"Q1378892",
-"Luambo Makiadi"
-],
-[
-"Q1391669",
-"Farid al-Atrash"
-],
-[
-"Q1395550",
-"Jean Gabilou"
-],
-[
-"Q1397628",
-"O. P. Nayyar",
-"O P Naiyyar",
-"O.P. Naiyyar",
-"OP Naiyyar",
-"Omkar Prasad Nayyar"
-],
-[
-"Q1404441",
-"DDC Mlimani Park Orchestra",
-"Mlimani Park",
-"Mlimani Park Orchestra"
-],
-[
-"Q1406567",
-"Fernanda de Utrera",
-"Fermanda de Utrera",
-"Fernanda Jiménez Peña"
-],
-[
-"Q1419180",
-"Firminus Caron"
-],
-[
-"Q1501348",
-"The Undertones"
-],
-[
-"Q1516791",
-"Kjarkas"
-],
-[
-"Q1586825",
-"Harry Burleigh",
-"H. T. Burleigh",
-"H.T. Burleigh",
-"Harry T. Burleigh",
-"Henry \"Harry\" Thacker Burleigh",
-"Henry Harry Thacker Burleigh",
-"Henry Thacker Burleigh"
-],
-[
-"Q1591993",
-"Hayne van Ghizeghem"
-],
-[
-"Q1646724",
-"The Kamkars"
-],
-[
-"Q1677247",
-"Monk of Salzburg",
-"Der Mönch von Salzburg"
-],
-[
-"Q1677352",
-"Jackson Kaujeua"
-],
-[
-"Q1689663",
-"Jit Samaroo"
-],
-[
-"Q1694469",
-"Rustavi Ensemble"
-],
-[
-"Q1698087",
-"Johannes Nicolaas Helstone"
-],
-[
-"Q1707387",
-"Joseph Kekuku",
-"Joseph Kekukuʻupenakanaʻiapuniokamehameha Apuakehau, Jr."
-],
-[
-"Q1710157",
-"Muhlis Akarsu"
-],
-[
-"Q1714181",
-"Justin Elie"
-],
-[
-"Q1731890",
-"Nikos Mamangakis",
-"Νίκος Μαμαγκάκης"
-],
-[
-"Q1893498",
-"Marchetto da Padova"
-],
-[
-"Q1908201",
-"Mateo Albéniz",
-"M. Albeniz"
-],
-[
-"Q1929280",
-"Alexander Arkhangelsky",
-"Aleksandr Andreyevich Arkhangelsky",
-"Александр Андреевич Архангельский",
-"Александр Архангельский"
-],
-[
-"Q1933821",
-"Mikołaj Radomski",
-"Nicholas of Radom",
-"Mikołaj z Radomia"
-],
-[
-"Q1934800",
-"Tunde King"
-],
-[
-"Q1967825",
-"Mitrofan Pyatnitsky",
-"Митрофан Ефимович Пятницкий",
-"Митрофан Пятницкий"
-],
-[
-"Q1976763",
-"Nadezhda Plevitskaya",
-"Nadejda Vinikova",
-"Nadezhda Vasilievna Plevitskaya",
-"Nadezhda Vasilievna Vinnikova",
-"Nadezhda Vasilʹevna Plevit͡skai͡a",
-"Надежда Васильевна Винникова",
-"Надежда Васильевна Плевицкая",
-"Надежда Плевицкая"
-],
-[
-"Q1988679",
-"Arnold de Lantins"
-],
-[
-"Q2011217",
-"Nina Matviienko"
-],
-[
-"Q2037273",
-"Stepan Degtyarev",
-"Degtiarov",
-"Stepan Degtjarev",
-"Stepan Degtjarjov",
-"Stepan Degtyaryov",
-"Stephan Degtyariov",
-"Степан Аникиевич Дегтярёв",
-"Степан Дегтярёв"
-],
-[
-"Q2050499",
-"Papa Susso",
-"Papa Bunka Susso"
-],
-[
-"Q2073149",
-"Hammamizade İsmail Dede Efendi",
-"Hamamizade Dede Efendi",
-"Hamamizade İsmail Dede Efendi",
-"Hamamizade İsmail Efendi",
-"Hammamizade Dede Efendi",
-"Hammamizade İsmail Dede",
-"Dede Efendi"
-],
-[
-"Q2082939",
-"Ruhollah Khaleqi",
-"Ruhollah Khaleghi",
-"روح‌الله خالقی"
-],
-[
-"Q2135820",
-"Hugo de Lantins"
-],
-[
-"Q2243439",
-"Gherardello da Firenze",
-"Ghirardello da Firenze"
-],
-[
-"Q2265181",
-"Philippus de Caserta",
-"Filipotto de Caserta",
-"Philippoctus de Caserta"
-],
-[
-"Q2281681",
-"Guiraut Riquier"
-],
-[
-"Q2395383",
-"Tata Dindin",
-"Ebraima Jobarteh"
-],
-[
-"Q2410207",
-"The Chehade Brothers"
-],
-[
-"Q2427251",
-"Khan Shushinski"
-],
-[
-"Q2429939",
-"Felipe Pinglo Alva"
-],
-[
-"Q2438475",
-"Todd Matshikiza",
-"Todd Matshikizia"
-],
-[
-"Q2440771",
-"Maestro Piero"
-],
-[
-"Q2459284",
-"Alexander Galich"
-],
-[
-"Q2464218",
-"Johannes Regis",
-"Jean Le Roy",
-"Jehan Le Roy",
-"Jehan Leroy"
-],
-[
-"Q2521948",
-"Vicente Emilio Sojo",
-"Vincente Sojo"
-],
-[
-"Q2524260",
-"Lorenzo da Firenze"
-],
-[
-"Q2602417",
-"Namdev",
-"Sant Namdev"
-],
-[
-"Q2631733",
-"Najat Aatabou",
-"Najat Astabou",
-"نجاة أعتابو",
-"نجاة اعتابو"
-],
-[
-"Q2711844",
-"F. Andrieu",
-"François Andrieu",
-"Franciscus Andrieu"
-],
-[
-"Q2711953",
-"Leonel Power",
-"Lionel Power",
-"Lyonel Power"
-],
-[
-"Q2723176",
-"Bulgarian State Television Female Vocal Choir"
-],
-[
-"Q2755859",
-"E. A. Mario",
-"E.A.マリオ",
-"Ermes Alessandro Mario",
-"Ermete Alessandro Mario",
-"Giovanni Ermete Gaeta",
-"Giovanni Gaeta"
-],
-[
-"Q2821003",
-"Abdelaziz Stati"
-],
-[
-"Q2828813",
-"Aita Donostia",
-"José Antonio de Donostia",
-"José Antonio de San Sebastián",
-"José Gontzalo Zulaica",
-"José Gonzalo Zulaica",
-"Padre Donostia",
-"Padre J.A San Sebastian",
-"Padre José Antonio de Donostia",
-"Padre José Antonio Donostia"
-],
-[
-"Q2837826",
-"Allauddin Khan"
-],
-[
-"Q2880506",
-"M. Balamuralikrishna"
-],
-[
-"Q2886126",
-"Bartolomé Cárceres",
-"Bartomeu Càrceres"
-],
-[
-"Q2914477",
-"Bill Haley & His Comets"
-],
-[
-"Q2926088",
-"Bronius Kutavičius"
-],
-[
-"Q2959470",
-"Charles L. Johnson",
-"C.L. Johnson"
-],
-[
-"Q2986906",
-"Abd al-Qadir al-Maraghi",
-"Abd al-Qadir Maraghi",
-"عبدالقادر مراغی",
-"‘Abd al-Qādir",
-"‘Abd al-Qādir ibn Ghaybī al-Marāghī",
-"Abdülkadir Meragi"
-],
-[
-"Q3061106",
-"Eusèbe Jaojoby"
-],
-[
-"Q3125405",
-"Habrera Hativit",
-"Natural Gathering",
-"הברירה הטבעית"
-],
-[
-"Q3130868",
-"Henri Contet",
-"Henri Alexandre Contet"
-],
-[
-"Q3135162",
-"Hibo Nuura"
-],
-[
-"Q3157537",
-"Jacob Desvarieux"
-],
-[
-"Q3175041",
-"Jean Villard"
-],
-[
-"Q3176758",
-"Jehan Bretel",
-"Jean Bretal",
-"Jehan Bretal"
-],
-[
-"Q3180738",
-"Johannes Cornago",
-"Juan Cornago"
-],
-[
-"Q3196715",
-"Kim Duk-soo"
-],
-[
-"Q3196825",
-"Kim Won-gyun"
-],
-[
-"Q3260260",
-"Louiguy"
-],
-[
-"Q3264801",
-"Luc Donat"
-],
-[
-"Q3273674",
-"Maalesh"
-],
-[
-"Q3277788",
-"Mahmud Bayram el-Tunsi",
-"Bayram al-Tunisi",
-"بيرم التونسي"
-],
-[
-"Q3293736",
-"Michel Vaucaire",
-"Michael Vaucaire"
-],
-[
-"Q3295070",
-"Kol Oud Tof Trio"
-],
-[
-"Q3303248",
-"Maître Gazonga"
-],
-[
-"Q3306026",
-"Avelino Cachafeiro",
-"Avelino Cachafeiro Bugallo"
-],
-[
-"Q3311706",
-"Michèle Vendôme",
-"Micheline Wraskoff"
-],
-[
-"Q3318409",
-"Mohamed Larbi Temsamani",
-"Mohamed Ben Larbi Temsamani",
-"محمد العربي التمسماني"
-],
-[
-"Q3323512",
-"Munojot Yo‘lchiyeva"
-],
-[
-"Q3324949",
-"Arturo Cavero Velásquez"
-],
-[
-"Q3335478",
-"Namjilyn Norovbanzad"
-],
-[
-"Q3339291",
-"Ngawang Chophel",
-"Ngawang Choephel"
-],
-[
-"Q3347885",
-"Pankaj Mullick",
-"Pankaj Kumar Mullick"
-],
-[
-"Q3347988",
-"Lalon"
-],
-[
-"Q3353842",
-"Parliament-Funkadelic"
-],
-[
-"Q3372295",
-"Hyon Song-wol"
-],
-[
-"Q3375581",
-"Perrin d'Angicourt"
-],
-[
-"Q3395608",
-"Joseph Parry"
-],
-[
-"Q3421153",
-"Raymond Souplex"
-],
-[
-"Q3440096",
-"Roland Hayes"
-],
-[
-"Q3470836",
-"Samir Joubran",
-"סמיר ג׳ובראן",
-"סמיר ג׳וברן"
-],
-[
-"Q3479110",
-"Serafim Tulikov",
-"Серафим Сергеевич Туликов",
-"Серафим Туликов"
-],
-[
-"Q3519351",
-"Syama Sastri"
-],
-[
-"Q3526703",
-"Théophile do Rego"
-],
-[
-"Q3536517",
-"Annamacharya"
-],
-[
-"Q3541430",
-"Trần Văn Khê"
-],
-[
-"Q3574547",
-"Zad Moultaka"
-],
-[
-"Q3614738",
-"Amy Fay"
-],
-[
-"Q3630021",
-"D. V. Paluskar",
-"DV Paluskar",
-"Dattatreya Vishnu Paluskar"
-],
-[
-"Q3635310",
-"Bartolino da Padova",
-"Bartolinus de Padua"
-],
-[
-"Q3643256",
-"Taliep Petersen"
-],
-[
-"Q3667328",
-"Karacaoğlan",
-"Karac'oğlan"
-],
-[
-"Q3742673",
-"Ferdinando Russo"
-],
-[
-"Q3742731",
-"Yuri Kukin"
-],
-[
-"Q3750957",
-"Blas de Laserna",
-"Blas de Laserna Nieva"
-],
-[
-"Q3768420",
-"Giovanni da Cascia",
-"Johannes de Florentia",
-"Giovanni da Firenze"
-],
-[
-"Q3783782",
-"Hayashi Hiromori",
-"H. Hayashi",
-"Hiromori Hayashi",
-"林廣守"
-],
-[
-"Q3809553",
-"John Plummer",
-"John Plomer",
-"John Plourmel",
-"John Plumere",
-"John Polmier",
-"John Polumier"
-],
-[
-"Q3831683",
-"Libero Bovio"
-],
-[
-"Q3875917",
-"Niccolò da Perugia"
-],
-[
-"Q3885016",
-"Orchestra Maquis Original"
-],
-[
-"Q3934833",
-"Richard Loqueville"
-],
-[
-"Q4022598",
-"Yatsuhashi Kengyo",
-"Kengyō Yatsuhashi",
-"八橋検校"
-],
-[
-"Q4120133",
-"Dawood Hosni",
-"David Haim Levi",
-"Dāwūd Ḥusnī",
-"داود حسني"
-],
-[
-"Q4165378",
-"Talal Maddah"
-],
-[
-"Q4165853",
-"Mohamed El Qasabgi",
-"Muhamad Al-Qasabji",
-"Muhamad Kassabgi",
-"محمد القصبجي"
-],
-[
-"Q4200660",
-"Broery",
-"Broery Marantica",
-"Broery Pesolima",
-"Broery Pesulima",
-"Simon Dominggus Pesulima",
-"Broery Marantika"
-],
-[
-"Q4216454",
-"Jabbar Garyaghdioglu"
-],
-[
-"Q4224583",
-"Evgeny Kliachkin"
-],
-[
-"Q4264069",
-"Guruh Sukarnoputra",
-"Guruh Sukarno Putra"
-],
-[
-"Q4294178",
-"Bulat Minzhilkiev"
-],
-[
-"Q4308156",
-"Jurabek Murodov"
-],
-[
-"Q4443262",
-"August Stradal"
-],
-[
-"Q4504936",
-"Hideo Kanze"
-],
-[
-"Q4516169",
-"Chirgilchin"
-],
-[
-"Q4664655",
-"Abdallah Al Rowaished"
-],
-[
-"Q4694654",
-"Agustín Bardi",
-"A. Bardi",
-"Mascotita"
-],
-[
-"Q4695870",
-"Ahmed Janka Nabay"
-],
-[
-"Q4703417",
-"Abdel Karim Al Kabli"
-],
-[
-"Q4722026",
-"Alfonso Esparza Oteo",
-"A. E. Oteo",
-"A. E. Otero",
-"A. Esparaza Oteo",
-"A. Espareza Oteo",
-"A. Esparsa Oteo",
-"A. Esparz Oteo",
-"A. Esparza",
-"A. Esparza O.",
-"A. Esparza Oteo",
-"A. Esparza Otero",
-"A. Esparzas Otero",
-"A. Esperanza Oteo"
-],
-[
-"Q4739474",
-"Amampondo"
-],
-[
-"Q4790205",
-"Arian"
-],
-[
-"Q4801647",
-"Artur Paredes"
-],
-[
-"Q4848972",
-"Bak Sheut-sin",
-"Pak Suet Sin",
-"白雪仙"
-],
-[
-"Q4893307",
-"Bernard Kabanda",
-"Bernard Kabanda Ssalongo"
-],
-[
-"Q4894358",
-"Luis de Misón",
-"Luis Misón"
-],
-[
-"Q4894403",
-"Joan Brudieu"
-],
-[
-"Q4922443",
-"Suraphol Sombatcharoen"
-],
-[
-"Q4934770",
-"Bobby Benson"
-],
-[
-"Q4935625",
-"Bobby Tench"
-],
-[
-"Q5068710",
-"Chalermpol Malakham"
-],
-[
-"Q5173979",
-"Cosmas Magaya"
-],
-[
-"Q5183103",
-"Edwin Ayoung",
-"Edward “Crazy” Ayoung",
-"Edwin Joseph Ayoung",
-"Crazy"
-],
-[
-"Q5308441",
-"Dropati"
-],
-[
-"Q5379752",
-"Enrique Mario Francini",
-"Enrique Francini"
-],
-[
-"Q5404589",
-"Etilmon J. Stark"
-],
-[
-"Q5551074",
-"German Cáceres"
-],
-[
-"Q5619575",
-"Guo Chuwang"
-],
-[
-"Q5638487",
-"Hafız Post"
-],
-[
-"Q5640845",
-"Hal Linton"
-],
-[
-"Q5670168",
-"Harry Kandel"
-],
-[
-"Q5683551",
-"Torquato Neto"
-],
-[
-"Q5689034",
-"He Yong"
-],
-[
-"Q5698958",
-"Antonio Martín García"
-],
-[
-"Q5735082",
-"Buenaventura Luna",
-"Eusebio de Jesús Dojorti"
-],
-[
-"Q5833762",
-"Enrique Roizner"
-],
-[
-"Q5957696",
-"Kala Marka"
-],
-[
-"Q5979721",
-"I Wayan Suweca"
-],
-[
-"Q5984781",
-"Ibrahim al-Kashif",
-"إبراهيم الكاشف"
-],
-[
-"Q5995731",
-"Marcelo Berbel"
-],
-[
-"Q6049941",
-"Bimen Şen"
-],
-[
-"Q6055978",
-"Pablo Flórez"
-],
-[
-"Q6076260",
-"Kadri Şençalar"
-],
-[
-"Q6096455",
-"Fahri Kopuz",
-"Mehmed Fahri Kopuz"
-],
-[
-"Q6139361",
-"Kurosawa Kinko"
-],
-[
-"Q6176450",
-"Jehan Vaillant"
-],
-[
-"Q6276656",
-"Jordan Katembula",
-"JK"
-],
-[
-"Q6291281",
-"José Agustín Ramírez Altamirano"
-],
-[
-"Q6291815",
-"José Carlos Capinam"
-],
-[
-"Q6381413",
-"Kazue Sawai"
-],
-[
-"Q6404158",
-"Kicho Díaz"
-],
-[
-"Q6580703",
-"Phongsri Woranuch",
-"Phongsi Woranut",
-"Pongsri Woranuch",
-"ผ่องศรี วรนุช"
-],
-[
-"Q6583188",
-"Pumpuang Duangjan"
-],
-[
-"Q6655901",
-"Janet & Jak Esim"
-],
-[
-"Q6668297",
-"Uea Sunthornsanan",
-"Eua Sunthornsanan",
-"Uea Sunthonsanan",
-"เอื้อ สุนทรสนาน"
-],
-[
-"Q6720393",
-"Haim Louk"
-],
-[
-"Q6723218",
-"Macedonio Alcalá",
-"Macedonio Alcalá Prieto"
-],
-[
-"Q6746561",
-"Manabendra Mukhopadhyay",
-"মানবেন্দ্র মুখোপাধ্যায়",
-"Manabendra Mukherjee"
-],
-[
-"Q6837869",
-"Michihiro Sato",
-"Sato Michihiro",
-"Satoh Michihiro",
-"さとう みちひろ",
-"さとうみちひろ",
-"佐藤 通弘",
-"佐藤通弘"
-],
-[
-"Q6844123",
-"Mighty Gabby"
-],
-[
-"Q6886396",
-"Moana"
-],
-[
-"Q6928762",
-"Joseph Mbilinyi",
-"2 Proud",
-"Mr 2",
-"Mr II",
-"Sugu"
-],
-[
-"Q6940445",
-"Musekiwa Chingodza"
-],
-[
-"Q6966712",
-"Naser Mestarihi"
-],
-[
-"Q6967648",
-"Nasser el-Mizdawi"
-],
-[
-"Q7022488",
-"Ngoi Pēwhairangi",
-"Te Kumeroa \"Ngoingoi\" Pēwhairangi"
-],
-[
-"Q7022497",
-"Ngola Ritmos"
-],
-[
-"Q7040772",
-"Yitzhak Isaac Levy",
-"Yitzhak Levy",
-"יצחק לוי"
-],
-[
-"Q7097898",
-"Ophelia Marie"
-],
-[
-"Q7282075",
-"Rafael Cepeda",
-"Rafael Cepeda Atiles"
-],
-[
-"Q7289323",
-"Ramdew Chaitoe"
-],
-[
-"Q7368953",
-"Rosiloa"
-],
-[
-"Q7399579",
-"Saheed Osupa"
-],
-[
-"Q7404992",
-"Sallie Martin"
-],
-[
-"Q7405395",
-"Salman Ahmad"
-],
-[
-"Q7456036",
-"Sesenne"
-],
-[
-"Q7565090",
-"Sourabhee Debbarma",
-"Sourabhee Debbarma Thapa"
-],
-[
-"Q7636490",
-"Sulochana Chavan",
-"Sulochana Kadam"
-],
-[
-"Q7706997",
-"Tetuzi Akiyama",
-"Akiyama Tetuzi",
-"あきやま てつじ",
-"あきやまてつじ",
-"秋山 徹次",
-"秋山徹次"
-],
-[
-"Q7720374",
-"The Brothers Cazimero"
-],
-[
-"Q7898700",
-"Upper Hutt Posse"
-],
-[
-"Q7961409",
-"Waldema pinto rosa",
-"Valdemar Henrique",
-"Waldemar Henrique",
-"Waldemar Henrique da Costa Pereira"
-],
-[
-"Q8024793",
-"Windward Caribbean Kulture"
-],
-[
-"Q8039019",
-"Wu Zhaoji"
-],
-[
-"Q8047558",
-"Yam Kim-fai",
-"Ren Jianhui",
-"Ren Lichu",
-"Yam Lee-chor",
-"任丽初",
-"任剑辉",
-"任麗初",
-"任劍輝"
-],
-[
-"Q8052062",
-"Yemane Baria"
-],
-[
-"Q8060749",
-"Yukio Tanaka",
-"Tanaka Yukio",
-"田中 之雄",
-"田中之雄"
-],
-[
-"Q8064147",
-"Zade Dirani"
-],
-[
-"Q8067544",
-"Phyo Zeya Thaw"
-],
-[
-"Q8070075",
-"Zha Fuxi"
-],
-[
-"Q8070159",
-"Zhang Chu"
-],
-[
-"Q8070451",
-"Zhang Ziqian"
-],
-[
-"Q8195511",
-"Ayinde Barrister"
-],
-[
-"Q8976714",
-"Hung Sin-nui",
-"Hong Sin-loi",
-"Hong Sin-lui",
-"Hong Xian-nu",
-"Hung Hsien-nu",
-"紅線女",
-"红线女",
-"鄺健廉"
-],
-[
-"Q9001284",
-"Guillem Fullana i Hada d'Efak"
-],
-[
-"Q9178266",
-"Boys"
-],
-[
-"Q10263802",
-"Dalva Damiana de Freitas"
-],
-[
-"Q10268237",
-"Dona Edith do Prato"
-],
-[
-"Q10280037",
-"Fany Pfumo"
-],
-[
-"Q10317959",
-"Liceu Vieira Dias",
-"Carlos Aniceto Vieira Dias"
-],
-[
-"Q10341548",
-"Orlando Pantera"
-],
-[
-"Q10349682",
-"Pierre des Molins",
-"Philippe de Moulins",
-"ピエール・デ・ムーラン",
-"P. des Molins"
-],
-[
-"Q10832747",
-"Viễn Châu"
-],
-[
-"Q10864920",
-"Tadashi Manjōme",
-"万城目正"
-],
-[
-"Q11307978",
-"Sugar Babe",
-"シュガー・ベイブ"
-],
-[
-"Q11309813",
-"Jackey Yoshikawa and His Blue Comets",
-"ジャッキー吉川とブルーコメッツ",
-"ジャッキー吉川とブルー・コメッツ"
-],
-[
-"Q11435994",
-"Kon Ōmura",
-"大村崑"
-],
-[
-"Q11479012",
-"Yoshio Kawada",
-"Haruhisa Kawada",
-"かわだ はるひさ",
-"川田 晴久",
-"川田晴久"
-],
-[
-"Q11528807",
-"Kineya Rokuzaemon XIV"
-],
-[
-"Q11567772",
-"Rinsuke Teruya"
-],
-[
-"Q11586569",
-"Miyuki Ishimoto",
-"いしもと みゆき",
-"石本 美由起",
-"石本美由起"
-],
-[
-"Q11615797",
-"Yoshimura Ijuro VII"
-],
-[
-"Q11624603",
-"Kō Fujiura",
-"Koh Fujiura",
-"藤浦 洸",
-"藤浦洸"
-],
-[
-"Q11697214",
-"Pablo Esteve"
-],
-[
-"Q11762576",
-"Lord Flea",
-"Norman Byfield Thomas",
-"Norman L Thomas"
-],
-[
-"Q12488088",
-"Joseph Shabalala",
-"Bhekizizwe Joseph Shabalala",
-"Bhekizizwe Joseph Siphatimandla Mxoveni Mshengu Shabalala",
-"Isitimela Sokuthula"
-],
-[
-"Q12567469",
-"Tattimbet",
-"Тәттімбет Қазанғапұлы"
-],
-[
-"Q12615384",
-"Chon Hye-yong"
-],
-[
-"Q12734892",
-"Maria Drăgan"
-],
-[
-"Q12861745",
-"Anzor Erkomaishvili",
-"Ansor Erkomaishvili",
-"Anzor Erkamaishvilli",
-"ანზორ ერქომაიშვილი"
-],
-[
-"Q12882021",
-"Xenos Korones",
-"Xeno of Koroni",
-"Xenos Koronis",
-"Ξένος ο Κορώνης"
-],
-[
-"Q13016417",
-"Boonyong Katekong"
-],
-[
-"Q13017264",
-"Pornsak Songsaeng"
-],
-[
-"Q13020481",
-"Suntaraporn",
-"Suntharaphon",
-"The Suntaraporn Band",
-"สุนทราภรณ์"
-],
-[
-"Q13027773",
-"Mike Phiromphorn"
-],
-[
-"Q13027822",
-"Waiphot Phetsuphan",
-"Phan Sakunni",
-"Waipot Petsuwan",
-"พาน สกุลนี",
-"ไวพจน์ เพชรสุพรรณ"
-],
-[
-"Q13085015",
-"Ismet Alajbegović Šerbo"
-],
-[
-"Q14236877",
-"Ma Sze-tsang",
-"Ma Shizeng",
-"馬師曾",
-"马师曾"
-],
-[
-"Q15724801",
-"Balakrushna Dash",
-"Bal Krishna Das",
-"Balakrishna Das",
-"ବାଳକୃଷ୍ଣ ଦାଶ"
-],
-[
-"Q16140055",
-"Phai Phongsathon"
-],
-[
-"Q16179496",
-"Kim Juk-pa",
-"Gim Jukpa",
-"Kim Chukp'a",
-"金竹波",
-"김죽파"
-],
-[
-"Q16200961",
-"I Made Bandem"
-],
-[
-"Q16231714",
-"Borkung Hrangkhawl"
-],
-[
-"Q16582321",
-"Jorge Sobral"
-],
-[
-"Q16676723",
-"Sibiri Samaké"
-],
-[
-"Q16719603",
-"Medeniyet Shahberdiyeva"
-],
-[
-"Q16855373",
-"Toulou Kiki"
-],
-[
-"Q16942149",
-"Ernesto Ponzio"
-],
-[
-"Q16978200",
-"Mousumi Parial"
-],
-[
-"Q17077619",
-"Hazolahy"
-],
-[
-"Q17087600",
-"Jean Roussel"
-],
-[
-"Q17229851",
-"Rokurō Hara",
-"原六朗"
-],
-[
-"Q17489515",
-"Simón Bajour"
-],
-[
-"Q17748603",
-"Angélo Ariitai Neuffer"
-],
-[
-"Q18653085",
-"Perhat Khaliq"
-],
-[
-"Q18922679",
-"Wasiu Alabi Pasuma",
-"Alh Pasuma Wonder"
-],
-[
-"Q18960390",
-"Lisboa Matavel"
-],
-[
-"Q19852326",
-"Yao Bingyan"
-],
-[
-"Q19896065",
-"Salim Rashid Suri"
-],
-[
-"Q21070230",
-"Yol Aularong"
-],
-[
-"Q21192910",
-"Laura Rappoldi",
-"Laura Rappoldi-Kahrer"
-],
-[
-"Q22442798",
-"Imre Széchényi"
-],
-[
-"Q22837657",
-"Bhubaneswari Mishra",
-"ଭୁବନେଶ୍ୱରୀ ମିଶ୍ର"
-],
-[
-"Q23688730",
-"Abundio Martínez",
-"Apolonio Abundio de Jesús Martínez Martínez",
-"Louis Mars Abundio Martínez"
-],
-[
-"Q23705279",
-"Reinaldo Yiso",
-"Reinaldo Ghiso"
-],
-[
-"Q23942898",
-"Bachicha",
-"Juan Bautista Deambroggio"
-],
-[
-"Q24260530",
-"K1 De Ultimate"
-],
-[
-"Q25411028",
-"Peregrino Paulos"
-],
-[
-"Q25695322",
-"Turdi Akhun"
-],
-[
-"Q27144809",
-"Abdallah Lee"
-],
-[
-"Q28051504",
-"Nima Djama"
-],
-[
-"Q28062345",
-"Abdo Xamar Qoodh"
-],
-[
-"Q28810352",
-"Ariunbaatar Ganbaatar"
-],
-[
-"Q28947958",
-"Singhari Shyamsundar Kar",
-"Shyamsundar Kar",
-"Singhari Shyamasundar Kar",
-"ସିଂହାରୀ ଶ୍ୟାମସୁନ୍ଦର କର"
-],
-[
-"Q29052650",
-"Xabiiba Cabdilaahi"
-],
-[
-"Q29647594",
-"Francisco Lauro"
-],
-[
-"Q40748538",
-"Magdeline Lesolebe"
-],
-[
-"Q42905872",
-"Santos Lipesker"
-],
-[
-"Q44540376",
-"Martiniano Abaga Ele Ndoho"
-],
-[
-"Q60992038",
-"George Gao"
-],
-[
-"Q68167773",
-"Wafiq Habib",
-"وفيق حبيب"
-],
-[
-"Q98966452",
-"Sitouna Al Majrous",
-"Setona Ali Adam",
-"Sitouna",
-"ستونة",
-"Setona"
-],
-[
-"Q99743241",
-"Ebenezer Calendar"
-],
-[
-"Q115869958",
-"Tom Yoms"
-],
-[
-"Q29034",
-"Bistritsa Babi"
-],
-[
-"Q65257",
-"Reinmar von Zweter"
-],
-[
-"Q75470",
-"Flora Martirosian"
-],
-[
-"Q124531",
-"Johannes Hadlaub"
-],
-[
-"Q169352",
-"Zeami Motokiyo"
-],
-[
-"Q252416",
-"Árpád Szendy"
-],
-[
-"Q265499",
-"Myawaddy Mingyi U Sa"
-],
-[
-"Q284082",
-"Enrique el Mellizo"
-],
-[
-"Q340559",
-"Akhmet Zhubanov"
-],
-[
-"Q368436",
-"Silverio Franconetti"
-],
-[
-"Q373520",
-"Hajibaba Huseynov"
-],
-[
-"Q426378",
-"Toktogul Satylganov"
-],
-[
-"Q433222",
-"Maria Severa"
-],
-[
-"Q453531",
-"Amannisa Khan"
-],
-[
-"Q461377",
-"Paribatra Sukhumbandhu"
-],
-[
-"Q467157",
-"Magool"
-],
-[
-"Q541096",
-"Afonso Sanches"
-],
-[
-"Q541570",
-"Sālote Tupou III of Tonga"
-],
-[
-"Q605260",
-"Antonio Squarcialupi"
-],
-[
-"Q704236",
-"Wang San-ak"
-],
-[
-"Q771731",
-"Habib Meftah Boushehri"
-],
-[
-"Q791856",
-"Axali Doëseb"
-],
-[
-"Q842449",
-"Novella Matveyeva"
-],
-[
-"Q905327",
-"Wali Mohammed Wali"
-],
-[
-"Q928844",
-"Semimaru"
-],
-[
-"Q941040",
-"Giovanni Battista Rubini"
-],
-[
-"Q961265",
-"Mouha Oulhoussein Achiban"
-],
-[
-"Q980179",
-"Safi al-Din al-Urmawi"
-],
-[
-"Q983120",
-"Mohammad Mamle"
-],
-[
-"Q1035573",
-"Hermann Cohen"
-],
-[
-"Q1270304",
-"Heinrich von Mügeln"
-],
-[
-"Q1291653",
-"Kan'ami"
-],
-[
-"Q1334304",
-"Izumo no Okuni"
-],
-[
-"Q1355682",
-"Eugénio Tavares"
-],
-[
-"Q1418687",
-"Chacalón"
-],
-[
-"Q1430386",
-"Wendelin Weißheimer"
-],
-[
-"Q1506820",
-"Occide Jeanty"
-],
-[
-"Q1538722",
-"Gotfrid Hasanov"
-],
-[
-"Q1690855",
-"Joaquim Antonio (Callado) da Silva"
-],
-[
-"Q1706020",
-"Josef Weiss"
-],
-[
-"Q1712332",
-"Julio Alberto Hernández"
-],
-[
-"Q1765889",
-"Miguel Faílde"
-],
-[
-"Q1780792",
-"Komparu Zenchiku"
-],
-[
-"Q1832226",
-"Jean-Serge Essous"
-],
-[
-"Q1991887",
-"Salix Säydäşef"
-],
-[
-"Q2072231",
-"Jambyl Jabayev"
-],
-[
-"Q2155411",
-"Bilegiin Damdinsüren"
-],
-[
-"Q2166510",
-"Rosa von Milde"
-],
-[
-"Q2215627",
-"Salvador Sturla"
-],
-[
-"Q2281974",
-"El Fillo"
-],
-[
-"Q2311904",
-"SpokFrevo Orquestra"
-],
-[
-"Q2389434",
-"Takemoto Gidayū"
-],
-[
-"Q2584879",
-"Winston Spree Simon"
-],
-[
-"Q2837533",
-"Korphai"
-],
-[
-"Q2871583",
-"Salem Allan"
-],
-[
-"Q2892443",
-"Bazoumana Sissoko"
-],
-[
-"Q2913667",
-"Ureuk"
-],
-[
-"Q2916533",
-"Saleh and Daoud Al-Kuwaity"
-],
-[
-"Q3056512",
-"Erickson le Zulu"
-],
-[
-"Q3056892",
-"Hampartsoum Limondjian"
-],
-[
-"Q3067196",
-"Fathi Weld Fajra"
-],
-[
-"Q3067238",
-"Fatma Boussaha"
-],
-[
-"Q3067247",
-"Fatna Bent Lhoucine"
-],
-[
-"Q3125812",
-"Hajj Ahmed Piro"
-],
-[
-"Q3182929",
-"Johnny Lafleur"
-],
-[
-"Q3186448",
-"José María Iparraguirre"
-],
-[
-"Q3294502",
-"Salawa Abeni"
-],
-[
-"Q3307084",
-"Mestfa Ben Brahim"
-],
-[
-"Q3308833",
-"Michel Adélaïde"
-],
-[
-"Q3329780",
-"Sergei Agababov"
-],
-[
-"Q3344868",
-"Nur-Ali Borumand"
-],
-[
-"Q3344916",
-"Nouri Kouffi"
-],
-[
-"Q3358278",
-"Ouleya Mint Amartichitt"
-],
-[
-"Q3422639",
-"Bhadrachala Ramadasu"
-],
-[
-"Q3483239",
-"Sidi Kaddour El Alami"
-],
-[
-"Q3483249",
-"Sidi Lakhdar Ben Khlouf"
-],
-[
-"Q3493616",
-"Hayk Ghevondyan"
-],
-[
-"Q3545482",
-"Umewaka Minoru I"
-],
-[
-"Q3546998",
-"Tío Luis el de la Juliana"
-],
-[
-"Q3559959",
-"Vincenzo da Rimini"
-],
-[
-"Q3595298",
-"Swami Haridas"
-],
-[
-"Q3807830",
-"Jehan le Cuvelier d'Arras"
-],
-[
-"Q3815411",
-"Esperanza Iris"
-],
-[
-"Q3885027",
-"Orchestre Stukas"
-],
-[
-"Q3888453",
-"Liza Umarova"
-],
-[
-"Q4018768",
-"Wei Liangfu"
-],
-[
-"Q4075211",
-"Kim Bazarsadaev"
-],
-[
-"Q4118083",
-"Khadija Qalanjo"
-],
-[
-"Q4119501",
-"Abdu al-Hamuli"
-],
-[
-"Q4120272",
-"Kamal Eltawil"
-],
-[
-"Q4161765",
-"Dina Nurpeisova"
-],
-[
-"Q4164775",
-"Salah Jahin"
-],
-[
-"Q4205175",
-"Barno Itzhakova"
-],
-[
-"Q4246167",
-"Maýa Gulyýewa"
-],
-[
-"Q4262321",
-"Lkhasaran Linkhovoin"
-],
-[
-"Q4262803",
-"I Wayan Balawan"
-],
-[
-"Q4276501",
-"Ilyas Malayev"
-],
-[
-"Q4459033",
-"Nurgisa Tlendiev"
-],
-[
-"Q4466832",
-"Q4466832"
-],
-[
-"Q4506907",
-"Shirvani Chalaev"
-],
-[
-"Q4507963",
-"Tamara Ciobanu"
-],
-[
-"Q4525929",
-"Galina Shoydagbaeva"
-],
-[
-"Q4528165",
-"Seyid Shushinski"
-],
-[
-"Q4532365",
-"Ergyron"
-],
-[
-"Q4537714",
-"Baudordzhi Yampilov"
-],
-[
-"Q4670252",
-"Abu Khalil Qabbani"
-],
-[
-"Q4707412",
-"Alan Namoko"
-],
-[
-"Q4724795",
-"Ali Feiruz"
-],
-[
-"Q4830823",
-"Ayak Thiik"
-],
-[
-"Q4986792",
-"Buk Bak"
-],
-[
-"Q5034332",
-"Cao Văn Lầu"
-],
-[
-"Q5209779",
-"Daisy Voisin"
-],
-[
-"Q5304310",
-"Dr. Oloh"
-],
-[
-"Q5413009",
-"Baron ya Búklu"
-],
-[
-"Q5434930",
-"Fareed Ayaz"
-],
-[
-"Q5435275",
-"Farida Mohammad Ali"
-],
-[
-"Q5438025",
-"Fatu Gayflor"
-],
-[
-"Q5521280",
-"Gangwe Mobb"
-],
-[
-"Q5759883",
-"Cecilio Navarro"
-],
-[
-"Q5864045",
-"La Fornarina"
-],
-[
-"Q5866998",
-"Francisco Palaviccini"
-],
-[
-"Q5935478",
-"Mirza Abdollah"
-],
-[
-"Q5978669",
-"I Nyoman Windha"
-],
-[
-"Q5979071",
-"Lorenzo Morales"
-],
-[
-"Q5984268",
-"Ibn Thabit"
-],
-[
-"Q6002430",
-"Selanikli Ahmet Efendi"
-],
-[
-"Q6073203",
-"Kemençeci Vasilaki"
-],
-[
-"Q6082931",
-"Porfirio Vásquez"
-],
-[
-"Q6110809",
-"Jacinto Valledor"
-],
-[
-"Q6372726",
-"Im Bang-ul"
-],
-[
-"Q6403469",
-"Khyal Muhammad"
-],
-[
-"Q6443727",
-"Rana Kumbha"
-],
-[
-"Q6450213",
-"Kwanza Unit"
-],
-[
-"Q6584696",
-"Muzaffer Sarısözen"
-],
-[
-"Q6765566",
-"Kharboucha"
-],
-[
-"Q6928621",
-"Mr. Ebbo"
-],
-[
-"Q7125397",
-"Pak Tongjin"
-],
-[
-"Q7152672",
-"Paul Nabor"
-],
-[
-"Q7155240",
-"Paulo Kafeero"
-],
-[
-"Q7185917",
-"Meryem Xan"
-],
-[
-"Q7238702",
-"Pratima Barua Pandey"
-],
-[
-"Q7344581",
-"Robert Fumulani"
-],
-[
-"Q7377409",
-"Rudolph Dunbar"
-],
-[
-"Q7407030",
-"Sam-Ang Sam"
-],
-[
-"Q7495895",
-"Shi Guangnan"
-],
-[
-"Q7636972",
-"Sumarsam"
-],
-[
-"Q7640342",
-"Sunil Santha"
-],
-[
-"Q7851760",
-"Tuini Ngāwai"
-],
-[
-"Q8070236",
-"Zhang Jiqing"
-],
-[
-"Q8276684",
-"Sun Ma Sze Tsang"
-],
-[
-"Q8970229",
-"Hua Wenyi"
-],
-[
-"Q10285239",
-"Francisco Xavier da Cruz"
-],
-[
-"Q10800069",
-"Nguyễn Xuân Khoát"
-],
-[
-"Q10871551",
-"Yan Fengying"
-],
-[
-"Q10887827",
-"Zhenfei Yu"
-],
-[
-"Q10967516",
-"Almaz"
-],
-[
-"Q10976337",
-"Abu al-Ila Muhammad"
-],
-[
-"Q11036503",
-"مأمون الشناوي"
-],
-[
-"Q11060513",
-"Chang Xiangyu"
-],
-[
-"Q11430698",
-"Tadamaro Ōno"
-],
-[
-"Q11465313",
-"Owari no Hamanushi"
-],
-[
-"Q11512555",
-"Akashi Kakuichi"
-],
-[
-"Q11538669",
-"Umewaka Minoru IV"
-],
-[
-"Q11549120",
-"Suitō Kinjō"
-],
-[
-"Q11623562",
-"Fujiwara no Sadatoshi"
-],
-[
-"Q11630481",
-"Motomasa Jūrō"
-],
-[
-"Q11633337",
-"Toyohara no Muneaki"
-],
-[
-"Q11995397",
-"Petar Ralchev"
-],
-[
-"Q12017294",
-"František Matěj Hilmar"
-],
-[
-"Q12194578",
-"Elhadi Adam"
-],
-[
-"Q12207995",
-"حسن عريبي"
-],
-[
-"Q12223291",
-"Abdullatif Al Kuwaiti"
-],
-[
-"Q12223405",
-"Abdullah al-Faraj"
-],
-[
-"Q12240237",
-"Mohammed bin Faris"
-],
-[
-"Q12240531",
-"Mohammed Zuwaid"
-],
-[
-"Q12241196",
-"Mahmoud Al-Kuwaiti"
-],
-[
-"Q12326347",
-"María de Baratta"
-],
-[
-"Q12407476",
-"Haim Effendi"
-],
-[
-"Q12583148",
-"Kang Tae-hong"
-],
-[
-"Q12588934",
-"Kim Chang-jo"
-],
-[
-"Q12597104",
-"Park Jong-gi"
-],
-[
-"Q12601874",
-"Sung Geum-yeon"
-],
-[
-"Q12605726",
-"Ahn Sook-sun"
-],
-[
-"Q12608449",
-"Wang Su-bok"
-],
-[
-"Q12622660",
-"Han Gap-deuk"
-],
-[
-"Q12825997",
-"Levina hofiz"
-],
-[
-"Q12846195",
-"Sakina Ismayilova"
-],
-[
-"Q12861908",
-"Artem Erkomaishvili"
-],
-[
-"Q12878423",
-"Ioannis Glykys"
-],
-[
-"Q13015875",
-"Noknoi"
-],
-[
-"Q13017467",
-"Q13017467"
-],
-[
-"Q13018351",
-"Fong Nam"
-],
-[
-"Q13053635",
-"Hayrik Muradyan"
-],
-[
-"Q13056928",
-"Angur Bala"
-],
-[
-"Q13410275",
-"Vithabai Narayangaonkar"
-],
-[
-"Q13900693",
-"Phạm Thị Huệ"
-],
-[
-"Q14755011",
-"Jin Tielin"
-],
-[
-"Q15905050",
-"Ma Jinfeng"
-],
-[
-"Q15992931",
-"Mbuya Dyoko"
-],
-[
-"Q16013146",
-"Antonio Arcaño"
-],
-[
-"Q16015206",
-"Evison Matafale"
-],
-[
-"Q16090017",
-"Blasius To Una"
-],
-[
-"Q16122392",
-"Badi Mohamed El Tayeb"
-],
-[
-"Q16139011",
-"Luang Pradit Pairoh"
-],
-[
-"Q16140454",
-"Phaibun Butkhan"
-],
-[
-"Q16141153",
-"Wongchan Phairot"
-],
-[
-"Q16141450",
-"Montri Tramote"
-],
-[
-"Q16172730",
-"Han Il-seop"
-],
-[
-"Q16172851",
-"Cornel Simanjuntak"
-],
-[
-"Q16177602",
-"Kim Yun-deok"
-],
-[
-"Q16178414",
-"Baek Nak-jun"
-],
-[
-"Q16179311",
-"Ha Gyu-il"
-],
-[
-"Q16180444",
-"Kim Cheon-heung"
-],
-[
-"Q16190028",
-"Ji Yeong-hui"
-],
-[
-"Q16247519",
-"Thomas Chauke"
-],
-[
-"Q16257968",
-"Nati Kaji"
-],
-[
-"Q16583155",
-"José Luis García Cossío"
-],
-[
-"Q16619443",
-"El Planeta"
-],
-[
-"Q16663058",
-"Christoph Friedrich Berthold Kellermann"
-],
-[
-"Q16690389",
-"Yunus Rajabiy"
-],
-[
-"Q16885932",
-"Made Subandi"
-],
-[
-"Q16959949",
-"Oeldorf Group"
-],
-[
-"Q17107750",
-"Ramilison Besigara"
-],
-[
-"Q17107832",
-"Terakaly"
-],
-[
-"Q17319004",
-"Loujaya Toni"
-],
-[
-"Q17344762",
-"Abdel Aziz Mohamed Daoud"
-],
-[
-"Q17385586",
-"Antonia Apodaca"
-],
-[
-"Q17749152",
-"Mark Zhirkov"
-],
-[
-"Q18552047",
-"Shanbehzadeh Ensemble"
-],
-[
-"Q18857529",
-"Martha Remmert"
-],
-[
-"Q19696539",
-"Daovieng Boudnakho"
-],
-[
-"Q19723882",
-"Aloysius Suwardi"
-],
-[
-"Q19899165",
-"Yamunabai Waikar"
-],
-[
-"Q19997813",
-"Anna Falk-Mehlig"
-],
-[
-"Q20014253",
-"José Corriale"
-],
-[
-"Q20048153",
-"Levino Ferreira"
-],
-[
-"Q20048236",
-"Mauricy Moura"
-],
-[
-"Q20386277",
-"Ahmed Ould Kaddour"
-],
-[
-"Q20684890",
-"Nigga Raw"
-],
-[
-"Q22133269",
-"Charoenchai Sundaravadin"
-],
-[
-"Q22279357",
-"Morup Namgyal"
-],
-[
-"Q25641309",
-"Zhigzhit Batuev"
-],
-[
-"Q25691756",
-"Dania Ben Sassi"
-],
-[
-"Q25999521",
-"Giddes Chalamanda"
-],
-[
-"Q26723695",
-"Eduardo Caba"
-],
-[
-"Q28054787",
-"Julie Akofa Akoussah"
-],
-[
-"Q28355342",
-"Freddy Kasheba"
-],
-[
-"Q28716445",
-"Kaddour Ben Achour Zerhouni"
-],
-[
-"Q29642213",
-"Ahmed Ben Triki"
-],
-[
-"Q30098137",
-"Kosaburō Yoshizumi"
-],
-[
-"Q30605874",
-"Hesen Sîsawe"
-],
-[
-"Q31174410",
-"Andmesh Kamaleng"
-],
-[
-"Q31190586",
-"Dilhayat Kalfa"
-],
-[
-"Q33127622",
-"Leela Vernon"
-],
-[
-"Q35366991",
-"Khalil Farah"
-],
-[
-"Q39296596",
-"Ghanbar Rastgoo"
-],
-[
-"Q40032609",
-"Tomoka Nagasu"
-],
-[
-"Q41508862",
-"Jesús Pat Chablé"
-],
-[
-"Q42889668",
-"Raju Pariyar"
-],
-[
-"Q42903538",
-"Auguste de Pradines"
-],
-[
-"Q44385343",
-"I Wayan Beratha"
-],
-[
-"Q47168521",
-"Lydie Pace"
-],
-[
-"Q47373053",
-"Tahra Mint Hembara"
-],
-[
-"Q54800752",
-"Denis Le Grant"
-],
-[
-"Q55433039",
-"Eida Al Menhali"
-],
-[
-"Q55682703",
-"Jude Bondèze"
-],
-[
-"Q55687683",
-"Felipe Valdés Leal"
-],
-[
-"Q56550343",
-"Ablajan Awut Ayup"
-],
-[
-"Q56822900",
-"Nácia Gomes"
-],
-[
-"Q60648640",
-"Vankhama"
-],
-[
-"Q60648641",
-"Rokunga"
-],
-[
-"Q60852053",
-"Ayarkhaan"
-],
-[
-"Q63111245",
-"Rashid al-Qundarchi"
-],
-[
-"Q65056733",
-"Guyin Liang"
-],
-[
-"Q65057189",
-"Shi Xiaomei"
-],
-[
-"Q65555170",
-"Olga Janina"
-],
-[
-"Q65585407",
-"Aladár Juhász"
-],
-[
-"Q67080554",
-"Manolo Santander"
-],
-[
-"Q79399601",
-"Mohamed Issa Matona"
-],
-[
-"Q85388812",
-"Q85388812"
-],
-[
-"Q88773559",
-"Mohamed Benomar Ziani"
-],
-[
-"Q92924038",
-"Ikuta Kengyō"
-],
-[
-"Q93068690",
-"Ki Daophet Niuhuang"
-],
-[
-"Q93644847",
-"Hadja Kadé Diawara"
-],
-[
-"Q95794821",
-"Jean de Le Mote"
-],
-[
-"Q97483826",
-"Ayinla Omowura"
-],
-[
-"Q98144925",
-"Hachemi Bensmir"
-],
-[
-"Q98399089",
-"Mohammed Benmsayeb"
-],
-[
-"Q98498533",
-"El-Habib Benguennoun"
-],
-[
-"Q98608874",
-"Zhor Fergani"
-],
-[
-"Q100376295",
-"Touria Hadraoui"
-],
-[
-"Q100807882",
-"Jacob Radebe"
-],
-[
-"Q107015135",
-"Rosinha"
-],
-[
-"Q107362839",
-"Saïd El-Mendassi"
-],
-[
-"Q107996394",
-"Robby Oedietram"
-],
-[
-"Q108636404",
-"Bunpheng Faiphiuchai"
-],
-[
-"Q109439865",
-"Q109439865"
-],
-[
-"Q110110706",
-"Yue Meiti"
-],
-[
-"Q111210634",
-"Mohamed Bendebbah"
-],
-[
-"Q111210640",
-"Bensahla"
-],
-[
-"Q111395528",
-"Phó Thị Kim Đức"
-],
-[
-"Q111481934",
-"Bạch Vân (nghệ sĩ)"
-],
-[
-"Q112558367",
-"Tōgi Masatarō"
-],
-[
-"Q115628307",
-"Maracatu Nação Estrela Brilhante"
-],
-[
-"Q115802136",
-"Abibu Oluwa"
-],
-[
-"Q115915566",
-"Lucas Mkenda"
-],
-[
-"Q118142192",
-"Taougrat Oult Aïssa"
-],
-[
-"Q119257442",
-"Raymond Ramnarine"
-],
-[
-"Q123614422",
-"Jesús Peyrón"
-],
-[
-"Q123705496",
-"Fatou Linsan Barry"
-],
-[
-"Q124340453",
-"Paul Banda"
-],
-[
-"Q124475587",
-"Bayo Martins"
-],
-[
-"Q124565080",
-"Alleluya Band"
-],
-[
-"Q126086567",
-"Ethel Kamwendo Banda"
-],
-[
-"Q130270437",
-"Sultaneez"
-],
-[
-"Q130309815",
-"Jo Fourie"
-],
-[
-"Q132156964",
-"Tata Bambo Kouyaté"
-],
-[
-"Q135224533",
-"Curro Albaicín"
-],
-[
-"Q136275775",
-"Yusuf and Khalid al-Bakr"
-],
-[
-"Q141270127",
-"Saadou Bori"
-],
-[
-"Q141934352",
-"Q141934352"
-],
-[
-"Q2291",
-"Totò"
-],
-[
-"Q57257",
-"Peter Cornelius",
-"Carl August Peter Cornelius"
-],
-[
-"Q66818",
-"Sophie Menter"
-],
-[
-"Q106193",
-"Lars Ulrich",
-"Ulrich"
-],
-[
-"Q114392",
-"Věra Bílá",
-"Kaľi",
-"Khaľi",
-"Věra Giňová"
-],
-[
-"Q157928",
-"Maria Anna Mozart",
-"Nannerl"
-],
-[
-"Q159976",
-"Joseph Joachim"
-],
-[
-"Q210962",
-"André Grétry",
-"A. E. M. Grétry",
-"André Ernest Modeste Grétry",
-"А. Гретри"
-],
-[
-"Q214019",
-"Martin Krause"
-],
-[
-"Q223744",
-"Farinelli",
-"Carlo Broschi"
-],
-[
-"Q260885",
-"Aleksandra Pakhmutova",
-"Alexandra Nikolayevna Pakhmutova",
-"Alexandra Pakhmutova",
-"А. Пахмутова",
-"Александра Николаевна Пахмутова",
-"Александра Пахмутова"
-],
-[
-"Q275659",
-"Edison Denisov",
-"Edison Denissov",
-"Эдисон Васильевич Денисов",
-"Эдисон Денисов",
-"エディソン・デニソフ",
-"デニソフ"
-],
-[
-"Q311384",
-"Alexander Dargomyzhsky",
-"Alexander Sergeyevich Dargomizhsky",
-"Alexander Sergeyevich Dargomyzhsky",
-"Dargomijski",
-"Александр Даргомыжский",
-"Александр Сергеевич Даргомыжский"
-],
-[
-"Q318385",
-"Ole Bull"
-],
-[
-"Q330201",
-"Ma Sicong",
-"Ma Si-Tsun",
-"馬思聰",
-"马思聪"
-],
-[
-"Q366147",
-"Hans Richter"
-],
-[
-"Q366536",
-"Alexander Siloti",
-"Alexander Ilyich Siloti",
-"Александр Зилоти",
-"Александр Ильич Зилоти"
-],
-[
-"Q367830",
-"Tikhon Khrennikov",
-"Tichon Krennikov",
-"Tihon Hrennikov",
-"Tikhon Nikolayevich Khrennikov",
-"Тихон Николаевич Хренников",
-"Тихон Хренников"
-],
-[
-"Q425816",
-"Preap Sovath"
-],
-[
-"Q434161",
-"Julius Reubke"
-],
-[
-"Q434601",
-"Franz Schmidt"
-],
-[
-"Q436699",
-"Banjo Paterson",
-"A.B. \"Banjo\" Paterson",
-"Andrew Barton Paterson"
-],
-[
-"Q452278",
-"Ivana"
-],
-[
-"Q466330",
-"Meera",
-"Meera Bhajan",
-"Mira Bai",
-"Mirabai",
-"Meerabai"
-],
-[
-"Q469894",
-"Tansen"
-],
-[
-"Q472714",
-"Luigi Rossi"
-],
-[
-"Q493773",
-"Diego Ortiz",
-"Diego Ortiz Toledano"
-],
-[
-"Q529340",
-"Anestos Delias"
-],
-[
-"Q533022",
-"Ferdinando Paër"
-],
-[
-"Q540025",
-"William Lawes"
-],
-[
-"Q547301",
-"Joachim Raff",
-"Josef Raff",
-"Joseph Joachim Raff",
-"ヨアヒム・ラフ",
-"ラフ"
-],
-[
-"Q568238",
-"Harmonia"
-],
-[
-"Q636941",
-"Carl Tausig",
-"Karl Tausig"
-],
-[
-"Q668684",
-"Lamya",
-"Lamya Al-Mugheiry",
-"Lamya Hafidh Sultan Al-Mugheiry"
-],
-[
-"Q698511",
-"Lin Xi",
-"Albert Leung",
-"Leung Wai Man",
-"Leung Wai-man",
-"Wei-Wen Liang",
-"XI Lin",
-"林夕",
-"梁伟文",
-"梁偉文"
-],
-[
-"Q710539",
-"Arthur Mafokate"
-],
-[
-"Q712094",
-"Alexander Alyabyev",
-"Aleksandr Alyabyev",
-"Alexander Alabieff",
-"Alexander Alabiev",
-"Alexander Alexandrovich Alyabiev",
-"Alexander Alyabiev",
-"Alexandr Alyabyev",
-"Александр Александрович Алябьев",
-"Александр Алябьев"
-],
-[
-"Q725579",
-"Walter Damrosch"
-],
-[
-"Q810443",
-"Tannhäuser"
-],
-[
-"Q831387",
-"Abing"
-],
-[
-"Q1131312",
-"Bulbul"
-],
-[
-"Q1241293",
-"Donga"
-],
-[
-"Q1267054",
-"Ziryab"
-],
-[
-"Q1360874",
-"Ali Ufki",
-"Albertus Bobovius",
-"Ali Bey",
-"Ali Ufkî Bey",
-"Santuri Ali Ufkî",
-"Wojciech Bobowski"
-],
-[
-"Q1391980",
-"Alberto Nepomuceno"
-],
-[
-"Q1688412",
-"Jesús Castillo"
-],
-[
-"Q1992551",
-"Fabien Sevitzky"
-],
-[
-"Q2078494",
-"Yvonne George",
-"Yvonne Georges",
-"Yvonne de Knops"
-],
-[
-"Q2137366",
-"Regenbogen",
-"Barthel Regenbogen"
-],
-[
-"Q2221082",
-"Sandra Pires"
-],
-[
-"Q2445365",
-"Arkady Ostrovsky",
-"Arkadij Ostrovskij",
-"Arkadij Ostrovskiy",
-"Arkadiy Ostrovskij",
-"Arkadiy Ostrovskiy",
-"Arkādijs Ostrovskis",
-"Авраам Ильич Островский",
-"Аркадий Островский",
-"Аркадій Островський"
-],
-[
-"Q2827653",
-"Ahmed Rami",
-"أحمد رامى"
-],
-[
-"Q2843494",
-"Amir Khan"
-],
-[
-"Q2959397",
-"Charles Hunter",
-"Charles H. Hunter"
-],
-[
-"Q3308117",
-"Michael Coleman"
-],
-[
-"Q3446454",
-"Rube Bloom",
-"Bloom",
-"Reuben Bloom"
-],
-[
-"Q3461723",
-"Scott Hayden",
-"Bayden",
-"Hayden"
-],
-[
-"Q3510604",
-"Sékou Diabaté"
-],
-[
-"Q3776793",
-"Grimace"
-],
-[
-"Q3986030",
-"The Blue Notes"
-],
-[
-"Q4276041",
-"Maria Maksakova, Sr.",
-"Maria Maksakova",
-"Maria Petrovna Maksakova",
-"Marija Maksakowa",
-"Marija Petrowna Maksakowa",
-"Мария Максакова",
-"Мария Петровна Максакова",
-"Мария Петровна Сидорова"
-],
-[
-"Q4723615",
-"Buhurizade Mustafa Itri",
-"Buhurizade Mustafa Efendi",
-"Itri",
-"Buhurizade Mustafa Itri Efendi"
-],
-[
-"Q4820271",
-"Malo"
-],
-[
-"Q4901702",
-"Bhikari Bal"
-],
-[
-"Q5068769",
-"valentin"
-],
-[
-"Q5427786",
-"Fabio",
-"Fitzroy Heslop"
-],
-[
-"Q6291739",
-"José Bragato"
-],
-[
-"Q6305532",
-"Maria Alice",
-"Maria Alice de Fátima Rocha Silva"
-],
-[
-"Q7071588",
-"Nēnēs"
-],
-[
-"Q7405392",
-"Saloma",
-"Salmah binti Ismail"
-],
-[
-"Q7640336",
-"Sunil Perera"
-],
-[
-"Q7682067",
-"Tan Jing"
-],
-[
-"Q8001863",
-"Wilfred Peters"
-],
-[
-"Q9048879",
-"Nathan Williams"
-],
-[
-"Q11150439",
-"Leandro Díaz Duarte"
-],
-[
-"Q11167386",
-"Nameless"
-],
-[
-"Q12524597",
-"Wings"
-],
-[
-"Q15970498",
-"Jean Leccia"
-],
-[
-"Q18690250",
-"The Strangers"
-],
-[
-"Q20422518",
-"Mohammed al Amin"
-],
-[
-"Q100093027",
-"Phønix",
-"Fritterne",
-"Phoenix",
-"Phonix",
-"Phönix"
-],
-[
-"Q292853",
-"Ñico Lora"
-],
-[
-"Q312551",
-"Kabir"
-],
-[
-"Q401491",
-"Ahmed Shawqi"
-],
-[
-"Q446077",
-"Léon Carvalho"
-],
-[
-"Q466771",
-"SuZy"
-],
-[
-"Q525448",
-"Andy Brown"
-],
-[
-"Q574142",
-"Anthony Williams"
-],
-[
-"Q785965",
-"Casella"
-],
-[
-"Q1325652",
-"Surdas"
-],
-[
-"Q3147508",
-"Ibrahim Nagi"
-],
-[
-"Q3375446",
-"Perline"
-],
-[
-"Q3673852",
-"Zakaria"
-],
-[
-"Q4115452",
-"Ali Merdan"
-],
-[
-"Q4155275",
-"Dauletkerei"
-],
-[
-"Q4801952",
-"Park Yeon"
-],
-[
-"Q5131534",
-"Clemo"
-],
-[
-"Q6068816",
-"Pedro Ferreira"
-],
-[
-"Q6837142",
-"ابركاك الشمالي"
-],
-[
-"Q7166241",
-"Pepe Sánchez"
-],
-[
-"Q7926271",
-"Victor Ratnayake"
-],
-[
-"Q11852019",
-"António Marcos"
-],
-[
-"Q12228807",
-"Awad Al-Doukhi"
-],
-[
-"Q13560184",
-"Prafulla Kar"
-],
-[
-"Q15632340",
-"Pepsy Jay"
-],
-[
-"Q16222227",
-"Miss Jojo"
-],
-[
-"Q17107866",
-"Wawa"
-],
-[
-"Q19812602",
-"Ram Joshi"
-],
-[
-"Q28128893",
-"Maria Vitória"
-],
-[
-"Q28662061",
-"Zhang Jun"
-],
-[
-"Q48780750",
-"The Skylarks"
-],
-[
-"Q55194186",
-"Der Kanzler"
-],
-[
-"Q65250915",
-"MadMen"
-],
-[
-"Q85993760",
-"Rafli"
-],
-[
-"Q98429901",
-"Kwame Asare"
-],
-[
-"Q133280674",
-"Thinla"
-]
-]
+ "about": "Whom listen/youtube.py looks for, in this order (listen/order.py): Wikidata id, name, other names (MusicBrainz). composers: a recording that names them as its composer counts.",
+ "composers": ["Q4214", "Q17575", "Q45105", "Q50185", "Q51870", "Q57827", "Q62702", "Q77480", "Q78475", "Q155540", "Q156280", "Q157672", "Q158097", "Q169291", "Q180026", "Q206275", "Q212890", "Q213834", "Q215134", "Q231345", "Q232035", "Q246818", "Q260610", "Q286616", "Q311674", "Q314019", "Q314562", "Q316074", "Q316402", "Q317267", "Q326158", "Q328531", "Q331437", "Q335838", "Q356953", "Q360813", "Q364020", "Q365805", "Q370512", "Q375024", "Q378148", "Q429147", "Q438141", "Q454842", "Q457915", "Q472729", "Q502147", "Q510939", "Q514391", "Q521171", "Q527143", "Q560573", "Q591939", "Q612142", "Q631120", "Q665044", "Q665165", "Q670717", "Q677426", "Q677573", "Q681634", "Q695576", "Q703406", "Q706495", "Q711052", "Q725685", "Q729507", "Q736805", "Q780780", "Q864596", "Q950256", "Q955377", "Q968913", "Q984476", "Q1093593", "Q1284787", "Q1348460", "Q1349443", "Q1419180", "Q1591993", "Q1677247", "Q1698087", "Q1893498", "Q1929280", "Q1988679", "Q2037273", "Q2082939", "Q2135820", "Q2243439", "Q2265181", "Q2281681", "Q2440771", "Q2464218", "Q2521948", "Q2524260", "Q2711844", "Q2711953", "Q2926088", "Q3176758", "Q3180738", "Q41309", "Q1339", "Q255", "Q1268", "Q41555", "Q254", "Q194436", "Q7351", "Q75854", "Q1511", "Q863397", "Q155712", "Q7294", "Q160371", "Q189544", "Q4700", "Q1151", "Q7312", "Q128085", "Q56158", "Q7314", "Q46096", "Q159976", "Q243837", "Q152505", "Q7315", "Q241835", "Q191408", "Q1178", "Q93227", "Q167837", "Q726953", "Q152768", "Q104919", "Q192465", "Q160223", "Q7679102", "Q1191258", "Q189729", "Q150767", "Q208537", "Q131861", "Q154770", "Q512015", "Q454688", "Q23848", "Q7317", "Q154895", "Q123829", "Q13894", "Q234380", "Q66075", "Q190933", "Q50186", "Q80621", "Q1303974", "Q895105", "Q207951", "Q263855", "Q210962", "Q185647", "Q7349", "Q262791", "Q80135", "Q784036", "Q7298", "Q46755", "Q180727", "Q7304", "Q367830", "Q76428", "Q7311", "Q156810", "Q9726", "Q150445", "Q436236", "Q1145", "Q81752", "Q193283", "Q192506", "Q151593", "Q153637", "Q16297831", "Q156193", "Q771012", "Q132682", "Q83326", "Q353461", "Q243472", "Q131285", "Q3088516", "Q154812", "Q105349", "Q347871", "Q290083", "Q13003", "Q7302", "Q183087", "Q179631", "Q365243", "Q204503", "Q160154", "Q314765", "Q180278", "Q50187", "Q108062", "Q57247", "Q319732", "Q209212", "Q636408", "Q25873", "Q200867", "Q130759", "Q2520253", "Q159915", "Q154556", "Q51088", "Q504743", "Q432822", "Q191775", "Q335006", "Q156814", "Q215128", "Q45682", "Q636941", "Q132232", "Q157635", "Q2635946", "Q116057", "Q317182", "Q686022", "Q213519", "Q183182", "Q1192", "Q49481", "Q57244", "Q212692", "Q317397", "Q152043", "Q124890", "Q184933", "Q170209", "Q1386848", "Q106434", "Q187192", "Q202303", "Q152293", "Q60174", "Q57704", "Q57226", "Q153643", "Q164475", "Q254333", "Q158340", "Q140619", "Q44086", "Q84114", "Q208338", "Q165668", "Q348907", "Q207947", "Q192529", "Q158370", "Q235699", "Q295400", "Q58008", "Q218958", "Q6021832", "Q153469", "Q234802", "Q294568", "Q151953", "Q156472", "Q84148", "Q382748", "Q19997813", "Q7277924", "Q181885", "Q207717", "Q193673", "Q207773", "Q1512286", "Q48173", "Q545764", "Q314799", "Q540025", "Q164004", "Q207355", "Q157777", "Q83309", "Q185812", "Q53068", "Q143100", "Q235077", "Q215333", "Q9695", "Q287259", "Q1594567", "Q440048", "Q360184", "Q20721", "Q154331", "Q1682114", "Q1391980", "Q55524", "Q223258", "Q179277", "Q189534", "Q457735", "Q8064147", "Q34624", "Q16323446", "Q153455", "Q209684", "Q365555", "Q366536", "Q154792", "Q192958", "Q1340", "Q319396", "Q110294", "Q1356808", "Q454933", "Q836707", "Q4294178", "Q230978", "Q7092163", "Q275659", "Q319708", "Q311384", "Q469552", "Q247293", "Q467738", "Q330201", "Q76485", "Q1660965", "Q3668419", "Q1329573", "Q57286", "Q1361323", "Q44641", "Q490381", "Q590911", "Q332421", "Q1400611", "Q215308", "Q208375", "Q511817", "Q6798087", "Q200580", "Q7377409", "Q223744", "Q493688", "Q470568", "Q428347", "Q318385", "Q3595144", "Q106641", "Q316505", "Q297137", "Q189766", "Q107277", "Q444857", "Q153008", "Q455101", "Q379571", "Q10340215", "Q357172", "Q379560", "Q272184", "Q191957", "Q3395608", "Q232235", "Q174606", "Q550701", "Q77212", "Q293171", "Q18345498", "Q66818", "Q712094", "Q317937", "Q311913", "Q312615", "Q60724", "Q2499809", "Q70991", "Q912800", "Q311629", "Q370540", "Q312686", "Q309709", "Q207789", "Q924162", "Q3329780", "Q4246167", "Q184178", "Q143059", "Q316668", "Q185312", "Q149519", "Q258299", "Q217317", "Q975576", "Q4681869", "Q962197", "Q368147", "Q4314616", "Q316532", "Q216695", "Q254110", "Q108278", "Q3709207", "Q2854124", "Q1538722", "Q4506907", "Q7640342", "Q157928", "Q311110", "Q271187", "Q312941", "Q275900", "Q4537714", "Q71526", "Q215076", "Q1103858", "Q214019", "Q472714", "Q311766", "Q207660", "Q297501", "Q25641309", "Q1992551", "Q1973575", "Q44385", "Q438090", "Q737849", "Q108555", "Q127740", "Q1653071", "Q4063334", "Q7961409", "Q124531", "Q1991887", "Q493773", "Q315353", "Q3324847", "Q11413264", "Q3375581", "Q12882021", "Q541096", "Q17749152", "Q47595", "Q214964", "Q553908", "Q156033", "Q3934833", "Q65257", "Q1270304", "Q16172851", "Q85388812", "Q810443", "Q3768420", "Q3809553", "Q6176450", "Q605260", "Q7495895", "Q54800752", "Q95794821", "Q785965", "Q2343880", "Q18821804", "Q654912", "Q10349682", "Q3807830", "Q12878423", "Q55194186"],
+ "need": [
+  ["Q4214", "Adam de la Halle"],
+  ["Q8446", "Kurt Cobain"],
+  ["Q17575", "Luigi Dallapiccola"],
+  ["Q44927", "Joseph Lanner", "Joseph Franz Karl Lanner", "ヨーゼフ・ランナー", "ランナー"],
+  ["Q45105", "Oswald von Wolkenstein"],
+  ["Q50185", "Louis Couperin", "L. Couperin"],
+  ["Q51870", "Gaspar Fernández", "Gaspar Fernandes", "ガスパール・フェルナンデス"],
+  ["Q57512", "Joseph Michel Martelly"],
+  ["Q57827", "Johann Hermann Schein", "Johan Hermann Schein"],
+  ["Q62702", "Frauenlob", "Heinrich von Meissen", "Henry of Meissen", "Heinrich Frauenlob"],
+  ["Q66163", "Hans Bronsart von Schellendorff"],
+  ["Q66565", "Conrad Ansorge"],
+  ["Q77480", "Konrad von Würzburg"],
+  ["Q78475", "Alban Berg"],
+  ["Q80399", "Edita Piekha"],
+  ["Q86815", "Rumelant von Sachsen", "Meister Rumelant", "Rumslant", "Rumelant"],
+  ["Q89257", "Hans von Milde"],
+  ["Q107288", "Queen Liliʻuokalani", "Lili’uokalani", "Lydia Liliʻu Loloku Walania Kamakaʻeha", "Queen Liliuokalani", "クイーン・リリウオカラニ", "リリウオカラニ女王", "Liliʻuokalani"],
+  ["Q113349", "Caroline Unger"],
+  ["Q153818", "Emmerich Kálmán"],
+  ["Q155540", "Hans von Bülow"],
+  ["Q156280", "Leopold Mozart"],
+  ["Q157672", "Daniel Auber", "D. F. E. Auber", "Daniel Francois Auber", "Daniel François Esprit Auber", "Daniel-Francois Auber"],
+  ["Q158097", "Johann Crüger", "Johan Cruger", "Johannes Crüger", "johann crueger"],
+  ["Q159933", "Dimitrie Cantemir", "Demetrius Cantemir", "Dimitri Kantemiroğlu", "Dimitri Cantemir"],
+  ["Q169291", "Samuel Scheidt"],
+  ["Q171817", "Manija Dawlat"],
+  ["Q180026", "Petrus de Cruce", "Pierre de la Croix"],
+  ["Q181995", "Adolphe Sax"],
+  ["Q206275", "Pérotin"],
+  ["Q207817", "Amir Khusrow", "Ab'ul Hasan Yamīn ud-Dīn Khusrau", "Amir Khusro", "Amīr Khusrow Dehlavī", "ابوالحسن یمین الدین خسرو", "ابوالحسن یمین‌الدین خسرو‬‎"],
+  ["Q212890", "Denis of Portugal", "Dom Denis"],
+  ["Q213834", "Norbert Glanzberg"],
+  ["Q215134", "John Dunstaple"],
+  ["Q215747", "Hugo Wolf"],
+  ["Q231345", "Jenny Lind", "Johanna Maria Lind", "Swedish Nightingale"],
+  ["Q232035", "Francesca Caccini"],
+  ["Q235260", "Rona Nishliu"],
+  ["Q236070", "Chiara Siracusa"],
+  ["Q246818", "John Koukouzeles", "Ioannis Koukouzeles Papadopoulos", "John Koukouzeles Papadopoulos", "St. John Koukouzeles", "Ιωάννης Κουκουζέλης Παπαδόπουλος"],
+  ["Q260610", "Maria Szymanowska"],
+  ["Q266676", "Namie Amuro"],
+  ["Q268900", "Simon Barere", "Симон Барер"],
+  ["Q282719", "Pete Sandoval"],
+  ["Q286616", "Émile Waldteufel", "Charles Waldteufel", "Charles Émile Lévy Waldteufel", "E. Waldteufel", "Emil Waldteufel", "Waldteufel", "Waldteufel Emil", "Wandteufel", "ワルトトイフェル"],
+  ["Q293092", "Marguerite Monnot"],
+  ["Q311674", "Francesco Landini"],
+  ["Q314019", "Ignaz Pleyel", "イグナツ・プライエル", "プライエル", "Ignace Joseph Pleyel"],
+  ["Q314562", "Theobald I of Navarre", "Roi de Navarre", "Teobaldo I, King of Navarra", "Teobaldo de Navarre", "Thibaud IV", "Thibault de Navarre", "Thibaut de Champagne", "Thibaud de Navarre"],
+  ["Q316074", "Cipriano de Rore"],
+  ["Q316402", "Jacques Arcadelt"],
+  ["Q316820", "Ferenc Erkel"],
+  ["Q317267", "Jacopone da Todi"],
+  ["Q323416", "Veli Mukhatov"],
+  ["Q325526", "Michael Tubridy", "Mick Tubridy"],
+  ["Q326158", "Guillaume Costeley"],
+  ["Q328531", "Franz Bendel"],
+  ["Q331437", "Roque Cordero"],
+  ["Q335838", "Turlough O'Carolan", "Carolan", "Carolyn", "O'Carolan", "Turlough Carolan", "Toirdhealbhach Ó Cearbhalláin"],
+  ["Q337061", "Kippie Moeketsi", "Jeremiah Morolong Moeketsi"],
+  ["Q347239", "K. P. H. Notoprojo"],
+  ["Q352185", "Sol Hoʻopiʻi"],
+  ["Q356953", "Antonio de Cabezón"],
+  ["Q360813", "Alexander Agricola"],
+  ["Q364020", "Étienne Méhul", "Etienne Henri Mehul", "エティエンヌ＝ニコラ・メユール", "メユール", "Étienne Nicolas Méhul"],
+  ["Q365805", "Gioseffo Zarlino"],
+  ["Q370512", "Johannes Tinctoris"],
+  ["Q375024", "István Thomán"],
+  ["Q378148", "Johannes Ciconia"],
+  ["Q386172", "Jacob Senleches", "Jacob de Senleches", "Jacob de Senlechos", "Jacopinus Senlesses"],
+  ["Q429147", "Valery Gavrilin", "Valeri Gavriline", "Valeriy Gawrilin", "Waleri Gawrilin", "Валерий Александрович Гаврилин", "Валерий Гаврилин"],
+  ["Q438141", "Thomas Morley", "Morley, Thomas (1557-1603"],
+  ["Q439813", "Jacobus Gallus", "Jacob Handl", "Jacob Handl de Gallus", "Jacob Handl-Gallus", "Jacobus Gallus Carniolus", "Jacobus Handl", "Jacobus Handl-Gallus", "Jakob Handl"],
+  ["Q443436", "Ewa Demarczyk"],
+  ["Q444179", "Chaba Zahouania"],
+  ["Q454842", "Wizlaw III"],
+  ["Q455974", "Amayenge", "Amayege Band"],
+  ["Q457860", "Yasushi Akimoto", "Ryosai Takai", "TAKAI Ryousai", "たかい りょうさい", "秋元 康", "秋元康", "高井 良斉", "高井良斉"],
+  ["Q457863", "Ingeborg Bronsart von Schellendorf"],
+  ["Q457915", "Eustache Deschamps"],
+  ["Q466546", "Lyudmila Zykina"],
+  ["Q467624", "Orathai Dabkham"],
+  ["Q472729", "Monsieur de Sainte-Colombe", "M. de Sainte-Colombe le père", "Sainte-Colombe le père", "Jean de Sainte‐Colombe"],
+  ["Q479615", "Abdylas Maldybaev"],
+  ["Q483486", "Anacleto de Medeiros", "Anacleto Augusto de Medeiros"],
+  ["Q502147", "Andrei Eshpai", "Andrei Eshpay", "Andrei Ešpai", "Andrey Eshpai", "Andrey Eshpay", "Андрей Эшпай", "Андрей Яковлевич Эшпай"],
+  ["Q510939", "Jacopo da Bologna"],
+  ["Q514391", "Paolo da Firenze"],
+  ["Q516640", "Haruo Minami"],
+  ["Q517254", "Master Musicians of Joujouka", "Master Musicians of Jajouka", "The Master Musicians of Joujouka"],
+  ["Q521171", "Colin Muset"],
+  ["Q525842", "Chiwoniso Maraire"],
+  ["Q527143", "Nie Er", "N. Erh", "聶耳", "聂耳"],
+  ["Q546057", "Ali-Naqi Vaziri"],
+  ["Q557642", "Pir Sultan Abdal"],
+  ["Q559894", "Roberto De Simone"],
+  ["Q560573", "Paul Hofhaimer", "Paulus Hofhaimer"],
+  ["Q582152", "Yuri Vizbor"],
+  ["Q591939", "Giaches de Wert", "Giaches de Vuert", "Giaches de West", "Jaches de Vuert", "Jaches de Wert", "Jacques de Wert"],
+  ["Q602486", "Enric Morera", "Enric Morera i Viura"],
+  ["Q611791", "Lounis Ait Menguellet"],
+  ["Q612142", "Alexey Verstovsky"],
+  ["Q625786", "Hwang Byungki"],
+  ["Q631120", "Solage"],
+  ["Q641937", "August Conradi"],
+  ["Q653491", "Ari Babakhanov"],
+  ["Q665044", "Jehan Erart", "Jean Erart", "Jehan Erars"],
+  ["Q665165", "Sordello", "Sordello di Mantova"],
+  ["Q670717", "Conrad Paumann", "Konrad Paumann"],
+  ["Q677426", "Xian Xinghai", "冼星海"],
+  ["Q677573", "Heinrich Finck", "Heinrick Finck"],
+  ["Q681634", "Julián Carrillo"],
+  ["Q690474", "Hamza Alaa Eldin"],
+  ["Q695576", "Ulrich von Liechtenstein"],
+  ["Q696576", "Carl Michael Ziehrer", "Karl Michael Ziehrer", "カール・ミヒャエル・ツィーラー", "ツィーラー"],
+  ["Q698537", "Joseph Koo"],
+  ["Q703406", "Karl Klindworth"],
+  ["Q705114", "Newton Mendonça", "Mendonca", "Newton Ferreira de Mendonça", "Newton Mendoça"],
+  ["Q706223", "Rebecca Pan"],
+  ["Q706495", "Luis de Milán", "Lluís del Mila", "Luis Milan", "Luis Milán", "Luys Milan", "Luys de Milan", "Milán"],
+  ["Q707366", "Changuito"],
+  ["Q709586", "Jiang Kui", "堯章", "姜白石", "白石道人", "姜夔"],
+  ["Q711052", "Walter Piston", "Walter Hamor Piston Jr.", "ウォルター・ピストン", "ピストン"],
+  ["Q715384", "Liu Tianhua"],
+  ["Q718370", "Louis Chauvin", "Chauvin"],
+  ["Q725685", "Jacques Champion de Chambonnières", "Jacques Champion de Chambonnière"],
+  ["Q729507", "Gaspar van Weerbeke"],
+  ["Q735407", "Humberto Teixeira"],
+  ["Q736805", "Nicolas Isouard"],
+  ["Q739218", "Mateo Flecha", "Mateo Flecha el viejo", "Mateu Fletxa el vell", "Mateu Flexta", "Matheo Flecha \"l'ancien\"", "Mateu Fletxa"],
+  ["Q739740", "Gabin Dabiré"],
+  ["Q740461", "Grigoraș Dinicu", "Gheorghe Dinicu", "Grigoras Dinicus", "Grigoris Dinicus", "グリゴラシュ・ディニク", "ディニク"],
+  ["Q746239", "Kallós Zoltán"],
+  ["Q750943", "Yuliy Kim"],
+  ["Q775883", "Solomon Linda"],
+  ["Q777367", "Felix Arndt", "Felix Ardnt"],
+  ["Q780780", "Baude Cordier"],
+  ["Q786521", "Volodymyr Ivasyuk"],
+  ["Q794815", "János Bihari"],
+  ["Q803691", "Bai Konte"],
+  ["Q810016", "Basil Coetzee"],
+  ["Q847306", "Sarantuya"],
+  ["Q857728", "Ri Kyong-suk"],
+  ["Q864596", "Jehan de Lescurel", "Jehannot de Lescurel"],
+  ["Q895775", "Kélétigui Diabaté"],
+  ["Q907554", "Mitsuko Mori", "村上美津", "森光子"],
+  ["Q924686", "Hippolyte André Jean Baptiste Chélard"],
+  ["Q933678", "Mateo Flecha el Joven", "Mateu Fletxa \"El Jove\""],
+  ["Q934043", "Félix Lajkó"],
+  ["Q945333", "Tang Xianzu", "Tang Hsientsu", "湯顯祖"],
+  ["Q945349", "Luis H. Salgado"],
+  ["Q947908", "Kōsaku Yamada", "山田耕筰"],
+  ["Q950256", "Franchinus Gaffurius", "Franchino Gaffurio"],
+  ["Q952902", "Michel Emer", "Michael Emer", "Michel Benjamin Rosenstein"],
+  ["Q955377", "Francesco Canova da Milano", "Francesco da Milano", "Франческо де Милано"],
+  ["Q968913", "Nicolas Grenon"],
+  ["Q982300", "Vasily Andreyev", "Vasily Vasilievich Andreyev", "Василий Андреев", "Василий Васильевич Андреев"],
+  ["Q983028", "Ferhat Mehenni"],
+  ["Q984476", "Cerverí de Girona"],
+  ["Q990819", "Sándor Erkel"],
+  ["Q998702", "Yanka Dyagileva", "Janka Diagilewa", "Janka Djagileva", "Yanka Diagileva", "Яна Дзягілева", "Яна Станиславовна Дягилева", "Яна Станіславівна Дягілєва", "Янка", "Янка Дягилева", "יאנקה דיאגילבה"],
+  ["Q1018453", "Byambasuren Sharav"],
+  ["Q1046502", "Kurmangazy Sagyrbaev"],
+  ["Q1093533", "Ede Reményi"],
+  ["Q1093593", "Antonio Zacara da Teramo", "Antonio Zacar da Teramo", "Antonio Zaccara da Teramo", "Antonio Zachara da Teramo", "Antonio Zacharie da Teramo"],
+  ["Q1093838", "Donato da Cascia"],
+  ["Q1104597", "Tang Dynasty"],
+  ["Q1198084", "Momoe Yamaguchi", "Kei Yokosuka", "三浦百恵", "山口 百恵", "山口 百惠", "山口百恵", "山口百惠"],
+  ["Q1226603", "Dino 7 Cordas"],
+  ["Q1229856", "Marie-Louise Damien"],
+  ["Q1274305", "Kerry Mills", "F.A. Mills", "Frederick Allen Mills", "Millis"],
+  ["Q1284787", "Edino Krieger"],
+  ["Q1290210", "Eduard Toldrà", "Eduard Toldrà i Soler", "Eduardo Toldrá", "Eduardo Toldrá Soler"],
+  ["Q1295430", "Seán Potts"],
+  ["Q1303359", "Houssaine Kili"],
+  ["Q1320703", "Bai Guang"],
+  ["Q1328967", "Elias and His Zig-Zag Jive Flutes", "Elias & His ZigZag Jive Flutes", "Elias & His Zig‐Zag Jive Flutes"],
+  ["Q1332251", "Ellie Mannette"],
+  ["Q1348460", "William Billings"],
+  ["Q1349443", "Juan Gutiérrez de Padilla"],
+  ["Q1351126", "Naftule Brandwein"],
+  ["Q1354827", "Jaromír Vejvoda", "Veivods"],
+  ["Q1373897", "Zhou Xinfang"],
+  ["Q1378892", "Luambo Makiadi"],
+  ["Q1391669", "Farid al-Atrash"],
+  ["Q1395550", "Jean Gabilou"],
+  ["Q1397628", "O. P. Nayyar", "O P Naiyyar", "O.P. Naiyyar", "OP Naiyyar", "Omkar Prasad Nayyar"],
+  ["Q1404441", "DDC Mlimani Park Orchestra", "Mlimani Park", "Mlimani Park Orchestra"],
+  ["Q1406567", "Fernanda de Utrera", "Fermanda de Utrera", "Fernanda Jiménez Peña"],
+  ["Q1419180", "Firminus Caron"],
+  ["Q1501348", "The Undertones"],
+  ["Q1516791", "Kjarkas"],
+  ["Q1586825", "Harry Burleigh", "H. T. Burleigh", "H.T. Burleigh", "Harry T. Burleigh", "Henry \"Harry\" Thacker Burleigh", "Henry Harry Thacker Burleigh", "Henry Thacker Burleigh"],
+  ["Q1591993", "Hayne van Ghizeghem"],
+  ["Q1646724", "The Kamkars"],
+  ["Q1677247", "Monk of Salzburg", "Der Mönch von Salzburg"],
+  ["Q1677352", "Jackson Kaujeua"],
+  ["Q1689663", "Jit Samaroo"],
+  ["Q1694469", "Rustavi Ensemble"],
+  ["Q1698087", "Johannes Nicolaas Helstone"],
+  ["Q1707387", "Joseph Kekuku", "Joseph Kekukuʻupenakanaʻiapuniokamehameha Apuakehau, Jr."],
+  ["Q1710157", "Muhlis Akarsu"],
+  ["Q1714181", "Justin Elie"],
+  ["Q1731890", "Nikos Mamangakis", "Νίκος Μαμαγκάκης"],
+  ["Q1893498", "Marchetto da Padova"],
+  ["Q1908201", "Mateo Albéniz", "M. Albeniz"],
+  ["Q1929280", "Alexander Arkhangelsky", "Aleksandr Andreyevich Arkhangelsky", "Александр Андреевич Архангельский", "Александр Архангельский"],
+  ["Q1933821", "Mikołaj Radomski", "Nicholas of Radom", "Mikołaj z Radomia"],
+  ["Q1934800", "Tunde King"],
+  ["Q1967825", "Mitrofan Pyatnitsky", "Митрофан Ефимович Пятницкий", "Митрофан Пятницкий"],
+  ["Q1976763", "Nadezhda Plevitskaya", "Nadejda Vinikova", "Nadezhda Vasilievna Plevitskaya", "Nadezhda Vasilievna Vinnikova", "Nadezhda Vasilʹevna Plevit͡skai͡a", "Надежда Васильевна Винникова", "Надежда Васильевна Плевицкая", "Надежда Плевицкая"],
+  ["Q1988679", "Arnold de Lantins"],
+  ["Q2011217", "Nina Matviienko"],
+  ["Q2037273", "Stepan Degtyarev", "Degtiarov", "Stepan Degtjarev", "Stepan Degtjarjov", "Stepan Degtyaryov", "Stephan Degtyariov", "Степан Аникиевич Дегтярёв", "Степан Дегтярёв"],
+  ["Q2050499", "Papa Susso", "Papa Bunka Susso"],
+  ["Q2073149", "Hammamizade İsmail Dede Efendi", "Hamamizade Dede Efendi", "Hamamizade İsmail Dede Efendi", "Hamamizade İsmail Efendi", "Hammamizade Dede Efendi", "Hammamizade İsmail Dede", "Dede Efendi"],
+  ["Q2082939", "Ruhollah Khaleqi", "Ruhollah Khaleghi", "روح‌الله خالقی"],
+  ["Q2135820", "Hugo de Lantins"],
+  ["Q2243439", "Gherardello da Firenze", "Ghirardello da Firenze"],
+  ["Q2265181", "Philippus de Caserta", "Filipotto de Caserta", "Philippoctus de Caserta"],
+  ["Q2281681", "Guiraut Riquier"],
+  ["Q2395383", "Tata Dindin", "Ebraima Jobarteh"],
+  ["Q2410207", "The Chehade Brothers"],
+  ["Q2427251", "Khan Shushinski"],
+  ["Q2429939", "Felipe Pinglo Alva"],
+  ["Q2438475", "Todd Matshikiza", "Todd Matshikizia"],
+  ["Q2440771", "Maestro Piero"],
+  ["Q2459284", "Alexander Galich"],
+  ["Q2464218", "Johannes Regis", "Jean Le Roy", "Jehan Le Roy", "Jehan Leroy"],
+  ["Q2521948", "Vicente Emilio Sojo", "Vincente Sojo"],
+  ["Q2524260", "Lorenzo da Firenze"],
+  ["Q2602417", "Namdev", "Sant Namdev"],
+  ["Q2631733", "Najat Aatabou", "Najat Astabou", "نجاة أعتابو", "نجاة اعتابو"],
+  ["Q2711844", "F. Andrieu", "François Andrieu", "Franciscus Andrieu"],
+  ["Q2711953", "Leonel Power", "Lionel Power", "Lyonel Power"],
+  ["Q2723176", "Bulgarian State Television Female Vocal Choir"],
+  ["Q2755859", "E. A. Mario", "E.A.マリオ", "Ermes Alessandro Mario", "Ermete Alessandro Mario", "Giovanni Ermete Gaeta", "Giovanni Gaeta"],
+  ["Q2821003", "Abdelaziz Stati"],
+  ["Q2828813", "Aita Donostia", "José Antonio de Donostia", "José Antonio de San Sebastián", "José Gontzalo Zulaica", "José Gonzalo Zulaica", "Padre Donostia", "Padre J.A San Sebastian", "Padre José Antonio de Donostia", "Padre José Antonio Donostia"],
+  ["Q2880506", "M. Balamuralikrishna"],
+  ["Q2886126", "Bartolomé Cárceres", "Bartomeu Càrceres"],
+  ["Q2914477", "Bill Haley & His Comets"],
+  ["Q2926088", "Bronius Kutavičius"],
+  ["Q2959470", "Charles L. Johnson", "C.L. Johnson"],
+  ["Q2986906", "Abd al-Qadir al-Maraghi", "Abd al-Qadir Maraghi", "عبدالقادر مراغی", "‘Abd al-Qādir", "‘Abd al-Qādir ibn Ghaybī al-Marāghī", "Abdülkadir Meragi"],
+  ["Q3061106", "Eusèbe Jaojoby"],
+  ["Q3125405", "Habrera Hativit", "Natural Gathering", "הברירה הטבעית"],
+  ["Q3135162", "Hibo Nuura"],
+  ["Q3157537", "Jacob Desvarieux"],
+  ["Q3175041", "Jean Villard"],
+  ["Q3176758", "Jehan Bretel", "Jean Bretal", "Jehan Bretal"],
+  ["Q3180738", "Johannes Cornago", "Juan Cornago"],
+  ["Q3196715", "Kim Duk-soo"],
+  ["Q3196825", "Kim Won-gyun"],
+  ["Q3260260", "Louiguy"],
+  ["Q3264801", "Luc Donat"],
+  ["Q3273674", "Maalesh"],
+  ["Q3277788", "Mahmud Bayram el-Tunsi", "Bayram al-Tunisi", "بيرم التونسي"],
+  ["Q3295070", "Kol Oud Tof Trio"],
+  ["Q3303248", "Maître Gazonga"],
+  ["Q3323512", "Munojot Yo‘lchiyeva"],
+  ["Q3125812", "Hajj Ahmed Piro"],
+  ["Q6096455", "Fahri Kopuz", "Mehmed Fahri Kopuz"],
+  ["Q41309", "Franz Liszt"],
+  ["Q1101377", "Clifton Chenier"],
+  ["Q17344762", "Abdel Aziz Mohamed Daoud"],
+  ["Q1339", "Johann Sebastian Bach"],
+  ["Q39296596", "Ghanbar Rastgoo"],
+  ["Q112558367", "Tōgi Masatarō"],
+  ["Q255", "Ludwig van Beethoven"],
+  ["Q8070451", "Zhang Ziqian"],
+  ["Q3541430", "Trần Văn Khê"],
+  ["Q1268", "Frédéric Chopin"],
+  ["Q4262803", "I Wayan Balawan"],
+  ["Q557786", "Carlos Núñez"],
+  ["Q41555", "Jacques Offenbach"],
+  ["Q2916533", "Saleh and Daoud Al-Kuwaity"],
+  ["Q22133269", "Charoenchai Sundaravadin"],
+  ["Q254", "Wolfgang Amadeus Mozart"],
+  ["Q6765566", "Kharboucha"],
+  ["Q169352", "Zeami Motokiyo"],
+  ["Q194436", "Jules Massenet", "J. Massenet", "Jules Massenett", "Jules Émile Frédéric Massanet", "Massenet", "Massenett", "Messenet"],
+  ["Q28947958", "Singhari Shyamsundar Kar", "Shyamsundar Kar", "Singhari Shyamasundar Kar", "ସିଂହାରୀ ଶ୍ୟାମସୁନ୍ଦର କର"],
+  ["Q2311904", "SpokFrevo Orquestra"],
+  ["Q7351", "Robert Schumann"],
+  ["Q75854", "Georg Philipp Telemann"],
+  ["Q63111245", "Rashid al-Qundarchi"],
+  ["Q1511", "Richard Wagner"],
+  ["Q3015811", "Danyèl Waro"],
+  ["Q2281974", "El Fillo"],
+  ["Q863397", "London Philharmonic Orchestra"],
+  ["Q135224533", "Curro Albaicín"],
+  ["Q7640336", "Sunil Perera"],
+  ["Q155712", "André Previn"],
+  ["Q253990", "Fréhel"],
+  ["Q3347988", "Lalon"],
+  ["Q7294", "Johannes Brahms"],
+  ["Q3307084", "Mestfa Ben Brahim"],
+  ["Q447571", "La Niña de los Peines"],
+  ["Q160371", "James Galway"],
+  ["Q5864045", "La Fornarina"],
+  ["Q16013146", "Antonio Arcaño"],
+  ["Q189544", "Adolphe Adam", "A. Adam", "A.Adams", "A.Adolphe", "Adam", "Adolph Adam", "Adolph Charles Adam"],
+  ["Q4700", "Claude Debussy"],
+  ["Q3534561", "Juan Vicente Torrealba"],
+  ["Q1151", "Hector Berlioz"],
+  ["Q711294", "Dennis Brown"],
+  ["Q13020481", "Suntaraporn", "Suntharaphon", "The Suntaraporn Band", "สุนทราภรณ์"],
+  ["Q7312", "Franz Schubert"],
+  ["Q115628307", "Maracatu Nação Estrela Brilhante"],
+  ["Q259152", "Rocío Jurado"],
+  ["Q128085", "Georg Solti", "George Solti", "György Stern", "Sir Georg Solti", "Sir George Solti", "Solti", "Solti György"],
+  ["Q831387", "Abing"],
+  ["Q1388336", "Willie Colón"],
+  ["Q56158", "Georges Bizet"],
+  ["Q7152672", "Paul Nabor"],
+  ["Q79399601", "Mohamed Issa Matona"],
+  ["Q7314", "Igor Stravinsky"],
+  ["Q3750957", "Blas de Laserna", "Blas de Laserna Nieva"],
+  ["Q704112", "Eduardo Mateo"],
+  ["Q46096", "Felix Mendelssohn"],
+  ["Q2605806", "Chabuca Granda"],
+  ["Q284082", "Enrique el Mellizo"],
+  ["Q159976", "Joseph Joachim"],
+  ["Q2857345", "Antonio Machín", "Antonio Abad Lugo Machín"],
+  ["Q727249", "Carlinhos Brown"],
+  ["Q243837", "Ottorino Respighi", "Ottorino Resphigi", "Resphigi", "Respighi", "Rispighi", "オットリーノ・レスピーギ", "レスピーギ"],
+  ["Q7238702", "Pratima Barua Pandey"],
+  ["Q457447", "Sally Nyolo", "Solange Nyolo"],
+  ["Q152505", "Leonard Bernstein"],
+  ["Q40032609", "Tomoka Nagasu"],
+  ["Q6073645", "Petrona Martínez", "Bonito que canta"],
+  ["Q7315", "Pyotr Ilyich Tchaikovsky"],
+  ["Q8047558", "Yam Kim-fai", "Ren Jianhui", "Ren Lichu", "Yam Lee-chor", "任丽初", "任剑辉", "任麗初", "任劍輝"],
+  ["Q3141331", "Houria Aïchi", "Houra Aichi", "ⵃⵓⵔⵉⴰ ⴰⵢⵛⵉ"],
+  ["Q241835", "Milva", "Maria Ilva Biolcati", "Μίλβα"],
+  ["Q67080554", "Manolo Santander"],
+  ["Q5183103", "Edwin Ayoung", "Edward “Crazy” Ayoung", "Edwin Joseph Ayoung", "Crazy"],
+  ["Q191408", "Francis Poulenc"],
+  ["Q4801647", "Artur Paredes"],
+  ["Q1316590", "Flaco Jiménez"],
+  ["Q1178", "Maurice Ravel"],
+  ["Q1712332", "Julio Alberto Hernández"],
+  ["Q1145652", "Fairport Convention"],
+  ["Q93227", "Nikolai Rimsky-Korsakov", "Korssakoff", "Mikołaj Rimski-Korsakow", "N. R. Korsakov", "N. Rimski-Korsakow", "N. Rimskij-Korssakow", "N. Rimsky-Korsakov"],
+  ["Q167837", "Domenico Scarlatti"],
+  ["Q1386904", "Ramón Montoya", "Ramón Montoya Salazar"],
+  ["Q726953", "Chevalier de Saint-Georges", "Chevalier de Saint‐George", "Joseph (Boullongne) de Saint-Georges", "Joseph Bologne de Saint-George", "Joseph Bologne, Chevalier de Saint‐Georges", "Joseph Boulogne", "Monsieur de Saint‐George"],
+  ["Q1957070", "Mário Lúcio Sousa", "Mário Lúcio"],
+  ["Q462257", "Judy Mowatt"],
+  ["Q152768", "Daniel Barenboim"],
+  ["Q710257", "Jody Chiang", "Chiang Hui", "Chiang Hwei", "Jiang Hui", "Jiang Huèi", "Jiang Shu Hui", "Jiāng Huèi"],
+  ["Q11855726", "Dallapé"],
+  ["Q104919", "Gabriel Fauré"],
+  ["Q5759883", "Cecilio Navarro"],
+  ["Q2389434", "Takemoto Gidayū"],
+  ["Q192465", "Chick Corea"],
+  ["Q4893307", "Bernard Kabanda", "Bernard Kabanda Ssalongo"],
+  ["Q5896813", "Hetty Koes Endang"],
+  ["Q160223", "Claudio Arrau"],
+  ["Q16179311", "Ha Gyu-il"],
+  ["Q7679102", "Tale Ognenovski"],
+  ["Q1191258", "Juan del Encina"],
+  ["Q3483239", "Sidi Kaddour El Alami"],
+  ["Q6983583", "Nação Zumbi"],
+  ["Q189729", "Philip Glass"],
+  ["Q19661508", "Madala Kunene"],
+  ["Q292853", "Ñico Lora"],
+  ["Q150767", "Benjamin Britten"],
+  ["Q4507963", "Tamara Ciobanu"],
+  ["Q17385586", "Antonia Apodaca"],
+  ["Q208537", "Pablo Casals", "Casals", "Pau Casals"],
+  ["Q107015135", "Rosinha"],
+  ["Q13016417", "Boonyong Katekong"],
+  ["Q131861", "Sergei Rachmaninoff"],
+  ["Q18690250", "The Strangers"],
+  ["Q12524597", "Wings"],
+  ["Q154770", "Arnold Schoenberg"],
+  ["Q3194382", "Kaya"],
+  ["Q6139361", "Kurosawa Kinko"],
+  ["Q512015", "Mikhail Pletnev", "Mikhail Pletnyov", "Mikhail Vasil'evič Pletnëv", "Mikhail Vasilevich Pletnev", "Михаил Васильевич Плетнёв", "Михаил Плетнёв", "プレトニョフ"],
+  ["Q130309815", "Jo Fourie"],
+  ["Q3375446", "Perline"],
+  ["Q454688", "Géza Anda"],
+  ["Q42903538", "Auguste de Pradines"],
+  ["Q18395212", "WITCH"],
+  ["Q23848", "Ennio Morricone"],
+  ["Q4115452", "Ali Merdan"],
+  ["Q2620872", "Tshala Muana"],
+  ["Q7317", "Giuseppe Verdi"],
+  ["Q5304553", "Dr. Sir Warrior", "Christogonous Ezebuiro Obima", "Christogonus Ezebuiro Obinna", "Doctor Sir Warrior", "Dr. Sir Worrior", "Dr. Warrior", "G. Warrior Opara"],
+  ["Q17107832", "Terakaly"],
+  ["Q154895", "Herbert von Karajan"],
+  ["Q3182929", "Johnny Lafleur"],
+  ["Q961265", "Mouha Oulhoussein Achiban"],
+  ["Q123829", "George Gershwin"],
+  ["Q3294502", "Salawa Abeni"],
+  ["Q4695870", "Ahmed Janka Nabay"],
+  ["Q13894", "Richard Strauss"],
+  ["Q2871583", "Salem Allan"],
+  ["Q30605874", "Hesen Sîsawe"],
+  ["Q234380", "Kirsten Flagstad", "Kirsten Flugstad"],
+  ["Q3643256", "Taliep Petersen"],
+  ["Q7022497", "Ngola Ritmos"],
+  ["Q66075", "Niccolò Paganini"],
+  ["Q3510533", "Yusuf Olatunji"],
+  ["Q20684056", "El Tanbura", "Al Tanbura"],
+  ["Q190933", "Anton Webern"],
+  ["Q2372239", "Venâncio Mbande"],
+  ["Q98608874", "Zhor Fergani"],
+  ["Q50186", "François Couperin"],
+  ["Q1267054", "Ziryab"],
+  ["Q100807882", "Jacob Radebe"],
+  ["Q80621", "Edvard Grieg"],
+  ["Q6049941", "Bimen Şen"],
+  ["Q206244", "Stéphane Grappelli"],
+  ["Q1303974", "Eileen Joyce"],
+  ["Q730572", "El Hadj M'Hamed El Anka"],
+  ["Q3154632", "Iry LeJeune"],
+  ["Q895105", "Boulou Ferré"],
+  ["Q20422518", "Mohammed al Amin"],
+  ["Q75470", "Flora Martirosian"],
+  ["Q207951", "Léo Delibes"],
+  ["Q771731", "Habib Meftah Boushehri"],
+  ["Q3783782", "Hayashi Hiromori", "H. Hayashi", "Hiromori Hayashi", "林廣守"],
+  ["Q263855", "Antônio Carlos Gomes", "A. Carlos Gomes", "アントーニョ・カルロス・ゴメス", "ゴメス"],
+  ["Q8070075", "Zha Fuxi"],
+  ["Q16172730", "Han Il-seop"],
+  ["Q210962", "André Grétry", "A. E. M. Grétry", "André Ernest Modeste Grétry", "А. Гретри"],
+  ["Q3308833", "Michel Adélaïde"],
+  ["Q109439865", "Q109439865"],
+  ["Q185647", "Alexander Scriabin", "A. Scriabin", "Aleksandr Nikolajevitj Skrjabin", "Aleksandr Nikoláyevich Skriabin", "Aleksandr Skrjabin", "Alexander Nikolajewitsch Skrjabin", "Alexander Nikolayevich Scriabin"],
+  ["Q16885932", "Made Subandi"],
+  ["Q11995397", "Petar Ralchev"],
+  ["Q7349", "Joseph Haydn"],
+  ["Q1155712", "La Sonora Matancera"],
+  ["Q3320630", "Uxía"],
+  ["Q262791", "Steve Reich"],
+  ["Q982678", "King Sunny Adé"],
+  ["Q11567772", "Rinsuke Teruya"],
+  ["Q80135", "Dmitri Shostakovich"],
+  ["Q12223291", "Abdullatif Al Kuwaiti"],
+  ["Q9048879", "Nathan Williams"],
+  ["Q784036", "Jorge Bolet"],
+  ["Q88773559", "Mohamed Benomar Ziani"],
+  ["Q3986030", "The Blue Notes"],
+  ["Q7298", "Antonín Dvořák"],
+  ["Q2915163", "Mahmoud Ahmed"],
+  ["Q10887827", "Zhenfei Yu"],
+  ["Q46755", "Benny Goodman"],
+  ["Q4504936", "Hideo Kanze"],
+  ["Q13560184", "Prafulla Kar"],
+  ["Q180727", "John Cage"],
+  ["Q983270", "Theodosii Spassov"],
+  ["Q3101850", "George Ramogi"],
+  ["Q7304", "Gustav Mahler", "G. Mahler", "G. Malher", "Gustavs Mālers", "Gutav Mahler", "Mahler", "Mahler, Gustav"],
+  ["Q20048153", "Levino Ferreira"],
+  ["Q7399579", "Saheed Osupa"],
+  ["Q367830", "Tikhon Khrennikov", "Tichon Krennikov", "Tihon Hrennikov", "Tikhon Nikolayevich Khrennikov", "Тихон Николаевич Хренников", "Тихон Хренников"],
+  ["Q76428", "Carl Philipp Emanuel Bach"],
+  ["Q5435275", "Farida Mohammad Ali"],
+  ["Q7311", "Giacomo Puccini"],
+  ["Q23021832", "Christine Salem"],
+  ["Q98429901", "Kwame Asare"],
+  ["Q156810", "Martha Argerich"],
+  ["Q6055978", "Pablo Flórez"],
+  ["Q10268237", "Dona Edith do Prato"],
+  ["Q9726", "Gioachino Rossini"],
+  ["Q368436", "Silverio Franconetti"],
+  ["Q729933", "Sabicas", "Agustín Castellón Campos", "Sabica"],
+  ["Q150445", "Camille Saint-Saëns"],
+  ["Q5126818", "Clarence Wijewardena"],
+  ["Q3531839", "Tony Murena", "Antonio Murena", "Tony Mureno"],
+  ["Q436236", "Wu Man"],
+  ["Q16978200", "Mousumi Parial"],
+  ["Q98144925", "Hachemi Bensmir"],
+  ["Q1145", "Jean-Philippe Rameau"],
+  ["Q436699", "Banjo Paterson", "A.B. \"Banjo\" Paterson", "Andrew Barton Paterson"],
+  ["Q762682", "Juanito Valderrama", "J. Valderrama", "Juan Valderrama Blanca"],
+  ["Q81752", "Anton Bruckner"],
+  ["Q4342319", "Esa Pakarinen"],
+  ["Q1765889", "Miguel Faílde"],
+  ["Q193283", "Manuel de Falla", "De Falla", "De Falle", "M. de Falla", "Manual de Falla", "Manuel de Falla (1876-1946)", "Manuel de Falla y Matheu"],
+  ["Q3324949", "Arturo Cavero Velásquez"],
+  ["Q99743241", "Ebenezer Calendar"],
+  ["Q192506", "Vladimir Horowitz"],
+  ["Q19723882", "Aloysius Suwardi"],
+  ["Q2519623", "Simón Díaz"],
+  ["Q151593", "Olivier Messiaen", "Messiaen", "Oliver Messiaen", "オリヴィエ・メシアン", "メシアン"],
+  ["Q440898", "Gregory Isaacs"],
+  ["Q6668297", "Uea Sunthornsanan", "Eua Sunthornsanan", "Uea Sunthonsanan", "เอื้อ สุนทรสนาน"],
+  ["Q153637", "Dieterich Buxtehude"],
+  ["Q146256", "Miriam Makeba"],
+  ["Q560788", "Alceu Valença"],
+  ["Q16297831", "Daniel Binelli"],
+  ["Q3306026", "Avelino Cachafeiro", "Avelino Cachafeiro Bugallo"],
+  ["Q6403469", "Khyal Muhammad"],
+  ["Q156193", "Pierre Boulez", "Boulez", "Boulez, Pierre", "ピエール・ブーレーズ", "ブーレーズ"],
+  ["Q399318", "Agustín Lara"],
+  ["Q1364255", "Ismael Rivera Rivera"],
+  ["Q771012", "Hilliard Ensemble"],
+  ["Q16297398", "Guillermo Anderson"],
+  ["Q25618965", "Khadija Kopa"],
+  ["Q132682", "Modest Petrovich Mussorgsky", "M Mussorgsky", "Modest Moessorgski", "Modest Moussorgsky", "Modest Musorgskij", "Modest Musorgsky", "Modest Mussogorsky"],
+  ["Q11697214", "Pablo Esteve"],
+  ["Q974970", "Ruben Rada"],
+  ["Q83326", "Béla Bartók"],
+  ["Q16257968", "Nati Kaji"],
+  ["Q152266", "Susana Baca"],
+  ["Q353461", "Krystian Zimerman"],
+  ["Q312093", "Camarón de la Isla"],
+  ["Q334180", "Xavier Cugat", "Xaviar Cugat"],
+  ["Q243472", "Jascha Heifetz"],
+  ["Q8023260", "Wilson das Neves"],
+  ["Q590844", "Abbas Uddin"],
+  ["Q131285", "John Williams"],
+  ["Q24341755", "Lady Ponce"],
+  ["Q11512555", "Akashi Kakuichi"],
+  ["Q3088516", "Sérgio Assad", "Assad"],
+  ["Q27973956", "Magín Díaz", "Luis Magín Díaz García", "Majín Díaz"],
+  ["Q8976714", "Hung Sin-nui", "Hong Sin-loi", "Hong Sin-lui", "Hong Xian-nu", "Hung Hsien-nu", "紅線女", "红线女", "鄺健廉"],
+  ["Q154812", "Carl Maria von Weber"],
+  ["Q2893796", "Beggar Hadda"],
+  ["Q16583155", "José Luis García Cossío"],
+  ["Q105349", "Oscar Peterson"],
+  ["Q7289323", "Ramdew Chaitoe"],
+  ["Q5209779", "Daisy Voisin"],
+  ["Q347871", "Sigismond Thalberg"],
+  ["Q559269", "Zeca Afonso"],
+  ["Q787191", "Ramón Ayala"],
+  ["Q290083", "Jan Garbarek"],
+  ["Q2215627", "Salvador Sturla"],
+  ["Q2050587", "L. R. Eswari"],
+  ["Q13003", "Arturo Toscanini"],
+  ["Q1903579", "Martin Carthy"],
+  ["Q363265", "Lucho Bermúdez"],
+  ["Q7302", "George Frideric Handel", "G. F. Haendel", "G. F. Handel", "G. F. Hendelis", "G. F. Händel", "G.F. Haendel", "G.F. Handel"],
+  ["Q18244464", "Codé di Dona"],
+  ["Q5041158", "Carlene Davis"],
+  ["Q183087", "Alessandro Scarlatti", "A. Scarlatti", "Alessandro Scarlatti (1660-1725)", "Allessandro Scarlatti", "Scarlatti"],
+  ["Q316102", "Compay Segundo"],
+  ["Q463945", "Teresa Teng"],
+  ["Q179631", "Edward Elgar"],
+  ["Q759716", "Tanya Tagaq", "Tagaq", "Tanya Tagaq Gillis"],
+  ["Q855109", "Bhundu Boys"],
+  ["Q365243", "Terry Riley"],
+  ["Q204503", "Pablo de Sarasate", "P. de Sarasate", "Pable Sarasate 1844-1908", "Pablo Martin de Sarasate", "Sarasate", "サラサーテ", "パブロ・デ・サラサーテ"],
+  ["Q11528807", "Kineya Rokuzaemon XIV"],
+  ["Q160154", "Evgeny Kissin"],
+  ["Q7155240", "Paulo Kafeero"],
+  ["Q5262506", "Koes Plus"],
+  ["Q314765", "Alessandro Stradella", "A. Stradella", "A.Stradella"],
+  ["Q16180444", "Kim Cheon-heung"],
+  ["Q4459033", "Nurgisa Tlendiev"],
+  ["Q180278", "Charles Gounod", "C. Gounod", "Charles-François Gounod", "Gounod", "Šarls Guno", "Шарль Гуно", "グノー"],
+  ["Q466531", "Esma Redžepova"],
+  ["Q12207995", "حسن عريبي"],
+  ["Q50187", "César Franck"],
+  ["Q716196", "Chico Science", "Francisco de Assis França"],
+  ["Q561596", "Johnny Clegg", "Jonathan Paul Clegg"],
+  ["Q108062", "Francesco Cavalli", "Pietro Francesco Cavalli"],
+  ["Q7688132", "Tatico Henríquez"],
+  ["Q3067196", "Fathi Weld Fajra"],
+  ["Q57247", "Edgard Varèse", "Edgar Varese", "Edgar Varèse", "Varese", "エドガー・ヴァレーズ", "ヴァレーズ"],
+  ["Q12734892", "Maria Drăgan"],
+  ["Q16840946", "Al Hurricane"],
+  ["Q319732", "Emil Grigoryevich Gilels", "Emil Gilels", "Emil Grigorevitj Gilels", "Emil Guilels", "Эмиль Григорьевич Гилельс", "エミール・ギレリス", "エミール・グリゴリエヴィチ・ギレリス"],
+  ["Q209212", "Girolamo Frescobaldi", "Frescobaldi", "Giralamo Frescobaldi Ferrarensis", "Girolamo", "Girolamo Frescobaldi (1583-1643)"],
+  ["Q10395614", "Ágata"],
+  ["Q636408", "José Maurício Nunes Garcia", "Padre José Maurício Nunes Garcia"],
+  ["Q16139011", "Luang Pradit Pairoh"],
+  ["Q4262877", "Doel Sumbang", "Wahyu Affandi"],
+  ["Q25873", "Boris Berezovsky", "Boris Bezerovsky", "Борис Вадимович Березовский", "ボリス・ベレゾフスキー", "Борис Березовский"],
+  ["Q278024", "Andy Palacio"],
+  ["Q471542", "Kishore Kumar"],
+  ["Q200867", "Gustav Holst"],
+  ["Q2826781", "Agents"],
+  ["Q4200655", "M. Nasir"],
+  ["Q130759", "Christoph Willibald Gluck", "C. W. Gluck", "CW Gluck", "Chr.W. van Gluck", "Christop Willibald Gluck", "Christoph Gluck", "Christoph Willibald Gluk"],
+  ["Q2887680", "Baster"],
+  ["Q346346", "Hōzan Yamamoto"],
+  ["Q2520253", "Jaime Laredo"],
+  ["Q7663688", "System Tazvida"],
+  ["Q4516169", "Chirgilchin"],
+  ["Q159915", "Gidon Kremer"],
+  ["Q5220773", "Danny Rivera", "ダニー・リベラ"],
+  ["Q3667328", "Karacaoğlan", "Karac'oğlan"],
+  ["Q154556", "Karlheinz Stockhausen"],
+  ["Q331450", "Talvin Singh"],
+  ["Q1702184", "John Williamson", "John Robert Williamson"],
+  ["Q51088", "Antonio Salieri"],
+  ["Q710574", "Praga Khan"],
+  ["Q23498586", "Khesari Lal Yadav"],
+  ["Q504743", "Louis Andriessen", "Louis Joseph Andriessen"],
+  ["Q7028768", "Nico Carstens", "Nicolaas Cornelius Carstens"],
+  ["Q7097898", "Ophelia Marie"],
+  ["Q432822", "La Monte Young"],
+  ["Q1418687", "Chacalón"],
+  ["Q3461723", "Scott Hayden", "Bayden", "Hayden"],
+  ["Q191775", "Domenico Cimarosa", "Cimarosa", "D. Cimarosa", "Domenico Cimerosa"],
+  ["Q100093027", "Phønix", "Fritterne", "Phoenix", "Phonix", "Phönix"],
+  ["Q7185917", "Meryem Xan"],
+  ["Q335006", "Sergei Ivanovich Taneyev", "Sergei Iwanowitsch Tanejew", "Sergei Taneev", "Sergei Taneiev", "Sergei Tanejev", "Sergei Tanejew", "Sergei Taneyev"],
+  ["Q1395361", "Quim Barreiros"],
+  ["Q5404589", "Etilmon J. Stark"],
+  ["Q156814", "Yehudi Menuhin"],
+  ["Q2962131", "Cheikha Tetma"],
+  ["Q3418072", "Rakoto Frah"],
+  ["Q215128", "Tomás Luis de Victoria"],
+  ["Q8961801", "Flor Pucarina"],
+  ["Q28784608", "PK Chishala"],
+  ["Q45682", "Jean Sibelius"],
+  ["Q7022488", "Ngoi Pēwhairangi", "Te Kumeroa \"Ngoingoi\" Pēwhairangi"],
+  ["Q6381413", "Kazue Sawai"],
+  ["Q636941", "Carl Tausig", "Karl Tausig"],
+  ["Q1010243", "Buraka Som Sistema"],
+  ["Q7636490", "Sulochana Chavan", "Sulochana Kadam"],
+  ["Q132232", "Clara Schumann"],
+  ["Q3494859", "Kūlgrinda"],
+  ["Q11762576", "Lord Flea", "Norman Byfield Thomas", "Norman L Thomas"],
+  ["Q157635", "Zubin Mehta"],
+  ["Q1506820", "Occide Jeanty"],
+  ["Q3364013", "Ale Möller"],
+  ["Q2635946", "Daniil Trifonov"],
+  ["Q3446454", "Rube Bloom", "Bloom", "Reuben Bloom"],
+  ["Q7706997", "Tetuzi Akiyama", "Akiyama Tetuzi", "あきやま てつじ", "あきやまてつじ", "秋山 徹次", "秋山徹次"],
+  ["Q116057", "Alfred Cortot", "Cortot"],
+  ["Q12605726", "Ahn Sook-sun"],
+  ["Q464531", "Maryla Rodowicz"],
+  ["Q317182", "Jordi Savall"],
+  ["Q7414122", "San Francisco Taiko Dojo"],
+  ["Q6837869", "Michihiro Sato", "Sato Michihiro", "Satoh Michihiro", "さとう みちひろ", "さとうみちひろ", "佐藤 通弘", "佐藤通弘"],
+  ["Q686022", "Claus Ogerman", "Claus Ogermann", "Klaus Ogermann"],
+  ["Q2031705", "Manno Charlemagne"],
+  ["Q104531104", "Rikki Ililonga", "Riketlo Makuyu Ililonga"],
+  ["Q213519", "Marin Marais"],
+  ["Q11034121", "Nyota Ndogo", "Mwanaisha Abdalla"],
+  ["Q735625", "Hassan Zirak"],
+  ["Q183182", "Arthur Rubinstein"],
+  ["Q3193658", "Kasai Allstars", "Kasai All Stars"],
+  ["Q123111578", "Oriental Brothers International"],
+  ["Q1192", "Jean-Baptiste Lully", "Giovanni Battista Lulli", "Lully"],
+  ["Q1272960", "D'Gary"],
+  ["Q1356737", "Ernesto Djédjé"],
+  ["Q49481", "Sergei Prokofiev"],
+  ["Q118142192", "Taougrat Oult Aïssa"],
+  ["Q97483826", "Ayinla Omowura"],
+  ["Q57244", "Paul Hindemith", "Chororgel; Paul Hindemith (1895-1963)", "Hindemith", "Hindesmith", "P.Hindemith", "パウル・ヒンデミット", "ヒンデミット"],
+  ["Q555368", "Júlio Pereira"],
+  ["Q12488088", "Joseph Shabalala", "Bhekizizwe Joseph Shabalala", "Bhekizizwe Joseph Siphatimandla Mxoveni Mshengu Shabalala", "Isitimela Sokuthula"],
+  ["Q212692", "Arthur Sullivan", "Arthur Seymour Sullivan", "Sir Arthur Seymour Sullivan", "Sir Arthur Sullivan", "Sullivan"],
+  ["Q13015875", "Noknoi"],
+  ["Q4869273", "Batile Alake", "Batili Alake"],
+  ["Q317397", "Uzeyir Hajibeyov", "Uzeir Hajibeyov", "Üzeyir Hacıbəyov", "Узеир Гаджибеков"],
+  ["Q26702221", "Jean Bikoko"],
+  ["Q8024793", "Windward Caribbean Kulture"],
+  ["Q152043", "Mstislav Rostropovich"],
+  ["Q3509611", "Baka Beyond"],
+  ["Q125931078", "DEZA XXL"],
+  ["Q124890", "Sviatoslav Richter"],
+  ["Q4165853", "Mohamed El Qasabgi", "Muhamad Al-Qasabji", "Muhamad Kassabgi", "محمد القصبجي"],
+  ["Q6076260", "Kadri Şençalar"],
+  ["Q184933", "Leoš Janáček"],
+  ["Q3011965", "Dahmane El Harrachi"],
+  ["Q3574532", "Zachary Richard"],
+  ["Q170209", "Vincenzo Bellini", "Belini", "Bellini", "V. Bellini", "Vincenzo Salvatore Carmelo Francesco Bellini", "Vinenzo Bellini", "ベッリーニ"],
+  ["Q5984781", "Ibrahim al-Kashif", "إبراهيم الكاشف"],
+  ["Q568238", "Harmonia"],
+  ["Q1386848", "Leslie Howard"],
+  ["Q13053635", "Hayrik Muradyan"],
+  ["Q4216454", "Jabbar Garyaghdioglu"],
+  ["Q106434", "Max Bruch"],
+  ["Q130270437", "Sultaneez"],
+  ["Q242084", "Lola Flores", "María Dolores Flores Ruiz"],
+  ["Q187192", "Erik Satie"],
+  ["Q11623562", "Fujiwara no Sadatoshi"],
+  ["Q5619575", "Guo Chuwang"],
+  ["Q202303", "Giovanni Paisiello", "Giovanni Paesiello"],
+  ["Q5670168", "Harry Kandel"],
+  ["Q12017294", "František Matěj Hilmar"],
+  ["Q152293", "Aram Khachaturian", "A. Khachaturian", "A.Hachaturan", "Amar Khachaturian", "Amar Khatchaturian", "Aram Caschaturian", "Aram Chatjaturjan"],
+  ["Q12601874", "Sung Geum-yeon"],
+  ["Q10832747", "Viễn Châu"],
+  ["Q60174", "Hermann Scherchen"],
+  ["Q5979721", "I Wayan Suweca"],
+  ["Q704705", "Arsenio Rodríguez"],
+  ["Q57704", "Élisabeth Jacquet de La Guerre", "Élisabeth-Claude Jacquet de La Guerre"],
+  ["Q427266", "Luar na Lubre"],
+  ["Q3510184", "Sir Shina Peters"],
+  ["Q57226", "Louis Spohr", "Ludwig Spohr", "Spohr, Louis", "シュポーア", "ルイ・シュポーア"],
+  ["Q6940445", "Musekiwa Chingodza"],
+  ["Q329661", "Jim Pepper"],
+  ["Q153643", "Heinrich Schütz"],
+  ["Q7071588", "Nēnēs"],
+  ["Q12228807", "Awad Al-Doukhi"],
+  ["Q164475", "Arcangelo Corelli", "A. Corelli", "A. コレリ", "A.Corelli", "A.コレルリ", "Arcangelo Correli", "Arcengelo Corelli"],
+  ["Q3067247", "Fatna Bent Lhoucine"],
+  ["Q246594", "Hugh Masekela"],
+  ["Q254333", "György Cziffra", "Cziffra György", "Georges Cziffra"],
+  ["Q382901", "Mulatu Astatke"],
+  ["Q8070236", "Zhang Jiqing"],
+  ["Q158340", "Mariss Jansons"],
+  ["Q11630481", "Motomasa Jūrō"],
+  ["Q4901702", "Bhikari Bal"],
+  ["Q140619", "Nadia Boulanger"],
+  ["Q24205946", "Ma Lianliang"],
+  ["Q16690389", "Yunus Rajabiy"],
+  ["Q44086", "Carl Orff"],
+  ["Q3014517", "Daniel Owino Misiani"],
+  ["Q8195511", "Ayinde Barrister"],
+  ["Q84114", "John Adams"],
+  ["Q208338", "Baldassare Galuppi", "Baldassarre Galuppi"],
+  ["Q1398923", "Munir Baschir"],
+  ["Q165668", "Sofia Gubaidulina", "Sofia Asgatovna Gubaidulina", "Sofia Asgatowna Gubaidulina", "Sofia Goubaïdoulina", "Sofia Äsğät qızı Ğöbäydullina", "Sofiya Gubaydulina", "Губайдулина"],
+  ["Q115869958", "Tom Yoms"],
+  ["Q2601978", "Ziskakan"],
+  ["Q348907", "Hossein Alizadeh"],
+  ["Q317122", "Tito Puente"],
+  ["Q28355342", "Freddy Kasheba"],
+  ["Q207947", "Ralph Vaughan Williams"],
+  ["Q10263802", "Dalva Damiana de Freitas"],
+  ["Q4030", "Duke Ellington"],
+  ["Q192529", "Andrés Segovia"],
+  ["Q3546998", "Tío Luis el de la Juliana"],
+  ["Q6713084", "M. S. Fernando"],
+  ["Q158370", "Bernard Haitink"],
+  ["Q3179415", "Jo Privat", "Georges Privat"],
+  ["Q3066919", "Farida Parveen"],
+  ["Q235699", "Amy Beach", "Amy Beach (1867-1944)", "Amy Marcy Beach", "Amy Marcy Cheney Beach", "Mrs. H.H.A. Beach"],
+  ["Q98498533", "El-Habib Benguennoun"],
+  ["Q467339", "Mayte Martín"],
+  ["Q295400", "Karol Szymanowski"],
+  ["Q268587", "Sara Montiel"],
+  ["Q562148", "Cachao"],
+  ["Q58008", "Ludwig Senfl"],
+  ["Q5304310", "Dr. Oloh"],
+  ["Q7636972", "Sumarsam"],
+  ["Q218958", "Zoltán Kocsis"],
+  ["Q5767112", "Cholo Valderrama"],
+  ["Q768410", "Ken Boothe"],
+  ["Q6021832", "Enrique Villegas"],
+  ["Q16139266", "Sawalee Pakaphan", "Sawali Phakaphan", "สวลี ผกาพันธุ์", "เชอร์รี่ ฮอฟแมนน์", "เชอร์รี่ เศวตนันทน์"],
+  ["Q317677", "Abdullah Ibrahim"],
+  ["Q153469", "Krzysztof Penderecki", "Kryzystof Penderecki", "Krzystof Penderecki", "Kshishtov Penderezki", "Penderecki", "クシシュトフ・ペンデレツキ", "ペンデレツキ"],
+  ["Q8066918", "Zarsanga"],
+  ["Q234802", "Liu Fang"],
+  ["Q294568", "Henryk Mikolaj Górecki"],
+  ["Q995629", "Daniel Santos"],
+  ["Q3440096", "Roland Hayes"],
+  ["Q151953", "Johann Nepomuk Hummel"],
+  ["Q1775216", "Siti binti Saad"],
+  ["Q4894358", "Luis de Misón", "Luis Misón"],
+  ["Q156472", "Witold Lutosławski", "Lutoslawski, Witold", "Witold Lutoslawski", "Witold Lutoslawsky", "Witold Lutotawski", "ルトスワフスキ", "ヴィトルト・ルトスワフスキ"],
+  ["Q1163000", "Daniel Viglietti"],
+  ["Q425728", "Narayan Gopal"],
+  ["Q84148", "Alfred Brendel"],
+  ["Q6174732", "Óscar Avilés"],
+  ["Q5964783", "La Perla de Cádiz", "Antonia Gilabert Vargas", "Perla de Cadiz"],
+  ["Q382748", "Howard Hanson"],
+  ["Q447599", "Enric Madriguera", "E. Madriguera", "Enrique Madriguera", "Madriguera"],
+  ["Q2021108", "Olodum"],
+  ["Q19997813", "Anna Falk-Mehlig"],
+  ["Q10341548", "Orlando Pantera"],
+  ["Q20810356", "Mustafa Zaman Abbasi"],
+  ["Q7277924", "RTÉ Concert Orchestra"],
+  ["Q175509", "Anne Marie Nzié"],
+  ["Q928844", "Semimaru"],
+  ["Q181885", "Michael Glinka", "Glink", "Glinka", "M. Gļinka", "M. I. Glinka", "Michail Glinka", "Michail Ivanovitj Glinka"],
+  ["Q7282075", "Rafael Cepeda", "Rafael Cepeda Atiles"],
+  ["Q7828521", "Totó la Momposina"],
+  ["Q207717", "Guillaume Du Fay"],
+  ["Q4848972", "Bak Sheut-sin", "Pak Suet Sin", "白雪仙"],
+  ["Q3027866", "Dihya"],
+  ["Q193673", "Muzio Clementi"],
+  ["Q5698958", "Antonio Martín García"],
+  ["Q5309380", "Drupatee Ramgoonai", "Drupatee"],
+  ["Q207773", "Howard Shore"],
+  ["Q7639216", "Sundar Popo"],
+  ["Q952965", "Carlos Paredes"],
+  ["Q1512286", "Kinan Azmeh", "كنان العظمة"],
+  ["Q864524", "Lydia Mendoza"],
+  ["Q599296", "Luis Alberti", "Luis Alberty"],
+  ["Q48173", "Bedřich Smetana"],
+  ["Q3525389", "Anuradha Sriram"],
+  ["Q528937", "Shirley Collins"],
+  ["Q545764", "Lazar Berman"],
+  ["Q314799", "Antonio Soler", "Antoni Soler", "Soler", "Padre Antonio Soler"],
+  ["Q1380105", "Manolo Sanlúcar", "Manuel Muñoz Alcón"],
+  ["Q540025", "William Lawes"],
+  ["Q10342130", "Os Tubarões"],
+  ["Q447989", "Carmen Linares"],
+  ["Q164004", "Alexander Borodin"],
+  ["Q6544452", "Stitchie", "Cleve Aman Laing", "Lieutenant Stechie", "Lieutenant Stitchie", "St. Stitchie", "Lt. Stitchie"],
+  ["Q3099359", "Ignacio Piñeiro"],
+  ["Q207355", "John Dowland"],
+  ["Q9138839", "Stella Chang", "Stella Cheung", "±i²MªÚ", "张清芳", "張清芳"],
+  ["Q16781", "Jacky Cheung"],
+  ["Q157777", "Jan Dismas Zelenka"],
+  ["Q5085344", "Charlie Panigoniak", "ᓵᓕ ᐸᓂᒍᓂᐊᖅ"],
+  ["Q11859006", "Eugen Malmstén"],
+  ["Q83309", "Johann Strauss II", "J.Štrauss", "J.シュトラウス", "J.シュトラウス II", "J.シュトラウスII", "Joh", "Johan"],
+  ["Q7152267", "Paul Matavire"],
+  ["Q61858058", "Jesús Gracia"],
+  ["Q185812", "Isaac Albéniz"],
+  ["Q11615797", "Yoshimura Ijuro VII"],
+  ["Q18645729", "Elly Wamala", "Eli Wamala", "Eli Wamala & Band", "Elishama Lukwata Wamala"],
+  ["Q53068", "Claudio Monteverdi"],
+  ["Q4023145", "Sundari Soekotjo", "Sundari Sukoco", "Sundari Sukotjo"],
+  ["Q704236", "Wang San-ak"],
+  ["Q143100", "Josquin des Prez"],
+  ["Q340559", "Akhmet Zhubanov"],
+  ["Q2832506", "Aleksandar Sarievski", "Александар Сариевски"],
+  ["Q235077", "Jerry Goldsmith"],
+  ["Q100376295", "Touria Hadraoui"],
+  ["Q3196143", "Khemaïs Tarnane"],
+  ["Q215333", "Carl Czerny", "Czerny, Carl"],
+  ["Q10371312", "Siba"],
+  ["Q603123", "Antonio Mairena"],
+  ["Q9695", "Henry Purcell"],
+  ["Q522874", "Busi Mhlongo"],
+  ["Q5441484", "Fefita la Grande", "La Mayimba", "La Vieja Fefa", "Manuela Josefa Cabrera"],
+  ["Q287259", "Hamilton Harty"],
+  ["Q3067238", "Fatma Boussaha"],
+  ["Q12744034", "Zinaida Julea"],
+  ["Q1594567", "Nikolai Roslavets", "Nikolai Andreevich Roslavets", "Николай Андреевич Рославец", "Николай Рославец"],
+  ["Q6680621", "Lorenzo Antonio"],
+  ["Q440048", "Gaspar Sanz", "Sanz"],
+  ["Q360184", "Cristóbal de Morales"],
+  ["Q16141450", "Montri Tramote"],
+  ["Q5115254", "Nining Meida"],
+  ["Q20721", "Luigi Cherubini", "Cherubini", "Maria Luigi Carlo Zenobio Salvatore Cherubini", "Marie-Louis-Charles-Zénobi-Salvador Cherubini", "ケルビーニ", "ルイジ・ケルビーニ"],
+  ["Q806239", "Banda Blanca"],
+  ["Q2732205", "Hemanta Mukhopadhyay"],
+  ["Q154331", "György Ligeti"],
+  ["Q3057623", "Esa Pulliainen", "Esa Pekka Pulliainen"],
+  ["Q538842", "Ella"],
+  ["Q1682114", "Tullio De Piscopo"],
+  ["Q115053295", "Blakkayo"],
+  ["Q6378235", "Katsuya Yokoyama"],
+  ["Q1391980", "Alberto Nepomuceno"],
+  ["Q7518453", "Simon Chimbetu"],
+  ["Q266271", "Sainkho Namtchylak"],
+  ["Q55524", "Marc-Antoine Charpentier"],
+  ["Q109678955", "Betulio Medina"],
+  ["Q252734", "Âşık Veysel"],
+  ["Q223258", "Bohuslav Martinů"],
+  ["Q1134101", "Cornershop"],
+  ["Q543737", "Eric Bogle"],
+  ["Q179277", "Giovanni Pierluigi da Palestrina"],
+  ["Q1786810", "Lords of Acid"],
+  ["Q4901706", "Bhikhari Thakur"],
+  ["Q189534", "Arvo Pärt"],
+  ["Q16015904", "Neels Mattheus"],
+  ["Q2251527", "Moraíto Chico", "Moraito", "Moraíto"],
+  ["Q457735", "Cristina Pato"],
+  ["Q5016968", "Grammacks", "Gramacks International", "Les Gramacks", "The Grammacks"],
+  ["Q295935", "John Philip Sousa"],
+  ["Q8064147", "Zade Dirani"],
+  ["Q21070230", "Yol Aularong"],
+  ["Q5979655", "Los Destellos"],
+  ["Q34624", "Giovanni Gabrieli"],
+  ["Q191499", "Scott Joplin"],
+  ["Q16323446", "Dreamers' Circus"],
+  ["Q153455", "Heinrich Ignaz Franz Biber", "Biber", "H.I.F. Biber", "Heinrich Biber", "Heinrich Franz von Biber", "Heinrich Ignaz Franz Biber von Bibern", "Heinrich Ignaz von Biber"],
+  ["Q464678", "Ayşe Şan"],
+  ["Q130391444", "Augusto Canário"],
+  ["Q209684", "John Field"],
+  ["Q60992038", "George Gao"],
+  ["Q2959397", "Charles Hunter", "Charles H. Hunter"],
+  ["Q365555", "Josef Rheinberger", "Joseph Gabriel Rheinberger", "Joseph Gabriel von Rheinberger", "Joseph Rheinberger", "ヨーゼフ・ラインベルガー", "ラインベルガー", "Josef Gabriel Rheinberger"],
+  ["Q11167386", "Nameless"],
+  ["Q2821117", "Abdelkrim Dali"],
+  ["Q366536", "Alexander Siloti", "Alexander Ilyich Siloti", "Александр Зилоти", "Александр Ильич Зилоти"],
+  ["Q4027440", "Rossy", "Paul Bert Rahasimanana", "Paul-Bert \"Rossy\" Rahasimanana"],
+  ["Q2909431", "Bolivia Manta"],
+  ["Q154792", "Orlande de Lassus", "O. De Lassus", "Orlandi Lassi", "Orlando de Lassus", "Orlando di Lasso", "Orlandus Lassus", "Roland Delattre"],
+  ["Q467027", "Buffy Sainte-Marie"],
+  ["Q4726347", "Alick Nkhata"],
+  ["Q192958", "Carlo Gesualdo", "Carlo Gesualdo Da Venosa", "Carlo Gesualdo di Venosa", "Gesualdo da Venosa", "Gesualdo, Carlo (1560-1613)", "Venosa"],
+  ["Q7851760", "Tuini Ngāwai"],
+  ["Q92924038", "Ikuta Kengyō"],
+  ["Q1340", "Antonio Vivaldi"],
+  ["Q5288209", "Dog Murras", "Murthala Fançony Bravo de Oliveira"],
+  ["Q2325467", "Pépé Kallé"],
+  ["Q319396", "Miklós Rózsa"],
+  ["Q1263803", "Dudu Pukwana", "Mthutuzeli Dudu Pukwana"],
+  ["Q19812602", "Ram Joshi"],
+  ["Q110294", "Jan Pieterszoon Sweelinck"],
+  ["Q12676920", "Veronika Povilionienė"],
+  ["Q7907572", "VST & Co."],
+  ["Q1356808", "Ernesto Nazareth", "Ernesto Júlio de Nazareth"],
+  ["Q11691580", "Count Lasher", "Count Lasha & His Calypsonians", "Count Lasher’s Seven"],
+  ["Q5922934", "Issa El Saieh"],
+  ["Q454933", "Leo Brouwer", "Brouwer", "L. Brouwer"],
+  ["Q10771464", "Hương Lan"],
+  ["Q2850741", "Annbjørg Lien", "Annbjorg Lien", "Annbjørg Lein"],
+  ["Q836707", "Yin Chengzong", "殷诚忠", "殷承宗"],
+  ["Q3445741", "Roy Bargy"],
+  ["Q1969558", "Otomo Yoshihide"],
+  ["Q4294178", "Bulat Minzhilkiev"],
+  ["Q7125397", "Pak Tongjin"],
+  ["Q458213", "Czesław Niemen"],
+  ["Q230978", "Grażyna Bacewicz"],
+  ["Q7092163", "Ondekoza", "The Ondekoza", "鬼太鼓座"],
+  ["Q11470227", "Chisato Yamada", "山田千里"],
+  ["Q275659", "Edison Denisov", "Edison Denissov", "Эдисон Васильевич Денисов", "Эдисон Денисов", "エディソン・デニソフ", "デニソフ"],
+  ["Q3527983", "Ti Paris"],
+  ["Q2841001", "Amanaz"],
+  ["Q319708", "Alexander Alexandrov", "A.V. Aleksandrov", "Alexander Alexandrow", "Alexander Vasil'yevich Alexandrov", "Alexander Vasilyevich Alexandrov", "Alexander Wassiljewitsch Alexandrow", "Александр Александров"],
+  ["Q3186448", "José María Iparraguirre"],
+  ["Q19571978", "Culoe de Song"],
+  ["Q311384", "Alexander Dargomyzhsky", "Alexander Sergeyevich Dargomizhsky", "Alexander Sergeyevich Dargomyzhsky", "Dargomijski", "Александр Даргомыжский", "Александр Сергеевич Даргомыжский"],
+  ["Q34580", "Ichirou Mizuki", "Ichirō Mizuki", "Shigeyuki Matsumoto", "Toshio Hayakawa", "早川 俊夫", "早川俊夫", "松本 茂之"],
+  ["Q11704789", "Tuenda"],
+  ["Q469552", "Yuri Temirkanov", "Yuri Khatuevich Temirkanov", "Yuri Termikanov", "Юрий Темирканов", "Юрий Хатуевич Темирканов", "テミルカーノフ", "ユーリ・テミルカーノフ"],
+  ["Q102413501", "Rampersad Ramkhelawan"],
+  ["Q576332", "Fanfare Ciocărlia"],
+  ["Q247293", "Lalo Schifrin"],
+  ["Q3944761", "Safari Sound Band"],
+  ["Q601577", "Raúl Barboza", "Mario Raúl Barboza"],
+  ["Q467738", "Georgy Sviridov", "Deogry Sviridov", "G. Sviridovs", "Georgi Sviridov", "Georgii Sviridov", "Georgij Sviridov", "Georgiy Sviridov"],
+  ["Q4820271", "Malo"],
+  ["Q230499", "Violeta Parra"],
+  ["Q330201", "Ma Sicong", "Ma Si-Tsun", "馬思聰", "马思聪"],
+  ["Q1702125", "Pablo Lescano"],
+  ["Q9178266", "Boys"],
+  ["Q76485", "Johann Pachelbel"],
+  ["Q7621157", "Straitjacket Fits"],
+  ["Q737751", "Roberto Murolo"],
+  ["Q1660965", "Jean Mouton"],
+  ["Q3668419", "Mazhar Khaleqi"],
+  ["Q2550471", "Canario Luna", "Washington “Canario” Luna"],
+  ["Q1329573", "Moscow Philharmonic Orchestra"],
+  ["Q5226312", "Darío Gómez"],
+  ["Q3033528", "Nico Kasanda", "Docteur Kasanda", "Docteur Kassanda", "Docteur Nico", "Dr Kasanda", "Dr Kassanda", "Dr Nico", "Dr. Kasand", "Dr. Kasanda", "Dr. Kasanda (Nico)", "Dr. Kasanda Nico", "Dr. Kassanda", "Dr. Nico (Kassanda Wa Mikalay)"],
+  ["Q57286", "Fanny Mendelssohn"],
+  ["Q35366991", "Khalil Farah"],
+  ["Q4967394", "Bright Chimezie"],
+  ["Q1361323", "Jaz Coleman"],
+  ["Q3493616", "Hayk Ghevondyan"],
+  ["Q17107866", "Wawa"],
+  ["Q44641", "Wendy Carlos"],
+  ["Q119015", "Jorge Ben"],
+  ["Q170252", "Los del Río"],
+  ["Q490381", "Michael Haydn"],
+  ["Q16247519", "Thomas Chauke"],
+  ["Q24950974", "Damily"],
+  ["Q590911", "Lou Harrison", "Lou Silver Harrison"],
+  ["Q3206727", "La Bolduc"],
+  ["Q686250", "Ramata Diakité", "Ramanta Diakité", "Ramatou Diakité"],
+  ["Q332421", "Silvestre Revueltas", "シルベストレ・レブエルタス", "レブエルタス"],
+  ["Q2844693", "Amédée Pierre"],
+  ["Q3511609", "Haruna Ishola"],
+  ["Q1400611", "Schnuckenack Reinhardt"],
+  ["Q4967141", "Brigada Victor Jara"],
+  ["Q4894403", "Joan Brudieu"],
+  ["Q215308", "Giulio Caccini", "Džulio Kačīni", "Giulio Romano", "Giulio Romolo Caccini", "Kačīni"],
+  ["Q258686", "Ladysmith Black Mambazo"],
+  ["Q133280674", "Thinla"],
+  ["Q208375", "William Byrd"],
+  ["Q22936556", "Ninety One"],
+  ["Q3536517", "Annamacharya"],
+  ["Q511817", "Andris Nelsons"],
+  ["Q13027773", "Mike Phiromphorn"],
+  ["Q3344868", "Nur-Ali Borumand"],
+  ["Q6798087", "Mayumi Miyata"],
+  ["Q529340", "Anestos Delias"],
+  ["Q1690855", "Joaquim Antonio (Callado) da Silva"],
+  ["Q200580", "Guillaume de Machaut"],
+  ["Q153579", "Stephen Sondheim"],
+  ["Q918458", "Mad Professor"],
+  ["Q7377409", "Rudolph Dunbar"],
+  ["Q6073203", "Kemençeci Vasilaki"],
+  ["Q502307", "Biréli Lagrène"],
+  ["Q223744", "Farinelli", "Carlo Broschi"],
+  ["Q13085015", "Ismet Alajbegović Šerbo"],
+  ["Q2156989", "Maurice El Mediouni", "Maurice El Medioni", "Maurice El Médioni et son PianOriental", "מוריס אל מדיוני", "مــوريــس الــمــديــونــي", "موريس المديوني", "Maurice El Médioni"],
+  ["Q493688", "Claude Le Jeune"],
+  ["Q2324713", "Joe Falcon", "Joseph F. Falcon"],
+  ["Q170132", "Can"],
+  ["Q470568", "Francisco Guerrero"],
+  ["Q6886396", "Moana"],
+  ["Q351670", "Komitas", "Gomidas Vartabed", "Komitas Vardapet", "Komitas Vartapet", "Soghomon Gevorki Soghomonyan", "Soghomon Soghomonian", "Somoghon Soghomonian"],
+  ["Q428347", "Jóhann Jóhannsson"],
+  ["Q373520", "Hajibaba Huseynov"],
+  ["Q18552047", "Shanbehzadeh Ensemble"],
+  ["Q318385", "Ole Bull"],
+  ["Q1623744", "Manolo Caracol"],
+  ["Q11430698", "Tadamaro Ōno"],
+  ["Q3595144", "Usha Uthup"],
+  ["Q8039019", "Wu Zhaoji"],
+  ["Q3616567", "Andy Statman"],
+  ["Q106641", "Johann Christian Bach", "J. C. Bach", "Jean-Chrétien Bach", "Johann Christain Bach"],
+  ["Q4442402", "Jimmy Sturr", "James William Sturr, Jr."],
+  ["Q16177602", "Kim Yun-deok"],
+  ["Q316505", "Dmitry Bortniansky", "D. Bortnjanskij", "D. Bortnjansky", "Dimitri Bortnyansky", "Dimitrie Bortnansky", "Dimitry Bortnyansky", "Dmitri Bortniansky"],
+  ["Q13900693", "Phạm Thị Huệ"],
+  ["Q16200961", "I Made Bandem"],
+  ["Q297137", "Mikalojus Konstantinas Čiurlionis", "Mikołaj Konstanty Czurlanis"],
+  ["Q29034", "Bistritsa Babi"],
+  ["Q459181", "Ambrose Campbell"],
+  ["Q189766", "Luigi Boccherini", "Boccerini", "Boccherini", "Bochherini", "Luigi Bocccherini", "Luigi Boccerini", "Luigi Bocheccherini"],
+  ["Q5173979", "Cosmas Magaya"],
+  ["Q43426267", "Misako Ōshiro"],
+  ["Q107277", "Wilhelm Friedemann Bach", "W.F. Bach", "W.F. バッハ", "ヴィルヘルム・フリーデマン・バッハ"],
+  ["Q19896065", "Salim Rashid Suri"],
+  ["Q999968", "Buckwheat Zydeco"],
+  ["Q444857", "Pauline Oliveros", "Pauline Olivero"],
+  ["Q16266577", "Hajja Hamounia"],
+  ["Q6068816", "Pedro Ferreira"],
+  ["Q153008", "Zoltán Kodály"],
+  ["Q335753", "Tilahun Gessesse"],
+  ["Q8970229", "Hua Wenyi"],
+  ["Q455101", "Antoine Brumel", "Brumel"],
+  ["Q10280037", "Fany Pfumo"],
+  ["Q1291653", "Kan'ami"],
+  ["Q379571", "Sylvius Leopold Weiss"],
+  ["Q15724801", "Balakrushna Dash", "Bal Krishna Das", "Balakrishna Das", "ବାଳକୃଷ୍ଣ ଦାଶ"],
+  ["Q11068176", "Junqiu Zhang"],
+  ["Q10340215", "Odair José"],
+  ["Q4205175", "Barno Itzhakova"],
+  ["Q7926271", "Victor Ratnayake"],
+  ["Q357172", "Jan Ladislav Dussek", "Dussek", "Johann L. Dussek", "Jan Ladislav Dusík"],
+  ["Q490719", "Tae Jin Ah"],
+  ["Q522854", "Queen Jane"],
+  ["Q379560", "Mauro Giuliani", "Giuliani", "Giuliani, Mauro", "Guiliani", "Mauro Giuliano", "Mauro Giuseppe Sergio Pantaleo Giuliani", "マウロ・ジュリアーニ"],
+  ["Q2270225", "Thomas Mapfumo"],
+  ["Q16939861", "Claudionor Germano"],
+  ["Q272184", "Henri Wieniawski", "Henryk Wieniawski 1835-1880", "Weiniawsky", "Wieniawski", "Wieniawski, Henryk", "ヘンリク・ヴィエニャフスキ", "ヴィエニャフスキ"],
+  ["Q18922679", "Wasiu Alabi Pasuma", "Alh Pasuma Wonder"],
+  ["Q2905312", "Nazem Al-Ghazali"],
+  ["Q191957", "Ignacy Jan Paderewski"],
+  ["Q19544251", "Ben Decca"],
+  ["Q3072901", "Firmin Viry"],
+  ["Q3395608", "Joseph Parry"],
+  ["Q3885016", "Orchestra Maquis Original"],
+  ["Q13123138", "Jean Bosco Mwenda"],
+  ["Q232235", "Barbara Strozzi"],
+  ["Q43834", "Clementina de Jesus"],
+  ["Q574142", "Anthony Williams"],
+  ["Q174606", "Tomaso Albinoni", "Albimoni", "Albinoni", "Albioni", "Albionon", "T. Albinoni", "Thomaso Albinoni"],
+  ["Q725945", "Luckey Roberts", "Charles Luckyth Roberts", "Luckeyth Roberts", "Roberts"],
+  ["Q5264822", "Desmond de Silva"],
+  ["Q550701", "Louis Moreau Gottschalk", "Gottchalk", "Gottschalk, Louis Moreau", "L. Gottschalk (1829-1869)", "Louis Gottschalk"],
+  ["Q1908167", "Matelo Ferret", "Jean \"Matelot\" Ferret", "Jean \"Matlo\" Ferret", "Matelo Ferré"],
+  ["Q7261330", "Purna Das Baul"],
+  ["Q77212", "Johann Joachim Quantz", "Quantz"],
+  ["Q3483249", "Sidi Lakhdar Ben Khlouf"],
+  ["Q4984965", "Buddy Williams"],
+  ["Q293171", "Maria Theresia von Paradis", "M T von Paradis"],
+  ["Q330159", "Pepe Marchena"],
+  ["Q270830", "Concha Piquer"],
+  ["Q18345498", "Mirga Gražinytė-Tyla", "グラジニーテ＝ティーラ", "ミルガ・グラジニーテ＝ティーラ"],
+  ["Q458251", "Rubén González", "Ruben Gonzales", "Rubén Miguel González Fontanills", "ルベン・ゴンサレス"],
+  ["Q6082931", "Porfirio Vásquez"],
+  ["Q66818", "Sophie Menter"],
+  ["Q25441466", "Tabanka Djaz"],
+  ["Q15490926", "Ignacio Figueredo"],
+  ["Q712094", "Alexander Alyabyev", "Aleksandr Alyabyev", "Alexander Alabieff", "Alexander Alabiev", "Alexander Alexandrovich Alyabiev", "Alexander Alyabiev", "Alexandr Alyabyev", "Александр Александрович Алябьев", "Александр Алябьев"],
+  ["Q12897581", "T-Vice"],
+  ["Q3017545", "Dennis Bovell"],
+  ["Q317937", "Antoine Busnois", "Anthoine Busnois", "Antoine Busnoys"],
+  ["Q13019128", "Yodrak Salakjai"],
+  ["Q17265675", "Zacks Nkosi"],
+  ["Q311913", "Orlando Gibbons", "O. Gibbons"],
+  ["Q6746561", "Manabendra Mukhopadhyay", "মানবেন্দ্র মুখোপাধ্যায়", "Manabendra Mukherjee"],
+  ["Q741679", "Farhad Darya"],
+  ["Q312615", "Adrian Willaert"],
+  ["Q6653482", "Liu Dehai"],
+  ["Q984122", "Rafael Cortijo", "Cortijo", "Rafael Antonio Cortijo"],
+  ["Q60724", "Johann Jakob Froberger", "Johann Jacob Froberger", "Johann Jakob Froberguer"],
+  ["Q206466", "Mahalia Jackson"],
+  ["Q1775226", "Bi Kidude"],
+  ["Q2499809", "Muslim Magomayev"],
+  ["Q1406622", "Fernando Cabrera"],
+  ["Q580736", "Aruna Lama"],
+  ["Q70991", "Hildegard of Bingen"],
+  ["Q7171305", "Perú Negro"],
+  ["Q2321682", "Chano Lobato", "Juan Miguel Ramírez Sarabia"],
+  ["Q912800", "Stars of the Lid"],
+  ["Q472535", "Desi Arnaz"],
+  ["Q10329026", "Mestre Marçal", "Marçal", "Mestra Marcal", "Nilton Delfino Marçal"],
+  ["Q311629", "Jacob Obrecht"],
+  ["Q56822900", "Nácia Gomes"],
+  ["Q5443778", "Ferdausi Rahman", "Ferdausi Begum"],
+  ["Q370540", "Pierre de la Rue"],
+  ["Q1718073", "K-Tino"],
+  ["Q11549120", "Suitō Kinjō"],
+  ["Q312686", "Giacomo Carissimi"],
+  ["Q136412937", "Graciela Salgado"],
+  ["Q14236877", "Ma Sze-tsang", "Ma Shizeng", "馬師曾", "马师曾"],
+  ["Q309709", "Thomas Arne"],
+  ["Q2194551", "Katchou"],
+  ["Q5698971", "Antonio Martínez Ares", "Martínez Ares"],
+  ["Q207789", "Thomas Tallis"],
+  ["Q7334080", "Rikki Jai", "Ricky Jai", "Samraj Jaimungal"],
+  ["Q375610", "Adriano Correia de Oliveira", "Adriano Maria Correia Gomes de Oliveira"],
+  ["Q924162", "Peter Sculthorpe", "P. Sculthorpe", "Peter Joshua Sculthorpe"],
+  ["Q6965628", "Narciso Martínez"],
+  ["Q1644784", "Juan Lockward"],
+  ["Q3329780", "Sergei Agababov"],
+  ["Q3424313", "Deva"],
+  ["Q4472054", "A. L. Lloyd", "Albert Lancaster Lloyd", "Bert Lloyd"],
+  ["Q4246167", "Maýa Gulyýewa"],
+  ["Q729306", "Carlos Montoya"],
+  ["Q5449777", "Finaçon"],
+  ["Q184178", "Johann Strauss I", "J. Strauss I", "J.シュトラウス", "J.シュトラウスI", "Johan Strauss, Sr.", "Johann Straus Sr.", "Johann Strauss (Vater)"],
+  ["Q242023", "Carmen Amaya"],
+  ["Q12861745", "Anzor Erkomaishvili", "Ansor Erkomaishvili", "Anzor Erkamaishvilli", "ანზორ ერქომაიშვილი"],
+  ["Q143059", "Johannes Ockeghem"],
+  ["Q2050497", "Papa San"],
+  ["Q2038255", "Celina González", "Celina Gonzáles"],
+  ["Q316668", "Heinrich Isaac"],
+  ["Q710475", "Lim Giong", "LIN CHIANG", "Lin Qiang", "Lîm Kiông", "林强", "林強"],
+  ["Q2190086", "Roman Tam"],
+  ["Q185312", "Giovanni Battista Pergolesi", "G.B. Pergolesi", "Giovanni Baptista Pergolesi", "Giovanni Battista Draghi", "Giovanni Battista Pergolesi (1710-1736)", "Giovanni Pergolese", "Giovanni Pergolesi"],
+  ["Q7129464", "Pamyua"],
+  ["Q2719292", "Viljo Vesterinen", "Vili Vesterinen"],
+  ["Q149519", "Mahani Teave"],
+  ["Q5475043", "Four Brothers", "Four Bros", "The 4 Brothers", "The Four Brothers (Marshall Munhumumwe)", "ザ・フォー・ブラザーズ", "The Four Brothers"],
+  ["Q6455063", "José Oto"],
+  ["Q258299", "Inva Mula"],
+  ["Q1334304", "Izumo no Okuni"],
+  ["Q18349252", "Herman Basudde"],
+  ["Q217317", "Andrea Gabrieli"],
+  ["Q2273534", "Waldjinah"],
+  ["Q2913667", "Ureuk"],
+  ["Q975576", "Loyset Compère", "Compére"],
+  ["Q426378", "Toktogul Satylganov"],
+  ["Q185232", "Vaska Ilieva"],
+  ["Q4681869", "Adele aus der Ohe"],
+  ["Q2157510", "Cheikh Hamada"],
+  ["Q3318847", "Mohamed Tahar Fergani"],
+  ["Q962197", "Carl Craig"],
+  ["Q10333178", "Mundo Livre S/A", "Mundo Livre", "Mundo Livre SA"],
+  ["Q3485189", "Sipho Mchunu", "Mvuseni Mchunu"],
+  ["Q368147", "Vasily Kalinnikov"],
+  ["Q5351917", "El Prodigio"],
+  ["Q3129324", "Hedi Habbouba", "الهادي حبوبة"],
+  ["Q4314616", "Juozas Naujalis"],
+  ["Q18543778", "Nicolae Botgros"],
+  ["Q3178681", "Jil Jilala"],
+  ["Q316532", "Luca Marenzio", "Luca Marentio"],
+  ["Q7573963", "Sparx"],
+  ["Q5752293", "Carlota Jaramillo"],
+  ["Q216695", "Gregorio Allegri"],
+  ["Q867631", "José Malhoa"],
+  ["Q2837533", "Korphai"],
+  ["Q254110", "Fernando Sor", "F. Sor", "Ferdinand Sor", "Ferran Sor", "Ferran Sors", "Sor", "フェルナンド・ソル"],
+  ["Q4264069", "Guruh Sukarnoputra", "Guruh Sukarno Putra"],
+  ["Q12523518", "Upit Sarimanah", "Upit Sarimana"],
+  ["Q108278", "Michael Praetorius", "Michael Prætorius", "Michael Schultze", "Praetorius", "michael pretorius"],
+  ["Q775629", "Aurelio Martínez"],
+  ["Q7241", "Rabindranath Tagore"],
+  ["Q3709207", "Frantz Casseus"],
+  ["Q11897318", "The Sounds"],
+  ["Q4049226", "Search"],
+  ["Q2854124", "Charles Camilleri"],
+  ["Q3358492", "Ousanousava"],
+  ["Q7334215", "Riley Lee"],
+  ["Q1538722", "Gotfrid Hasanov"],
+  ["Q7821003", "Tongai Moyo"],
+  ["Q304391", "Huun-Huur-Tu"],
+  ["Q4506907", "Shirvani Chalaev"],
+  ["Q5675858", "Andrés Jiménez", "Andrés Jiménez Hernández", "El Jíbaro", "Andrés Jiménez “El Jíbaro”"],
+  ["Q1653946", "Neşet Ertaş"],
+  ["Q7640342", "Sunil Santha"],
+  ["Q727394", "Asian Dub Foundation"],
+  ["Q6395640", "Kev Carmody"],
+  ["Q157928", "Maria Anna Mozart", "Nannerl"],
+  ["Q713763", "CJ Bolland"],
+  ["Q2723290", "Sharda Sinha"],
+  ["Q311110", "John Blow"],
+  ["Q15983692", "Nico van Rensburg"],
+  ["Q3394502", "La Paquera de Jerez", "La Parquera de Jeréz"],
+  ["Q271187", "Clara Rockmore"],
+  ["Q16268920", "Jeff Joseph"],
+  ["Q2397929", "Bert Williams"],
+  ["Q312941", "Josef Strauss", "Josef Strauß", "Joseph Strauss", "Strauss, Josef", "シュトラウス", "ヨーゼフ・シュトラウス"],
+  ["Q2982405", "Ros Serey Sothea", "Ros Serey Sothear", "Ros Sereysothea", "Руох Серейсоттхеа", "រស់ សិរីសុទ្ធា", "រស់ សេរីសុទ្ធា"],
+  ["Q581966", "Juaneco y Su Combo", "Juanceo y su Combo"],
+  ["Q275900", "Joe Hisaishi"],
+  ["Q10379016", "Teca Calazans", "Terezinha João Calazans"],
+  ["Q2865228", "Arthur Marshall", "Marshall"],
+  ["Q4537714", "Baudordzhi Yampilov"],
+  ["Q2029999", "Danish String Quartet", "Den Danske Strygekvartet", "Den Unge Danske Strykekvartet", "The Young Danish String Quartet"],
+  ["Q6444994", "Şakiro"],
+  ["Q71526", "Clément Janequin", "Clement Jannequin"],
+  ["Q117456098", "Zé Amaro"],
+  ["Q22337570", "Min Huifen"],
+  ["Q215076", "Vanessa-Mae"],
+  ["Q1345690", "Tom Turpin", "Thomas Million John Turpin", "Thomas Turpin"],
+  ["Q5131534", "Clemo"],
+  ["Q1103858", "Cláudio Santoro", "クラウジオ・サントロ", "サントロ"],
+  ["Q3217839", "Larbi Bensari"],
+  ["Q7686075", "Tarika"],
+  ["Q214019", "Martin Krause"],
+  ["Q7190493", "Picaflor de los Andes", "Víctor Alberto Gil Mallma"],
+  ["Q28233371", "Northern Cree"],
+  ["Q472714", "Luigi Rossi"],
+  ["Q55641773", "Smokey Haangala", "Edwin Haakulipa Haangala"],
+  ["Q2783955", "Howard Morrison"],
+  ["Q311766", "Philippe de Vitry"],
+  ["Q4022598", "Yatsuhashi Kengyo", "Kengyō Yatsuhashi", "八橋検校"],
+  ["Q5292913", "Don Kikas", "Emílio Camilo da Costa"],
+  ["Q207660", "Claude Joseph Rouget de Lisle", "C. R. de LIsle", "C.J. Rouget de L’Isle", "Claude‐Joseph Rouget de l’Isle", "Rouget de l'Isle", "クロード・ジョゼフ・ルージェ・ド・リール"],
+  ["Q2871915", "Aurlus Mabélé"],
+  ["Q6113661", "Big Voice Jack Lerole", "Aaron Ikgopoleng Lerole", "Big Voice Jack", "Ikgopoleng Aaron Lerole"],
+  ["Q297501", "Léonin", "Leo", "Leoninus", "Leonius", "Magister Leoninus"],
+  ["Q19899165", "Yamunabai Waikar"],
+  ["Q2596852", "Atalyja"],
+  ["Q25641309", "Zhigzhit Batuev"],
+  ["Q3543976", "Rico J. Puno"],
+  ["Q1141580", "The Jolly Boys", "Jolly Boys"],
+  ["Q1992551", "Fabien Sevitzky"],
+  ["Q3709624", "Webert Sicot"],
+  ["Q475462", "Pham Duy"],
+  ["Q1973575", "Robert Fayrfax", "Robert Fayfax"],
+  ["Q1422703", "Väsen", "Väsen Trio"],
+  ["Q369382", "Billy Mayerl"],
+  ["Q44385", "Walther von der Vogelweide"],
+  ["Q1884181", "Sachiko M", "松原幸子"],
+  ["Q6372726", "Im Bang-ul"],
+  ["Q438090", "Jacobus Clemens non Papa", "Clemens non Papa", "Jacob Clemens non Papa", "Jacob Clement", "Jacques Clément", "Jaques Clément"],
+  ["Q918872", "Chucho Valdés"],
+  ["Q7405395", "Salman Ahmad"],
+  ["Q737849", "Tugan Sokhiev", "Туган Таймуразович Сохиев", "ソヒエフ", "トゥガン・ソヒエフ", "Туган Сохиев"],
+  ["Q361642", "Marek Grechuta"],
+  ["Q5209124", "Daihachi Oguchi", "小口大八"],
+  ["Q108555", "Giuseppe Tartini", "G. Tartini", "Giueseppe Tartini", "Guiseppe Tartini", "Tartini", "ジュゼッペ・タルティーニ", "タルティーニ"],
+  ["Q7677031", "Chikuzan Takahashi", "高橋竹山"],
+  ["Q2603942", "Coupé Cloué"],
+  ["Q127740", "Zhao Jiping", "Zhao Ji Ping", "Zhao Ziping", "赵季平", "趙季平"],
+  ["Q366358", "Jimmie Rodgers", "James Charles Rodgers", "Jimmie C. Rodgers", "Jimmie Rogers", "The Blue Yodeler", "The Singing Brakeman"],
+  ["Q7152720", "Paul Ngozi"],
+  ["Q1653071", "Wim Statius Muller"],
+  ["Q978147", "Jesús Guridi", "Jexux Guridi", "Jesús Guridi Bidaola"],
+  ["Q28089406", "Zakes Bantwini"],
+  ["Q4063334", "Solhi al-Wadi"],
+  ["Q1193064", "Isao Sasaki", "ささき いさお", "ささきいさお", "佐々木 功", "佐々木功"],
+  ["Q3395716", "Nuberu"],
+  ["Q7961409", "Waldema pinto rosa", "Valdemar Henrique", "Waldemar Henrique", "Waldemar Henrique da Costa Pereira"],
+  ["Q96002204", "Raj Mohan"],
+  ["Q27916182", "Fejat Sejdić", "Фејат Сејдић"],
+  ["Q124531", "Johannes Hadlaub"],
+  ["Q1131682", "Banda Calypso", "Band Calypso", "Banda Calypso (Ao Vivo)", "Banda Calypso Ao Vivo", "Calypso"],
+  ["Q3860333", "Mombasa Roots"],
+  ["Q1991887", "Salix Säydäşef"],
+  ["Q16142152", "Almir Sater"],
+  ["Q2078494", "Yvonne George", "Yvonne Georges", "Yvonne de Knops"],
+  ["Q493773", "Diego Ortiz", "Diego Ortiz Toledano"],
+  ["Q309725", "Ritchie Valens"],
+  ["Q3056512", "Erickson le Zulu"],
+  ["Q315353", "John Taverner", "Taverner"],
+  ["Q5896227", "Hernán Núñez Oyarce", "Hernán Núñez"],
+  ["Q1158232", "Damas Gratis"],
+  ["Q3324847", "Murad Kajlayev", "Murad Kazhlaev", "Мурад Кажлаев", "Мурад Магомедович Кажлаев"],
+  ["Q9143241", "Akcent", "akcentpolska"],
+  ["Q2410301", "The Clean", "Clean"],
+  ["Q11413264", "Hiroshi Yoshimura"],
+  ["Q10695", "Dan Ar Braz"],
+  ["Q3879772", "Nuova Compagnia di Canto Popolare"],
+  ["Q3375581", "Perrin d'Angicourt"],
+  ["Q491151", "Jang Sa-ik"],
+  ["Q16493034", "Falta y Resto"],
+  ["Q12882021", "Xenos Korones", "Xeno of Koroni", "Xenos Koronis", "Ξένος ο Κορώνης"],
+  ["Q69091070", "El Charrito Negro"],
+  ["Q6893398", "Mohammed Wardi"],
+  ["Q541096", "Afonso Sanches"],
+  ["Q3516085", "Tatul Avoyan"],
+  ["Q5370358", "Emeline Michel"],
+  ["Q17749152", "Mark Zhirkov"],
+  ["Q16864830", "Mily Clément"],
+  ["Q1262590", "Tim Maia"],
+  ["Q47595", "Alfonso X of Castile"],
+  ["Q11268431", "Juli Garreta", "Juli Garreta i Arboix"],
+  ["Q3047098", "Ecos del Rocío"],
+  ["Q214964", "Gilles Binchois", "Binchois", "Gilles Binchoys", "Gilles de Binche", "Gilles de Bins"],
+  ["Q16013757", "Peta Teanet"],
+  ["Q1344639", "La Bottine Souriante", "La botine Souriante"],
+  ["Q553908", "Thomas Weelkes", "Томас Вилкс", "Томас Уилкс", "תומאס וילקס", "תומס ווילקס"],
+  ["Q99527593", "Nahawa Doumbia"],
+  ["Q3491728", "Soum Bill"],
+  ["Q156033", "Johann Stamitz", "Jan Václav Antonín Stamic", "Jan Václav Stamic", "Johann Wenzel Anton Stamitz", "シュターミッツ", "ヨハン・シュターミッツ"],
+  ["Q1053260", "Cem Karaca"],
+  ["Q6674197", "Longombas"],
+  ["Q3934833", "Richard Loqueville"],
+  ["Q452278", "Ivana"],
+  ["Q1396576", "Roby Lakatos"],
+  ["Q65257", "Reinmar von Zweter"],
+  ["Q7235184", "Potshot"],
+  ["Q2606502", "Nicolae Guță", "Nicolae Gutsa"],
+  ["Q1270304", "Heinrich von Mügeln"],
+  ["Q95227612", "Ziruza"],
+  ["Q351019", "El General"],
+  ["Q16172851", "Cornel Simanjuntak"],
+  ["Q3330642", "Los Chichos", "Chichos"],
+  ["Q530413", "Palmy", "ปาล์มมี่"],
+  ["Q85388812", "Q85388812"],
+  ["Q913377", "Unleashed"],
+  ["Q31766865", "Bishnu Majhi"],
+  ["Q810443", "Tannhäuser"],
+  ["Q1641056", "Krishna Das"],
+  ["Q55640062", "Islam Chipsy"],
+  ["Q3768420", "Giovanni da Cascia", "Johannes de Florentia", "Giovanni da Firenze"],
+  ["Q4119501", "Abdu al-Hamuli"],
+  ["Q3519351", "Syama Sastri"],
+  ["Q3809553", "John Plummer", "John Plomer", "John Plourmel", "John Plumere", "John Polmier", "John Polumier"],
+  ["Q5935478", "Mirza Abdollah"],
+  ["Q434106", "Marinella"],
+  ["Q6176450", "Jehan Vaillant"],
+  ["Q260885", "Aleksandra Pakhmutova", "Alexandra Nikolayevna Pakhmutova", "Alexandra Pakhmutova", "А. Пахмутова", "Александра Николаевна Пахмутова", "Александра Пахмутова"],
+  ["Q333632", "Chico Buarque"],
+  ["Q605260", "Antonio Squarcialupi"],
+  ["Q210734", "Youssou N’Dour"],
+  ["Q3308117", "Michael Coleman"],
+  ["Q7495895", "Shi Guangnan"],
+  ["Q6002430", "Selanikli Ahmet Efendi"],
+  ["Q144347", "Zaim Imamović"],
+  ["Q54800752", "Denis Le Grant"],
+  ["Q2157750", "Reinette L'Oranaise", "Reinette Daoud", "Reinette el Wahrania", "Sultana Daoud", "راينات الوهرانية", "سلطانة داود"],
+  ["Q3023181", "Dennis McGee", "Dennis McGhee", "Denus McGee"],
+  ["Q95794821", "Jean de Le Mote"],
+  ["Q7346", "John Coltrane"],
+  ["Q679697", "Faust"],
+  ["Q785965", "Casella"],
+  ["Q471537", "Djivan Gasparyan"],
+  ["Q1131312", "Bulbul"],
+  ["Q2343880", "Matteo da Perugia", "Matheus de Perusio", "Matteo de Perugia"],
+  ["Q5940321", "Sandy", "Shahram Azar"],
+  ["Q3291250", "Mariana Ramos"],
+  ["Q18821804", "Johannes Bedyngham", "John Bedyngeham", "John Bedyngham", "John Bellingan", "John Benigun", "John Boddenham", "John Bodigham"],
+  ["Q11465313", "Owari no Hamanushi"],
+  ["Q19852326", "Yao Bingyan"],
+  ["Q654912", "Johannes Pullois", "Jean Pullois", "Johannes Pillays", "Johannes Pilloys", "Johannes Puilloys", "Johannes Puyllois", "Johannes Puylloys"],
+  ["Q16179496", "Kim Juk-pa", "Gim Jukpa", "Kim Chukp'a", "金竹波", "김죽파"],
+  ["Q10800069", "Nguyễn Xuân Khoát"],
+  ["Q141934352", "Q141934352"],
+  ["Q1682796", "Yanka Rupkina", "Ianka Roupkina", "Ianka Rupkina", "Janka Rupkina", "Yanka Roupkina", "Янка Рупкина"],
+  ["Q192133", "Robert Johnson"],
+  ["Q3396276", "Xosé Manuel Budiño"],
+  ["Q13140824", "Prince Adekunle"],
+  ["Q15992931", "Mbuya Dyoko"],
+  ["Q476196", "Begin"],
+  ["Q12240237", "Mohammed bin Faris"],
+  ["Q461377", "Paribatra Sukhumbandhu"],
+  ["Q3147762", "Queen Ida"],
+  ["Q3125794", "Haja El Hamdaouia", "الحاجة الحمداوية"],
+  ["Q5670628", "Hugo Fattoruso", "Hugo Fatturuso"],
+  ["Q241496", "Chris McGregor"],
+  ["Q3546449", "Tèshomè Meteku", "ተሾመ ምትኩ", "Teshome Mitiku"],
+  ["Q110110706", "Yue Meiti"],
+  ["Q2714779", "Gito Baloi"],
+  ["Q1780792", "Komparu Zenchiku"],
+  ["Q22837657", "Bhubaneswari Mishra", "ଭୁବନେଶ୍ୱରୀ ମିଶ୍ର"],
+  ["Q526989", "Mei Lanfang"],
+  ["Q12825997", "Levina hofiz"],
+  ["Q12611433", "Lee Mi-ja"],
+  ["Q3505879", "Suzanna Owíyo"],
+  ["Q5382129", "Ephat Mujuru"],
+  ["Q9696192", "Capiba"],
+  ["Q24260530", "K1 De Ultimate"],
+  ["Q7404599", "Salima Murad"],
+  ["Q1279965", "Eboa Lotin", "Emmanuel Eboa Lottin"],
+  ["Q3469695", "Salem Tradition"],
+  ["Q11054937", "Simba Wanyika"],
+  ["Q219551", "Ferruccio Busoni"],
+  ["Q7387465", "S. E. Rogie", "S.E. Rogers"],
+  ["Q6110449", "Rodolfo Aicardi"],
+  ["Q2148487", "Riachão"],
+  ["Q734254", "Dick Gaughan"],
+  ["Q6655901", "Janet & Jak Esim"],
+  ["Q2157356", "Robert Greenidge"],
+  ["Q109053", "Art Tatum"],
+  ["Q7484728", "T. M. Soundararajan"],
+  ["Q16619443", "El Planeta"],
+  ["Q5290443", "Dominguinhos"],
+  ["Q16733383", "Nihal Nelson"],
+  ["Q1555337", "Gus Viseur"],
+  ["Q3449498", "Momtaz Begum"],
+  ["Q4479941", "Reg Lindsay"],
+  ["Q2670911", "Raquel Meller"],
+  ["Q3619860", "Antonio María Romeu", "Antonio María Romeo", "Antonio María Romeu Marrero"],
+  ["Q3322725", "José Carlos Schwarz"],
+  ["Q7720374", "The Brothers Cazimero"],
+  ["Q14917396", "Nartosabdo"],
+  ["Q2883747", "Luis Silva"],
+  ["Q1872126", "Louisa Mark"],
+  ["Q6640518", "Suthep Wongkamhaeng", "สุเทพ วงศ์กำแหง"],
+  ["Q527741", "Dorothy Masuka"],
+  ["Q3089577", "Susana Seivane"],
+  ["Q3918308", "Naghma"],
+  ["Q354141", "Manolo Escobar"],
+  ["Q3314693", "Min Xiao-Fen", "Min Xiaofen", "閔小芬", "闵小芬"],
+  ["Q118905876", "Los Pleneros de la 21"],
+  ["Q255725", "Maria Tănase"],
+  ["Q1391295", "Kailash Kher"],
+  ["Q135275392", "Culture Musical Club"],
+  ["Q927155", "Manuel Torre", "Manuel Soto Loreto"],
+  ["Q6110809", "Jacinto Valledor"],
+  ["Q203413", "Alfredo Zitarrosa"],
+  ["Q16019188", "Phatteman Rajbhandari"],
+  ["Q3780177", "Nicomedes Santa Cruz"],
+  ["Q21014318", "Aurelio Sellés", "Aurelio Sellés Nondedeu"],
+  ["Q5292181", "Don Azpiazú"],
+  ["Q505384", "Timbalada", "Timbalada Dance"],
+  ["Q2287057", "Simentera"],
+  ["Q20685260", "Rathindranath Roy"],
+  ["Q3235960", "Les Têtes Brulées"],
+  ["Q3197213", "Kinshi Tsuruta"],
+  ["Q137212360", "Etelvina Maldonado"],
+  ["Q8276684", "Sun Ma Sze Tsang"],
+  ["Q29019476", "Markunda Aurès"],
+  ["Q5948161", "Juan Carlos Aragón"],
+  ["Q110401833", "Kenny J", "Kenwrick Joseph"],
+  ["Q16492076", "António Menano"],
+  ["Q5980597", "Los Alegres de Terán"],
+  ["Q113948", "Eduardo Brito"],
+  ["Q68167773", "Wafiq Habib", "وفيق حبيب"],
+  ["Q5101174", "Chinnaponnu", "Chinna Ponnu"],
+  ["Q3244607", "The Watersons"],
+  ["Q6301000", "Juan Serrano", "Juan Serrano Rodríguez"],
+  ["Q65231869", "Bulimundo"],
+  ["Q12861908", "Artem Erkomaishvili"],
+  ["Q5109053", "Christafari"],
+  ["Q3079985", "Joseíto Fernández", "Joesito Fernandez", "Joselito Fernandez", "José Fernández", "José Fernández Díaz"],
+  ["Q7197693", "Chen Lei", "Chen Wu-hsiung", "Chen Wuxiong", "陈武雄", "陈雷", "陳武雄", "陳雷"],
+  ["Q549233", "Sam Hui", "Hui Kwun Kit", "Samuel Hui", "³\\«a³Ç", "許冠傑", "许冠杰"],
+  ["Q2115189", "Susan Aglukark"],
+  ["Q4534775", "Matti Jurva"],
+  ["Q112232550", "The Green Arrows", "Green Arrows"],
+  ["Q6046546", "Nuestro Pequeño Mundo"],
+  ["Q30098137", "Kosaburō Yoshizumi"],
+  ["Q18808318", "Fred Masagazi"],
+  ["Q176412", "Gesang Martohartono"],
+  ["Q4801952", "Park Yeon"],
+  ["Q983120", "Mohammad Mamle"],
+  ["Q12567469", "Tattimbet", "Тәттімбет Қазанғапұлы"],
+  ["Q12909530", "Petranka Kostadinova"],
+  ["Q378979", "Houcine Toulali", "الحسين التولالي"],
+  ["Q2743459", "Cheikh Raymond Leyris", "Raymond Leyris", "Cheikh Raymond"],
+  ["Q3817587", "Fred Zero Quatro", "Fred 04"],
+  ["Q921993", "Agujetas"],
+  ["Q16019173", "Shiyani Ngcobo"],
+  ["Q5484003", "Francisco Ulloa"],
+  ["Q135626475", "Salah Farzit"],
+  ["Q12736752", "Nicolae Sulac", "Николай Сулак"],
+  ["Q3229309", "Lemchaheb"],
+  ["Q18153301", "Al Hurricane Jr."],
+  ["Q1395127", "Julio Jaramillo"],
+  ["Q110723485", "Marante"],
+  ["Q13016242", "Bruce Gaston", "Bruce William Gaston"],
+  ["Q4262957", "Fariz RM"],
+  ["Q11856039", "Detty Kurnia"],
+  ["Q2068562", "Pen Cayetano"],
+  ["Q3349745", "Suchitra Mitra"],
+  ["Q1471739", "Laika & the Cosmonauts"],
+  ["Q12695781", "Lefthanded"],
+  ["Q100452124", "Ras Natty Baby", "Joseph Nicolas Emilien"],
+  ["Q3111407", "Gorō Yamaguchi"],
+  ["Q112232463", "John Chibadura"],
+  ["Q137804", "Yat-Kha"],
+  ["Q6905804", "Odilio González", "El Jibarito de Lares", "Odilio Gonzales"],
+  ["Q366289", "Sayat-Nova"],
+  ["Q1346896", "Panjabi MC"],
+  ["Q7720730", "The Bushwackers", "Bushwackers", "The Bushwackers Band", "The Bushwhackers"],
+  ["Q2625010", "Human Resource"],
+  ["Q6751197", "Manoj Tiwari"],
+  ["Q3061959", "Exile One"],
+  ["Q11313608", "Sousa's Band", "John Philip Sousa's Band", "Sousa Band"],
+  ["Q4930581", "Pen Ran"],
+  ["Q1870547", "Los Shapis"],
+  ["Q119257442", "Raymond Ramnarine"],
+  ["Q10317842", "Lia de Itamaracá"],
+  ["Q1066908", "Joseph Lamb"],
+  ["Q5415251", "Evald Thomsen"],
+  ["Q3675507", "Karapetê Xaço"],
+  ["Q59524672", "Wang Guotong"],
+  ["Q992495", "Brun Campbell"],
+  ["Q106570642", "Mejja"],
+  ["Q961288", "Majid Bekkas"],
+  ["Q5351463", "Jilguero del Huascarán"],
+  ["Q6472339", "Prince Tui Teka"],
+  ["Q7674330", "Tadao Sawai"],
+  ["Q10355561", "Puto Português", "Lino Cerqueira Fialho"],
+  ["Q4161091", "Diblo Dibala", "Diblo Bibala"],
+  ["Q1240009", "Donald Kachamba"],
+  ["Q13410275", "Vithabai Narayangaonkar"],
+  ["Q16472214", "Sen Svaja"],
+  ["Q983329", "Freddie Aguilar", "Ferdinand Pascual Aguilar"],
+  ["Q108757845", "The Evening Birds", "Evening Birds", "Solomon Linda’s Original Evening Birds"],
+  ["Q965821", "Louise Bennett-Coverley", "Louise Bennett"],
+  ["Q3709714", "Nemours Jean Baptiste"],
+  ["Q1924248", "Khanh Ly"],
+  ["Q1422979", "Hedningarna"],
+  ["Q2263974", "Zez Confrey", "Edward Elzear Confrey", "Z. Confrey"],
+  ["Q3514381", "Taku Sugimoto", "Sugimoto Taku", "すぎもと たく", "すぎもとたく", "杉本 拓", "杉本拓"],
+  ["Q6409431", "Kim So-hee"],
+  ["Q1672362", "Irakere"],
+  ["Q5110456", "Vytautas Kernagis"],
+  ["Q1954265", "Eitetsu Hayashi"],
+  ["Q323501", "Adalberto Álvarez"],
+  ["Q603171", "Yoshida Brothers"],
+  ["Q1928449", "Slim Whitman"],
+  ["Q2206252", "Pablo Sorozábal", "P. Sorozábal"],
+  ["Q126415337", "Shimza"],
+  ["Q1355084", "Mitsuko Horie"],
+  ["Q3314966", "Llan de Cubel"],
+  ["Q772645", "Boban Marković"],
+  ["Q10329038", "Verequete"],
+  ["Q7849095", "Tránsito Cocomarola", "Mario del Tránsito Cocomarola"],
+  ["Q535188", "Aristide Bruant"],
+  ["Q5351010", "El Chicano"],
+  ["Q3020898", "Debordo Leekunfa"],
+  ["Q7351847", "Roberto Parra", "Roberto Parra Sandoval"],
+  ["Q935401", "Yerba Brava"],
+  ["Q6554860", "Shazza"],
+  ["Q7547506", "Sneaky Feelings"],
+  ["Q425865", "Gabriel Yacoub"],
+  ["Q446772", "Rosa Balistreri", "R. Balestrieri", "Rosa Balestrieri"],
+  ["Q45156896", "SsingSsing"],
+  ["Q6992997", "Mihemed Şêxo"],
+  ["Q6935664", "Munchi"],
+  ["Q5659662", "Agarrate Catalina"],
+  ["Q68200027", "Luis Alberto Posada"],
+  ["Q648272", "Ali Hassan Kuban", "A.H. Kuban", "Ali Cuban", "Ali Hasan Kuban", "Ali Hassan Cuban", "Ali Koban", "Ali Kuban"],
+  ["Q4790205", "Arian"],
+  ["Q6071869", "Pepe el de la Matrona"],
+  ["Q2356261", "Aram Asatryan"],
+  ["Q4949476", "Boukan Ginen"],
+  ["Q16888185", "Ninie Doniah", "Virginie Eliane Bezara"],
+  ["Q329698", "Jackson do Pandeiro"],
+  ["Q7161", "Pep Ventura", "Josep Maria \"Pep\" Ventura i Casas"],
+  ["Q5672623", "Amigos de Gines"],
+  ["Q50505246", "Penny Penny"],
+  ["Q3358952", "Ovila Légaré"],
+  ["Q191917", "Franz Lehár", "F. Lehár", "Lehar", "レハール"],
+  ["Q17639066", "Sali Sidibé"],
+  ["Q3377226", "Petit Yodé"],
+  ["Q442656", "Barış Manço"],
+  ["Q16852665", "Kleptomaniax"],
+  ["Q2296660", "Andrea"],
+  ["Q48784634", "Rudeboyz"],
+  ["Q11241314", "Rude Bones"],
+  ["Q4116976", "Florin Salam"],
+  ["Q679180", "Egschiglen"],
+  ["Q446854", "Regine Velasquez"],
+  ["Q6963363", "Nando Boom"],
+  ["Q18275264", "Gang do Eletro"],
+  ["Q715704", "China Dolls", "ไชน่า ดอลล์", "チャイナ ドールズ", "チャイナドールズ", "チャイナ・ドールズ", "中国娃娃", "中國娃娃"],
+  ["Q2165980", "The Beat"],
+  ["Q10758365", "Elvis Phương"],
+  ["Q928093", "Windir"],
+  ["Q318452", "Air"],
+  ["Q20684890", "Nigga Raw"],
+  ["Q1960944", "Kvitka Cisyk"],
+  ["Q2837826", "Allauddin Khan"],
+  ["Q3130868", "Henri Contet", "Henri Alexandre Contet"],
+  ["Q3293736", "Michel Vaucaire", "Michael Vaucaire"],
+  ["Q3311706", "Michèle Vendôme", "Micheline Wraskoff"],
+  ["Q3318409", "Mohamed Larbi Temsamani", "Mohamed Ben Larbi Temsamani", "محمد العربي التمسماني"],
+  ["Q3335478", "Namjilyn Norovbanzad"],
+  ["Q3339291", "Ngawang Chophel", "Ngawang Choephel"],
+  ["Q3347885", "Pankaj Mullick", "Pankaj Kumar Mullick"],
+  ["Q3353842", "Parliament-Funkadelic"],
+  ["Q3372295", "Hyon Song-wol"],
+  ["Q3421153", "Raymond Souplex"],
+  ["Q3470836", "Samir Joubran", "סמיר ג׳ובראן", "סמיר ג׳וברן"],
+  ["Q3479110", "Serafim Tulikov", "Серафим Сергеевич Туликов", "Серафим Туликов"],
+  ["Q3526703", "Théophile do Rego"],
+  ["Q3574547", "Zad Moultaka"],
+  ["Q3614738", "Amy Fay"],
+  ["Q3630021", "D. V. Paluskar", "DV Paluskar", "Dattatreya Vishnu Paluskar"],
+  ["Q3635310", "Bartolino da Padova", "Bartolinus de Padua"],
+  ["Q3742673", "Ferdinando Russo"],
+  ["Q3742731", "Yuri Kukin"],
+  ["Q3831683", "Libero Bovio"],
+  ["Q3875917", "Niccolò da Perugia"],
+  ["Q4120133", "Dawood Hosni", "David Haim Levi", "Dāwūd Ḥusnī", "داود حسني"],
+  ["Q4165378", "Talal Maddah"],
+  ["Q4200660", "Broery", "Broery Marantica", "Broery Pesolima", "Broery Pesulima", "Simon Dominggus Pesulima", "Broery Marantika"],
+  ["Q4224583", "Evgeny Kliachkin"],
+  ["Q4308156", "Jurabek Murodov"],
+  ["Q4443262", "August Stradal"],
+  ["Q4664655", "Abdallah Al Rowaished"],
+  ["Q4694654", "Agustín Bardi", "A. Bardi", "Mascotita"],
+  ["Q4703417", "Abdel Karim Al Kabli"],
+  ["Q4722026", "Alfonso Esparza Oteo", "A. E. Oteo", "A. E. Otero", "A. Esparaza Oteo", "A. Espareza Oteo", "A. Esparsa Oteo", "A. Esparz Oteo", "A. Esparza", "A. Esparza O.", "A. Esparza Oteo", "A. Esparza Otero", "A. Esparzas Otero", "A. Esperanza Oteo"],
+  ["Q4739474", "Amampondo"],
+  ["Q4922443", "Suraphol Sombatcharoen"],
+  ["Q4934770", "Bobby Benson"],
+  ["Q4935625", "Bobby Tench"],
+  ["Q5068710", "Chalermpol Malakham"],
+  ["Q5308441", "Dropati"],
+  ["Q5379752", "Enrique Mario Francini", "Enrique Francini"],
+  ["Q5551074", "German Cáceres"],
+  ["Q5638487", "Hafız Post"],
+  ["Q5640845", "Hal Linton"],
+  ["Q5683551", "Torquato Neto"],
+  ["Q5689034", "He Yong"],
+  ["Q5735082", "Buenaventura Luna", "Eusebio de Jesús Dojorti"],
+  ["Q5833762", "Enrique Roizner"],
+  ["Q5957696", "Kala Marka"],
+  ["Q5995731", "Marcelo Berbel"],
+  ["Q6276656", "Jordan Katembula", "JK"],
+  ["Q6291281", "José Agustín Ramírez Altamirano"],
+  ["Q6291815", "José Carlos Capinam"],
+  ["Q6404158", "Kicho Díaz"],
+  ["Q6580703", "Phongsri Woranuch", "Phongsi Woranut", "Pongsri Woranuch", "ผ่องศรี วรนุช"],
+  ["Q6583188", "Pumpuang Duangjan"],
+  ["Q6720393", "Haim Louk"],
+  ["Q6723218", "Macedonio Alcalá", "Macedonio Alcalá Prieto"],
+  ["Q6844123", "Mighty Gabby"],
+  ["Q6928762", "Joseph Mbilinyi", "2 Proud", "Mr 2", "Mr II", "Sugu"],
+  ["Q6966712", "Naser Mestarihi"],
+  ["Q6967648", "Nasser el-Mizdawi"],
+  ["Q7040772", "Yitzhak Isaac Levy", "Yitzhak Levy", "יצחק לוי"],
+  ["Q7368953", "Rosiloa"],
+  ["Q7404992", "Sallie Martin"],
+  ["Q7456036", "Sesenne"],
+  ["Q7565090", "Sourabhee Debbarma", "Sourabhee Debbarma Thapa"],
+  ["Q7898700", "Upper Hutt Posse"],
+  ["Q8052062", "Yemane Baria"],
+  ["Q8060749", "Yukio Tanaka", "Tanaka Yukio", "田中 之雄", "田中之雄"],
+  ["Q8067544", "Phyo Zeya Thaw"],
+  ["Q8070159", "Zhang Chu"],
+  ["Q9001284", "Guillem Fullana i Hada d'Efak"],
+  ["Q10317959", "Liceu Vieira Dias", "Carlos Aniceto Vieira Dias"],
+  ["Q10349682", "Pierre des Molins", "Philippe de Moulins", "ピエール・デ・ムーラン", "P. des Molins"],
+  ["Q10864920", "Tadashi Manjōme", "万城目正"],
+  ["Q11307978", "Sugar Babe", "シュガー・ベイブ"],
+  ["Q11309813", "Jackey Yoshikawa and His Blue Comets", "ジャッキー吉川とブルーコメッツ", "ジャッキー吉川とブルー・コメッツ"],
+  ["Q11435994", "Kon Ōmura", "大村崑"],
+  ["Q11479012", "Yoshio Kawada", "Haruhisa Kawada", "かわだ はるひさ", "川田 晴久", "川田晴久"],
+  ["Q11586569", "Miyuki Ishimoto", "いしもと みゆき", "石本 美由起", "石本美由起"],
+  ["Q11624603", "Kō Fujiura", "Koh Fujiura", "藤浦 洸", "藤浦洸"],
+  ["Q12615384", "Chon Hye-yong"],
+  ["Q13017264", "Pornsak Songsaeng"],
+  ["Q13027822", "Waiphot Phetsuphan", "Phan Sakunni", "Waipot Petsuwan", "พาน สกุลนี", "ไวพจน์ เพชรสุพรรณ"],
+  ["Q16140055", "Phai Phongsathon"],
+  ["Q16231714", "Borkung Hrangkhawl"],
+  ["Q16582321", "Jorge Sobral"],
+  ["Q16676723", "Sibiri Samaké"],
+  ["Q16719603", "Medeniyet Shahberdiyeva"],
+  ["Q16855373", "Toulou Kiki"],
+  ["Q16942149", "Ernesto Ponzio"],
+  ["Q17077619", "Hazolahy"],
+  ["Q17087600", "Jean Roussel"],
+  ["Q17229851", "Rokurō Hara", "原六朗"],
+  ["Q17489515", "Simón Bajour"],
+  ["Q17748603", "Angélo Ariitai Neuffer"],
+  ["Q18653085", "Perhat Khaliq"],
+  ["Q18960390", "Lisboa Matavel"],
+  ["Q21192910", "Laura Rappoldi", "Laura Rappoldi-Kahrer"],
+  ["Q22442798", "Imre Széchényi"],
+  ["Q23688730", "Abundio Martínez", "Apolonio Abundio de Jesús Martínez Martínez", "Louis Mars Abundio Martínez"],
+  ["Q23705279", "Reinaldo Yiso", "Reinaldo Ghiso"],
+  ["Q23942898", "Bachicha", "Juan Bautista Deambroggio"],
+  ["Q25411028", "Peregrino Paulos"],
+  ["Q25695322", "Turdi Akhun"],
+  ["Q27144809", "Abdallah Lee"],
+  ["Q28051504", "Nima Djama"],
+  ["Q28062345", "Abdo Xamar Qoodh"],
+  ["Q28810352", "Ariunbaatar Ganbaatar"],
+  ["Q29052650", "Xabiiba Cabdilaahi"],
+  ["Q29647594", "Francisco Lauro"],
+  ["Q40748538", "Magdeline Lesolebe"],
+  ["Q42905872", "Santos Lipesker"],
+  ["Q44540376", "Martiniano Abaga Ele Ndoho"],
+  ["Q98966452", "Sitouna Al Majrous", "Setona Ali Adam", "Sitouna", "ستونة", "Setona"],
+  ["Q252416", "Árpád Szendy"],
+  ["Q265499", "Myawaddy Mingyi U Sa"],
+  ["Q433222", "Maria Severa"],
+  ["Q453531", "Amannisa Khan"],
+  ["Q467157", "Magool"],
+  ["Q541570", "Sālote Tupou III of Tonga"],
+  ["Q791856", "Axali Doëseb"],
+  ["Q842449", "Novella Matveyeva"],
+  ["Q905327", "Wali Mohammed Wali"],
+  ["Q941040", "Giovanni Battista Rubini"],
+  ["Q980179", "Safi al-Din al-Urmawi"],
+  ["Q1035573", "Hermann Cohen"],
+  ["Q1355682", "Eugénio Tavares"],
+  ["Q1430386", "Wendelin Weißheimer"],
+  ["Q1706020", "Josef Weiss"],
+  ["Q1832226", "Jean-Serge Essous"],
+  ["Q2072231", "Jambyl Jabayev"],
+  ["Q2155411", "Bilegiin Damdinsüren"],
+  ["Q2166510", "Rosa von Milde"],
+  ["Q2584879", "Winston Spree Simon"],
+  ["Q2892443", "Bazoumana Sissoko"],
+  ["Q3056892", "Hampartsoum Limondjian"],
+  ["Q3344916", "Nouri Kouffi"],
+  ["Q3358278", "Ouleya Mint Amartichitt"],
+  ["Q3422639", "Bhadrachala Ramadasu"],
+  ["Q3545482", "Umewaka Minoru I"],
+  ["Q3559959", "Vincenzo da Rimini"],
+  ["Q3595298", "Swami Haridas"],
+  ["Q3807830", "Jehan le Cuvelier d'Arras"],
+  ["Q3815411", "Esperanza Iris"],
+  ["Q3885027", "Orchestre Stukas"],
+  ["Q3888453", "Liza Umarova"],
+  ["Q4018768", "Wei Liangfu"],
+  ["Q4075211", "Kim Bazarsadaev"],
+  ["Q4118083", "Khadija Qalanjo"],
+  ["Q4120272", "Kamal Eltawil"],
+  ["Q4161765", "Dina Nurpeisova"],
+  ["Q4164775", "Salah Jahin"],
+  ["Q4262321", "Lkhasaran Linkhovoin"],
+  ["Q4276501", "Ilyas Malayev"],
+  ["Q4466832", "Q4466832"],
+  ["Q4525929", "Galina Shoydagbaeva"],
+  ["Q4528165", "Seyid Shushinski"],
+  ["Q4532365", "Ergyron"],
+  ["Q4670252", "Abu Khalil Qabbani"],
+  ["Q4707412", "Alan Namoko"],
+  ["Q4724795", "Ali Feiruz"],
+  ["Q4830823", "Ayak Thiik"],
+  ["Q4986792", "Buk Bak"],
+  ["Q5034332", "Cao Văn Lầu"],
+  ["Q5413009", "Baron ya Búklu"],
+  ["Q5434930", "Fareed Ayaz"],
+  ["Q5438025", "Fatu Gayflor"],
+  ["Q5521280", "Gangwe Mobb"],
+  ["Q5866998", "Francisco Palaviccini"],
+  ["Q5978669", "I Nyoman Windha"],
+  ["Q5979071", "Lorenzo Morales"],
+  ["Q5984268", "Ibn Thabit"],
+  ["Q6443727", "Rana Kumbha"],
+  ["Q6450213", "Kwanza Unit"],
+  ["Q6584696", "Muzaffer Sarısözen"],
+  ["Q6928621", "Mr. Ebbo"],
+  ["Q7344581", "Robert Fumulani"],
+  ["Q7407030", "Sam-Ang Sam"],
+  ["Q10285239", "Francisco Xavier da Cruz"],
+  ["Q10871551", "Yan Fengying"],
+  ["Q10967516", "Almaz"],
+  ["Q10976337", "Abu al-Ila Muhammad"],
+  ["Q11036503", "مأمون الشناوي"],
+  ["Q11060513", "Chang Xiangyu"],
+  ["Q11538669", "Umewaka Minoru IV"],
+  ["Q11633337", "Toyohara no Muneaki"],
+  ["Q12194578", "Elhadi Adam"],
+  ["Q12223405", "Abdullah al-Faraj"],
+  ["Q12240531", "Mohammed Zuwaid"],
+  ["Q12241196", "Mahmoud Al-Kuwaiti"],
+  ["Q12326347", "María de Baratta"],
+  ["Q12407476", "Haim Effendi"],
+  ["Q12583148", "Kang Tae-hong"],
+  ["Q12588934", "Kim Chang-jo"],
+  ["Q12597104", "Park Jong-gi"],
+  ["Q12608449", "Wang Su-bok"],
+  ["Q12622660", "Han Gap-deuk"],
+  ["Q12846195", "Sakina Ismayilova"],
+  ["Q12878423", "Ioannis Glykys"],
+  ["Q13017467", "Q13017467"],
+  ["Q13018351", "Fong Nam"],
+  ["Q13056928", "Angur Bala"],
+  ["Q14755011", "Jin Tielin"],
+  ["Q15905050", "Ma Jinfeng"],
+  ["Q16015206", "Evison Matafale"],
+  ["Q16090017", "Blasius To Una"],
+  ["Q16122392", "Badi Mohamed El Tayeb"],
+  ["Q16140454", "Phaibun Butkhan"],
+  ["Q16141153", "Wongchan Phairot"],
+  ["Q16178414", "Baek Nak-jun"],
+  ["Q16190028", "Ji Yeong-hui"],
+  ["Q16663058", "Christoph Friedrich Berthold Kellermann"],
+  ["Q16959949", "Oeldorf Group"],
+  ["Q17107750", "Ramilison Besigara"],
+  ["Q17319004", "Loujaya Toni"],
+  ["Q18857529", "Martha Remmert"],
+  ["Q19696539", "Daovieng Boudnakho"],
+  ["Q20014253", "José Corriale"],
+  ["Q20048236", "Mauricy Moura"],
+  ["Q20386277", "Ahmed Ould Kaddour"],
+  ["Q22279357", "Morup Namgyal"],
+  ["Q25691756", "Dania Ben Sassi"],
+  ["Q25999521", "Giddes Chalamanda"],
+  ["Q26723695", "Eduardo Caba"],
+  ["Q28054787", "Julie Akofa Akoussah"],
+  ["Q28716445", "Kaddour Ben Achour Zerhouni"],
+  ["Q29642213", "Ahmed Ben Triki"],
+  ["Q31174410", "Andmesh Kamaleng"],
+  ["Q31190586", "Dilhayat Kalfa"],
+  ["Q33127622", "Leela Vernon"],
+  ["Q41508862", "Jesús Pat Chablé"],
+  ["Q42889668", "Raju Pariyar"],
+  ["Q44385343", "I Wayan Beratha"],
+  ["Q47168521", "Lydie Pace"],
+  ["Q47373053", "Tahra Mint Hembara"],
+  ["Q55433039", "Eida Al Menhali"],
+  ["Q55682703", "Jude Bondèze"],
+  ["Q55687683", "Felipe Valdés Leal"],
+  ["Q56550343", "Ablajan Awut Ayup"],
+  ["Q60648640", "Vankhama"],
+  ["Q60648641", "Rokunga"],
+  ["Q60852053", "Ayarkhaan"],
+  ["Q65056733", "Guyin Liang"],
+  ["Q65057189", "Shi Xiaomei"],
+  ["Q65555170", "Olga Janina"],
+  ["Q65585407", "Aladár Juhász"],
+  ["Q93068690", "Ki Daophet Niuhuang"],
+  ["Q93644847", "Hadja Kadé Diawara"],
+  ["Q98399089", "Mohammed Benmsayeb"],
+  ["Q107362839", "Saïd El-Mendassi"],
+  ["Q107996394", "Robby Oedietram"],
+  ["Q108636404", "Bunpheng Faiphiuchai"],
+  ["Q111210634", "Mohamed Bendebbah"],
+  ["Q111210640", "Bensahla"],
+  ["Q111395528", "Phó Thị Kim Đức"],
+  ["Q111481934", "Bạch Vân (nghệ sĩ)"],
+  ["Q115802136", "Abibu Oluwa"],
+  ["Q115915566", "Lucas Mkenda"],
+  ["Q123614422", "Jesús Peyrón"],
+  ["Q123705496", "Fatou Linsan Barry"],
+  ["Q124340453", "Paul Banda"],
+  ["Q124475587", "Bayo Martins"],
+  ["Q124565080", "Alleluya Band"],
+  ["Q126086567", "Ethel Kamwendo Banda"],
+  ["Q132156964", "Tata Bambo Kouyaté"],
+  ["Q136275775", "Yusuf and Khalid al-Bakr"],
+  ["Q141270127", "Saadou Bori"],
+  ["Q2291", "Totò"],
+  ["Q57257", "Peter Cornelius", "Carl August Peter Cornelius"],
+  ["Q106193", "Lars Ulrich", "Ulrich"],
+  ["Q114392", "Věra Bílá", "Kaľi", "Khaľi", "Věra Giňová"],
+  ["Q366147", "Hans Richter"],
+  ["Q425816", "Preap Sovath"],
+  ["Q434161", "Julius Reubke"],
+  ["Q434601", "Franz Schmidt"],
+  ["Q466330", "Meera", "Meera Bhajan", "Mira Bai", "Mirabai", "Meerabai"],
+  ["Q469894", "Tansen"],
+  ["Q533022", "Ferdinando Paër"],
+  ["Q547301", "Joachim Raff", "Josef Raff", "Joseph Joachim Raff", "ヨアヒム・ラフ", "ラフ"],
+  ["Q668684", "Lamya", "Lamya Al-Mugheiry", "Lamya Hafidh Sultan Al-Mugheiry"],
+  ["Q698511", "Lin Xi", "Albert Leung", "Leung Wai Man", "Leung Wai-man", "Wei-Wen Liang", "XI Lin", "林夕", "梁伟文", "梁偉文"],
+  ["Q710539", "Arthur Mafokate"],
+  ["Q725579", "Walter Damrosch"],
+  ["Q1241293", "Donga"],
+  ["Q1360874", "Ali Ufki", "Albertus Bobovius", "Ali Bey", "Ali Ufkî Bey", "Santuri Ali Ufkî", "Wojciech Bobowski"],
+  ["Q1688412", "Jesús Castillo"],
+  ["Q2137366", "Regenbogen", "Barthel Regenbogen"],
+  ["Q2221082", "Sandra Pires"],
+  ["Q2445365", "Arkady Ostrovsky", "Arkadij Ostrovskij", "Arkadij Ostrovskiy", "Arkadiy Ostrovskij", "Arkadiy Ostrovskiy", "Arkādijs Ostrovskis", "Авраам Ильич Островский", "Аркадий Островский", "Аркадій Островський"],
+  ["Q2827653", "Ahmed Rami", "أحمد رامى"],
+  ["Q2843494", "Amir Khan"],
+  ["Q3510604", "Sékou Diabaté"],
+  ["Q3776793", "Grimace"],
+  ["Q4276041", "Maria Maksakova, Sr.", "Maria Maksakova", "Maria Petrovna Maksakova", "Marija Maksakowa", "Marija Petrowna Maksakowa", "Мария Максакова", "Мария Петровна Максакова", "Мария Петровна Сидорова"],
+  ["Q4723615", "Buhurizade Mustafa Itri", "Buhurizade Mustafa Efendi", "Itri", "Buhurizade Mustafa Itri Efendi"],
+  ["Q5068769", "valentin"],
+  ["Q5427786", "Fabio", "Fitzroy Heslop"],
+  ["Q6291739", "José Bragato"],
+  ["Q6305532", "Maria Alice", "Maria Alice de Fátima Rocha Silva"],
+  ["Q7405392", "Saloma", "Salmah binti Ismail"],
+  ["Q7682067", "Tan Jing"],
+  ["Q8001863", "Wilfred Peters"],
+  ["Q11150439", "Leandro Díaz Duarte"],
+  ["Q15970498", "Jean Leccia"],
+  ["Q312551", "Kabir"],
+  ["Q401491", "Ahmed Shawqi"],
+  ["Q446077", "Léon Carvalho"],
+  ["Q466771", "SuZy"],
+  ["Q525448", "Andy Brown"],
+  ["Q1325652", "Surdas"],
+  ["Q3147508", "Ibrahim Nagi"],
+  ["Q3673852", "Zakaria"],
+  ["Q4155275", "Dauletkerei"],
+  ["Q6837142", "ابركاك الشمالي"],
+  ["Q7166241", "Pepe Sánchez"],
+  ["Q11852019", "António Marcos"],
+  ["Q15632340", "Pepsy Jay"],
+  ["Q16222227", "Miss Jojo"],
+  ["Q28128893", "Maria Vitória"],
+  ["Q28662061", "Zhang Jun"],
+  ["Q48780750", "The Skylarks"],
+  ["Q55194186", "Der Kanzler"],
+  ["Q65250915", "MadMen"],
+  ["Q85993760", "Rafli"]
+ ]
 }
