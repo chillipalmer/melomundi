@@ -181,12 +181,6 @@ artist = "wd:Q2998436"   # Kostas Ferris
 reason = "Claude's stage check: database check: The sentence does not mention Kostas Ferris at all."
 review = true
 
-[[reject_connection]]
-type = "collaborated"
-artist = "wd:Q1500297"   # Vasilis Tsitsanis
-reason = "Claude's stage check: database check: Tsitsanis is only listed as another performer on the same album, on separate tracks."
-review = true
-
 [[reject]]
 role = "performed"
 place = "wd:Q957828"   # Triana

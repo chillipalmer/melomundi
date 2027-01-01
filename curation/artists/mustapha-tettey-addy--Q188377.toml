@@ -1,12 +1,6 @@
 # Mustapha Tettey Addy
 artist = "wd:Q188377"
 
-[[reject]]
-role = "born"
-place = "wd:Q3761"   # Accra
-reason = "Claude's stage check: database check: The sentence says Avenor, Accra, but the fact says only Accra."
-review = true
-
 [[reject_connection]]
 type = "played_with"
 artist = "wd:Q4315001"   # Pavlo Virsky Ukrainian National Academic Dance Ensemble

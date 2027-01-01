@@ -13,12 +13,6 @@ place = "wd:Q18097"   # Korea
 reason = "Claude's stage check: database check: The concert was in present-day South Korea, but the item is the whole historical region of Korea, placed near the border."
 review = true
 
-[[reject]]
-role = "performed"
-place = "wd:Q884"   # South Korea
-reason = "Claude's stage check: database check: The sentence names Gyeongju Citizens' Stadium, so South Korea alone is less specific than stated."
-review = true
-
 [[reject_connection]]
 type = "influenced"
 artist = "wd:Q5909378"   # Kim Myung-soo

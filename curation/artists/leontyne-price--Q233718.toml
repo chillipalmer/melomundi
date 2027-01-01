@@ -61,12 +61,6 @@ place = "wd:Q5035903"   # Capitol Mall
 reason = "Claude's stage check: database check: The item is the street in Sacramento, California, not the Mall at the Capitol in Washington where the National concert took place."
 review = true
 
-[[reject]]
-role = "performed"
-place = "wd:Q8022753"   # Wilmington College
-reason = "Claude's stage check: database check: The sentence places the campus in Delaware, but the item is Wilmington College in Ohio."
-review = true
-
 [[reject_connection]]
 type = "student_of"
 artist = "wd:Q273233"   # Paul Robeson

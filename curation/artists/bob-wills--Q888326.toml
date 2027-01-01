@@ -14,12 +14,6 @@ reason = "Claude's stage check: database check: The sentence means the Civic Aud
 review = true
 
 [[reject]]
-role = "performed"
-place = "wd:Q23768"   # Las Vegas
-reason = "Claude's stage check: database check: The sentence says only that he did well in Las Vegas, which is success there and not a stated performance."
-review = true
-
-[[reject]]
 role = "lived"
 place = "wd:Q492012"   # Hall County
 reason = "Claude's stage check: database check: The sentence means Hall County in Texas, but the item is Hall County in Georgia."
