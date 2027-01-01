@@ -7,9 +7,10 @@ terms allow keeping its data for 30 days at most, so every channel is read again
 channels in listen/channels_ok.json (listen/approved.py), looked over by hand.
 Usage: channels.py [requests]. Needs YOUTUBE_API_KEY, which is never printed."""
 import gzip, json, os, re, sys
-from youtube import BAD, TODAY, dt, key, playable, seconds, yt
+from youtube import BAD, LONG, MOST, TODAY, dt, key, playable, seconds, yt
 
 LEFT = [0]
+RULES = 2                                                      # a new number: every approved channel is read again
 
 
 def ask(path, **p):
@@ -38,15 +39,21 @@ def videos(ch, names, known):
         ids = [x["contentDetails"]["videoId"] for x in r.get("items", [])]
         if ids: break
     if not ids: return [], [], 0
-    r = ask("videos", part="snippet,contentDetails,statistics,status", id=",".join(ids))
+    r = ask("videos", part="snippet,contentDetails,statistics,status,topicDetails", id=",".join(ids))
     if r is None: return None
     out, seen, hits = [], set(), 0
     for v in sorted(r["items"], key=lambda v: -int(v.get("statistics", {}).get("viewCount", 0))):
         t = v["snippet"]["title"]; s = song(t, names); hit = any(f" {k} " in f" {key(t)} " for k in known); hits += hit
-        if not 80 <= seconds(v["contentDetails"].get("duration")) <= 1500 or not playable(v) or BAD.search(t): continue
-        if v["snippet"].get("categoryId") != "10" and not hit or v["snippet"].get("liveBroadcastContent", "none") != "none" or s in seen: continue
-        seen.add(s); out.append((v["id"], t, int(v.get("statistics", {}).get("viewCount", 0)), hit))
-    return [x[0] for x in out[:5]], [[x[1][:90], x[2], int(x[3])] for x in out[:5]], hits
+        n = seconds(v["contentDetails"].get("duration")); views = int(v.get("statistics", {}).get("viewCount", 0))
+        if not 80 <= n <= MOST or not playable(v) or BAD.search(t) or v["snippet"].get("liveBroadcastContent", "none") != "none" or s in seen: continue
+        # a song: known as theirs, or a recording YouTube got from the label, or one YouTube itself files under music
+        auto = "Provided to YouTube by" in v["snippet"].get("description", "")
+        topic = any("usic" in x for x in v.get("topicDetails", {}).get("topicCategories", []))
+        if not (hit or auto or topic and v["snippet"].get("categoryId") == "10"): continue
+        seen.add(s); out.append((v["id"], t, views, hit, n, auto))
+    out = [x for x in out if x[4] <= LONG] or sorted(out, key=lambda x: x[4])[:2]      # something long only where there is nothing shorter
+    return [x[0] for x in out[:5]], [[x[1][:90], x[2], int(x[3]), x[4], int(x[5])] for x in out[:5]], hits
+
 
 
 def main():
@@ -58,7 +65,7 @@ def main():
     old = lambda d, days: (TODAY - dt.date.fromisoformat(d)).days >= days
     ok = json.load(open("listen/channels_ok.json")) if os.path.exists("listen/channels_ok.json") else {}
     S = {q: x for q, x in S.items() if q in K}
-    due = [q for q, x in S.items() if x.get("v") and old(x["at"], 20) and q in ok]
+    due = [q for q, x in S.items() if x.get("v") and q in ok and (old(x["at"], 20) or x.get("r") != RULES)]
     todo = due + [q for q in K if q not in S and K[q][1]] + [q for q in K if q not in S and not K[q][1]]
     n = 0
     for q in todo:
@@ -82,7 +89,7 @@ def main():
             if how == "name" and not v[2]: continue
             if v[0] and (best is None or v[2] > best[1][2]): best = (c, v, title)
         if LEFT[0] <= 0: break
-        S[q] = {"at": str(TODAY), **({"c": best[0], "v": best[1][0]} if best else {"c": ch} if ch else {})}; n += 1
+        S[q] = {"at": str(TODAY), "r": RULES, **({"c": best[0], "v": best[1][0]} if best else {"c": ch} if ch else {})}; n += 1
         R[q] = {"at": str(TODAY), "name": name, "how": how, "channel": best[0] if best else ch, "title": best[2] if best else None, "hits": best[1][2] if best else 0, "videos": best[1][1] if best else []}
     S = {q: x for q, x in S.items() if not (x.get("v") and old(x["at"], 29))}
     R = {q: x for q, x in R.items() if x["videos"] and not old(x["at"], 25)}
