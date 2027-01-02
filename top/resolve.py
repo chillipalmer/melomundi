@@ -2,7 +2,7 @@
 import collections, glob, json, os, time, urllib.parse, urllib.request
 
 def get(host, **p):
-    p.update(format="json", formatversion=2, maxlag=5)
+    p.update(format="json", formatversion=2)
     for n in range(6):
         try:
             h = {"User-Agent": "Melomundi/1.0 (https://github.com/chillipalmer/melomundi)"}
